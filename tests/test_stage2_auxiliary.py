@@ -22,6 +22,15 @@ class Stage2AuxiliaryTests(unittest.TestCase):
         self.assertTrue(all("stage2_anchored.py" in command[1] for _, command, _, _ in jobs))
         self.assertTrue(all(marker.name == "report.json" for _, _, _, marker in jobs))
 
+    def test_noguard_repeats_other_training_seeds(self):
+        config = json.loads((ROOT / "research/stage2/run_matrix.json").read_text())
+        args = SimpleNamespace(phase="noguard", sim_python="sim", model="model")
+        jobs = plan(args, config)
+        physical = [(name, command) for name, command, _, _ in jobs if "physical" in name]
+        self.assertEqual(len(physical), 4)
+        self.assertTrue(all("--no-guard" in command for _, command in physical))
+        self.assertEqual(len(jobs), 12)
+
     def test_counts_use_pairs_or_episodes_as_appropriate(self):
         descriptors = ("closer to the plate", "farther from the plate")
         pair = {d: {"success": i == 0, "first_lift_correct": i == 0, "approached": True,

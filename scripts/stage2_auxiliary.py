@@ -52,6 +52,25 @@ def plan(a, config):
                     "--text-features", features / f"t{task}.pt",
                     "--text-readout", readouts / f"seed_{seed}.pt", "--modes", "pretrained_text",
                     "--output", dest], dest, "clean_pretrained_text/report.json")
+    elif a.phase == "noguard":
+        for task in (0, 1):
+            for seed in (19, 31):
+                physical = root / f"stage2_noguard_extra_t{task}_s{seed}_001"
+                checkpoint = Path(config["grounded_dir"]) / f"seed_{seed}.pt"
+                add(f"noguard_physical_t{task}_s{seed}", [py, "scripts/stage2_grounded_rollouts.py",
+                    "--demos", tasks[str(task)]["demos"], "--checkpoint", checkpoint,
+                    "--sim-python", sim, "--no-guard", "--output", physical], physical, "report.json")
+                dest = root / f"stage2_noguard_extra_materialized_t{task}_s{seed}_001"
+                add(f"noguard_context_t{task}_s{seed}", [py, "scripts/stage2_materialize.py",
+                    "--rollouts", physical, "--checkpoint", checkpoint,
+                    "--contexts", "clean=" + tasks[str(task)]["contexts"], "--output", dest],
+                    dest, "clean_latent_invariant/report.json")
+                anchored = root / f"stage2_noguard_anchor_t{task}_s{seed}_001"
+                add(f"noguard_anchor_t{task}_s{seed}", [py, "scripts/stage2_anchored.py", "evaluate",
+                    "--rollouts", physical, "--checkpoint", checkpoint,
+                    "--readout", root / f"stage2_anchored_train_001/seed_{seed}.pt",
+                    "--contexts", "clean=" + tasks[str(task)]["contexts"], "--output", anchored],
+                    anchored, "clean_anchored_tool/report.json")
     elif a.phase == "anchored":
         for task in (0, 1, 2, 8):
             for seed in (7, 19, 31):
@@ -114,7 +133,7 @@ def plan(a, config):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--phase", choices=("generated", "text", "anchored", "spatial", "video"), required=True)
+    p.add_argument("--phase", choices=("generated", "text", "anchored", "noguard", "spatial", "video"), required=True)
     p.add_argument("--config", type=Path, required=True)
     p.add_argument("--model", required=True)
     p.add_argument("--sim-python", required=True)

@@ -72,6 +72,8 @@ python scripts/stage2_auxiliary.py --phase text --config research/stage2/run_mat
   --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
 python scripts/stage2_auxiliary.py --phase anchored --config research/stage2/run_matrix.json \
   --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
+python scripts/stage2_auxiliary.py --phase noguard --config research/stage2/run_matrix.json \
+  --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
 python scripts/stage2_auxiliary.py --phase spatial --config research/stage2/run_matrix.json \
   --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
 python scripts/stage2_auxiliary.py --phase video --config research/stage2/run_matrix.json \
@@ -79,3 +81,14 @@ python scripts/stage2_auxiliary.py --phase video --config research/stage2/run_ma
 ```
 
 Run the main baseline matrix after generated contexts exist. The text-only encoder uses no images. All candidate and text readouts share the per-seed visual detector and controller. Reused binary-choice trajectories do not add independent observations. Export completed runs with `stage2_export_runs.py`, then run `stage2_summarize_export.py` for raw counts, crossed intervals and matched differences.
+
+The no-guard phase extends the Task 0 and Task 1 grounded controller comparison to seeds 19 and 31 after the main no-guard seed 7 runs. It reuses each physical trajectory for the fixed context readouts.
+
+Generate the paper tables and figures from the completed public summary and training report with the optional Matplotlib dependency.
+
+```bash
+python scripts/stage2_render_results.py \
+  --summary research/stage2/runs/stage2_closed_loop_summary_001.json \
+  --training research/stage2/runs/stage2_train_grounded_001.json \
+  --tables paper/stage2_tables.tex --figure-dir research/stage2/figures
+```
