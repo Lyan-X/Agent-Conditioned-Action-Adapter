@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import json
 import os
+import shutil
 from pathlib import Path
 import subprocess
 import sys
@@ -37,6 +38,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--wait-primary", action="store_true")
     parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--reuse-from", type=Path, help="Copy verified completed steps from a preserved earlier run")
     a = parser.parse_args()
     checkpoints = {name: Path(path) for name, path in (v.split("=", 1) for v in a.checkpoints)}
     if set(checkpoints) != {"current", "subgoal", "text", "structured", "latent", "latent_last"}:
@@ -58,6 +60,8 @@ def main():
                   "stable_checks": 10, "replan_steps": 1, "max_steps": 180}
         if any(report.get(k) != v for k, v in checks.items()) or len(report["episodes"]) != 80:
             raise ValueError("Unexpected primary report " + label)
+    if a.reuse_from and a.reuse_from.resolve() == a.output.resolve():
+        raise ValueError("Reuse requires a different output root")
     if a.output.exists() and not a.resume:
         raise FileExistsError(a.output)
     a.output.mkdir(parents=True, exist_ok=True)
@@ -79,6 +83,27 @@ def main():
                 raise ValueError("Completed step changed " + label)
             print("verified", label, flush=True)
             return
+        if a.reuse_from:
+            prior_receipt = a.reuse_from / (label + ".receipt.json")
+            prior_result = a.reuse_from / result.relative_to(a.output)
+            if prior_receipt.is_file() and prior_result.is_file():
+                prior = json.loads(prior_receipt.read_text(encoding="utf-8"))
+                old_command = [v.replace(str(a.output), str(a.reuse_from)) for v in command]
+                old_fingerprint = hashlib.sha256(json.dumps(old_command).encode()).hexdigest()
+                if prior["command_sha256"] != old_fingerprint or prior["result_sha256"] != sha(prior_result):
+                    raise ValueError("Prior step differs " + label)
+                if result.parent == a.output:
+                    shutil.copy2(prior_result, result)
+                else:
+                    shutil.copytree(prior_result.parent, result.parent)
+                for suffix, destination in ((".resources.json", public), (".private.json", private)):
+                    source = a.reuse_from / (label + suffix)
+                    if source.is_file():
+                        shutil.copy2(source, destination)
+                write_new(receipt, {"command_sha256": fingerprint, "result_sha256": sha(result),
+                                    "reused_result_sha256": prior["result_sha256"]})
+                print("reused", label, flush=True)
+                return
         if any(p.exists() for p in (receipt, log, private, public, result.parent / (result.name + ".partial"))):
             raise FileExistsError("Preserving interrupted step " + label + ". Use a new output root.")
         if result.exists():

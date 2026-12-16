@@ -31,6 +31,7 @@ def merge(original, replay):
     for key, first in prior.items():
         first["lift_diagnostics"] = later[key]["lift_diagnostics"]
     original["diagnostic_version"] = "lift-proxy-v1, verified repeat"
+    original["diagnostic_source_sha256_normalized_utf8"] = replay.get("source_sha256_normalized_utf8")
     return original
 
 

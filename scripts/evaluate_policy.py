@@ -71,6 +71,12 @@ def main():
     p.add_argument("--limit-pairs", type=int)
     p.add_argument("--max-steps", type=int, default=180)
     args = p.parse_args()
+    project = Path(__file__).resolve().parents[1]
+    source_files = ("scripts/evaluate_policy.py", "scripts/sim_server.py", "scripts/libero_runtime.py",
+                    "scripts/waypoint_runtime.py", "scripts/policy_runtime.py", "scripts/lift_diagnostics.py",
+                    "src/acaa/adapter/model.py")
+    source_hashes = {name: hashlib.sha256((project / name).read_text(encoding="utf-8-sig").encode()).hexdigest()
+                     for name in source_files}
     args.output.mkdir(parents=True, exist_ok=False)
     if not 1 <= args.execute_steps <= 8:
         raise ValueError("execute-steps must be between one and eight")
@@ -177,7 +183,8 @@ def main():
     finally:
         sim.close()
     report = {"arm": model.arm, "split": args.split, "swap_context": args.swap_context, "checkpoint_sha256": hashlib.sha256(args.checkpoint.read_bytes()).hexdigest(),
-              "max_steps": args.max_steps, "replan_steps": args.execute_steps, "release_guard": args.release_guard, "stable_checks": args.stable_checks, "diagnostic_version": "lift-proxy-v1", "episodes": results}
+              "max_steps": args.max_steps, "replan_steps": args.execute_steps, "release_guard": args.release_guard, "stable_checks": args.stable_checks, "diagnostic_version": "lift-proxy-v1",
+              "source_sha256_normalized_utf8": source_hashes, "episodes": results}
     (args.output / "report.json").write_text(json.dumps(report, indent=2) + "\n")
 
 

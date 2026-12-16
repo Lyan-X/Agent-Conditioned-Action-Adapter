@@ -29,7 +29,14 @@ def inspect(name, data):
         issues.append("restricted artifact")
     if b"\0" not in data:
         text = data.decode("utf-8", errors="replace")
-        issues.extend(label for label, pattern in PATTERNS.items() if pattern.search(text))
+        # Exact package pins can look like IPv4 addresses, for example a CUDA
+        # library version. Remove only full requirement lines for the address
+        # check in version locks. All other patterns still inspect the full text.
+        address_text = text
+        if path.suffix == ".lock" and path.parent.name == "requirements":
+            address_text = re.sub(r"(?m)^[A-Za-z0-9][A-Za-z0-9._-]*==[0-9]+(?:[.][0-9]+)+(?:[+][A-Za-z0-9._-]+)?[ \t]*$", "", text)
+        issues.extend(label for label, pattern in PATTERNS.items()
+                      if pattern.search(address_text if label == "private address" else text))
     return issues
 
 

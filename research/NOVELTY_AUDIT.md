@@ -35,3 +35,7 @@ The defensible question is whether, with identical observations and externally a
 - AgentMem: https://arxiv.org/abs/2609.11308
 - VLA-Talker / In-Context VLA: https://arxiv.org/abs/2608.05738
 - VLA-Adapter: https://arxiv.org/abs/2509.09372
+
+## 2026-12-16 · Additional comparison
+
+The [planner-to-VLA study](https://arxiv.org/abs/2612.23105) examines textual content, format, context interventions and training on planner outputs across six policy families. It is a close empirical precedent. The [method review](closest_work_analysis/README.md) records the overlap and limits of this project.

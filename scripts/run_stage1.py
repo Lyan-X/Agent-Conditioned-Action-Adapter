@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import json
 import os
+import shutil
 from pathlib import Path
 import subprocess
 import sys
@@ -45,6 +46,7 @@ def main():
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--gpu", type=int, required=True)
     p.add_argument("--resume", action="store_true")
+    p.add_argument("--reuse-from", type=Path, help="Reuse verified completed jobs from a preserved earlier run")
     p.add_argument("--video", action="store_true")
     p.add_argument("--only", nargs="+")
     a = p.parse_args()
@@ -59,6 +61,8 @@ def main():
         matrix = [j for j in matrix if j[0] in a.only]
     if a.output.exists() and not a.resume:
         raise FileExistsError(a.output)
+    if a.reuse_from and a.reuse_from.resolve() == a.output.resolve():
+        raise ValueError("Reuse requires a different output root")
     a.output.mkdir(parents=True, exist_ok=True)
     root = Path(__file__).resolve().parent
     env = os.environ.copy()
@@ -75,6 +79,29 @@ def main():
                 raise ValueError("Completed job does not match the requested protocol: " + label)
             print("verified", label, flush=True)
             continue
+        if a.reuse_from and not out.exists():
+            prior = a.reuse_from / label
+            prior_report = prior / "report.json"
+            prior_resource = a.reuse_from / (label + ".resources.json")
+            if prior_report.is_file() and prior_resource.is_file():
+                old = json.loads(prior_report.read_text(encoding="utf-8"))
+                expected = {"arm": arm, "split": "test", "checkpoint_sha256": sha(checkpoints[arm]),
+                    "swap_context": variant == "swap", "release_guard": guard,
+                    "stable_checks": 10, "replan_steps": 1, "max_steps": 180}
+                if any(old.get(k) != v for k, v in expected.items()) or len(old["episodes"]) != 80:
+                    raise ValueError("Prior job does not match protocol " + label)
+                if a.video and variant == "normal" and guard and arm in ("text", "latent"):
+                    videos = [ep.get("video") for ep in old["episodes"] if ep.get("video")]
+                    if len(videos) != 4 or not all((prior / v).is_file() for v in videos):
+                        raise ValueError("Prior job lacks required videos " + label)
+                shutil.copytree(prior, out)
+                shutil.copy2(prior_resource, a.output / (label + ".resources.json"))
+                if sha(report) != sha(prior_report):
+                    raise RuntimeError("Copied report differs " + label)
+                (a.output / (label + ".reused.json")).write_text(json.dumps(
+                    {"source_report_sha256": sha(prior_report)}, indent=2) + "\n", encoding="utf-8")
+                print("reused", label, flush=True)
+                continue
         if out.exists() or (a.output / (label + ".log")).exists():
             raise FileExistsError("Preserving interrupted job " + label + ". Use a new output root.")
         demos = a.task0_demos if task == 0 else a.task1_demos

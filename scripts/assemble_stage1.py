@@ -29,7 +29,7 @@ def write(path, value):
 
 def public_report(report, video_group):
     fields = ("arm", "split", "swap_context", "checkpoint_sha256", "max_steps",
-              "replan_steps", "release_guard", "stable_checks", "diagnostic_version")
+              "replan_steps", "release_guard", "stable_checks", "diagnostic_version", "source_sha256_normalized_utf8", "diagnostic_source_sha256_normalized_utf8")
     output = {k: report.get(k) for k in fields}
     episodes = []
     for ep in report["episodes"]:

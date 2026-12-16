@@ -15,3 +15,9 @@ GitHub Actions also runs the tracked-file check and CPU tests. Automated checks 
 Use ordinary fast-forward pushes. Fetch first and reconcile remote changes without rewriting history. Preserve the initial commit and existing releases. Create a release only when its stated evidence exists and include changes, limits and reproduction instructions.
 
 The ongoing goal should run these steps after each substantive milestone. Release dates come from the hosting service. Formal manuscript submission and project-wide licensing decisions require separate confirmation.
+
+## Stage 1 provenance and recovery
+
+The fixed evaluation records checkpoint hashes and protocol settings. Later jobs also record normalized source hashes. Earlier jobs are identified by their run IDs and the corresponding public code commits. Diagnostic repeats are merged only after the recorded outcomes match.
+
+Use a new output root with `--reuse-from` to reuse completed jobs from a preserved run. The runner verifies the checkpoint and protocol before copying completed reports. Supplemental steps also verify their command and result receipts. Keep interrupted runs and private resource logs for audit. Review the [reproduction guide](REPRODUCTION.md) before launching jobs.

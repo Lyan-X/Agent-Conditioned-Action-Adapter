@@ -39,3 +39,7 @@ Use H=8, d_a=7 only after confirming the LIBERO action/controller contract. Froz
 ## Falsification
 
 The claim is unsupported if the latent arm cannot distinguish paired contexts after scene, pixels, state and task are controlled; depends on action labels leaking into inputs; loses to text/structured interfaces without useful latency benefit; or genuine RUA/tool context cannot be captured faithfully.
+
+## 2026-12-16 · Implementation update
+
+The frozen Fast-RUA gate and controlled tool-return capture passed. A shared waypoint controller, paired tool and history tasks, and explicit interface baselines implement the initial proposal. The generated-subgoal comparison is tracked separately from the deterministic rendering. See the [method review](closest_work_analysis/README.md) and [reproduction guide](REPRODUCTION.md).
