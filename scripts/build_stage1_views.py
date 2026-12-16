@@ -213,6 +213,21 @@ def gallery(root, tasks):
             md.append("")
     if len(cards) != 16:
         raise ValueError("Expected 16 prespecified clips")
+    comparisons = read(root / "research/runs/STAGE1_video_comparisons.json")["comparisons"]
+    md += ["## Annotated comparisons", "",
+           "The panels use actual simulator recordings aligned at rollout start. Shorter clips hold their final frame. "
+           "Tool captions summarize the recorded calls and returns.", "",
+           "[Recorded tool traces](runs/STAGE1_video_tool_traces.json) · "
+           "[Comparison provenance](runs/STAGE1_video_comparisons.json)", ""]
+    for item in comparisons:
+        video = item["output"]
+        if not (root / "research" / video).is_file():
+            raise FileNotFoundError(video)
+        caption = f'Task {item["task"]} · scene {item["scene"]} · text and latent'
+        md.append(f"- [{caption}]({video})")
+        cards.append(f'<figure data-task="{item["task"]}" data-family="tool">'
+            f'<video controls preload="none" src="{html.escape(video)}"></video>'
+            f'<figcaption>{html.escape(caption)} · annotated recording</figcaption></figure>')
     return "\n".join(md), "\n".join(cards)
 
 
@@ -241,7 +256,7 @@ figure{margin:0;background:#f4f7fa;padding:8px;border-radius:8px}figcaption{font
 <nav><a href="STAGE1_RESULTS.md">Results</a> · <a href="../FINAL_REPORT.md">Technical report</a> ·
 <a href="../paper/Agent-Conditioned-Action-Adapter_stage1.pdf">Paper PDF</a> ·
 <a href="RESEARCH_TIMELINE.md">Timeline</a> · <a href="NEGATIVE_RESULTS.md">Failures</a> ·
-<a href="runs/G4_20261216_tool_examples.json">Executed tool examples</a></nav>
+<a href="runs/STAGE1_video_tool_traces.json">Recorded tool traces</a></nav>
 <section><h2>Architecture</h2><img src="figures/architecture.svg" alt="Agent to policy architecture"></section>
 <section><h2>Paired success</h2><img src="figures/pair_success.svg" alt="Paired success by task and context">
 <label>Task <select id="task"><option value="">All</option><option>0</option><option>1</option></select></label>
