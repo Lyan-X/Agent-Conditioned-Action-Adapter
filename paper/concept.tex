@@ -1,0 +1,36 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,graphicx}
+\usepackage[hidelinks]{hyperref}
+\title{Agent-Conditioned Action Adapter}
+\author{Lyan-X}
+\date{Concept v0.1 \\ Proposal recorded 2026-12-16}
+\begin{document}
+\maketitle
+\begin{abstract}
+This concept proposes an interface from the contextual representations of a robot-use agent to a learned continuous-action policy. The agent may reason, use language and call tools. The policy would receive selected states after actual tool returns, alongside current observations and robot state. The proposed experiments compare the interface with explicit text and structured conditions on paired tasks. This manuscript describes a proposal. It does not report experimental validation.
+\end{abstract}
+\section{Provenance}
+The first verifiable proposal in the available project record and the creation of the concept document are dated 2026-12-16 in Asia/Shanghai. The \href{https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/b74ff1cc186e3221397c32abd099b2325c77ca93}{first public commit} is dated 2026-12-16 05:47:29 UTC. The \href{https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept}{v0.1-concept release} was published at 05:50:28 UTC. The exact earlier moment of conception is unknown. This typeset rendering was created after that release and preserves the concept's status.
+\section{Motivation}
+Earlier RUA-Adapter work explored lightweight action modules using pretrained vision-language representations. ACAA asks how a separate action policy could receive task information accumulated by a robot-use agent across observation and tool turns. An agent may plan, interact and maintain records. A policy maps its available inputs to actions. A VLA may serve as a policy or be a component of an agent.
+\section{Research question}
+How can learned continuous-action policies directly leverage the reasoning, memory, and tool-interaction context of general-purpose robot-use agents, without requiring these contexts to be re-encoded as explicit textual subgoals?
+\section{Proposed interface}
+Let $C_t$ denote eligible task context, including observations, reasoning records and executed tool results. Let $I_t$ and $s_t$ be the current image and robot state. The pinned processor produces the actual model inputs $X_t=T_\theta(I_t,C_t)$. Selected hidden states are
+\[
+Z_t^\ell=F_\theta^\ell(X_t)\in\mathbb{R}^{B\times S_t\times d_\theta},\quad \ell\in\mathcal L.
+\]
+An adapter and action policy produce
+\[
+U_t=P_\phi(\{Z_t^\ell\}_{\ell\in\mathcal L},I_t,s_t),\qquad
+\widehat A_t=\pi_\psi(U_t)\in\mathbb{R}^{B\times H\times d_a}.
+\]
+A candidate LIBERO contract uses $H=8$ and $d_a=7$, subject to a controller audit. External records influence hidden states only when they are encoded in $X_t$. A KV cache is a separate inference object. The proposed first experiment freezes $F_\theta$ and trains the added components.
+\section{Experimental plan}
+Record the actual tool call, dispatch and result. Replay the result through the pinned model, documenting layers, token spans, masks and processor settings. Compare current-only, concise subgoal, full text, structured fields and latent conditions. Construct paired scenes with fixed current observation and instruction while varying a tool result or interaction history that changes the correct target. Evaluate closed-loop success, paired action sensitivity, action errors, latency, resource use and failures. Verify the original agent route with fixed-input outputs and real tool execution.
+\section{Related work and limits}
+Latent conditioning and integrated robot agents have close precedents. The proposed contribution is a controlled study of a separate action interface after an executed external tool return. Its novelty and usefulness require method-level comparison and real experiments. The proposal establishes no performance or latency advantage.
+\section{Sources}
+The \href{https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/v0.1-concept/research/CONCEPT_V0.1.md}{concept record} and \href{https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/v0.1-concept/research/EXPERIMENT_PROTOCOL.md}{protocol} document the initial plan. Related work includes \href{https://arxiv.org/abs/2609.11308}{AgentMem}, \href{https://arxiv.org/abs/2611.25461}{ActMem}, and \href{https://arxiv.org/abs/2612.16356}{Unified-RUA}.
+\end{document}

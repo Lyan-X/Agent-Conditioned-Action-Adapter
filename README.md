@@ -2,7 +2,7 @@
 
 ACAA studies how a learned continuous-action policy can use a robot-use agent's internal representations after an actual tool interaction.
 
-[Concept](research/CONCEPT_V0.1.md) · [Technical report](paper/main.tex) · [Benchmark](research/BENCHMARK.md) · [Research timeline](research/RESEARCH_TIMELINE.md) · [Research log](research/RESEARCH_LOG.md) · [中文说明](research/README.zh-CN.md)
+[Concept](research/CONCEPT_V0.1.md) · [Concept manuscript PDF](paper/Agent-Conditioned-Action-Adapter_v0.1.pdf) · [Technical report](paper/main.tex) · [Benchmark](research/BENCHMARK.md) · [Research timeline](research/RESEARCH_TIMELINE.md) · [Research log](research/RESEARCH_LOG.md) · [中文说明](research/README.zh-CN.md)
 
 ## Research motivation
 
