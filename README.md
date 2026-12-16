@@ -6,6 +6,24 @@ ACAA studies how a learned continuous-action policy can use a robot-use agent's 
 
 [Stage 2 diagnostics](research/stage2/STAGE2_GOAL.md) · [Failure attribution](research/stage2/FAILURE_ATTRIBUTION.md) · [Probe results](research/stage2/REPRESENTATION_PROBES.md)
 
+## Stage 2 research status
+
+[Goal 02](research/stage2/STAGE2_GOAL.md) · [Protocol](research/stage2/EXPERIMENT_PROTOCOL.md) · [Oracle results](research/stage2/ORACLE_EXPERIMENTS.md) · [Candidate designs](research/stage2/METHOD_CANDIDATES.md) · [Related work](research/stage2/RELATED_WORK_UPDATE.md) · [Reproduction](research/stage2/REPRODUCTION.md)
+
+Stage 1 remains frozen at [v0.6.1](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6.1). Stage 2 investigates information availability, use, spatial grounding and execution. The controlled tasks use near/far assignments in LIBERO scenes.
+
+| Status | Evidence |
+|---|---|
+| Implemented | Scene audits, probes, context replays, layered oracles, grounded and relative controllers |
+| Experimentally validated | Guarded oracle ladder and diagnostic descriptor probes |
+| Failed | Task 1 paired success with true positions and the tested learned controller |
+| Ongoing | Independent layouts, multi-seed closed-loop comparisons, spatial interventions and release controls |
+| Proposed | Broader agent reasoning and open-world transfer tests |
+
+On Task 1, the true-position oracle produced 10/40 successful episodes and 0/20 successful pairs. The scripted waypoint condition produced 40/40 episodes and 20/20 pairs. The intervention also changes the execution schedule. The tool-span readout decoded the explicit descriptor in diagnostic records, with clean-only and last-layer controls matching it. General robustness and method novelty remain unestablished.
+
+The grounded candidate combines a context readout, visual keypoints and a learned controller. It uses privileged training geometry, a calibrated camera and an explicit relative-distance rule. The relative controller removes absolute world XY from its inputs. Results are recorded in the [research decisions](research/stage2/RESEARCH_DECISIONS.md).
+
 ## Overview
 
 The same view and instruction can require different actions when a tool assignment or earlier inspection changes. We test a separate learned policy that receives selected frozen Fast-RUA states alongside current RGB and robot state.
@@ -52,11 +70,11 @@ ActMem uses latent memory for action conditioning. Unified-RUA integrates tools 
 
 | Status | Work |
 |---|---|
-| Proposed | New held-out tasks, multiple seeds, stronger text encoders and cached handoff |
-| Implemented | Tool capture, context replay, waypoint policies, paired evaluator and reporting |
-| Experimentally validated | Prompted tool execution, trained policies and controlled task-0 closed loop |
-| Ongoing | No additional stage is claimed complete. [Next research decision](NEXT_RESEARCH_DECISION.md) records proposed work. |
-| Failed | Task-1 paired transfer, the initial direct-action pilot and unguarded release |
+| Proposed | Cached handoff and broader open-world transfer |
+| Implemented | Stage 1 interfaces and Stage 2 diagnostic, grounding and evaluation tools |
+| Experimentally validated | Controlled Task 0 execution, Stage 2 guarded oracle ladder and diagnostic probes |
+| Ongoing | Stage 2 independent evaluation and matched controller comparisons |
+| Failed | Stage 1 Task 1 paired transfer and unguarded release, Stage 2 Task 1 learned position control |
 
 ## Research timeline
 
