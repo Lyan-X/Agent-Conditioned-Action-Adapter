@@ -59,3 +59,9 @@ The [first CI run](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/ac
 ## 2026-12-17 · Stage 2 diagnostic audit
 
 Stage 2 began from the accepted v0.6.1 baseline. Recorded and live scene checks found no target mapping discrepancies across 74 resets. [Frozen probes](stage2/REPRESENTATION_PROBES.md) decoded relative target descriptions on both tasks. [First-waypoint diagnostics](stage2/FAILURE_ATTRIBUTION.md) found large Task 1 spatial errors in latent, text and structured policies. The current evidence motivates spatial grounding and controller interventions. [Research decisions](stage2/RESEARCH_DECISIONS.md) record remaining uncertainties and the next experiments.
+
+## 2026-12-17 · Stage 2 protocol and implementation
+
+The [prospective protocol](stage2/EXPERIMENT_PROTOCOL.md) reserves new LIBERO-Spatial layouts before collecting their outcomes. The candidate uses a shared visual keypoint detector and learned controller with a clean or nuisance-trained context readout. The [oracle ladder](stage2/ORACLE_EXPERIMENTS.md) specifies which inputs are privileged. No candidate result is claimed yet.
+
+Spatial pilots exposed collision and simulator-reset issues. The revised collector screens collisions, checks settled positions and validates the expert. [Spatial protocol](stage2/SPATIAL_GROUNDING.md) retains the changes and exclusions. The new projection and controller tests passed on CPU.

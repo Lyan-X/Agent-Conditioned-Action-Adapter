@@ -5,3 +5,13 @@ Live audits verified the relative near/far labels by XY distance to the plate ac
 The [first-waypoint diagnostic](FAILURE_ATTRIBUTION.md) compares predicted goals with the intended and alternate approach goals. Its mean predictions remain near the Task 0 region. A nearest-target score can be misleading when both objects are far from the prediction.
 
 Planned interventions independently vary target identity, object positions, plate position, camera and robot start. Verify physics, target labels and expert reachability after each intervention. A swap of two visually identical bowl identities alone cannot test spatial grounding. Record the effect of changed geometry and of changed context separately.
+
+## 2026-12-17 · Spatial intervention protocol
+
+A one-scene pilot revealed contact with a third object after a naive translation. That attempt remains recorded as a physical failure. The revised protocol screens penetration against other objects before settling and checks the settled displacement and height. It tries fixed offsets in the order specified in the script. No policy outcome is used to choose an offset.
+
+The diagnostic set uses Task 0 scenes 30–49, with identity swaps, a joint translation of bowls and plate, and a shift of bowls relative to the plate. Record every rejected layout and every expert failure. Validate the expert on each accepted target before scoring a policy. These scenes have already informed diagnostics and are ineligible for the independent final test. For latent inputs from the original layout, any use of stale agent states must be labeled explicitly.
+
+The collision-screened run completed the identity-swap cases and then stopped when a reset invalidated the cached simulator handle. The next revision reacquires the handle on each reset. The completed cases and failed run are preserved.
+
+A subsequent diagnostic found that the 0.35 m center bound rejected otherwise stable placements on the 0.8 m table. The revised bound is 0.39 m and retains collision, height, displacement and expert checks. The interrupted run remains preserved. The bound was revised using physical feasibility only, before policy scoring.

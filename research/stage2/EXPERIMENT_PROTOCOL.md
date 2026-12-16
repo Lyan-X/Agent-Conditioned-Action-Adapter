@@ -7,3 +7,19 @@ For probes split by scene, keeping both targets and context families together. F
 For new experiments register scene IDs, exclusions, seeds, metrics and comparison rules before evaluation. Track physical feasibility separately. Oracle inputs are diagnostic only. Compare the same controller where possible and document changes in training or privileged inputs. Report target selection, approach, lift, transport, release and stable placement separately.
 
 Require genuine tool executions for context. Compare matched relevant changes and semantically verified nuisance variations. Preserve all unsuccessful trials. Use at least three seeds for key methods and aim for at least 30 independent scene pairs per major condition. Record resource use and any shortfall.
+
+## 2026-12-17 · Prospective Stage 2 protocol
+
+Task 0 and Task 1 are diagnostic. Reserve LIBERO-Spatial task IDs 2 and 8, initial states 0–49, before collecting outcomes. Their BDDL definitions contain the two bowls and plate on the table. The task labels remain the controlled near/far assignments used in Stage 1. This tests new layouts under those assignments. It does not evaluate the original LIBERO language goals.
+
+Collect both assignments, retain every expert failure and use complete feasible pairs for policy comparisons. Report the number of exclusions and check image hashes against training scenes. Never use Task 2 or 8 for model selection. If fewer than 30 independent pairs survive, report the shortfall and follow the recorded protocol for any additional tasks.
+
+Train on Task 0 scenes 0–23. Select visual and controller checkpoints using scenes 24–29. Use seeds 7, 19 and 31. Stage 2 context training uses clean, metadata and formatted tool returns. Compare a clean readout with the same readout trained on paired variants and a consistency loss. The visual detector and controller are shared between these readouts. Other perturbation types are reserved for testing.
+
+For each task, report single-episode success, paired success, correct and wrong first lifts, no lift, approach, transport and release after transport. Preserve scene, family and seed identifiers. Bootstrap paired differences by scene and report seed-level results separately. Record resource costs. Use the same controller and release guard for the primary comparison. Run no-guard controls to quantify dependence.
+
+Oracle identity supplies the correct relative descriptor to the visual detector. Oracle pixel supplies projected target and plate centers with a calibrated plane reconstruction. Oracle position supplies their true initial positions to the same learned controller. Oracle waypoint uses the scripted expert phase schedule and true initial positions. This last condition changes the execution rule and is an upper-bound diagnostic. Pixel and position are expected to be nearly equivalent under the fixed camera and planar assumptions.
+
+The visual detector uses privileged training keypoints and the controller uses privileged target and plate positions. Compare the two context readouts against the correct-descriptor control and frozen Stage 1 policies. Report their different supervision and model capacities. Interpret any gain with these differences in mind.
+
+Context replay varies metadata, JSON formatting, paraphrase, irrelevant history, position of irrelevant text, an unrelated tool return and an archived object note. The original tool call is verified and replayed. Added archive calls are scripted and actually dispatched. These tests measure representation sensitivity to controlled replays. They do not establish that the agent would choose the same calls on new prompts. Visual distractors require separate simulator interventions. Record any changed task semantics as a separate condition.

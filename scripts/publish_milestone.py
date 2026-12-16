@@ -7,7 +7,7 @@ import sys
 ROOT_FILES = {"README.md", "CITATION.cff", "FINAL_REPORT.md", "FINAL_ACCEPTANCE.md",
               "NEXT_RESEARCH_DECISION.md", "METRICS.csv", "checksums.sha256",
               "pyproject.toml", "literature_registry.bib", ".gitignore", ".gitattributes"}
-PUBLIC_DIRS = {"research", "paper", "scripts", "src", "tests", "requirements", ".github", ".githooks"}
+PUBLIC_DIRS = {"research", "paper", "scripts", "src", "tests", "requirements", "tests", ".github", ".githooks"}
 
 
 def public_paths(root, files):
