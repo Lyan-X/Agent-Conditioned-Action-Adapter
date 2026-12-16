@@ -55,3 +55,7 @@ The [first CI run](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/ac
 ## 2026-12-17 · Clean-checkout verification
 
 [v0.6.1](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6.1) was published at 2026-12-16 18:00:46 UTC. It fixes temporary-directory assumptions in the checkpoint and export tests. The [public CI run](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/actions/runs/49865954795) passed the content scan, 78-file checksum verification and all 35 tests. The v0.6-comparison report and policy archive remain unchanged.
+
+## 2026-12-17 · Stage 2 diagnostic audit
+
+Stage 2 began from the accepted v0.6.1 baseline. Recorded and live scene checks found no target mapping discrepancies across 74 resets. [Frozen probes](stage2/REPRESENTATION_PROBES.md) decoded relative target descriptions on both tasks. [First-waypoint diagnostics](stage2/FAILURE_ATTRIBUTION.md) found large Task 1 spatial errors in latent, text and structured policies. The current evidence motivates spatial grounding and controller interventions. [Research decisions](stage2/RESEARCH_DECISIONS.md) record remaining uncertainties and the next experiments.

@@ -4,6 +4,8 @@ ACAA studies how a learned continuous-action policy can use a robot-use agent's 
 
 [Stage 1 report](FINAL_REPORT.md) · [Paper PDF](paper/Agent-Conditioned-Action-Adapter_stage1.pdf) · [Results](research/STAGE1_RESULTS.md) · [Timeline](research/RESEARCH_TIMELINE.md) · [中文说明](research/README.zh-CN.md)
 
+[Stage 2 diagnostics](research/stage2/STAGE2_GOAL.md) · [Failure attribution](research/stage2/FAILURE_ATTRIBUTION.md) · [Probe results](research/stage2/REPRESENTATION_PROBES.md)
+
 ## Overview
 
 The same view and instruction can require different actions when a tool assignment or earlier inspection changes. We test a separate learned policy that receives selected frozen Fast-RUA states alongside current RGB and robot state.

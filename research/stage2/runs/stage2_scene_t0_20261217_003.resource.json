@@ -1,0 +1,10 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "sample_count": 20,
+  "peak_device_memory_mib": 178.0,
+  "peak_utilization_pct": 10.0,
+  "peak_power_w": 79.34,
+  "disk_free_change_bytes": -368640,
+  "wall_seconds": 91.88083962909877,
+  "exit_code": 0
+}

@@ -1,0 +1,1734 @@
+{
+  "task": 1,
+  "issues": [],
+  "rows": [
+    {
+      "initial": 0,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.13819274436832216,
+        -0.08498284707653238,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.06977817942715304,
+        0.18817272124924686,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.281592821647621,
+      "eef_world": [
+        -0.20896668162580728,
+        0.005335524756577391,
+        1.1847251590841983
+      ],
+      "projected_row_col": [
+        105,
+        49
+      ],
+      "visible_pixels": 299,
+      "raw_segmentation_centroid": [
+        27.444816053511705,
+        47.57859531772575
+      ],
+      "projection_errors_px": {
+        "raw": 77.56820836041288,
+        "rot180": 30.904819764872858,
+        "flip_row": 5.627291811108599,
+        "flip_col": 83.3082734175684
+      }
+    },
+    {
+      "initial": 0,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.19484799124986218,
+        0.3152207559434812,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.06977817942715304,
+        0.18817272124924686,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2935442272074996,
+      "eef_world": [
+        -0.20896668162580728,
+        0.005335524756577391,
+        1.1847251590841983
+      ],
+      "projected_row_col": [
+        66,
+        108
+      ],
+      "visible_pixels": 152,
+      "raw_segmentation_centroid": [
+        65.59868421052632,
+        108.36184210526316
+      ],
+      "projection_errors_px": {
+        "raw": 0.5403555052205595,
+        "rot180": 89.48009119862434,
+        "flip_row": 4.612897806941459,
+        "flip_col": 89.36274323681467
+      }
+    },
+    {
+      "initial": 1,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.1652700743172133,
+        0.31316837174305834,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.056665120569922185,
+        0.19763682178522493,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.25020545510689846,
+      "eef_world": [
+        -0.20571694321873182,
+        0.014010583077882712,
+        1.1674144378535565
+      ],
+      "projected_row_col": [
+        69,
+        108
+      ],
+      "visible_pixels": 159,
+      "raw_segmentation_centroid": [
+        63.0314465408805,
+        108.9119496855346
+      ],
+      "projection_errors_px": {
+        "raw": 6.037821016170815,
+        "rot180": 90.05261878783894,
+        "flip_row": 5.113424148521714,
+        "flip_col": 90.109834794258
+      }
+    },
+    {
+      "initial": 1,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.11993689437941539,
+        -0.060691731942420765,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.056665120569922185,
+        0.19763682178522493,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2659642062985484,
+      "eef_world": [
+        -0.20571694321873182,
+        0.014010583077882712,
+        1.1674144378535565
+      ],
+      "projected_row_col": [
+        102,
+        53
+      ],
+      "visible_pixels": 285,
+      "raw_segmentation_centroid": [
+        30.056140350877193,
+        52.28421052631579
+      ],
+      "projection_errors_px": {
+        "raw": 71.94742035530751,
+        "rot180": 22.29663803610631,
+        "flip_row": 5.106555572830451,
+        "flip_col": 75.14981339749323
+      }
+    },
+    {
+      "initial": 2,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.17692425808638948,
+        0.30840773947807965,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.0461674022577049,
+        0.2038037418705072,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.24639781904588726,
+      "eef_world": [
+        -0.2069607792553928,
+        -0.004410786714061402,
+        1.1836548340746091
+      ],
+      "projected_row_col": [
+        68,
+        107
+      ],
+      "visible_pixels": 157,
+      "raw_segmentation_centroid": [
+        63.77707006369427,
+        108.14649681528662
+      ],
+      "projection_errors_px": {
+        "raw": 4.375796178343949,
+        "rot180": 88.27584776823602,
+        "flip_row": 4.912723617394564,
+        "flip_col": 88.24759508368646
+      }
+    },
+    {
+      "initial": 2,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.13858805869515406,
+        -0.07049202195459095,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.0461674022577049,
+        0.2038037418705072,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2894473074476994,
+      "eef_world": [
+        -0.2069607792553928,
+        -0.004410786714061402,
+        1.1836548340746091
+      ],
+      "projected_row_col": [
+        105,
+        51
+      ],
+      "visible_pixels": 299,
+      "raw_segmentation_centroid": [
+        27.277591973244146,
+        50.15384615384615
+      ],
+      "projection_errors_px": {
+        "raw": 77.72701387425664,
+        "rot180": 26.37947394614047,
+        "flip_row": 5.344993299098882,
+        "flip_col": 81.90724252541149
+      }
+    },
+    {
+      "initial": 3,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.18603337786870933,
+        0.3322510959035961,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.055034951225607344,
+        0.19472147955394306,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2775397893376885,
+      "eef_world": [
+        -0.21286445191286044,
+        0.018095409298332196,
+        1.1622798079345833
+      ],
+      "projected_row_col": [
+        67,
+        110
+      ],
+      "visible_pixels": 155,
+      "raw_segmentation_centroid": [
+        64.73548387096774,
+        111.24516129032259
+      ],
+      "projection_errors_px": {
+        "raw": 2.584271645467065,
+        "rot180": 94.36405689737546,
+        "flip_row": 4.896451177241883,
+        "flip_col": 94.27236318209896
+      }
+    },
+    {
+      "initial": 3,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.13443937816618665,
+        -0.08326339441325607,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.055034951225607344,
+        0.19472147955394306,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.28910318775883703,
+      "eef_world": [
+        -0.21286445191286044,
+        0.018095409298332196,
+        1.1622798079345833
+      ],
+      "projected_row_col": [
+        105,
+        49
+      ],
+      "visible_pixels": 296,
+      "raw_segmentation_centroid": [
+        27.885135135135137,
+        47.98986486486486
+      ],
+      "projection_errors_px": {
+        "raw": 77.12148051041036,
+        "rot180": 30.581743351023565,
+        "flip_row": 5.971196576067184,
+        "flip_col": 82.74847789509752
+      }
+    },
+    {
+      "initial": 4,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.1703560589456133,
+        0.3335486532916285,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.046759108260311245,
+        0.19245055141486134,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2589356487316552,
+      "eef_world": [
+        -0.20681420068987985,
+        -0.015957891492261247,
+        1.173932612339256
+      ],
+      "projected_row_col": [
+        69,
+        111
+      ],
+      "visible_pixels": 161,
+      "raw_segmentation_centroid": [
+        63.65217391304348,
+        111.6832298136646
+      ],
+      "projection_errors_px": {
+        "raw": 5.391293614209198,
+        "rot180": 95.85002627812808,
+        "flip_row": 5.69331826982906,
+        "flip_col": 95.83256081014889
+      }
+    },
+    {
+      "initial": 4,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.1342320923355696,
+        -0.07941910419652781,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.046759108260311245,
+        0.19245055141486134,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.28559522507437995,
+      "eef_world": [
+        -0.20681420068987985,
+        -0.015957891492261247,
+        1.173932612339256
+      ],
+      "projected_row_col": [
+        105,
+        50
+      ],
+      "visible_pixels": 291,
+      "raw_segmentation_centroid": [
+        27.876288659793815,
+        48.64604810996563
+      ],
+      "projection_errors_px": {
+        "raw": 77.13559513355669,
+        "rot180": 28.95647347650616,
+        "flip_row": 6.030253239603542,
+        "flip_col": 82.17063610968233
+      }
+    },
+    {
+      "initial": 5,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.18406520679539434,
+        0.31472158570153774,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05545910613159724,
+        0.18919111741853015,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.270425211381074,
+      "eef_world": [
+        -0.20643403957876544,
+        0.013347673240531694,
+        1.170574802952135
+      ],
+      "projected_row_col": [
+        67,
+        108
+      ],
+      "visible_pixels": 157,
+      "raw_segmentation_centroid": [
+        64.59872611464968,
+        108.85350318471338
+      ],
+      "projection_errors_px": {
+        "raw": 2.548447362372097,
+        "rot180": 89.97110823171435,
+        "flip_row": 4.677258765973591,
+        "flip_col": 89.88558366522277
+      }
+    },
+    {
+      "initial": 5,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.1311786762256258,
+        -0.08417164131341662,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05545910613159724,
+        0.18919111741853015,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.28365586748164584,
+      "eef_world": [
+        -0.20643403957876544,
+        0.013347673240531694,
+        1.170574802952135
+      ],
+      "projected_row_col": [
+        104,
+        49
+      ],
+      "visible_pixels": 293,
+      "raw_segmentation_centroid": [
+        28.41638225255973,
+        47.822525597269625
+      ],
+      "projection_errors_px": {
+        "raw": 75.59278879470087,
+        "rot180": 30.659699248904765,
+        "flip_row": 5.542891183753227,
+        "flip_col": 81.38527651312991
+      }
+    },
+    {
+      "initial": 6,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.16505517954017837,
+        0.30835045596786537,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05704632474345877,
+        0.20176612829714713,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.24635197809247142,
+      "eef_world": [
+        -0.20822537871186333,
+        -0.00724127498523507,
+        1.1735495183249751
+      ],
+      "projected_row_col": [
+        69,
+        108
+      ],
+      "visible_pixels": 161,
+      "raw_segmentation_centroid": [
+        62.79503105590062,
+        108.57142857142857
+      ],
+      "projection_errors_px": {
+        "raw": 6.231225417964161,
+        "rot180": 89.69968304934852,
+        "flip_row": 4.828959871369437,
+        "flip_col": 89.78609277568418
+      }
+    },
+    {
+      "initial": 6,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.14272508361252692,
+        -0.05775989257581402,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05704632474345877,
+        0.20176612829714713,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2733031379832595,
+      "eef_world": [
+        -0.20822537871186333,
+        -0.00724127498523507,
+        1.1735495183249751
+      ],
+      "projected_row_col": [
+        106,
+        53
+      ],
+      "visible_pixels": 301,
+      "raw_segmentation_centroid": [
+        26.62126245847176,
+        52.57807308970099
+      ],
+      "projection_errors_px": {
+        "raw": 79.37985888123296,
+        "rot180": 22.147179147178466,
+        "flip_row": 5.637074945808195,
+        "flip_col": 82.21850720024669
+      }
+    },
+    {
+      "initial": 7,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.12422686361419281,
+        -0.07779592990986234,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.0657432832676693,
+        0.1895604219227101,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2736781833383336,
+      "eef_world": [
+        -0.21198469868667122,
+        -0.00369520420275426,
+        1.1699025558700624
+      ],
+      "projected_row_col": [
+        103,
+        50
+      ],
+      "visible_pixels": 287,
+      "raw_segmentation_centroid": [
+        29.51567944250871,
+        49.073170731707314
+      ],
+      "projection_errors_px": {
+        "raw": 73.49016519432175,
+        "rot180": 28.466304865452464,
+        "flip_row": 5.593007438317705,
+        "flip_col": 78.61204208501714
+      }
+    },
+    {
+      "initial": 7,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.18548640930479968,
+        0.33266305199863344,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.0657432832676693,
+        0.1895604219227101,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.28912751713509355,
+      "eef_world": [
+        -0.21198469868667122,
+        -0.00369520420275426,
+        1.1699025558700624
+      ],
+      "projected_row_col": [
+        67,
+        111
+      ],
+      "visible_pixels": 152,
+      "raw_segmentation_centroid": [
+        64.67105263157895,
+        111.3092105263158
+      ],
+      "projection_errors_px": {
+        "raw": 2.349384386272252,
+        "rot180": 95.42360475184621,
+        "flip_row": 4.68127587699818,
+        "flip_col": 95.33766101071738
+      }
+    },
+    {
+      "initial": 8,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.12709782864372482,
+        -0.0744638296978474,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.07259627048939575,
+        0.20417030113018117,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2839144214434002,
+      "eef_world": [
+        -0.20581818226459203,
+        0.006281760449503978,
+        1.162289039662629
+      ],
+      "projected_row_col": [
+        103,
+        51
+      ],
+      "visible_pixels": 287,
+      "raw_segmentation_centroid": [
+        28.937282229965156,
+        49.63066202090592
+      ],
+      "projection_errors_px": {
+        "raw": 74.07537546300273,
+        "rot180": 26.82757427114913,
+        "flip_row": 5.123655171781087,
+        "flip_col": 78.61697112544803
+      }
+    },
+    {
+      "initial": 8,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.18730050682058677,
+        0.32386781010779536,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.07259627048939575,
+        0.20417030113018117,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.28613603148076383,
+      "eef_world": [
+        -0.20581818226459203,
+        0.006281760449503978,
+        1.162289039662629
+      ],
+      "projected_row_col": [
+        67,
+        109
+      ],
+      "visible_pixels": 154,
+      "raw_segmentation_centroid": [
+        64.83766233766234,
+        110.01948051948052
+      ],
+      "projection_errors_px": {
+        "raw": 2.3906159657218446,
+        "rot180": 92.14655594197914,
+        "flip_row": 4.943917214399621,
+        "flip_col": 92.04488306929952
+      }
+    },
+    {
+      "initial": 9,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.18313014312250825,
+        0.32011869683855376,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.04807807428625155,
+        0.20054141370001025,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2602997626586158,
+      "eef_world": [
+        -0.20182091623293902,
+        0.005344947786234481,
+        1.188976408624268
+      ],
+      "projected_row_col": [
+        68,
+        109
+      ],
+      "visible_pixels": 157,
+      "raw_segmentation_centroid": [
+        64.5859872611465,
+        109.52866242038216
+      ],
+      "projection_errors_px": {
+        "raw": 3.4547021486342793,
+        "rot180": 91.69896018028759,
+        "flip_row": 5.6109480158361205,
+        "flip_col": 91.59231150836479
+      }
+    },
+    {
+      "initial": 9,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.12615798614620316,
+        -0.06959222751308783,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.04807807428625155,
+        0.20054141370001025,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2811914948057722,
+      "eef_world": [
+        -0.20182091623293902,
+        0.005344947786234481,
+        1.188976408624268
+      ],
+      "projected_row_col": [
+        103,
+        52
+      ],
+      "visible_pixels": 283,
+      "raw_segmentation_centroid": [
+        29.007067137809187,
+        50.54416961130742
+      ],
+      "projection_errors_px": {
+        "raw": 74.0072533990373,
+        "rot180": 24.963140053347228,
+        "flip_row": 5.214418802049705,
+        "flip_col": 77.92972317125974
+      }
+    },
+    {
+      "initial": 10,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.17500126269183847,
+        0.3136773413169843,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.050582694518476516,
+        0.20058592341001566,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2523445869339659,
+      "eef_world": [
+        -0.2075567707472169,
+        -0.009215179039994578,
+        1.1754712028588705
+      ],
+      "projected_row_col": [
+        68,
+        108
+      ],
+      "visible_pixels": 159,
+      "raw_segmentation_centroid": [
+        63.77358490566038,
+        109.0503144654088
+      ],
+      "projection_errors_px": {
+        "raw": 4.354967855898454,
+        "rot180": 90.17675004218417,
+        "flip_row": 4.887767724411174,
+        "flip_col": 90.14944104024536
+      }
+    },
+    {
+      "initial": 10,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.12398022513004774,
+        -0.06413907890271345,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.050582694518476516,
+        0.20058592341001566,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.27471171134363925,
+      "eef_world": [
+        -0.2075567707472169,
+        -0.009215179039994578,
+        1.1754712028588705
+      ],
+      "projected_row_col": [
+        103,
+        53
+      ],
+      "visible_pixels": 286,
+      "raw_segmentation_centroid": [
+        29.503496503496503,
+        51.58391608391609
+      ],
+      "projection_errors_px": {
+        "raw": 73.51014433307107,
+        "rot180": 23.081795681811986,
+        "flip_row": 5.682760545843,
+        "flip_col": 76.8389018944471
+      }
+    },
+    {
+      "initial": 11,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.16522363972399615,
+        0.31202685872070907,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05202686014428824,
+        0.18509007222266155,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.25161623051677395,
+      "eef_world": [
+        -0.213628121993736,
+        0.007029218087222238,
+        1.1640752864303894
+      ],
+      "projected_row_col": [
+        69,
+        108
+      ],
+      "visible_pixels": 158,
+      "raw_segmentation_centroid": [
+        62.78481012658228,
+        109.09493670886076
+      ],
+      "projection_errors_px": {
+        "raw": 6.310901010081287,
+        "rot180": 90.22190437205961,
+        "flip_row": 4.908492064153214,
+        "flip_col": 90.30905937798411
+      }
+    },
+    {
+      "initial": 11,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.1365978265524383,
+        -0.07335595859051008,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05202686014428824,
+        0.18509007222266155,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.27193123984252215,
+      "eef_world": [
+        -0.213628121993736,
+        0.007029218087222238,
+        1.1640752864303894
+      ],
+      "projected_row_col": [
+        105,
+        51
+      ],
+      "visible_pixels": 297,
+      "raw_segmentation_centroid": [
+        27.646464646464647,
+        49.7979797979798
+      ],
+      "projection_errors_px": {
+        "raw": 77.3628740692634,
+        "rot180": 26.803515173776187,
+        "flip_row": 5.772990175796236,
+        "flip_col": 81.67077380775646
+      }
+    },
+    {
+      "initial": 12,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.1654148390932144,
+        0.3333508090754306,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05225907422199837,
+        0.19066823507637826,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2602695707549267,
+      "eef_world": [
+        -0.20662767775321486,
+        0.003008408256789655,
+        1.1701365503639762
+      ],
+      "projected_row_col": [
+        69,
+        111
+      ],
+      "visible_pixels": 158,
+      "raw_segmentation_centroid": [
+        62.79746835443038,
+        112.18987341772151
+      ],
+      "projection_errors_px": {
+        "raw": 6.31563120871484,
+        "rot180": 96.309435938173,
+        "flip_row": 4.942823217753312,
+        "flip_col": 96.38964232183653
+      }
+    },
+    {
+      "initial": 12,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.13774817997704256,
+        -0.058114642529178945,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05225907422199837,
+        0.19066823507637826,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2630614137278571,
+      "eef_world": [
+        -0.20662767775321486,
+        0.003008408256789655,
+        1.1701365503639762
+      ],
+      "projected_row_col": [
+        105,
+        53
+      ],
+      "visible_pixels": 297,
+      "raw_segmentation_centroid": [
+        27.505050505050505,
+        52.5993265993266
+      ],
+      "projection_errors_px": {
+        "raw": 77.49598529213485,
+        "rot180": 22.097384529972018,
+        "flip_row": 5.51961232670955,
+        "flip_col": 80.39562189091556
+      }
+    },
+    {
+      "initial": 13,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.17134259088295992,
+        0.3318477455312033,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05585076390731445,
+        0.2006706025396452,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2623437883851782,
+      "eef_world": [
+        -0.21212711416381885,
+        0.008464615821402765,
+        1.176246947313405
+      ],
+      "projected_row_col": [
+        69,
+        111
+      ],
+      "visible_pixels": 163,
+      "raw_segmentation_centroid": [
+        63.4601226993865,
+        111.67484662576688
+      ],
+      "projection_errors_px": {
+        "raw": 5.580829550717494,
+        "rot180": 95.83052340854854,
+        "flip_row": 5.501668643299475,
+        "flip_col": 95.83510065403942
+      }
+    },
+    {
+      "initial": 13,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.14252373698628487,
+        -0.07485709791666476,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05585076390731445,
+        0.2006706025396452,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.28883856733665253,
+      "eef_world": [
+        -0.21212711416381885,
+        0.008464615821402765,
+        1.176246947313405
+      ],
+      "projected_row_col": [
+        106,
+        50
+      ],
+      "visible_pixels": 298,
+      "raw_segmentation_centroid": [
+        26.738255033557046,
+        49.31208053691275
+      ],
+      "projection_errors_px": {
+        "raw": 79.2647301661536,
+        "rot180": 28.2762878579305,
+        "flip_row": 5.779342870762812,
+        "flip_col": 83.95859157537036
+      }
+    },
+    {
+      "initial": 14,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.1659297193457378,
+        0.3320602093297309,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05586415841171722,
+        0.2064467142962484,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.25489463381016014,
+      "eef_world": [
+        -0.20862392098204594,
+        -0.012330349894233324,
+        1.1733285335755306
+      ],
+      "projected_row_col": [
+        69,
+        111
+      ],
+      "visible_pixels": 160,
+      "raw_segmentation_centroid": [
+        62.85625,
+        111.93125
+      ],
+      "projection_errors_px": {
+        "raw": 6.213927149959193,
+        "rot180": 96.05408835976219,
+        "flip_row": 4.944733625282563,
+        "flip_col": 96.12778157548941
+      }
+    },
+    {
+      "initial": 14,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.13733068076489957,
+        -0.074540230868051,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05586415841171722,
+        0.2064467142962484,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.29255846871537755,
+      "eef_world": [
+        -0.20862392098204594,
+        -0.012330349894233324,
+        1.1733285335755306
+      ],
+      "projected_row_col": [
+        105,
+        50
+      ],
+      "visible_pixels": 295,
+      "raw_segmentation_centroid": [
+        27.572881355932203,
+        49.440677966101696
+      ],
+      "projection_errors_px": {
+        "raw": 77.42913884746592,
+        "rot180": 28.11713423475815,
+        "flip_row": 5.600879193921327,
+        "flip_col": 82.18561268549784
+      }
+    },
+    {
+      "initial": 15,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.16739408054161434,
+        0.3216092611880764,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.06382902126207632,
+        0.1870782045905266,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2675121081315256,
+      "eef_world": [
+        -0.21200338827960466,
+        0.011758598493090354,
+        1.165131382843752
+      ],
+      "projected_row_col": [
+        69,
+        110
+      ],
+      "visible_pixels": 163,
+      "raw_segmentation_centroid": [
+        63.04907975460123,
+        110.41717791411043
+      ],
+      "projection_errors_px": {
+        "raw": 5.965525054772503,
+        "rot180": 93.55352658133677,
+        "flip_row": 5.066285007808537,
+        "flip_col": 93.60653065466991
+      }
+    },
+    {
+      "initial": 15,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.11966688611176558,
+        -0.0850336885191143,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.06382902126207632,
+        0.1870782045905266,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2777818380000478,
+      "eef_world": [
+        -0.21200338827960466,
+        0.011758598493090354,
+        1.165131382843752
+      ],
+      "projected_row_col": [
+        102,
+        49
+      ],
+      "visible_pixels": 282,
+      "raw_segmentation_centroid": [
+        30.070921985815602,
+        47.787234042553195
+      ],
+      "projection_errors_px": {
+        "raw": 71.9393012562547,
+        "rot180": 30.63536317045523,
+        "flip_row": 5.213928562396105,
+        "flip_col": 78.01668725836853
+      }
+    },
+    {
+      "initial": 16,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.18052752217303092,
+        0.3313505685961807,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.04505261051230674,
+        0.20495526991275054,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2585771989012335,
+      "eef_world": [
+        -0.20641293230664876,
+        0.01455698922988192,
+        1.179946823640481
+      ],
+      "projected_row_col": [
+        68,
+        111
+      ],
+      "visible_pixels": 158,
+      "raw_segmentation_centroid": [
+        64.29746835443038,
+        111.31645569620254
+      ],
+      "projection_errors_px": {
+        "raw": 3.7160307848702656,
+        "rot180": 95.46355271752844,
+        "flip_row": 5.306912018664935,
+        "flip_col": 95.38834030987533
+      }
+    },
+    {
+      "initial": 16,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.129264999764347,
+        -0.07879092285073627,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.04505261051230674,
+        0.20495526991275054,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.295979101308371,
+      "eef_world": [
+        -0.20641293230664876,
+        0.01455698922988192,
+        1.179946823640481
+      ],
+      "projected_row_col": [
+        104,
+        50
+      ],
+      "visible_pixels": 294,
+      "raw_segmentation_centroid": [
+        28.727891156462587,
+        48.82312925170068
+      ],
+      "projection_errors_px": {
+        "raw": 75.28130840063518,
+        "rot180": 28.75316995161835,
+        "flip_row": 5.847543232716194,
+        "flip_col": 80.37304532565447
+      }
+    },
+    {
+      "initial": 17,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.17753940328050052,
+        0.3131060466911785,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.06279097335497112,
+        0.21302176986102686,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2603373818765989,
+      "eef_world": [
+        -0.2156446352015442,
+        0.004207447269614518,
+        1.1605494234827414
+      ],
+      "projected_row_col": [
+        68,
+        108
+      ],
+      "visible_pixels": 158,
+      "raw_segmentation_centroid": [
+        64.39873417721519,
+        108.22151898734177
+      ],
+      "projection_errors_px": {
+        "raw": 3.608072364589003,
+        "rot180": 89.38470664003333,
+        "flip_row": 5.403276911096107,
+        "flip_col": 89.29416871181984
+      }
+    },
+    {
+      "initial": 17,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.13797790596289758,
+        -0.0684534129996033,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.06279097335497112,
+        0.21302176986102686,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2913440464492351,
+      "eef_world": [
+        -0.2156446352015442,
+        0.004207447269614518,
+        1.1605494234827414
+      ],
+      "projected_row_col": [
+        105,
+        52
+      ],
+      "visible_pixels": 296,
+      "raw_segmentation_centroid": [
+        27.493243243243242,
+        50.7027027027027
+      ],
+      "projection_errors_px": {
+        "raw": 77.51761298716978,
+        "rot180": 24.910527438869853,
+        "flip_row": 5.644351300815037,
+        "flip_col": 81.22595643576203
+      }
+    },
+    {
+      "initial": 18,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.14302698526180346,
+        -0.05527629971879118,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.057080576662361555,
+        0.1942727795462664,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2639347042606944,
+      "eef_world": [
+        -0.20789690383366644,
+        -0.0003193569207167238,
+        1.1784579911894566
+      ],
+      "projected_row_col": [
+        106,
+        54
+      ],
+      "visible_pixels": 300,
+      "raw_segmentation_centroid": [
+        26.723333333333333,
+        53.09
+      ],
+      "projection_errors_px": {
+        "raw": 79.281889342887,
+        "rot180": 20.716289350278064,
+        "flip_row": 5.795226004604513,
+        "flip_col": 81.73859539885535
+      }
+    },
+    {
+      "initial": 18,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.18530214614611115,
+        0.30973110242820023,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.057080576662361555,
+        0.1942727795462664,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2684772032012361,
+      "eef_world": [
+        -0.20789690383366644,
+        -0.0003193569207167238,
+        1.1784579911894566
+      ],
+      "projected_row_col": [
+        67,
+        107
+      ],
+      "visible_pixels": 157,
+      "raw_segmentation_centroid": [
+        64.68789808917198,
+        108.10191082802548
+      ],
+      "projection_errors_px": {
+        "raw": 2.5612541301039187,
+        "rot180": 88.22654407854711,
+        "flip_row": 4.81566152957017,
+        "flip_col": 88.13224442163838
+      }
+    },
+    {
+      "initial": 19,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.18147030467730083,
+        0.3187548462512879,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.06226033921462482,
+        0.19471338414753422,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2734792699507764,
+      "eef_world": [
+        -0.2084015669563216,
+        -0.010701490243377356,
+        1.1699449480724238
+      ],
+      "projected_row_col": [
+        68,
+        109
+      ],
+      "visible_pixels": 156,
+      "raw_segmentation_centroid": [
+        64.36538461538461,
+        109.4423076923077
+      ],
+      "projection_errors_px": {
+        "raw": 3.661429377819189,
+        "rot180": 91.59957962876075,
+        "flip_row": 5.383585066262114,
+        "flip_col": 91.51451286593158
+      }
+    },
+    {
+      "initial": 19,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.14237153754936088,
+        -0.07897245383490015,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.06226033921462482,
+        0.19471338414753422,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2851696723194364,
+      "eef_world": [
+        -0.2084015669563216,
+        -0.010701490243377356,
+        1.1699449480724238
+      ],
+      "projected_row_col": [
+        106,
+        50
+      ],
+      "visible_pixels": 301,
+      "raw_segmentation_centroid": [
+        26.664451827242527,
+        48.564784053156146
+      ],
+      "projection_errors_px": {
+        "raw": 79.34852896359199,
+        "rot180": 28.99392212941868,
+        "flip_row": 5.843445842756322,
+        "flip_col": 84.27746264462145
+      }
+    },
+    {
+      "initial": 20,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.12069960670436124,
+        -0.05679688379977088,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.04992940673837016,
+        0.18667294853550884,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2535468013219563,
+      "eef_world": [
+        -0.19765816851831813,
+        -0.006939066297015919,
+        1.1835961884461241
+      ],
+      "projected_row_col": [
+        103,
+        54
+      ],
+      "visible_pixels": 286,
+      "raw_segmentation_centroid": [
+        29.905594405594407,
+        52.88811188811189
+      ],
+      "projection_errors_px": {
+        "raw": 73.10286194379007,
+        "rot180": 20.961013542013994,
+        "flip_row": 6.009354412642508,
+        "flip_col": 75.81081830863309
+      }
+    },
+    {
+      "initial": 20,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.1911581293603528,
+        0.3265429269135065,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.04992940673837016,
+        0.18667294853550884,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2787235384993786,
+      "eef_world": [
+        -0.19765816851831813,
+        -0.006939066297015919,
+        1.1835961884461241
+      ],
+      "projected_row_col": [
+        67,
+        110
+      ],
+      "visible_pixels": 153,
+      "raw_segmentation_centroid": [
+        65.23529411764706,
+        110.2875816993464
+      ],
+      "projection_errors_px": {
+        "raw": 1.7879849230376752,
+        "rot180": 93.43436842945158,
+        "flip_row": 5.243186791643881,
+        "flip_col": 93.30427153224788
+      }
+    },
+    {
+      "initial": 21,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.17684625920145103,
+        0.3135666812552624,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05247511156218863,
+        0.19651548704282934,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2574670331430247,
+      "eef_world": [
+        -0.20575370524667763,
+        0.010976406075672396,
+        1.1767431966723576
+      ],
+      "projected_row_col": [
+        68,
+        108
+      ],
+      "visible_pixels": 157,
+      "raw_segmentation_centroid": [
+        63.910828025477706,
+        108.79617834394904
+      ],
+      "projection_errors_px": {
+        "raw": 4.1659605606140815,
+        "rot180": 89.93036126400315,
+        "flip_row": 4.974950437058714,
+        "flip_col": 89.88923724570991
+      }
+    },
+    {
+      "initial": 21,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.13167801098254742,
+        -0.07754936940701793,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05247511156218863,
+        0.19651548704282934,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2852799411410954,
+      "eef_world": [
+        -0.20575370524667763,
+        0.010976406075672396,
+        1.1767431966723576
+      ],
+      "projected_row_col": [
+        104,
+        50
+      ],
+      "visible_pixels": 291,
+      "raw_segmentation_centroid": [
+        28.40549828178694,
+        49.054982817869416
+      ],
+      "projection_errors_px": {
+        "raw": 75.60040838182978,
+        "rot180": 28.4630180582449,
+        "flip_row": 5.487482952039457,
+        "flip_col": 80.59437123853309
+      }
+    },
+    {
+      "initial": 22,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.1441248930132722,
+        -0.06125354456349773,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.07418684341963878,
+        0.2001941531072978,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.27064040607108397,
+      "eef_world": [
+        -0.20899152173660934,
+        -0.006402496851385466,
+        1.167678895319573
+      ],
+      "projected_row_col": [
+        106,
+        53
+      ],
+      "visible_pixels": 304,
+      "raw_segmentation_centroid": [
+        26.44407894736842,
+        51.9078947368421
+      ],
+      "projection_errors_px": {
+        "raw": 79.56341664633543,
+        "rot180": 22.753002231433737,
+        "flip_row": 5.552539013009929,
+        "flip_col": 82.56637142015505
+      }
+    },
+    {
+      "initial": 22,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.18102919991812896,
+        0.33230324645627707,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.07418684341963878,
+        0.2001941531072978,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.287381351730544,
+      "eef_world": [
+        -0.20899152173660934,
+        -0.006402496851385466,
+        1.167678895319573
+      ],
+      "projected_row_col": [
+        68,
+        111
+      ],
+      "visible_pixels": 158,
+      "raw_segmentation_centroid": [
+        64.30379746835443,
+        111.49367088607595
+      ],
+      "projection_errors_px": {
+        "raw": 3.7290245505630715,
+        "rot180": 95.64084612174608,
+        "flip_row": 5.326723057291593,
+        "flip_col": 95.56517719573972
+      }
+    },
+    {
+      "initial": 23,
+      "descriptor": "closer to the plate",
+      "target": "akita_black_bowl_1",
+      "target_world": [
+        -0.19176506383908884,
+        0.331578137910117,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05656758452626535,
+        0.2089959421282038,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.2769395222189602,
+      "eef_world": [
+        -0.2131543107483334,
+        0.0020278091258265156,
+        1.1760402898517566
+      ],
+      "projected_row_col": [
+        67,
+        110
+      ],
+      "visible_pixels": 158,
+      "raw_segmentation_centroid": [
+        66.0886075949367,
+        110.0
+      ],
+      "projection_errors_px": {
+        "raw": 0.911392405063296,
+        "rot180": 93.19909410742746,
+        "flip_row": 6.088607594936704,
+        "flip_col": 93.00446567835336
+      }
+    },
+    {
+      "initial": 23,
+      "descriptor": "farther from the plate",
+      "target": "akita_black_bowl_2",
+      "target_world": [
+        0.1441996224467756,
+        -0.078845544313273,
+        0.8984038567263857
+      ],
+      "plate_world": [
+        0.05656758452626535,
+        0.2089959421282038,
+        0.9024995673059236
+      ],
+      "distance_to_plate_xy": 0.30088551873917196,
+      "eef_world": [
+        -0.2131543107483334,
+        0.0020278091258265156,
+        1.1760402898517566
+      ],
+      "projected_row_col": [
+        106,
+        50
+      ],
+      "visible_pixels": 304,
+      "raw_segmentation_centroid": [
+        26.49013157894737,
+        48.57565789473684
+      ],
+      "projection_errors_px": {
+        "raw": 79.52262525071671,
+        "rot180": 28.949693761267852,
+        "flip_row": 5.671886386995126,
+        "flip_col": 84.43792039392099
+      }
+    }
+  ]
+}
