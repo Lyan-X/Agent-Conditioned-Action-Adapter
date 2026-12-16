@@ -1,0 +1,59 @@
+{
+  "definition": "Literal descriptor match only, not a semantic correctness judgment.",
+  "groups": {
+    "train_tool": {
+      "n": 48,
+      "literal_correct_only": 24,
+      "literal_wrong_only": 0,
+      "ambiguous_or_missing": 24,
+      "empty": 0,
+      "tokens_p50": 10.5,
+      "generation_seconds_p50": 0.6207687740097754
+    },
+    "train_history": {
+      "n": 48,
+      "literal_correct_only": 48,
+      "literal_wrong_only": 0,
+      "ambiguous_or_missing": 0,
+      "empty": 0,
+      "tokens_p50": 13.0,
+      "generation_seconds_p50": 0.6610742475022562
+    },
+    "validation_tool": {
+      "n": 12,
+      "literal_correct_only": 6,
+      "literal_wrong_only": 0,
+      "ambiguous_or_missing": 6,
+      "empty": 0,
+      "tokens_p50": 10.5,
+      "generation_seconds_p50": 0.5675907914992422
+    },
+    "validation_history": {
+      "n": 12,
+      "literal_correct_only": 12,
+      "literal_wrong_only": 0,
+      "ambiguous_or_missing": 0,
+      "empty": 0,
+      "tokens_p50": 13.0,
+      "generation_seconds_p50": 0.656861298950389
+    },
+    "test_tool": {
+      "n": 40,
+      "literal_correct_only": 20,
+      "literal_wrong_only": 0,
+      "ambiguous_or_missing": 20,
+      "empty": 0,
+      "tokens_p50": 10.5,
+      "generation_seconds_p50": 0.5692907705670223
+    },
+    "test_history": {
+      "n": 40,
+      "literal_correct_only": 40,
+      "literal_wrong_only": 0,
+      "ambiguous_or_missing": 0,
+      "empty": 0,
+      "tokens_p50": 13.0,
+      "generation_seconds_p50": 0.6582829395192675
+    }
+  }
+}

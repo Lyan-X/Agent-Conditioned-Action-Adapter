@@ -88,6 +88,47 @@ def latency_svg(timing):
     return "\n".join(parts) + "\n"
 
 
+def timing_components(record):
+    subgoal = record["subgoal_generation_seconds"]
+    interface = record["interface_seconds"] - subgoal
+    values = [record["agent_seconds"], record["tool_seconds"], interface, subgoal, record["action_seconds"]]
+    residual = record["observation_to_action_seconds"] - sum(values)
+    if min(*values, residual) < -1e-6:
+        raise ValueError("Inconsistent live timing components")
+    return [max(0.0, value) for value in (*values, residual)]
+
+
+def latency_breakdown(timing):
+    colors = ("#365f91", "#a56430", "#487c85", "#9162a2", "#53916a", "#a4a9b0")
+    names = ("Agent", "Tool", "Interface", "Subgoal generation", "Action", "Other")
+    means = {}
+    for method in LIVE:
+        rows = [timing_components(r) for r in timing["records"] if r["arm"] == method]
+        if not rows:
+            raise ValueError("Missing live timing records")
+        means[method] = [sum(values) / len(rows) for values in zip(*rows)]
+    limit = max(0.1, math.ceil(max(map(sum, means.values())) * 2) / 2)
+    parts = svg_start(950, 390, "Mean live latency components",
+        "Stacked bars sum the mean elapsed times of the measured stages.")
+    parts += [label(20, 30, "Mean observation-to-action time", 22, 'font-weight="bold"'),
+              label(20, 51, "Resident models, seconds per trial", 13)]
+    for i, method in enumerate(LIVE):
+        y = 72 + 39 * i
+        parts.append(label(20, y + 17, NAMES[method]))
+        offset = 190
+        for value, color in zip(means[method], colors):
+            width = 640 * value / limit
+            parts.append(f'<rect x="{offset:.2f}" y="{y}" width="{width:.2f}" height="23" fill="{color}"/>')
+            offset += width
+        parts.append(label(842, y + 17, f"{sum(means[method]):.3f}", 12))
+    for i, (name, color) in enumerate(zip(names, colors)):
+        x, y = 20 + (i % 3) * 290, 316 + (i // 3) * 30
+        parts += [f'<rect x="{x}" y="{y}" width="15" height="15" fill="{color}"/>',
+                  label(x + 22, y + 13, name, 13)]
+    parts.append("</g></svg>")
+    return "\n".join(parts) + "\n"
+
+
 def csv_data(tasks):
     columns = ("task", "family", "interface", "episodes", "successes", "pairs", "both_success",
                "pair_ci_low", "pair_ci_high", "pair_wilson_low", "pair_wilson_high", "wrong_target", "target_lifts", "correct_first_lifts",
@@ -138,7 +179,7 @@ def result_markdown(tasks, timing, offline):
     out += ["", "## Live interface timing", "",
         "The timer starts with an in-memory observation and resident models. It includes prompted agent generation, "
         "actual tool dispatch and any replay or generated subgoal. Camera acquisition and simulator reset are excluded.",
-        "", "![Latency](figures/latency.svg)", "",
+        "", "![Latency](figures/latency.svg)", "", "![Latency breakdown](figures/latency_breakdown.svg)", "",
         "| Interface | Trials | Median s | p95 s |", "|---|---:|---:|---:|"]
     for method in LIVE:
         e = timing["summary"][method]["observation_to_action_seconds"]
@@ -264,7 +305,7 @@ figure{margin:0;background:#f4f7fa;padding:8px;border-radius:8px}figcaption{font
 <label>Context <select id="family"><option value="">All</option><option>tool</option><option>history</option></select></label>
 <table><thead><tr><th>Task</th><th>Context</th><th>Interface</th><th>Pairs</th><th>Episodes</th><th>Wrong target</th></tr></thead>
 <tbody>""" + "\n".join(rows) + """</tbody></table></section>
-<section><h2>Latency</h2><img src="figures/latency.svg" alt="Live interface latency"></section>
+<section><h2>Latency</h2><img src="figures/latency.svg" alt="Live interface latency"><img src="figures/latency_breakdown.svg" alt="Mean latency components"></section>
 <section><h2>Training</h2><img src="figures/waypoint_validation.svg" alt="Validation loss by epoch"></section>
 <section><h2>Recorded episodes</h2><p>Prespecified scenes and both targets, including failures.</p>
 <div class="gallery">""" + cards + """</div></section>
@@ -297,6 +338,7 @@ def main():
         writer.writerows(rows)
     write(root / "research/figures/pair_success.svg", success_svg(tasks))
     write(root / "research/figures/latency.svg", latency_svg(timing))
+    write(root / "research/figures/latency_breakdown.svg", latency_breakdown(timing))
     write(root / "research/STAGE1_RESULTS.md", result_markdown(tasks, timing, offline))
     write(root / "paper/results.tex", latex_results(tasks, timing))
     videos, cards = gallery(root, tasks)

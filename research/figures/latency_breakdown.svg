@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="390" viewBox="0 0 950 390" role="img" aria-labelledby="title desc">
+<title id="title">Mean live latency components</title><desc id="desc">Stacked bars sum the mean elapsed times of the measured stages.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#203044">
+<text x="20" y="30" font-size="22" font-weight="bold">Mean observation-to-action time</text>
+<text x="20" y="51" font-size="13" >Resident models, seconds per trial</text>
+<text x="20" y="89" font-size="13" >Current only</text>
+<rect x="190.00" y="72" width="0.00" height="23" fill="#365f91"/>
+<rect x="190.00" y="72" width="0.00" height="23" fill="#a56430"/>
+<rect x="190.00" y="72" width="0.00" height="23" fill="#487c85"/>
+<rect x="190.00" y="72" width="0.00" height="23" fill="#9162a2"/>
+<rect x="190.00" y="72" width="1.04" height="23" fill="#53916a"/>
+<rect x="191.04" y="72" width="0.00" height="23" fill="#a4a9b0"/>
+<text x="842" y="89" font-size="12" >0.003</text>
+<text x="20" y="128" font-size="13" >Rendered subgoal</text>
+<rect x="190.00" y="111" width="419.13" height="23" fill="#365f91"/>
+<rect x="609.13" y="111" width="0.04" height="23" fill="#a56430"/>
+<rect x="609.16" y="111" width="0.03" height="23" fill="#487c85"/>
+<rect x="609.20" y="111" width="0.00" height="23" fill="#9162a2"/>
+<rect x="609.20" y="111" width="1.08" height="23" fill="#53916a"/>
+<rect x="610.28" y="111" width="0.02" height="23" fill="#a4a9b0"/>
+<text x="842" y="128" font-size="12" >1.313</text>
+<text x="20" y="167" font-size="13" >Generated subgoal</text>
+<rect x="190.00" y="150" width="419.45" height="23" fill="#365f91"/>
+<rect x="609.45" y="150" width="0.03" height="23" fill="#a56430"/>
+<rect x="609.49" y="150" width="0.05" height="23" fill="#487c85"/>
+<rect x="609.53" y="150" width="199.46" height="23" fill="#9162a2"/>
+<rect x="808.99" y="150" width="1.09" height="23" fill="#53916a"/>
+<rect x="810.08" y="150" width="0.02" height="23" fill="#a4a9b0"/>
+<text x="842" y="167" font-size="12" >1.938</text>
+<text x="20" y="206" font-size="13" >Full text</text>
+<rect x="190.00" y="189" width="415.25" height="23" fill="#365f91"/>
+<rect x="605.25" y="189" width="0.04" height="23" fill="#a56430"/>
+<rect x="605.29" y="189" width="0.06" height="23" fill="#487c85"/>
+<rect x="605.35" y="189" width="0.00" height="23" fill="#9162a2"/>
+<rect x="605.35" y="189" width="1.08" height="23" fill="#53916a"/>
+<rect x="606.43" y="189" width="0.02" height="23" fill="#a4a9b0"/>
+<text x="842" y="206" font-size="12" >1.301</text>
+<text x="20" y="245" font-size="13" >Structured</text>
+<rect x="190.00" y="228" width="416.34" height="23" fill="#365f91"/>
+<rect x="606.34" y="228" width="0.03" height="23" fill="#a56430"/>
+<rect x="606.37" y="228" width="0.03" height="23" fill="#487c85"/>
+<rect x="606.40" y="228" width="0.00" height="23" fill="#9162a2"/>
+<rect x="606.40" y="228" width="1.06" height="23" fill="#53916a"/>
+<rect x="607.46" y="228" width="0.02" height="23" fill="#a4a9b0"/>
+<text x="842" y="245" font-size="12" >1.305</text>
+<text x="20" y="284" font-size="13" >Latent, four layers</text>
+<rect x="190.00" y="267" width="460.37" height="23" fill="#365f91"/>
+<rect x="650.37" y="267" width="0.03" height="23" fill="#a56430"/>
+<rect x="650.40" y="267" width="72.69" height="23" fill="#487c85"/>
+<rect x="723.09" y="267" width="0.00" height="23" fill="#9162a2"/>
+<rect x="723.09" y="267" width="3.85" height="23" fill="#53916a"/>
+<rect x="726.94" y="267" width="0.03" height="23" fill="#a4a9b0"/>
+<text x="842" y="284" font-size="12" >1.678</text>
+<rect x="20" y="316" width="15" height="15" fill="#365f91"/>
+<text x="42" y="329" font-size="13" >Agent</text>
+<rect x="310" y="316" width="15" height="15" fill="#a56430"/>
+<text x="332" y="329" font-size="13" >Tool</text>
+<rect x="600" y="316" width="15" height="15" fill="#487c85"/>
+<text x="622" y="329" font-size="13" >Interface</text>
+<rect x="20" y="346" width="15" height="15" fill="#9162a2"/>
+<text x="42" y="359" font-size="13" >Subgoal generation</text>
+<rect x="310" y="346" width="15" height="15" fill="#53916a"/>
+<text x="332" y="359" font-size="13" >Action</text>
+<rect x="600" y="346" width="15" height="15" fill="#a4a9b0"/>
+<text x="622" y="359" font-size="13" >Other</text>
+</g></svg>

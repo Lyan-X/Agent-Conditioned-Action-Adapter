@@ -85,3 +85,11 @@ The test does not support reliable transfer to task 1. The task-0 result is expl
 On task 0, the latent policy's mean first-action translation MSE against the target was about 0.003 in both families. On task 1 it was 0.532 for tools and 0.515 for history. In each task-1 family, 20 of 40 first actions were closer to the intended expert action and 20 to the alternate. The metric uses normalized translation commands and can be insensitive to goals when actions saturate.
 
 Task 1 produced 20 episodes per family without a detected lift, 15 with a wrong first lift and five with a correct first lift for the latent policy. Swapping contexts changed these counts to 20, five and 15. The same broad failure pattern occurs with text and structured inputs. These observations identify a transfer failure. They do not establish a single cause.
+
+## 2026-12-17 · Generated subgoals and live timing
+
+G19 and G20 generated textual subgoals after replaying verified actual tool returns. The frozen model used a second generation. All outputs were retained for training and evaluation. The [task-0](runs/G19_subgoal_summary.json) and [task-1](runs/G20_subgoal_summary.json) summaries measure literal descriptor matches. A missing literal phrase can be a valid paraphrase.
+
+G21 trained the generated-subgoal policy under the same seed and budget. [Training](runs/G21_generated_training.json) selected a validation checkpoint with loss 0.007385. G23 closed-loop evaluation remains in progress.
+
+G22 measured ten live trials per interface with resident models and actual tool dispatch. Median observation-to-action time was 1.2958 s for full text, 1.5765 s for latent and 1.9629 s for generated subgoal. The latent route replayed the full input. The timer excludes camera acquisition, reset and model loading. [Live records](runs/G22_live_interfaces.json) and the [mean stage breakdown](figures/latency_breakdown.svg) retain the measured components.

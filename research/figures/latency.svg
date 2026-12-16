@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-labelledby="title desc">
+<title id="title">Live observation-to-action latency</title><desc id="desc">Bars show median latency. Lines show the 95th percentile for each interface.</desc>
+<rect width="100%" height="100%" fill="#fff"/>
+<g font-family="Arial, sans-serif" fill="#203044">
+<text x="20" y="30" font-size="22" font-weight="bold">Live observation to action</text>
+<text x="20" y="51" font-size="13" >Median bar and p95 marker, seconds</text>
+<text x="20" y="89" font-size="13" >Current only</text>
+<rect x="184" y="72" width="580" height="23" rx="3" fill="#e5ebf1"/>
+<rect x="184" y="72" width="0.70" height="23" rx="3" fill="#087f8c"/>
+<path d="M 185.01 69 v 29" stroke="#a53b28" stroke-width="3"/>
+<text x="775" y="89" font-size="12" >0.003 / 0.004</text>
+<text x="20" y="128" font-size="13" >Rendered subgoal</text>
+<rect x="184" y="111" width="580" height="23" rx="3" fill="#e5ebf1"/>
+<rect x="184" y="111" width="300.75" height="23" rx="3" fill="#087f8c"/>
+<path d="M 522.69 108 v 29" stroke="#a53b28" stroke-width="3"/>
+<text x="775" y="128" font-size="12" >1.296 / 1.460</text>
+<text x="20" y="167" font-size="13" >Generated subgoal</text>
+<rect x="184" y="150" width="580" height="23" rx="3" fill="#e5ebf1"/>
+<rect x="184" y="150" width="455.39" height="23" rx="3" fill="#087f8c"/>
+<path d="M 666.50 147 v 29" stroke="#a53b28" stroke-width="3"/>
+<text x="775" y="167" font-size="12" >1.963 / 2.080</text>
+<text x="20" y="206" font-size="13" >Full text</text>
+<rect x="184" y="189" width="580" height="23" rx="3" fill="#e5ebf1"/>
+<rect x="184" y="189" width="300.64" height="23" rx="3" fill="#087f8c"/>
+<path d="M 509.35 186 v 29" stroke="#a53b28" stroke-width="3"/>
+<text x="775" y="206" font-size="12" >1.296 / 1.402</text>
+<text x="20" y="245" font-size="13" >Structured</text>
+<rect x="184" y="228" width="580" height="23" rx="3" fill="#e5ebf1"/>
+<rect x="184" y="228" width="299.47" height="23" rx="3" fill="#087f8c"/>
+<path d="M 512.48 225 v 29" stroke="#a53b28" stroke-width="3"/>
+<text x="775" y="245" font-size="12" >1.291 / 1.416</text>
+<text x="20" y="284" font-size="13" >Latent, four layers</text>
+<rect x="184" y="267" width="580" height="23" rx="3" fill="#e5ebf1"/>
+<rect x="184" y="267" width="365.75" height="23" rx="3" fill="#087f8c"/>
+<path d="M 744.29 264 v 29" stroke="#a53b28" stroke-width="3"/>
+<text x="775" y="284" font-size="12" >1.577 / 2.415</text>
+</g></svg>

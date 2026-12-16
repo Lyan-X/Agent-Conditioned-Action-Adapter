@@ -1,0 +1,23 @@
+{
+  "definition": "Literal descriptor match only, not a semantic correctness judgment.",
+  "groups": {
+    "test_tool": {
+      "n": 44,
+      "literal_correct_only": 23,
+      "literal_wrong_only": 0,
+      "ambiguous_or_missing": 21,
+      "empty": 0,
+      "tokens_p50": 12.0,
+      "generation_seconds_p50": 0.6235043920460157
+    },
+    "test_history": {
+      "n": 44,
+      "literal_correct_only": 44,
+      "literal_wrong_only": 0,
+      "ambiguous_or_missing": 0,
+      "empty": 0,
+      "tokens_p50": 13.0,
+      "generation_seconds_p50": 0.6632444125134498
+    }
+  }
+}

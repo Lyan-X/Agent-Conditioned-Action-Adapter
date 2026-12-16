@@ -43,3 +43,7 @@ The [planner-to-VLA study](https://arxiv.org/abs/2612.23105) already tests text 
 ## 2026-12-17 · D11 · Interpret the transfer failure
 
 The fixed task-1 evaluation has no successful primary scene pairs. The normal latent policy's first actions and lift proxies show substantial failure on this scene task. Context swapping improves episode counts without producing a successful pair. Keep the fixed results and avoid tuning against this test set. A future study should register new scene tasks and inspect the source of the transfer gap.
+
+## 2026-12-17 · D12 · Interpret latency by comparator
+
+G22 shows a lower median for latent than for a second generated subgoal in this implementation. Full text was faster than latent. Report both comparisons with the full replay cost and the restricted timing boundary. A cached implementation remains a separate untested route.
