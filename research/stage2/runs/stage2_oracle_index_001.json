@@ -1,0 +1,550 @@
+{
+  "runs": {
+    "oracle/t0_oracle_identity": {
+      "kind": "episodes",
+      "records": 40,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_identity",
+          "split": "test",
+          "task": 0,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "59ad6a09c6bb7a339dc9e5c09268503c3eeb33fe5b5ea7fa67ba81148c324c09",
+          "demo_sha256": "92a0b4ce62cde03725c0cb4e4e7cb363d2ac013f23ef64da222e994983c8973a",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 40,
+            "successes": 36,
+            "complete_pairs": 20,
+            "paired_successes": 16,
+            "correct_first_lifts": 39,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 1,
+            "approached": 40,
+            "transported": 39,
+            "released_after_transport": 37
+          }
+        },
+        "episodes": 40
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "32a4c3419dce5679be6d4f789f5c40a159be0db1229668c8af95b0c3fc8c9554",
+      "journal_sha256": "a061ea44d570f7ba2a4911fb5782b7098e77121409d1ea589fcf6cba3a4e9c1b",
+      "resource_reports": [
+        {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "sample_count": 40,
+          "peak_device_memory_mib": 563.0,
+          "peak_utilization_pct": 20.0,
+          "peak_power_w": 79.53,
+          "disk_free_change_bytes": -2359296,
+          "wall_seconds": 193.90180980297737,
+          "exit_code": 0
+        }
+      ]
+    },
+    "oracle/t0_oracle_pixel": {
+      "kind": "episodes",
+      "records": 40,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_pixel",
+          "split": "test",
+          "task": 0,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "59ad6a09c6bb7a339dc9e5c09268503c3eeb33fe5b5ea7fa67ba81148c324c09",
+          "demo_sha256": "92a0b4ce62cde03725c0cb4e4e7cb363d2ac013f23ef64da222e994983c8973a",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 40,
+            "successes": 32,
+            "complete_pairs": 20,
+            "paired_successes": 14,
+            "correct_first_lifts": 38,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 2,
+            "approached": 40,
+            "transported": 38,
+            "released_after_transport": 35
+          }
+        },
+        "episodes": 40
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "641cea9ae4d2827e07bc840533944551b67419ecb80c7c35c9231fab976dff57",
+      "journal_sha256": "0507b41a873496bef3d859bef53e5daf15e03e7d2f25fa09ae843b8f14ab6a59",
+      "resource_reports": [
+        {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "sample_count": 40,
+          "peak_device_memory_mib": 563.0,
+          "peak_utilization_pct": 21.0,
+          "peak_power_w": 79.24,
+          "disk_free_change_bytes": -1802240,
+          "wall_seconds": 193.83636008598842,
+          "exit_code": 0
+        }
+      ]
+    },
+    "oracle/t0_oracle_position": {
+      "kind": "episodes",
+      "records": 40,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_position",
+          "split": "test",
+          "task": 0,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "59ad6a09c6bb7a339dc9e5c09268503c3eeb33fe5b5ea7fa67ba81148c324c09",
+          "demo_sha256": "92a0b4ce62cde03725c0cb4e4e7cb363d2ac013f23ef64da222e994983c8973a",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 40,
+            "successes": 34,
+            "complete_pairs": 20,
+            "paired_successes": 15,
+            "correct_first_lifts": 39,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 1,
+            "approached": 40,
+            "transported": 39,
+            "released_after_transport": 36
+          }
+        },
+        "episodes": 40
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "b58b70933618ad3d3f189376ae9a29331e7f4a7d1eb1b9a0444dc88120cc9836",
+      "journal_sha256": "adf776ecebbf0a16d6edf98b9c84bbfd327092d24ec0433987c652533e955b73",
+      "resource_reports": [
+        {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "sample_count": 39,
+          "peak_device_memory_mib": 563.0,
+          "peak_utilization_pct": 22.0,
+          "peak_power_w": 80.22,
+          "disk_free_change_bytes": -1953792,
+          "wall_seconds": 188.84560064401012,
+          "exit_code": 0
+        }
+      ]
+    },
+    "oracle/t0_oracle_waypoint": {
+      "kind": "episodes",
+      "records": 40,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_waypoint",
+          "split": "test",
+          "task": 0,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "59ad6a09c6bb7a339dc9e5c09268503c3eeb33fe5b5ea7fa67ba81148c324c09",
+          "demo_sha256": "92a0b4ce62cde03725c0cb4e4e7cb363d2ac013f23ef64da222e994983c8973a",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 40,
+            "successes": 40,
+            "complete_pairs": 20,
+            "paired_successes": 20,
+            "correct_first_lifts": 40,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 0,
+            "approached": 40,
+            "transported": 40,
+            "released_after_transport": 40
+          }
+        },
+        "episodes": 40
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "895f036786747bb44d8ce81d09403c5ce93d28e44a5caa7b938d84e212ef9a9c",
+      "journal_sha256": "2611f0f8ac8606b4d2ff521a8ab203cf540b66917768f0c796fc55e29f667d17",
+      "resource_reports": [
+        {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "sample_count": 37,
+          "peak_device_memory_mib": 563.0,
+          "peak_utilization_pct": 22.0,
+          "peak_power_w": 80.17,
+          "disk_free_change_bytes": -1716224,
+          "wall_seconds": 178.6016230690293,
+          "exit_code": 0
+        }
+      ]
+    },
+    "oracle/t1_oracle_identity": {
+      "kind": "episodes",
+      "records": 40,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_identity",
+          "split": "test",
+          "task": 1,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "97bd041e55189e15bbbb51ba01ef0dc561aecda87985c3f3dc0c60cca2b4d080",
+          "demo_sha256": "8ab4970fea99dec8e1180900f8f1c7f8b13e25a8dcd1b8ed312087e5e4f633a3",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 40,
+            "successes": 11,
+            "complete_pairs": 20,
+            "paired_successes": 0,
+            "correct_first_lifts": 13,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 27,
+            "approached": 19,
+            "transported": 13,
+            "released_after_transport": 11
+          }
+        },
+        "episodes": 40
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "2ccbf7388637661a9bfc0c8d150e70eb0318fee5296268b5a98a57ad94b0a68b",
+      "journal_sha256": "cd408b303bb672d61717605cb6a6c8afd5b785b90d1c1005f126cbb76e1c0591",
+      "resource_reports": [
+        {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "sample_count": 48,
+          "peak_device_memory_mib": 563.0,
+          "peak_utilization_pct": 25.0,
+          "peak_power_w": 79.78,
+          "disk_free_change_bytes": -1982464,
+          "wall_seconds": 234.630125618889,
+          "exit_code": 0
+        }
+      ]
+    },
+    "oracle/t1_oracle_pixel": {
+      "kind": "episodes",
+      "records": 40,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_pixel",
+          "split": "test",
+          "task": 1,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "97bd041e55189e15bbbb51ba01ef0dc561aecda87985c3f3dc0c60cca2b4d080",
+          "demo_sha256": "8ab4970fea99dec8e1180900f8f1c7f8b13e25a8dcd1b8ed312087e5e4f633a3",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 40,
+            "successes": 11,
+            "complete_pairs": 20,
+            "paired_successes": 0,
+            "correct_first_lifts": 15,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 25,
+            "approached": 20,
+            "transported": 15,
+            "released_after_transport": 12
+          }
+        },
+        "episodes": 40
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "76742f90fb0c9635cf16f7c155a601f63165c7c20a4b311c424107c98da89a29",
+      "journal_sha256": "66c7c5f64e9b6b5e0ce812db338f31ab5a72b212411de491c66d88f89b3553a8",
+      "resource_reports": [
+        {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "sample_count": 48,
+          "peak_device_memory_mib": 563.0,
+          "peak_utilization_pct": 27.0,
+          "peak_power_w": 80.45,
+          "disk_free_change_bytes": -1908736,
+          "wall_seconds": 234.70563787198626,
+          "exit_code": 0
+        }
+      ]
+    },
+    "oracle/t1_oracle_position": {
+      "kind": "episodes",
+      "records": 40,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_position",
+          "split": "test",
+          "task": 1,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "97bd041e55189e15bbbb51ba01ef0dc561aecda87985c3f3dc0c60cca2b4d080",
+          "demo_sha256": "8ab4970fea99dec8e1180900f8f1c7f8b13e25a8dcd1b8ed312087e5e4f633a3",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 40,
+            "successes": 10,
+            "complete_pairs": 20,
+            "paired_successes": 0,
+            "correct_first_lifts": 15,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 25,
+            "approached": 20,
+            "transported": 15,
+            "released_after_transport": 12
+          }
+        },
+        "episodes": 40
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "58dd8e24b644b1738e30d85876888e9873ab2d0f1dde6ba8aa5e6c0bdb91b4fd",
+      "journal_sha256": "46a66edcb27b18e334f04def0ec855f64e6749d157288e5f21294c64f6f3e735",
+      "resource_reports": [
+        {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "sample_count": 49,
+          "peak_device_memory_mib": 563.0,
+          "peak_utilization_pct": 24.0,
+          "peak_power_w": 79.89,
+          "disk_free_change_bytes": -3100672,
+          "wall_seconds": 239.83279117697384,
+          "exit_code": 0
+        }
+      ]
+    },
+    "oracle/t1_oracle_waypoint": {
+      "kind": "episodes",
+      "records": 40,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_waypoint",
+          "split": "test",
+          "task": 1,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "97bd041e55189e15bbbb51ba01ef0dc561aecda87985c3f3dc0c60cca2b4d080",
+          "demo_sha256": "8ab4970fea99dec8e1180900f8f1c7f8b13e25a8dcd1b8ed312087e5e4f633a3",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 40,
+            "successes": 40,
+            "complete_pairs": 20,
+            "paired_successes": 20,
+            "correct_first_lifts": 40,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 0,
+            "approached": 40,
+            "transported": 40,
+            "released_after_transport": 40
+          }
+        },
+        "episodes": 40
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "b599edf76e41d5ecd071fed6372ac7dde8f695bd1f22d2e9c371e69e07ec7de5",
+      "journal_sha256": "41226999cd05458aef3758a2997b0e9f55d8561f2e9da7313f665e97b2e8f8f1",
+      "resource_reports": [
+        {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "sample_count": 39,
+          "peak_device_memory_mib": 563.0,
+          "peak_utilization_pct": 27.0,
+          "peak_power_w": 80.04,
+          "disk_free_change_bytes": -1986560,
+          "wall_seconds": 188.87262979103252,
+          "exit_code": 0
+        }
+      ]
+    }
+  },
+  "records_sha256": "4a6380ca961c1634d500662114d4a3ad1cb10aa3c10bda3962a1173986381c79",
+  "traces_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

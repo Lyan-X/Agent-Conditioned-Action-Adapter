@@ -23,3 +23,8 @@ For Task 1 the frozen latent policy is evaluated with and without the guard usin
 ## Detailed trace protocol
 
 For Task 1 the frozen latent policy is evaluated with and without the guard using per-step traces. Each trace records the initial target world and projected image position, the expert first action, predicted waypoints, proposed and executed actions, proprioception and evaluation-only object positions. The trace labels first approach, gripper close, detected lift and target lift. Its final category describes the observed stopping stage. A wrong waypoint or missing lift can have several causes. Use the oracle and spatial interventions to investigate those causes.
+
+
+## 2026-12-17 · Oracle evidence
+
+The guarded Task 1 position oracle produced 10/40 successful episodes and 0/20 successful pairs, even with the true initial target and plate positions. The scripted waypoint oracle produced 40/40 episodes and 20/20 pairs. The learned controller and its state distribution therefore require investigation alongside visual binding. This comparison changes the execution schedule and does not uniquely identify the cause. See [the full ladder](ORACLE_EXPERIMENTS.md).

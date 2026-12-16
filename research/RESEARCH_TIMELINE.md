@@ -88,3 +88,10 @@ Spatial pilots exposed collision and simulator-reset issues. The revised collect
 - Audited the two fixed holdouts and preserved the 9 incomplete expert pairs.
 - Matched direct and materialized outcomes in a four-episode pilot.
 - Launched the formal oracle, grounded and controller matrices.
+
+
+## 2026-12-17 · Guarded oracle results
+
+- Completed the eight guarded oracle conditions and exported paired records and resource summaries.
+- Registered and tested tool-return-span readouts on diagnostic tasks.
+- Continued three-seed grounded and no-guard evaluation.

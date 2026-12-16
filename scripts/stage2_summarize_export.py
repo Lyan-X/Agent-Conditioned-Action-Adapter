@@ -62,10 +62,13 @@ def summarize(groups):
                     "wrong_first_lift", "no_first_lift", "approached", "transported",
                     "released_after_transport")):
                 x = arrays[:, :, k]
+                denominator = len(scenes) if metric == "paired_success" else 2 * len(scenes)
                 metrics[metric] = {"mean": float(x.mean()),
                     "seed_sd": float(x.mean(1).std(ddof=1)) if len(names) > 1 else None,
                     "ci95_crossed_bootstrap": bootstrap(x),
-                    "per_seed": {s: float(x[j].mean()) for j, s in enumerate(names)}}
+                    "per_seed": {s: float(x[j].mean()) for j, s in enumerate(names)},
+                    "raw_per_seed": {s: {"numerator": int(round(x[j].sum() * (1 if metric == "paired_success" else 2))),
+                                         "denominator": denominator} for j, s in enumerate(names)}}
             result.append({"task": task, "variant": variant, "guard": guard, "mode": mode, "family": family,
                 "seeds": names, "scenes": scenes, "pairs_per_seed": len(scenes),
                 "excluded_noncommon_pairs": [len(v - set(scenes)) for v in available], "metrics": metrics})
@@ -77,7 +80,11 @@ def differences(groups):
     comparisons = (("latent_invariant", "latent_plain"), ("latent_invariant", "pretrained_text"),
         ("latent_invariant", "stage1_latent"), ("latent_invariant", "stage1_text"),
         ("latent_invariant", "stage1_structured"), ("oracle_identity", "oracle_pixel"),
-        ("oracle_pixel", "oracle_position"), ("oracle_position", "oracle_waypoint"))
+        ("oracle_pixel", "oracle_position"), ("oracle_position", "oracle_waypoint"),
+        ("anchored_tool", "latent_invariant"), ("anchored_tool", "latent_plain"),
+        ("anchored_tool", "pretrained_text"), ("anchored_tool", "stage1_structured"),
+        ("anchored_tool", "anchored_tool_clean"), ("anchored_tool", "anchored_tool_last"),
+        ("anchored_tool_last", "anchored_final_last"))
     def side(mode, values, selected=None):
         if mode.startswith("stage1_") or mode.startswith("oracle_") or mode == "current_only":
             if len(values) != 1:
@@ -98,7 +105,7 @@ def differences(groups):
             result.append({"task": task, "variant": variant, "guard": guard,
                 "left": left, "right": right, "results": compare(ls, rs)})
         clean_key = (task, "clean", guard, left)
-        if variant != "clean" and left.startswith("latent_") and clean_key in groups:
+        if variant != "clean" and left.startswith(("latent_", "anchored_")) and clean_key in groups:
             r = groups[clean_key]
             common = set(l) & set(r)
             if common:

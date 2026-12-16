@@ -44,3 +44,38 @@ python scripts/stage2_run_matrix.py --config "$CONFIG" --phase baselines \
 For a given seed, `stage2_grounded_rollouts.py` measures both possible target choices. `stage2_materialize.py` scores those trajectories for each context and the actual intended target. Use `stage2_verify_reuse.py` with a direct run to check the equivalence. The materialized conditions share trajectories and cannot be counted as independent experiments.
 
 Export completed runs with `stage2_export_runs.py` and calculate the paired statistics with `stage2_summarize_export.py`. The export includes per-assignment outcomes, available failure traces, run fingerprints and sanitized resource reports. Context replay changes only the recorded input and retains the original scene. Visual distractors and spatial interventions use separately reconstructed simulator scenes.
+
+
+## 2026-12-17 · Auxiliary controls and tool-span readout
+
+After the grounded matrix, run the anchored comparison using the fixed readouts trained on Task 0 only. The tool-span selector requires the recorded first task-tool response span. The clean-only and last-layer variants are ablations. The last-layer final-token variant controls the choice of span with layer count matched.
+
+```bash
+export PYTHONPATH=src:scripts PYTHONDONTWRITEBYTECODE=1
+python scripts/stage2_anchored.py train \
+  --contexts outputs/G4_20261216_002 \
+  --augmented outputs/stage2_context_train_001/metadata outputs/stage2_context_train_001/format \
+  --output outputs/stage2_anchored_train_001
+python scripts/stage2_anchored_probe.py \
+  --task 0=outputs/G4_20261216_002,outputs/stage2_context_test_t0_001 \
+         1=outputs/G9_20261216_001,outputs/stage2_context_test_t1_001 \
+  --anchored outputs/stage2_anchored_train_001 --grounded outputs/stage2_train_grounded_001 \
+  --output outputs/stage2_anchored_probe_001.json
+```
+
+The auxiliary runner executes the fixed anchored materialization, pretrained text baseline, actual generated subgoals, spatial interventions and simulation videos. It checks the idle GPU and storage budget per job. It fingerprints completed outputs and preserves partial outputs for inspection. Supply the local model directory and simulator interpreter. Run the generated phase before the main baseline matrix and the anchored and text phases after the grounded matrix.
+
+```bash
+python scripts/stage2_auxiliary.py --phase generated --config research/stage2/run_matrix.json \
+  --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
+python scripts/stage2_auxiliary.py --phase text --config research/stage2/run_matrix.json \
+  --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
+python scripts/stage2_auxiliary.py --phase anchored --config research/stage2/run_matrix.json \
+  --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
+python scripts/stage2_auxiliary.py --phase spatial --config research/stage2/run_matrix.json \
+  --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
+python scripts/stage2_auxiliary.py --phase video --config research/stage2/run_matrix.json \
+  --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
+```
+
+Run the main baseline matrix after generated contexts exist. The text-only encoder uses no images. All candidate and text readouts share the per-seed visual detector and controller. Reused binary-choice trajectories do not add independent observations. Export completed runs with `stage2_export_runs.py`, then run `stage2_summarize_export.py` for raw counts, crossed intervals and matched differences.

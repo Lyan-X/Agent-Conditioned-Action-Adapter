@@ -141,3 +141,10 @@ All seven Stage 1 inference sidecars match the published hashes. The revised spa
 ## 2026-12-17 · Stage 2 holdout audit and closed-loop launch
 
 The two preregistered holdout tasks contained 47/50 and 44/50 complete expert pairs. The image audit found no exact overlap with diagnostic scenes or between holdouts. A direct four-episode run matched the counterfactual trajectory materialization. The formal oracle, three-seed grounded and no-guard matrices are running. Task 1 traces will retain predicted waypoints, executed actions and observed failure stages.
+
+
+## 2026-12-17 · Guarded oracle ladder and tool-span readout
+
+Completed eight guarded oracle runs. On Task 1, true positions gave 10/40 successful episodes and 0/20 successful pairs. Scripted waypoint execution gave 40/40 and 20/20. The difference motivates separate execution analysis. [Oracle records and statistics](stage2/ORACLE_EXPERIMENTS.md)
+
+A tool-span readout decoded all 80 Task 0 and 88 Task 1 diagnostic records across the tested variants. Last-layer and clean-only tool-span controls matched it. The tool result explicitly contains the descriptor. Closed-loop comparisons remain underway. [Candidate design](stage2/METHOD_CANDIDATES.md)

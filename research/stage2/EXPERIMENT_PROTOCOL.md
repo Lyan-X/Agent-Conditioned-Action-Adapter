@@ -36,3 +36,10 @@ The pretrained text baseline uses the frozen Fast-RUA text backbone with no imag
 For each context family, use both target assignments for paired success. Report scene-level paired risk differences, seed-level estimates and crossed bootstrap intervals over seeds and scenes. Compare guard and no-guard with the same checkpoint. The no-guard grounded controller uses a learned gripper output. A scripted expert provides a separate control. Run IDs, raw journals, resource reports and hashes identify the measured trajectories.
 
 The configuration is in `run_matrix.json`. The matrix runner checks idle GPU availability and the project storage budget before each job, logs resource use and supports resuming completed runs. Commands and private server paths remain in local execution records. Public exports contain only run fingerprints, measurements and sanitized resource summaries.
+
+
+## 2026-12-17 · Tool-span comparison
+
+After observing final-token sensitivity on diagnostic tasks, fix a tool-return-span readout and three ablations before examining independent-task outcomes. The selected span is the first recorded task-tool response, excluding later archive calls. Train with Task 0 scenes 0–23 and seeds 7, 19 and 31. Compare all-layer paired training, all-layer clean-only training, last-layer tool-span paired training and last-layer final-token paired training. Each uses the existing per-seed visual detector and controller.
+
+Measure descriptor decoding and closed-loop paired success for relevant changes and nuisance variants. The selector requires reliable tool-span provenance and does not resolve which response is relevant in an arbitrary multi-tool interaction. Compare with the pretrained text and structured controls. The descriptor is explicit in the tool response.

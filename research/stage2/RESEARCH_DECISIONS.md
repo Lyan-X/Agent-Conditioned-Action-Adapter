@@ -23,3 +23,10 @@ The planned independent tasks remain fixed at IDs 2 and 8, with initial states 0
 All seven Stage 1 exported policies match their published byte counts and SHA-256 values. The full revised translation passed expert feasibility in 20/20 scene pairs. Freeze candidate seeds and the independent task IDs before inspecting policy results. Use image hashes to exclude exact diagnostic overlaps and report any overlap between holdout tasks.
 
 The grounded candidate has a binary context interface, so the same physical rollout can be scored for both intended targets when the action inputs coincide. We will check this reuse against a direct closed-loop pilot. The candidate and text-only baseline share the same privileged visual and controller supervision. We will report these limits in any method claim.
+
+
+## 2026-12-17 · Decision after the guarded oracle ladder
+
+Task 1 failed in paired success even with true positions, while the scripted waypoint schedule succeeded on all 40 episodes. Prioritize separating learned execution failures from context selection. Retain the shared-controller and no-guard tests. A change in phase scheduling accompanies the waypoint oracle, so avoid assigning the entire gap to one learned component.
+
+Register the tool-return-span readout as an exploratory candidate. Diagnostic decoding is stable across the tested nuisance variants, and clean-only and last-layer tool readouts perform equally well. The explicit descriptor in the tool response makes a structured interface an essential control. The independent-task results remain reserved for the fixed evaluation.
