@@ -21,3 +21,16 @@ The ongoing goal should run these steps after each substantive milestone. Releas
 The fixed evaluation records checkpoint hashes and protocol settings. Later jobs also record normalized source hashes. Earlier jobs are identified by their run IDs and the corresponding public code commits. Diagnostic repeats are merged only after the recorded outcomes match.
 
 Use a new output root with `--reuse-from` to reuse completed jobs from a preserved run. The runner verifies the checkpoint and protocol before copying completed reports. Supplemental steps also verify their command and result receipts. Keep interrupted runs and private resource logs for audit. Review the [reproduction guide](REPRODUCTION.md) before launching jobs.
+
+## Milestone synchronization
+
+The active research Goal invokes the publisher after each substantive milestone. First review the selected files for sensitive information, attribution and third-party terms. The publisher stages only the named public files, checks the staged diff and outgoing commits, and uses a normal push. It stops if local and remote main differ. The script never force-pushes or creates release tags. Release notes and tags are prepared when the corresponding evidence exists.
+
+Pass the confirmed Git identity for the commit. The reviewed flag records the agent's completed content and license review. It does not replace that review.
+
+    python scripts/publish_milestone.py --reviewed \
+      --author-name "CONFIRMED_GIT_NAME" --author-email "CONFIRMED_GIT_EMAIL" \
+      --message "Record a substantive research milestone" \
+      --files research/RESEARCH_LOG.md research/RESEARCH_TIMELINE.md
+
+If a push fails after the commit, inspect the preserved local commit and reconcile remote changes before an ordinary push. Never rewrite published history.
