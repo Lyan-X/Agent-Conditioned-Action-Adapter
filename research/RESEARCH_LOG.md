@@ -132,3 +132,12 @@ Spatial pilots exposed collision and simulator-reset issues. The revised collect
 ## 2026-12-17 · Stage 2 causal and robustness diagnostics
 
 Paired frozen-policy interventions isolated a strong last-selected-layer effect on Task 0 target selection. Task 1 retained large waypoint errors. Controlled replay of seven context perturbations revealed that the first grounded readout fails under some unseen changes, including an unrelated object note. Training and pilot artifacts are recorded in `research/stage2/runs/`. The visual detector and controller use privileged supervision. Independent-layout and full closed-loop comparisons remain in progress.
+
+
+## 2026-12-17 · Frozen artifacts and evaluation plan
+
+All seven Stage 1 inference sidecars match the published hashes. The revised spatial translation has 20/20 complete expert pairs. The prospective closed-loop matrix now covers layered oracles, three grounded seeds, no-guard controls and frozen baselines. The independent task collection is underway. Physical binary-choice rollouts will be scored against both intended targets and checked against a direct run.
+
+## 2026-12-17 · Stage 2 holdout audit and closed-loop launch
+
+The two preregistered holdout tasks contained 47/50 and 44/50 complete expert pairs. The image audit found no exact overlap with diagnostic scenes or between holdouts. A direct four-episode run matched the counterfactual trajectory materialization. The formal oracle, three-seed grounded and no-guard matrices are running. Task 1 traces will retain predicted waypoints, executed actions and observed failure stages.

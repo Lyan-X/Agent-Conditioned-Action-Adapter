@@ -22,3 +22,8 @@ A subsequent diagnostic found that the 0.35 m center bound rejected otherwise st
 The identity-swap manifest in `runs/stage2_spatial_identity_swap.json` preserves the actual simulator positions, projected points and expert outcomes. The earlier broad translations in `runs/stage2_spatial_v4_translate.json` produced physically valid layouts but only 2/20 complete expert pairs under the 180-step limit. The bowl-only shifts in `runs/stage2_spatial_v4_bowl_shift.json` included eight layouts with no feasible shift. These exclusions and failures remain recorded.
 
 The revised translations use smaller reachability-screened offsets and a 300-step expert budget. The three-scene pilot in `runs/stage2_spatial_v5_pilot.json` produced 6/6 successful expert rollouts. This change was made before evaluating learned policies on the revised layouts. The revised budget limits direct comparison with the earlier expert results.
+
+
+## 2026-12-17 · Revised translation verification
+
+The full revised translation run produced 20/20 physically valid layouts and 20/20 complete expert pairs with a 300-step budget. The smaller offsets and longer budget were chosen from expert feasibility checks before evaluating learned policies on those layouts. The manifest is retained on the research server pending export. Fresh tool calls will supply contexts for spatial policy tests. Identity swaps, bowl-only shifts and translations are reported separately.

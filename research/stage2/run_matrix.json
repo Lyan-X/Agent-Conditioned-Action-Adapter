@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "stage1_sidecars": "outputs/stage1_policy_exports_20261216_001",
+  "grounded_dir": "outputs/stage2_train_grounded_001",
+  "tasks": {
+    "0": {
+      "demos": "outputs/G3_20261216_002",
+      "contexts": "outputs/G4_20261216_002",
+      "generated": "outputs/stage2_generated_t0_001"
+    },
+    "1": {
+      "demos": "outputs/G8_20261216_003",
+      "contexts": "outputs/G9_20261216_001",
+      "generated": "outputs/stage2_generated_t1_001"
+    },
+    "2": {
+      "demos": "outputs/stage2_holdout_t2_001",
+      "contexts": "outputs/stage2_holdout_context_t2_001",
+      "generated": "outputs/stage2_generated_t2_001"
+    },
+    "8": {
+      "demos": "outputs/stage2_holdout_t8_001",
+      "contexts": "outputs/stage2_holdout_context_t8_001",
+      "generated": "outputs/stage2_generated_t8_001"
+    }
+  }
+}

@@ -14,7 +14,7 @@ from stage2_spatial_v5 import transform
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--layouts", type=Path, required=True)
-    p.add_argument("--variant", choices=("translate", "bowl_shift"), required=True)
+    p.add_argument("--variant", choices=("translate", "bowl_shift", "identity_swap"), required=True)
     p.add_argument("--output", type=Path, required=True)
     a = p.parse_args()
     manifest = json.loads((a.layouts / a.variant / "manifest.json").read_text())

@@ -8,3 +8,10 @@ The planned ladder holds the learned controller fixed while varying the informat
 Oracle waypoint uses the Stage 1 scripted expert phase schedule and the same Cartesian action conversion. It changes the execution rule. Compare guard and no-guard conditions and report approach, lift, transport, release and stable placement. Pixel and position can be nearly equivalent under the fixed-camera plane model.
 
 The structured Stage 1 interface already supplies the relative descriptor. The grounded identity condition adds a visual detector and privileged keypoint supervision. These differences must be reported when interpreting the comparison.
+
+
+## 2026-12-17 · Execution plan
+
+Use the same learned controller for identity, pixel and position oracles. Identity supplies the intended descriptor to the learned RGB detector. Pixel uses projected true centers reconstructed on the fixed planes. Position supplies the true initial target and plate coordinates. The waypoint oracle uses the scripted phase schedule. Run the guarded ladder on Tasks 0 and 1, with seed 7, and compare the no-guard controls. Report failures by stage. Pixel and position share the camera model and may have little separation.
+
+The scripted waypoint condition changes the controller. The identity condition has privileged descriptor and visual supervision. These differences limit attribution. The full ladder remains in progress.

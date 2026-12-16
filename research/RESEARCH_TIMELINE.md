@@ -74,3 +74,17 @@ Spatial pilots exposed collision and simulator-reset issues. The revised collect
 - Trained three seeds of the grounded candidate and its clean-readout ablation.
 - Recorded the spatial translation failure, revised physical screening and three-scene expert pilot.
 - Began independent-layout collection and closed-loop evaluation preparation.
+
+
+## 2026-12-17 · Stage 2 evaluation preparation
+
+- Verified all seven frozen Stage 1 sidecars against the published manifest.
+- Validated 20/20 revised translated scene pairs with the scripted expert.
+- Registered the closed-loop matrix, exact-image overlap audit and trajectory reuse rule.
+- Started independent Task 2 and Task 8 scene collection.
+
+## 2026-12-17 · Independent evaluation
+
+- Audited the two fixed holdouts and preserved the 9 incomplete expert pairs.
+- Matched direct and materialized outcomes in a four-episode pilot.
+- Launched the formal oracle, grounded and controller matrices.

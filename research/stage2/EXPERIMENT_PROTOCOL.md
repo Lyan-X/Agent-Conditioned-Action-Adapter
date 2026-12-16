@@ -23,3 +23,16 @@ Oracle identity supplies the correct relative descriptor to the visual detector.
 The visual detector uses privileged training keypoints and the controller uses privileged target and plate positions. Compare the two context readouts against the correct-descriptor control and frozen Stage 1 policies. Report their different supervision and model capacities. Interpret any gain with these differences in mind.
 
 Context replay varies metadata, JSON formatting, paraphrase, irrelevant history, position of irrelevant text, an unrelated tool return and an archived object note. The original tool call is verified and replayed. Added archive calls are scripted and actually dispatched. These tests measure representation sensitivity to controlled replays. They do not establish that the agent would choose the same calls on new prompts. Visual distractors require separate simulator interventions. Record any changed task semantics as a separate condition.
+
+
+## 2026-12-17 · Closed-loop execution and holdout rules
+
+Verify the seven frozen Stage 1 sidecars against the published export hashes. Record all requested holdout initial states and expert failures. Exclude exact image matches to any Stage 1 diagnostic scene before model evaluation. Report overlap between the two holdout tasks and keep their estimates separate. Only complete expert pairs with complete context pairs enter each comparison. No holdout policy outcome is used to choose a checkpoint or method.
+
+The grounded controller receives a target position and plate position. The context readout affects only a binary near/far choice. For each scene and training seed, simulate both choices and score each trajectory against both intended targets. Reuse a measured trajectory only when the controller inputs and weights are identical. This permits paired nuisance comparisons without rerunning identical actions. Reused outcomes do not increase the number of independent scenes. Validate the materialized results against a direct closed-loop run.
+
+The pretrained text baseline uses the frozen Fast-RUA text backbone with no image input. It pools the last 12 text tokens at layers 8, 16, 24 and 32 and trains the same clean linear readout. It shares the visual detector and controller with the latent readouts. Record the complete text, pooling choice and training seeds. The Stage 1 text policies have different training and capacity and are reported separately.
+
+For each context family, use both target assignments for paired success. Report scene-level paired risk differences, seed-level estimates and crossed bootstrap intervals over seeds and scenes. Compare guard and no-guard with the same checkpoint. The no-guard grounded controller uses a learned gripper output. A scripted expert provides a separate control. Run IDs, raw journals, resource reports and hashes identify the measured trajectories.
+
+The configuration is in `run_matrix.json`. The matrix runner checks idle GPU availability and the project storage budget before each job, logs resource use and supports resuming completed runs. Commands and private server paths remain in local execution records. Public exports contain only run fingerprints, measurements and sanitized resource summaries.

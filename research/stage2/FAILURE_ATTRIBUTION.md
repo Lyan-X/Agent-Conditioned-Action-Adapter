@@ -15,3 +15,11 @@ The Task 1 latent mean predicted goal was approximately (-0.133, 0.310, 1.021) m
 See the [Task 0 audit](runs/stage2_audit_t0_20261217_001.json), [Task 1 audit](runs/stage2_audit_t1_20261217_001.json), [Task 0 scene audit](runs/stage2_scene_t0_20261217_003.json), [Task 1 scene audit](runs/stage2_scene_t1_20261217_001.json), [Task 0 waypoint measurements](runs/stage2_grounding_t0_20261217_001.json) and [Task 1 waypoint measurements](runs/stage2_grounding_t1_20261217_001.json).
 
 Next, compare privileged target positions with image-grounded positions under a shared controller and intervene on object locations. Preserve ambiguous failures.
+
+## Detailed trace protocol
+
+For Task 1 the frozen latent policy is evaluated with and without the guard using per-step traces. Each trace records the initial target world and projected image position, the expert first action, predicted waypoints, proposed and executed actions, proprioception and evaluation-only object positions. The trace labels first approach, gripper close, detected lift and target lift. Its final category describes the observed stopping stage. A wrong waypoint or missing lift can have several causes. Use the oracle and spatial interventions to investigate those causes.
+
+## Detailed trace protocol
+
+For Task 1 the frozen latent policy is evaluated with and without the guard using per-step traces. Each trace records the initial target world and projected image position, the expert first action, predicted waypoints, proposed and executed actions, proprioception and evaluation-only object positions. The trace labels first approach, gripper close, detected lift and target lift. Its final category describes the observed stopping stage. A wrong waypoint or missing lift can have several causes. Use the oracle and spatial interventions to investigate those causes.

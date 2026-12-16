@@ -1,0 +1,53 @@
+{
+  "policies": {
+    "current": {
+      "expected_sha256": "204f1453b58463bc7bc32df8b86192afb9ec6f796b7220529e43e409daed64f2",
+      "actual_sha256": "204f1453b58463bc7bc32df8b86192afb9ec6f796b7220529e43e409daed64f2",
+      "expected_bytes": 3207618,
+      "actual_bytes": 3207618,
+      "matches": true
+    },
+    "subgoal": {
+      "expected_sha256": "10df73ee85a570a8ed0bdc1aebe84f3827118b21c0b1a847923c9d100d2a1b1a",
+      "actual_sha256": "10df73ee85a570a8ed0bdc1aebe84f3827118b21c0b1a847923c9d100d2a1b1a",
+      "expected_bytes": 3233087,
+      "actual_bytes": 3233087,
+      "matches": true
+    },
+    "text": {
+      "expected_sha256": "75e08f370050e0c58067d5a1ce4743e35f71c734f6202755ec0acbeffb0f3aff",
+      "actual_sha256": "75e08f370050e0c58067d5a1ce4743e35f71c734f6202755ec0acbeffb0f3aff",
+      "expected_bytes": 3232511,
+      "actual_bytes": 3232511,
+      "matches": true
+    },
+    "structured": {
+      "expected_sha256": "2def0f643bca7dc26b8e71ac56bf763b5a89f6abc0743a450717c2e8d3a0c8ed",
+      "actual_sha256": "2def0f643bca7dc26b8e71ac56bf763b5a89f6abc0743a450717c2e8d3a0c8ed",
+      "expected_bytes": 3208959,
+      "actual_bytes": 3208959,
+      "matches": true
+    },
+    "latent": {
+      "expected_sha256": "0624acaf9af7e699a4f81f29dc500c25502f72296c0e29d32ab3d00f5822ca92",
+      "actual_sha256": "0624acaf9af7e699a4f81f29dc500c25502f72296c0e29d32ab3d00f5822ca92",
+      "expected_bytes": 4452802,
+      "actual_bytes": 4452802,
+      "matches": true
+    },
+    "latent_last": {
+      "expected_sha256": "125a9a8268cf667295b1804938def3e71b9b85edc9b9fbf1bc070746d3260018",
+      "actual_sha256": "125a9a8268cf667295b1804938def3e71b9b85edc9b9fbf1bc070746d3260018",
+      "expected_bytes": 4452802,
+      "actual_bytes": 4452802,
+      "matches": true
+    },
+    "generated": {
+      "expected_sha256": "72262323e602b031bbaef8ffb669fd9f9885b0c3d8fa61a7c8bb26250a8e5ee1",
+      "actual_sha256": "72262323e602b031bbaef8ffb669fd9f9885b0c3d8fa61a7c8bb26250a8e5ee1",
+      "expected_bytes": 3233087,
+      "actual_bytes": 3233087,
+      "matches": true
+    }
+  }
+}

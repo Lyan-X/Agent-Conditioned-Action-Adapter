@@ -16,3 +16,10 @@ Use explicit visual grounding and a compact context readout as candidates. Compa
 Continue with a minimal visual grounding candidate and matched clean readout. The frozen policy's last selected layer carries information that affects target choice on Task 0. Task 1 remains poorly grounded in first-waypoint prediction. The initial consistency objective is insufficient for context-position and object-note shifts. Keep all variants and avoid a broad robustness claim.
 
 The planned independent tasks remain fixed at IDs 2 and 8, with initial states 0–49. Their original language goals are outside this controlled near/far experiment. Compare the candidate against the clean readout, frozen Stage 1 policies, structured and pretrained text interfaces and layered oracles. Record controller dependence and use matched scene/seed uncertainty.
+
+
+## 2026-12-17 · Freeze the evaluation plan
+
+All seven Stage 1 exported policies match their published byte counts and SHA-256 values. The full revised translation passed expert feasibility in 20/20 scene pairs. Freeze candidate seeds and the independent task IDs before inspecting policy results. Use image hashes to exclude exact diagnostic overlaps and report any overlap between holdout tasks.
+
+The grounded candidate has a binary context interface, so the same physical rollout can be scored for both intended targets when the action inputs coincide. We will check this reuse against a direct closed-loop pilot. The candidate and text-only baseline share the same privileged visual and controller supervision. We will report these limits in any method claim.

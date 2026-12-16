@@ -16,10 +16,24 @@ from policy_runtime import context_bank, eligible_records
 from stage2_grounded import (ContextReadout, GroundedController, VisualKeypoints, keypoints,
                              pool_context, project_pixels, select_world, unproject_pixels)
 from waypoint_runtime import ReleaseGuard, WaypointPolicy
+from stage2_trace import FailureTrace, first_action_and_goal
 
 
 def digest(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def source_digest(path):
+    data = path.read_bytes().replace(b"\r\n", b"\n").rstrip(b"\n") + b"\n"
+    return hashlib.sha256(data).hexdigest()
+
+
+def source_hashes():
+    root = Path(__file__).resolve().parents[1]
+    names = ("scripts/stage2_evaluate.py", "scripts/stage2_trace.py", "scripts/stage2_sim_server.py",
+             "scripts/stage2_grounded.py", "scripts/stage2_spatial.py", "scripts/policy_runtime.py",
+             "scripts/waypoint_runtime.py", "scripts/libero_runtime.py", "scripts/lift_diagnostics.py",
+             "src/acaa/adapter/model.py")
+    return {name: source_digest(root / name) for name in names}
 
 
 class Stage2Simulator(Simulator):
@@ -107,14 +121,18 @@ def main():
     p.add_argument("--text-readout", type=Path)
     p.add_argument("--sim-python", required=True)
     p.add_argument("--mode", choices=("latent_plain", "latent_invariant", "oracle_identity", "oracle_pixel",
-        "oracle_position", "oracle_waypoint", "pretrained_text", "stage1_latent", "stage1_text", "stage1_structured", "current_only"), required=True)
+        "oracle_position", "oracle_waypoint", "pretrained_text", "stage1_latent", "stage1_text", "stage1_structured", "stage1_subgoal", "stage1_generated", "current_only"), required=True)
     p.add_argument("--device", choices=("cuda", "cpu"), default="cuda")
     p.add_argument("--split", choices=("validation", "test"), default="test")
     p.add_argument("--max-pairs", type=int)
+    p.add_argument("--exclude-scenes", type=int, nargs="*", default=[])
     p.add_argument("--no-guard", action="store_true")
     p.add_argument("--resume", action="store_true")
     p.add_argument("--video-initial", type=int)
+    p.add_argument("--trace", action="store_true")
     a = p.parse_args()
+    if a.trace and not a.mode.startswith("stage1_"):
+        raise ValueError("Detailed traces require a Stage 1 policy")
     torch.set_num_threads(1)
     if a.device == "cuda" and (not torch.cuda.is_available() or torch.cuda.device_count() != 1):
         raise RuntimeError("Select one checked idle GPU")
@@ -122,10 +140,11 @@ def main():
     cm = json.loads((a.contexts / "manifest.json").read_text())
     rows = sorted([r for r in eligible_records(cm) if r["split"] == a.split],
                   key=lambda r: (r["initial"], r["family"], r["structured_descriptor"]))
+    rows = [r for r in rows if r["initial"] not in a.exclude_scenes]
     if a.max_pairs:
         chosen = set(sorted({r["initial"] for r in rows})[:a.max_pairs])
         rows = [r for r in rows if r["initial"] in chosen]
-    shared = a.mode.startswith("oracle_")
+    shared = a.mode.startswith("oracle_") or a.mode in ("stage1_structured", "stage1_subgoal", "current_only")
     if shared:
         unique = {}
         for r in rows:
@@ -135,12 +154,13 @@ def main():
         raise ValueError("No evaluation rows")
     targets = {(r["initial"], r["descriptor"]): r["target"] for r in dm["records"]}
     fingerprint = {"mode": a.mode, "split": a.split, "task": dm["task"], "guard": not a.no_guard,
-        "max_pairs": a.max_pairs, "checkpoint_sha256": digest(a.checkpoint),
+        "max_pairs": a.max_pairs, "exclude_scenes": sorted(a.exclude_scenes), "trace": a.trace, "checkpoint_sha256": digest(a.checkpoint),
         "context_sha256": digest(a.contexts / "manifest.json"), "demo_sha256": digest(a.demos / "manifest.json"),
         "stage1_checkpoint_sha256": digest(a.stage1_checkpoint) if a.stage1_checkpoint else None,
         "text_features_sha256": digest(a.text_features) if a.text_features else None,
         "text_readout_sha256": digest(a.text_readout) if a.text_readout else None,
-        "source_sha256": digest(Path(__file__)), "max_steps": 180, "stable_checks": 10}
+        "source_sha256": source_digest(Path(__file__)), "source_files_sha256": source_hashes(),
+        "max_steps": 180, "stable_checks": 10}
     if a.resume:
         if json.loads((a.output / "run.json").read_text()) != fingerprint:
             raise ValueError("Resume configuration differs")
@@ -152,6 +172,9 @@ def main():
     keys = [(r["initial"], "shared" if shared else r["family"], r["structured_descriptor"]) for r in rows]
     if [(r["initial"], r["family"], r["descriptor"]) for r in previous] != keys[:len(previous)]:
         raise ValueError("Resume journal does not match the requested rows")
+    trace_path = a.output / "traces.jsonl"
+    if a.resume and a.trace and len(trace_path.read_text().splitlines()) != len(previous):
+        raise ValueError("Trace journal does not match completed episodes")
     visual, controller, plain, robust, matrix, seed = load_grounded(a.checkpoint, a.device)
     stage1, bank, mask = None, None, None
     if a.mode.startswith("stage1_") or a.mode == "current_only":
@@ -181,6 +204,7 @@ def main():
             logits = np.zeros(len(rows))
     sim = Stage2Simulator(a.sim_python, a.output / "simulator.stderr.log", dm["task"])
     results = list(previous)
+    trace_stream = trace_path.open("a" if a.resume else "x", encoding="utf-8") if a.trace else None
     try:
         with journal.open("a" if a.resume else "x", encoding="utf-8") as stream, torch.inference_mode():
             for i, row in enumerate(rows):
@@ -192,6 +216,11 @@ def main():
                 image, state = decode(obs)
                 true_target = np.asarray(obs["evaluation_positions"][target_name])
                 true_plate = np.asarray(obs["evaluation_plate"])
+                trace = None
+                if a.trace:
+                    with np.load(a.demos / "demos" / row["demo"], allow_pickle=False) as demo:
+                        expert_action = demo["actions"][0].copy()
+                    trace = FailureTrace(row["initial"], descriptor, row["family"], target_name, obs, expert_action)
                 far = bool(logits[i] >= 0) if a.mode in ("latent_plain", "latent_invariant", "pretrained_text") else descriptor.startswith("farther")
                 predicted_pixels, selected_target, selected_plate = None, None, None
                 if a.mode in ("latent_plain", "latent_invariant", "pretrained_text", "oracle_identity"):
@@ -223,12 +252,17 @@ def main():
                         s = torch.from_numpy(state11).unsqueeze(0).to(a.device)
                         ctx = bank[i:i + 1] if bank is not None else None
                         m = mask[i:i + 1] if mask is not None else None
-                        action = stage1(x, s, ctx, m)[0, 0].clamp(-1, 1).cpu().numpy()
+                        if trace:
+                            action, goal = first_action_and_goal(stage1, x, s, ctx, m)
+                        else:
+                            action = stage1(x, s, ctx, m)[0, 0].clamp(-1, 1).cpu().numpy()
                     else:
                         s = torch.from_numpy(state11).unsqueeze(0).to(a.device)
                         t = torch.as_tensor(selected_target, dtype=torch.float32, device=a.device).unsqueeze(0)
                         q = torch.as_tensor(selected_plate, dtype=torch.float32, device=a.device).unsqueeze(0)
                         action = controller.action(s, t, q)[0].cpu().numpy()
+                    raw_action = action.copy() if trace else None
+                    before = state.copy() if trace else None
                     if guard:
                         action = guard.apply(action, state)
                     if first_action is None:
@@ -239,6 +273,8 @@ def main():
                     obs = sim.call("step", actions=[action.tolist()])
                     image, state = decode(obs)
                     detector.update(obs["evaluation_positions"], state, current, step)
+                    if trace:
+                        trace.update(step, before, raw_action, action, goal, obs, state, detector)
                     pos = np.asarray(obs["evaluation_positions"][target_name])
                     plate = np.asarray(obs["evaluation_plate"])
                     approached |= bool(np.linalg.norm(state[:3] - pos - [0, 0.04, 0.025]) < 0.055)
@@ -265,10 +301,15 @@ def main():
                     encode_video(a.output / "videos" / (row["key"] + ".mp4"), frames, 10)
                 stream.write(json.dumps(episode) + "\n")
                 stream.flush()
+                if trace:
+                    trace_stream.write(json.dumps(trace.finish(success, lift, approached, transported, released)) + "\n")
+                    trace_stream.flush()
                 results.append(episode)
                 print(a.mode, row["key"], "success", success, flush=True)
     finally:
         sim.close()
+        if trace_stream:
+            trace_stream.close()
     report = {"seed": seed, "run": fingerprint, "summary": summarize(results), "episodes": len(results)}
     with (a.output / "report.json").open("x", encoding="utf-8") as f:
         json.dump(report, f, indent=2)
