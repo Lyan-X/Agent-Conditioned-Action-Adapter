@@ -45,3 +45,9 @@ The [technical report](../FINAL_REPORT.md), [reproduction guide](REPRODUCTION.md
 ## 2026-12-17 · Closed-loop release
 
 [v0.5-closed-loop](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.5-closed-loop) was published at 2026-12-16 17:46:25 UTC, or 2026-12-17 01:46:25 in Shanghai. Its [tagged commit](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/6903469103b7669126bd38b1c1a0705d08cd6711) preserves the primary episode records, control outcomes and actual simulator recordings. The original concept release remains unchanged.
+
+## 2026-12-17 · Comparison release and CI audit
+
+[v0.6-comparison](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6-comparison) was published at 2026-12-16 17:54:23 UTC. Its [tagged commit](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/0782ec41da3750b28f91869e226677b175887ed9) includes the report and frozen evidence. The release asset digest matched the local policy archive.
+
+The [first CI run](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/actions/runs/49864983237) passed disclosure and checksum checks but exposed a test dependency on an untracked output directory. The test now uses a system temporary directory. The original release and scientific evidence remain unchanged.

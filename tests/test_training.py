@@ -54,8 +54,7 @@ class TrainingTests(unittest.TestCase):
         original = nn.Linear(4, 2)
         sample = torch.randn(3, 4)
         expected = original(sample)
-        output_dir = Path(__file__).resolve().parents[1] / "outputs"
-        with TemporaryDirectory(dir=str(output_dir)) as temp_dir:
+        with TemporaryDirectory() as temp_dir:
             path = Path(temp_dir) / "adapter.pt"
             save_adapter_checkpoint(str(path), original, {"seed": 13, "run": "P0_smoke"})
             restored = nn.Linear(4, 2)

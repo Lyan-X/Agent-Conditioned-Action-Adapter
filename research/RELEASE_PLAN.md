@@ -23,4 +23,4 @@ Release descriptions will state changes since the previous version, experiment s
 - [v0.4-benchmark](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.4-benchmark) records the waypoint benchmark and validation work.
 - [v0.5-closed-loop](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.5-closed-loop) records the fixed primary matrix, controls and actual simulator recordings. Its tag points to [6903469](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/6903469103b7669126bd38b1c1a0705d08cd6711).
 
-The Stage 1 comparison report and policy exports are prepared for v0.6. The project-wide license remains undecided pending confirmation of licensing authority.
+[v0.6-comparison](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6-comparison) published the Stage 1 report, comparison evidence and policy archive on 2026-12-16 UTC. The project-wide license remains undecided pending confirmation of licensing authority.

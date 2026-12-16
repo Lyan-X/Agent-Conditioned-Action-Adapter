@@ -16,8 +16,7 @@ class ExportTests(unittest.TestCase):
         torch.set_num_threads(2)
         config = dict(arm="current", vocab_size=2, width=32, hidden_size=2560)
         model = WaypointPolicy(**config)
-        (ROOT / ".tmp").mkdir(exist_ok=True)
-        with tempfile.TemporaryDirectory(dir=ROOT / ".tmp") as directory:
+        with tempfile.TemporaryDirectory() as directory:
             source = Path(directory) / "source.pt"
             output = Path(directory) / "current.pt"
             torch.save({"kind": "waypoint", "model": model.state_dict(), "config": config,
