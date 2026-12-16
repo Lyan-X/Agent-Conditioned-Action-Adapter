@@ -14,3 +14,7 @@ Release names identify completed evidence, not calendar promises. A release is c
 | `v1.0` | Final validated, documented and reproducible study | Stable code, data lineage, report, citation and archival record |
 
 Release descriptions will state changes since the previous version, experiment status, limitations, reproduction steps and related paper/report. No tag or DOI is assigned until the real release/archive exists.
+
+## Published milestones
+
+[v0.1-concept](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept) and [v0.2-architecture](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.2-architecture) are published. Later versions require the corresponding evidence described above.

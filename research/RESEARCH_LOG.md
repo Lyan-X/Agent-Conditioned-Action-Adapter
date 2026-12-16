@@ -24,3 +24,23 @@ This ledger records substantive research decisions, evidence and limitations. Ru
 - Judgment — The extraction path works for this prompted state query. It establishes no target-selection or closed-loop result.
 - Next — Construct real tool-conditioned and history-conditioned paired demonstrations, then train and evaluate the adapter.
 - RUN — §G1_20261216_008§. [Sanitized run report](runs/G1_20261216_008.json). The public commit containing this entry records the code revision.
+
+## 2026-12-16 · Paired demonstrations and context capture
+
+- Question — Does the task require a controlled context change when current observations are fixed?
+- Method — G3_20261216_002 uses a privileged-pose Cartesian expert on two bowl assignments per LIBERO-Spatial scene. G4_20261216_002 executes the order lookup or the earlier inspection call and captures Fast-RUA states after the actual return.
+- Conditions — 50 initial states, split 24 training, six validation and 20 test scenes. Both assignments remain in the same split. Tool and history formulations reuse the same demonstrations.
+- Results — 100 of 100 expert trajectories met the placement predicate. All 200 controlled tool calls and replays passed. Every paired initial RGB image and proprioceptive vector matched. The median expert placement error was 0.0057 m.
+- Limitations — One underlying LIBERO task and scene family. The controlled registry and inspection catalog use simulator information. Policy inputs exclude privileged object poses.
+- Next — Train and compare matched interfaces on the held-out scenes.
+- Evidence — [Public aggregate and pair audits](runs/G3_G4_20261216_summary.json). The commit introducing this entry contains the generator and audit code.
+
+## 2026-12-16 · Trained action interfaces
+
+- Question — Can the learned adapter use the captured context for continuous control?
+- Method — G5_20261216_002 trains current-only, full text, structured and latent policies with the same expert trajectories, splits and 60 epochs. Each predicts eight normalized actions.
+- Conditions — Seed 7, stride four, batch size 64, AdamW and cosine scheduling. Checkpoints are selected by validation weighted MSE.
+- Results — Best validation loss was 0.00919 current-only, 0.00877 text, 0.00726 structured and 0.00895 latent. These offline losses do not establish closed-loop success.
+- Failure — In G6pilot_20261216, all four interfaces failed the first held-out scene across both targets and both context families. The eight-action receding horizon needs diagnosis.
+- Next — Inspect real rollout traces and compare shorter replanning. Evaluate the full held-out set after fixing the control protocol.
+- Evidence — [Training report](runs/G5_20261216_002_training.json) and [pilot reports](runs/). Checkpoints are identified by SHA-256 and remain outside Git.

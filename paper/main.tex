@@ -8,7 +8,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-We study whether a separately learned continuous-action policy can use the contextualized representations of a robot-use agent after an executed tool return. We propose paired manipulation tasks that hold the current scene, instruction and proprioception fixed while changing task-relevant interaction evidence. An initial Fast-RUA compatibility gate generated a native tool call, replayed its actual read-only result and exposed aligned hidden states. No trained policy or comparative closed-loop result is reported in this draft.
+We study whether a separately learned continuous-action policy can use the contextualized representations of a robot-use agent after an executed tool return. We propose paired manipulation tasks that hold the current scene, instruction and proprioception fixed while changing task-relevant interaction evidence. An initial Fast-RUA compatibility gate generated a native tool call, replayed its actual read-only result and exposed aligned hidden states. A first paired benchmark and trained policies are reported. A one-scene closed-loop pilot failed for all interfaces.
 \end{abstract}
 
 \section{Introduction}
@@ -41,8 +41,12 @@ Compare current-only, structured, full-text, generated-subgoal and latent inputs
 \section{Compatibility evidence}
 On one RTX 4090, a prompted Fast-RUA-4B-SFT call executed a read-only simulator-state query in the native sandbox. After replay, the model returned 33 hidden-state entries. Five selected layers over 193 return-span tokens had shape $5\times193\times2560$. One replay forward took 0.279 seconds and peaked at 10.24 GiB of allocated CUDA memory. This single measurement establishes runtime compatibility. The public run report records the model revision and token digest.
 
+\section{Initial benchmark and training}
+We collected 100 successful scripted demonstrations in 50 LIBERO-Spatial scenes. Two controlled context families used the same demonstrations. The split held out 20 initial scenes, while the underlying task family remained shared. A privileged simulator-state expert supplied the actions. Policies received RGB, proprioception and the designated context.
+Four interfaces were trained for 60 epochs with validation-selected checkpoints. Best validation weighted mean squared errors were 0.00919 for current-only, 0.00877 for text, 0.00726 for structured and 0.00895 for latent. A pilot on one held-out scene yielded zero successes in 16 episodes under eight-action replanning. This result motivates control diagnosis and does not rank the interfaces.
+
 \section{Limitations}
-The query was explicitly prompted and returned robot state. It does not demonstrate task reasoning or causal use of context. No ACAA manipulation success rate, interface speedup or trained checkpoint is established in this draft. Existing VLA-Adapter results belong to a separate project. The novelty boundary is provisional and overlap with prior work is substantial.
+The query was explicitly prompted and returned robot state. It does not demonstrate task reasoning or causal use of context. No reliable comparative closed-loop success rate or interface speedup is established in this draft. The first task and scene family are shared across splits. Existing VLA-Adapter results belong to a separate project. The novelty boundary is provisional and overlap with prior work is substantial.
 
 \bibliographystyle{plain}
 \bibliography{../literature_registry}

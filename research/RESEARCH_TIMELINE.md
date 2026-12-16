@@ -16,3 +16,11 @@ This entry documents a proposal. No ACAA training or closed-loop measurements ar
 - The [v0.1-concept release](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept) was published at 05:50:28 UTC. Its tag and the first public commit remain unchanged.
 - G1_20261216_008 passed a prompted native Fast-RUA tool call and post-return hidden-state extraction. [Run report](runs/G1_20261216_008.json). The public commit introducing this entry contains the corresponding code.
 - Scripted grasp diagnostics are ongoing. No learned manipulation result is claimed.
+
+## 2026-12-16 · Architecture, benchmark and training
+
+- [v0.2-architecture](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.2-architecture) records the architecture and single-call compatibility gate. Its tag points to [609aa17](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/609aa17adf836fbd6104c4c4dc5105a8524bedee).
+- G3_20261216_002 collected 100 successful scripted demonstrations from 50 paired scenes.
+- G4_20261216_002 captured 200 executed tool and history contexts. [Aggregate and pair audits](runs/G3_G4_20261216_summary.json).
+- G5_20261216_002 trained four interfaces and saved validation-selected checkpoints. [Training report](runs/G5_20261216_002_training.json).
+- G6pilot_20261216 evaluated one held-out scene. All 16 episodes failed. Further control diagnosis is ongoing.

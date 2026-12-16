@@ -23,3 +23,7 @@ Publish cleared project documentation and original code. Select a project-wide l
 ## 2026-12-16 · D6 · Compatibility evidence
 
 The prompted read-only state query and subsequent hidden-state capture passed in G1_20261216_008. The gate establishes runtime compatibility. A counterfactual task and a trained policy remain necessary to test the research hypothesis.
+
+## 2026-12-16 · D7 · Initial benchmark scope
+
+Use fixed initial-state splits for the first two controlled context families. Report that the underlying task family is shared across splits. The first pilot found no successful closed-loop episodes under eight-action replanning, so inspect control errors before interpreting interface differences.

@@ -56,9 +56,9 @@ The [compatibility report](research/runs/G1_20261216_008.json) records a prompte
 
 1. **Proposed** — matched tool and history counterfactual tasks, with negative controls.
 2. **Implemented** — tensor-level adapter, provenance helpers, and pinned Fast-RUA compatibility gate.
-3. **Experimentally validated** — one prompted native tool execution and post-return hidden-state capture on a real LIBERO observation.
-4. **Ongoing** — scripted demonstrations, paired benchmark, adapter training and closed-loop evaluation.
-5. **Planned** — matched text, structured and latent comparisons, ablations and a technical report.
+3. **Experimentally validated** — one prompted native tool execution and post-return hidden-state capture on a recorded LIBERO observation.
+4. **Implemented** — two controlled context families, 100 successful scripted demonstrations and 200 actual tool calls. Four policy interfaces have trained checkpoints.
+5. **Ongoing** — held-out closed-loop comparisons, control diagnostics, ablations and the technical report.
 
 ## Research timeline
 
@@ -70,11 +70,15 @@ The prototype contains a cross-attention action adapter, context records, masked
 
 ## Experimental results
 
-The compatibility gate passed on one RTX 4090. One prompted tool call returned recorded simulator proprioception and the replay yielded 33 hidden-state entries. The measured replay forward took 0.279 seconds and peak PyTorch allocated memory was 10.24 GiB. This is a single compatibility measurement. No trained ACAA checkpoint, closed-loop success rate or comparative latency has been established.
+The compatibility gate passed on one RTX 4090. One prompted tool call returned recorded simulator proprioception and the replay yielded 33 hidden-state entries. The measured replay forward took 0.279 seconds and peak PyTorch allocated memory was 10.24 GiB. This is a single compatibility measurement. The [paired benchmark](research/BENCHMARK.md) contains 50 initial scenes and two controlled context families. Four policies were trained on fixed splits. The first one-scene closed-loop pilot failed in all 16 episodes, so a full success-rate comparison remains pending.
+
+![Measured validation losses](research/figures/training_validation.svg)
+
+[Training report](research/runs/G5_20261216_002_training.json) · [Benchmark summary](research/runs/G3_G4_20261216_summary.json)
 
 ## Demo videos
 
-No ACAA closed-loop video is available. Future videos will be recorded from actual simulator or robot executions with linked run records.
+No successful ACAA closed-loop video is available. Future videos will be recorded from actual simulator or robot executions with linked run records.
 
 ## Reproduction instructions
 
@@ -108,4 +112,4 @@ This research builds on the public Fast-RUA and LIBERO ecosystems and the relate
 
 ## 中文研究说明
 
-ACAA 研究通用机器人智能体如何将实际工具返回和交互历史形成的内部表征传递给连续动作策略。当前已完成一次 Fast-RUA 原生工具调用与返回后隐藏状态提取验证。反事实抓放基准、策略训练及闭环对照仍在进行。所有实验状态、失败记录和复现条件见[公开研究日志](research/RESEARCH_LOG.md)。
+ACAA 研究通用机器人智能体如何将实际工具返回和交互历史形成的内部表征传递给连续动作策略。当前已完成一次 Fast-RUA 原生工具调用与返回后隐藏状态提取验证。已完成配对基准采集和四种接口训练。首次单场景闭环试验全部失败，正在诊断并推进留出场景对照。所有实验状态、失败记录和复现条件见[公开研究日志](research/RESEARCH_LOG.md)。

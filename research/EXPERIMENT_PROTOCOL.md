@@ -29,7 +29,7 @@ Compare no agent context, an agent-generated subgoal, full available text, struc
 
 Trace one actual tool request and response through the model input. Verify the hidden states were captured after the return. Swap the return while fixing the scene and check that the conditioned action path receives the updated representation. Only closed-loop trials can establish task success.
 
-**Status** — The compatibility gate passed in G1_20261216_008. Paired benchmark evaluation remains planned. The gate used recorded simulator proprioception and a prompted query.
+**Status** — The compatibility gate passed in G1_20261216_008. Paired demonstrations and context capture are complete. Four policy interfaces were trained. A one-scene closed-loop pilot failed across all 16 episodes. Full held-out evaluation remains in progress. The gate used recorded simulator proprioception and a prompted query.
 
 
 ## Stage gates
@@ -41,3 +41,7 @@ Trace one actual tool request and response through the model input. Verify the h
 5. Evaluate held-out pairs in closed loop and report controls, uncertainty, failures and end-to-end costs.
 
 The planned native trajectory comparison depends on a compatible evaluator. Changes to this protocol should be dated and explained.
+
+## Actual first benchmark
+
+See [the benchmark specification](BENCHMARK.md) for the scene-level split, controlled tool and history families, action contract and limits. The underlying task family is shared across splits.

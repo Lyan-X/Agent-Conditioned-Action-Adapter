@@ -1,0 +1,143 @@
+"""Evaluate reloaded adapters in a real LIBERO closed loop."""
+import argparse
+import base64
+import hashlib
+import json
+import subprocess
+import time
+from pathlib import Path
+import numpy as np
+import torch
+from policy_runtime import Policy, context_bank, eligible_records, gripper_history
+
+
+class Simulator:
+    def __init__(self, python, error_log):
+        self.log = error_log.open("w")
+        self.proc = subprocess.Popen([python, str(Path(__file__).with_name("sim_server.py"))],
+            stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=self.log, text=True, bufsize=1)
+
+    def call(self, op, **kwargs):
+        self.proc.stdin.write(json.dumps({"op": op, **kwargs}) + "\n")
+        self.proc.stdin.flush()
+        line = self.proc.stdout.readline()
+        if not line:
+            raise RuntimeError("Simulator stopped. Inspect its stderr log.")
+        response = json.loads(line)
+        if "error" in response:
+            raise RuntimeError(response["error"])
+        return response
+
+    def close(self):
+        try:
+            self.call("close")
+        finally:
+            self.proc.stdin.close()
+            self.proc.wait(timeout=30)
+            self.log.close()
+
+
+def decode(obs):
+    return np.frombuffer(base64.b64decode(obs["image"]), dtype=np.uint8).reshape(64, 64, 3).copy(), np.asarray(obs["state"], dtype=np.float32)
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--demos", type=Path, required=True)
+    p.add_argument("--contexts", type=Path, required=True)
+    p.add_argument("--checkpoint", type=Path, required=True)
+    p.add_argument("--sim-python", required=True)
+    p.add_argument("--output", type=Path, required=True)
+    p.add_argument("--swap-context", action="store_true")
+    p.add_argument("--execute-steps", type=int, default=8)
+    p.add_argument("--trace", action="store_true")
+    p.add_argument("--limit-pairs", type=int)
+    p.add_argument("--max-steps", type=int, default=180)
+    args = p.parse_args()
+    args.output.mkdir(parents=True, exist_ok=False)
+    if not 1 <= args.execute_steps <= 8:
+        raise ValueError("execute-steps must be between one and eight")
+    if args.trace:
+        (args.output / "traces").mkdir()
+    if not torch.cuda.is_available() or torch.cuda.device_count() != 1:
+        raise RuntimeError("Select exactly one checked idle CUDA device")
+    ckpt = torch.load(args.checkpoint, map_location="cpu", weights_only=True)
+    model = Policy(**ckpt["config"]).cuda().eval()
+    model.load_state_dict(ckpt["model"], strict=True)
+    rows = eligible_records(json.loads((args.contexts / "manifest.json").read_text()))
+    rows = sorted([r for r in rows if r["split"] == "test"], key=lambda r: (r["initial"], r["family"], r["key"]))
+    if args.limit_pairs is not None:
+        selected = sorted({r["initial"] for r in rows})[:args.limit_pairs]
+        rows = [r for r in rows if r["initial"] in selected]
+    bank, mask = context_bank(rows, model.arm, args.contexts, ckpt["vocab"])
+    context_indices = list(range(len(rows)))
+    if args.swap_context:
+        for i, row in enumerate(rows):
+            context_indices[i] = next(j for j, other in enumerate(rows)
+                if other["initial"] == row["initial"] and other["family"] == row["family"]
+                and other["structured_descriptor"] != row["structured_descriptor"])
+    if bank is not None:
+        bank = bank.cuda()
+    if mask is not None:
+        mask = mask.cuda()
+    demos = json.loads((args.demos / "manifest.json").read_text())["records"]
+    targets = {(r["initial"], r["descriptor"]): r["target"] for r in demos}
+    sim = Simulator(args.sim_python, args.output / "simulator.stderr.log")
+    results = []
+    try:
+        for i, row in enumerate(rows):
+            obs = sim.call("reset", initial=row["initial"])
+            image, state = decode(obs)
+            previous, age, steps = -1.0, 0, 0
+            latencies = []
+            trace = []
+            with np.load(args.demos / "demos" / row["demo"]) as demonstration:
+                if not np.array_equal(image, demonstration["images"][0]) or not np.allclose(state, demonstration["states"][0], atol=1e-6):
+                    raise RuntimeError("Evaluation initial observation differs from demonstration")
+            outcome = None
+            started = time.perf_counter()
+            while steps < args.max_steps:
+                augmented = np.concatenate([state, np.asarray([previous, min(age, 12) / 12.0], dtype=np.float32)])
+                t = time.perf_counter()
+                x = torch.from_numpy(image.transpose(2, 0, 1).copy()).unsqueeze(0).cuda()
+                s = torch.from_numpy(augmented).unsqueeze(0).cuda()
+                j = context_indices[i]
+                ctx = bank[j:j + 1] if bank is not None else None
+                m = mask[j:j + 1] if mask is not None else None
+                torch.cuda.synchronize()
+                with torch.inference_mode():
+                    action = model(x, s, ctx, m)[0].clamp(-1, 1).cpu().numpy()
+                torch.cuda.synchronize()
+                latencies.append(time.perf_counter() - t)
+                action = action[:min(args.execute_steps, args.max_steps - steps)]
+                if args.trace:
+                    trace.append({"step": steps, "state": state.tolist(), "action": action.tolist()})
+                for a in action:
+                    current = 1.0 if a[6] > 0 else -1.0
+                    age = age + 1 if current == previous else 1
+                    previous = current
+                obs = sim.call("step", actions=action.tolist())
+                image, state = decode(obs)
+                steps += len(action)
+                outcome = sim.call("evaluate", target=targets[(row["initial"], row["structured_descriptor"])])
+                outcome["success"] = bool(outcome["success"] and previous < 0)
+                if outcome["success"]:
+                    break
+            if args.trace:
+                (args.output / "traces" / (row["key"] + ".json")).write_text(json.dumps(trace, indent=2) + "\n")
+            other = next(r for r in demos if r["initial"] == row["initial"] and r["descriptor"] != row["structured_descriptor"])
+            wrong = sim.call("evaluate", target=other["target"])
+            results.append({"wrong_target": bool(wrong["success"] and not outcome["success"]), "initial": row["initial"], "family": row["family"], "key": row["key"],
+                "steps": steps, "outcome": outcome, "wall_seconds": time.perf_counter() - started,
+                "policy_latency_seconds": latencies})
+            (args.output / "partial.json").write_text(json.dumps(results, indent=2) + "\n")
+            print(model.arm, row["key"], outcome, flush=True)
+    finally:
+        sim.close()
+    report = {"arm": model.arm, "swap_context": args.swap_context, "checkpoint_sha256": hashlib.sha256(args.checkpoint.read_bytes()).hexdigest(),
+              "max_steps": args.max_steps, "replan_steps": args.execute_steps, "episodes": results}
+    (args.output / "report.json").write_text(json.dumps(report, indent=2) + "\n")
+
+
+if __name__ == "__main__":
+    main()
