@@ -127,3 +127,8 @@ Stage 2 began from the accepted v0.6.1 baseline. Recorded and live scene checks 
 The [prospective protocol](stage2/EXPERIMENT_PROTOCOL.md) reserves new LIBERO-Spatial layouts before collecting their outcomes. The candidate uses a shared visual keypoint detector and learned controller with a clean or nuisance-trained context readout. The [oracle ladder](stage2/ORACLE_EXPERIMENTS.md) specifies which inputs are privileged. No candidate result is claimed yet.
 
 Spatial pilots exposed collision and simulator-reset issues. The revised collector screens collisions, checks settled positions and validates the expert. [Spatial protocol](stage2/SPATIAL_GROUNDING.md) retains the changes and exclusions. The new projection and controller tests passed on CPU.
+
+
+## 2026-12-17 · Stage 2 causal and robustness diagnostics
+
+Paired frozen-policy interventions isolated a strong last-selected-layer effect on Task 0 target selection. Task 1 retained large waypoint errors. Controlled replay of seven context perturbations revealed that the first grounded readout fails under some unseen changes, including an unrelated object note. Training and pilot artifacts are recorded in `research/stage2/runs/`. The visual detector and controller use privileged supervision. Independent-layout and full closed-loop comparisons remain in progress.

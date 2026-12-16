@@ -1,0 +1,44 @@
+{
+  "seed": 7,
+  "run": {
+    "mode": "latent_invariant",
+    "split": "test",
+    "task": 0,
+    "guard": true,
+    "max_pairs": 1,
+    "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+    "context_sha256": "59ad6a09c6bb7a339dc9e5c09268503c3eeb33fe5b5ea7fa67ba81148c324c09",
+    "demo_sha256": "92a0b4ce62cde03725c0cb4e4e7cb363d2ac013f23ef64da222e994983c8973a",
+    "stage1_checkpoint_sha256": null,
+    "source_sha256": "fff54e233dc95fd45a38a05e9bf970b136a986738bb711d71b68cfd15c5b3423",
+    "max_steps": 180,
+    "stable_checks": 10
+  },
+  "summary": {
+    "history": {
+      "episodes": 2,
+      "successes": 2,
+      "complete_pairs": 1,
+      "paired_successes": 1,
+      "correct_first_lifts": 2,
+      "wrong_first_lifts": 0,
+      "no_first_lift": 0,
+      "approached": 2,
+      "transported": 2,
+      "released_after_transport": 2
+    },
+    "tool": {
+      "episodes": 2,
+      "successes": 2,
+      "complete_pairs": 1,
+      "paired_successes": 1,
+      "correct_first_lifts": 2,
+      "wrong_first_lifts": 0,
+      "no_first_lift": 0,
+      "approached": 2,
+      "transported": 2,
+      "released_after_transport": 2
+    }
+  },
+  "episodes": 4
+}

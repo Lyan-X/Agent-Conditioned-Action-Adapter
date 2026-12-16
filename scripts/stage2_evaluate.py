@@ -103,9 +103,11 @@ def main():
     for key in ("demos", "contexts", "checkpoint", "output"):
         p.add_argument("--" + key, type=Path, required=True)
     p.add_argument("--stage1-checkpoint", type=Path)
+    p.add_argument("--text-features", type=Path)
+    p.add_argument("--text-readout", type=Path)
     p.add_argument("--sim-python", required=True)
     p.add_argument("--mode", choices=("latent_plain", "latent_invariant", "oracle_identity", "oracle_pixel",
-        "oracle_position", "oracle_waypoint", "stage1_latent", "stage1_text", "stage1_structured", "current_only"), required=True)
+        "oracle_position", "oracle_waypoint", "pretrained_text", "stage1_latent", "stage1_text", "stage1_structured", "current_only"), required=True)
     p.add_argument("--device", choices=("cuda", "cpu"), default="cuda")
     p.add_argument("--split", choices=("validation", "test"), default="test")
     p.add_argument("--max-pairs", type=int)
@@ -136,6 +138,8 @@ def main():
         "max_pairs": a.max_pairs, "checkpoint_sha256": digest(a.checkpoint),
         "context_sha256": digest(a.contexts / "manifest.json"), "demo_sha256": digest(a.demos / "manifest.json"),
         "stage1_checkpoint_sha256": digest(a.stage1_checkpoint) if a.stage1_checkpoint else None,
+        "text_features_sha256": digest(a.text_features) if a.text_features else None,
+        "text_readout_sha256": digest(a.text_readout) if a.text_readout else None,
         "source_sha256": digest(Path(__file__)), "max_steps": 180, "stable_checks": 10}
     if a.resume:
         if json.loads((a.output / "run.json").read_text()) != fingerprint:
@@ -163,6 +167,16 @@ def main():
         if a.mode in ("latent_plain", "latent_invariant"):
             readout = plain if a.mode == "latent_plain" else robust
             logits = readout(torch.stack([pool_context(a.contexts, r) for r in rows]).to(a.device)).cpu().numpy()
+        elif a.mode == "pretrained_text":
+            if not a.text_features or not a.text_readout:
+                raise ValueError("Text features and a matching readout are required")
+            saved = torch.load(a.text_readout, map_location="cpu", weights_only=True)
+            if saved["seed"] != seed:
+                raise ValueError("Text readout and grounded checkpoint seeds must match")
+            features = torch.load(a.text_features, map_location="cpu", weights_only=True)
+            readout = ContextReadout(saved["model"]["mean"].numel()).to(a.device)
+            readout.load_state_dict(saved["model"])
+            logits = readout(torch.stack([features[r["key"]] for r in rows]).to(a.device)).cpu().numpy()
         else:
             logits = np.zeros(len(rows))
     sim = Stage2Simulator(a.sim_python, a.output / "simulator.stderr.log", dm["task"])
@@ -178,9 +192,9 @@ def main():
                 image, state = decode(obs)
                 true_target = np.asarray(obs["evaluation_positions"][target_name])
                 true_plate = np.asarray(obs["evaluation_plate"])
-                far = bool(logits[i] >= 0) if a.mode in ("latent_plain", "latent_invariant") else descriptor.startswith("farther")
+                far = bool(logits[i] >= 0) if a.mode in ("latent_plain", "latent_invariant", "pretrained_text") else descriptor.startswith("farther")
                 predicted_pixels, selected_target, selected_plate = None, None, None
-                if a.mode in ("latent_plain", "latent_invariant", "oracle_identity"):
+                if a.mode in ("latent_plain", "latent_invariant", "pretrained_text", "oracle_identity"):
                     x = torch.from_numpy(image.transpose(2, 0, 1).copy()).unsqueeze(0).to(a.device)
                     predicted_pixels = keypoints(visual(x))[0]
                     selected_target, selected_plate = select_world(predicted_pixels, matrix, far)
@@ -242,7 +256,7 @@ def main():
                     "first_lift_correct": lift["first_lift_correct"], "target_lifted": lift["target_lifted"],
                     "first_lift_step": lift["first_lift_step"], "failure_type": lift["failure_type"],
                     "approached": approached, "transported": transported, "released_after_transport": released,
-                    "first_action": first_action, "predicted_far": far if a.mode.startswith("latent_") else None,
+                    "first_action": first_action, "predicted_far": far if a.mode.startswith("latent_") or a.mode == "pretrained_text" else None,
                     "selected_target": selected_target.tolist() if selected_target is not None else None,
                     "target_error_m": float(np.linalg.norm(selected_target - true_target)) if selected_target is not None else None,
                     "predicted_pixels": predicted_pixels.tolist() if predicted_pixels is not None else None,

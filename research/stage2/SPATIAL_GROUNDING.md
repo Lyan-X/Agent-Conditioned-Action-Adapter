@@ -15,3 +15,10 @@ The diagnostic set uses Task 0 scenes 30–49, with identity swaps, a joint tran
 The collision-screened run completed the identity-swap cases and then stopped when a reset invalidated the cached simulator handle. The next revision reacquires the handle on each reset. The completed cases and failed run are preserved.
 
 A subsequent diagnostic found that the 0.35 m center bound rejected otherwise stable placements on the 0.8 m table. The revised bound is 0.39 m and retains collision, height, displacement and expert checks. The interrupted run remains preserved. The bound was revised using physical feasibility only, before policy scoring.
+
+
+## 2026-12-17 · Physically screened spatial interventions
+
+The identity-swap manifest in `runs/stage2_spatial_identity_swap.json` preserves the actual simulator positions, projected points and expert outcomes. The earlier broad translations in `runs/stage2_spatial_v4_translate.json` produced physically valid layouts but only 2/20 complete expert pairs under the 180-step limit. The bowl-only shifts in `runs/stage2_spatial_v4_bowl_shift.json` included eight layouts with no feasible shift. These exclusions and failures remain recorded.
+
+The revised translations use smaller reachability-screened offsets and a 300-step expert budget. The three-scene pilot in `runs/stage2_spatial_v5_pilot.json` produced 6/6 successful expert rollouts. This change was made before evaluating learned policies on the revised layouts. The revised budget limits direct comparison with the earlier expert results.

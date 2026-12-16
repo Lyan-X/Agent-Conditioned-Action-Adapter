@@ -9,3 +9,10 @@ Live mapping checks found no discrepancies in 74 resets. Relative descriptors re
 The Task 0 audit-marker decline motivates a controlled nuisance benchmark. Train any new method on training scenes only. Evaluate held-out scenes and report relevant changes alongside nuisance invariance. Preserve the shared-controller dependency in all success claims.
 
 Use explicit visual grounding and a compact context readout as candidates. Compare them with simple structured and text interfaces under matched execution. The literature already contains latent conditioning, spatial steering, probing and counterfactual guidance. Any novelty claim must identify a narrower demonstrated contribution.
+
+
+## 2026-12-17 · Decision after causal and robustness diagnostics
+
+Continue with a minimal visual grounding candidate and matched clean readout. The frozen policy's last selected layer carries information that affects target choice on Task 0. Task 1 remains poorly grounded in first-waypoint prediction. The initial consistency objective is insufficient for context-position and object-note shifts. Keep all variants and avoid a broad robustness claim.
+
+The planned independent tasks remain fixed at IDs 2 and 8, with initial states 0–49. Their original language goals are outside this controlled near/far experiment. Compare the candidate against the clean readout, frozen Stage 1 policies, structured and pretrained text interfaces and layered oracles. Record controller dependence and use matched scene/seed uncertainty.
