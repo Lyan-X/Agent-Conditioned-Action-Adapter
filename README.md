@@ -99,7 +99,7 @@ Run the CPU checks from the repository root.
     python -m pip install -e .
     python -m unittest discover -s tests -v
 
-The [reproduction guide](research/REPRODUCTION.md) specifies pinned environments, external assets, collection, training and evaluation. The [policy guide](research/POLICY_ARTIFACTS.md) covers loading and hash verification. Use an idle GPU for model jobs and preserve existing run directories.
+The [reproduction guide](research/REPRODUCTION.md) specifies pinned environments, external assets, collection, training and evaluation. The [v0.6.1 patch](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6.1) fixes clean-checkout test setup. The scientific results and policy archive remain in v0.6-comparison. The [policy guide](research/POLICY_ARTIFACTS.md) covers loading and hash verification. Use an idle GPU for model jobs and preserve existing run directories.
 
 ## Citation
 

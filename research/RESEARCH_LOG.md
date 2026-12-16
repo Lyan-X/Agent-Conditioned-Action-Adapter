@@ -113,3 +113,7 @@ The [resource summary](runs/STAGE1_resources.json) covers 30 successful wrapped 
 The [v0.6-comparison release](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6-comparison) contains the technical report and seven policy sidecars. GitHub returned the same SHA-256 and byte size as the reviewed archive.
 
 The first [public CI run](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/actions/runs/49864983237) failed one test because an ignored output directory was absent on a clean checkout. The checkpoint test and export test now use standard temporary directories. This engineering fix leaves the experimental evidence and release tag unchanged.
+
+## 2026-12-17 · Clean-checkout verification
+
+[v0.6.1](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6.1) was published at 2026-12-16 18:00:46 UTC. It fixes temporary-directory assumptions in the checkpoint and export tests. The [public CI run](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/actions/runs/49865954795) passed the content scan, 78-file checksum verification and all 35 tests. The v0.6-comparison report and policy archive remain unchanged.

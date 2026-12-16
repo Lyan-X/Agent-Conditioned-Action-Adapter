@@ -51,3 +51,7 @@ The [technical report](../FINAL_REPORT.md), [reproduction guide](REPRODUCTION.md
 [v0.6-comparison](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6-comparison) was published at 2026-12-16 17:54:23 UTC. Its [tagged commit](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/0782ec41da3750b28f91869e226677b175887ed9) includes the report and frozen evidence. The release asset digest matched the local policy archive.
 
 The [first CI run](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/actions/runs/49864983237) passed disclosure and checksum checks but exposed a test dependency on an untracked output directory. The test now uses a system temporary directory. The original release and scientific evidence remain unchanged.
+
+## 2026-12-17 · Clean-checkout verification
+
+[v0.6.1](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6.1) was published at 2026-12-16 18:00:46 UTC. It fixes temporary-directory assumptions in the checkpoint and export tests. The [public CI run](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/actions/runs/49865954795) passed the content scan, 78-file checksum verification and all 35 tests. The v0.6-comparison report and policy archive remain unchanged.
