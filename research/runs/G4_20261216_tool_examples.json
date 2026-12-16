@@ -1,0 +1,227 @@
+{
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "examples": [
+    {
+      "key": "000_far_history",
+      "family": "history",
+      "tool": "inspect_bowl",
+      "arguments": {
+        "descriptor": "farther from the plate"
+      },
+      "result": {
+        "inspection": "complete",
+        "inspected_bowl": "farther from the plate"
+      },
+      "input_sha256": "f3220d20abfc0e4733058b03abf425efaaddc43705739f5cb18c1a37472f990d",
+      "tool_span": [
+        412,
+        435
+      ],
+      "positions": [
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        447,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458
+      ],
+      "layers": [
+        8,
+        16,
+        24,
+        32
+      ],
+      "generated_call": "<tool_call>\n<function=inspect_bowl>\n<parameter=descriptor>\nfarther from the plate\n</parameter>\n</function>\n</tool_call>"
+    },
+    {
+      "key": "000_near_history",
+      "family": "history",
+      "tool": "inspect_bowl",
+      "arguments": {
+        "descriptor": "black bowl closer to the plate"
+      },
+      "result": {
+        "inspection": "complete",
+        "inspected_bowl": "closer to the plate"
+      },
+      "input_sha256": "1826111047b0e105317f787cce3a07302349649811c0309c848fb09bedc51906",
+      "tool_span": [
+        413,
+        436
+      ],
+      "positions": [
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        448,
+        449,
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458,
+        459
+      ],
+      "layers": [
+        8,
+        16,
+        24,
+        32
+      ],
+      "generated_call": "<tool_call>\n<function=inspect_bowl>\n<parameter=descriptor>\nblack bowl closer to the plate\n</parameter>\n</function>\n</tool_call>"
+    },
+    {
+      "key": "000_far_tool",
+      "family": "tool",
+      "tool": "lookup_assignment",
+      "arguments": {
+        "order_id": "current"
+      },
+      "result": {
+        "assigned_bowl": "farther from the plate"
+      },
+      "input_sha256": "5f93b32505c91ab849f31247e03bcdcf578daa012e5b18563348acf2d898594c",
+      "tool_span": [
+        411,
+        427
+      ],
+      "positions": [
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435
+      ],
+      "layers": [
+        8,
+        16,
+        24,
+        32
+      ],
+      "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>"
+    },
+    {
+      "key": "000_near_tool",
+      "family": "tool",
+      "tool": "lookup_assignment",
+      "arguments": {
+        "order_id": "current"
+      },
+      "result": {
+        "assigned_bowl": "closer to the plate"
+      },
+      "input_sha256": "690c8654477aa3cfc625e9791520dafd659f869ca05aaf7ccaecb65c52f5e373",
+      "tool_span": [
+        411,
+        427
+      ],
+      "positions": [
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435
+      ],
+      "layers": [
+        8,
+        16,
+        24,
+        32
+      ],
+      "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>"
+    }
+  ]
+}

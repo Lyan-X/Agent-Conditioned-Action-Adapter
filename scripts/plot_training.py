@@ -31,7 +31,8 @@ def main():
         parts.append(f'<text x="{xx:.2f}" y="{top+height+22}" text-anchor="middle">{epoch}</text>')
     parts.append(f'<path d="M{left} {top}v{height}h{width}" fill="none" stroke="#222"/>')
     parts.append('<text x="425" y="430" text-anchor="middle">Epoch</text>')
-    parts.append('<text transform="translate(20 210) rotate(-90)" text-anchor="middle">Validation weighted MSE</text>')
+    label = 'Validation waypoint loss' if report.get('kind') == 'waypoint' else 'Validation weighted MSE'
+    parts.append(f'<text transform="translate(20 210) rotate(-90)" text-anchor="middle">{label}</text>')
     parts.append('<text x="425" y="22" font-size="17" text-anchor="middle">ACAA interface training</text>')
     for i, (name, arm) in enumerate(arms.items()):
         points = " ".join(f'{x(r["epoch"]):.2f},{y(r["validation_loss"]):.2f}' for r in arm["history"])

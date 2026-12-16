@@ -44,3 +44,16 @@ This ledger records substantive research decisions, evidence and limitations. Ru
 - Failure — In G6pilot_20261216, all four interfaces failed the first held-out scene across both targets and both context families. The eight-action receding horizon needs diagnosis.
 - Next — Inspect real rollout traces and compare shorter replanning. Evaluate the full held-out set after fixing the control protocol.
 - Evidence — [Training report](runs/G5_20261216_002_training.json) and [pilot reports](runs/). Checkpoints are identified by SHA-256 and remain outside Git.
+
+## 2026-12-16 · Waypoint control and independent task
+
+- Question — Can a learned waypoint policy use the context in stable closed loop?
+- G7 trained four waypoint interfaces, and G7sub trained the textual subgoal baseline. Seed 7, 60 epochs, batch 64 and stride four. Best validation losses were 0.00998 current, 0.00755 subgoal, 0.00801 text, 0.00857 structured and 0.00790 latent. [Training](runs/G7_20261216_001_training.json) · [Subgoal](runs/G7sub_20261216_001_training.json).
+- The first unguarded latent validation pilot succeeded in 0 of 4 episodes. Trace inspection showed a closed gripper after transport. A shared release guard uses only proprioception and predicted waypoints. The guarded pilot succeeded in 4 of 4 episodes under ten consecutive placement checks. [Pilot evidence](runs/G7_20261216_pilots.json).
+- G8 collected 48 expert trajectories across 24 prespecified task-1 scenes. Forty-four succeeded. Four failed during transfer. G9 executed 88 calls for successful demonstrations and yielded 20 complete pairs per family. [Audit](runs/G8_G9_20261216_summary.json).
+- G10 re-executed 80 recorded calls with irrelevant audit metadata. All 80 original token hashes matched before replay, and all changed inputs retained the target and original tool result. [Audit](runs/G10_20261216_001_summary.json).
+- G11_001 completed live calls but failed while assembling the regression report. G11_002 repeated the measurement successfully. The complete parameter hash, fixed logits and tool generation remained unchanged after a sidecar optimizer step. [Live measurements and regression](runs/G11_20261216_002_interfaces.json).
+- In G11_002, median observation-to-action time was 1.281 s for full text and 1.567 s for latent context. Ten trials per interface used resident models. Camera acquisition and reset were excluded. Text subgoals were rendered deterministically.
+- G12 evaluated the fixed guard on six validation scenes. Latent succeeded in 23 of 24 episodes. Full text and subgoal each succeeded in 22 of 24. Structured succeeded in 20 of 24 and current-only in 12 of 24. [Validation pairs](runs/G12_20261216_validation_summary.json).
+- G13 trained a last-layer ablation with the same budget. Its best validation loss was 0.00840. The guarded validation rollout succeeded in 20 of 24 episodes. [Training](runs/G13_20261216_001_training.json).
+- Decision — Freeze the controller and evaluate all five interfaces, swaps, nuisance replay and the last-layer and no-guard ablations. Task-0 test results remain exploratory because its first scene informed the direct-action diagnosis.

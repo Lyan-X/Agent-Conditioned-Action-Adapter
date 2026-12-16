@@ -60,7 +60,7 @@ def main():
     rows = eligible_records(manifest)
     if not rows:
         raise RuntimeError("No complete paired contexts")
-    vocab = vocabulary([r for r in rows if r["split"] == "train"])
+    train_rows = [r for r in rows if r["split"] == "train"]
     data = samples(rows, args.demos, args.stride)
     split_indices = {split: torch.tensor([i for i, idx in enumerate(data[4].tolist())
                             if rows[idx]["split"] == split], dtype=torch.long, device=device)
@@ -73,6 +73,7 @@ def main():
     weight = torch.tensor([1, 1, 1, 0.1, 0.1, 0.1, 1], device=device)
     reports = {}
     for arm in args.arms:
+        vocab = vocabulary(train_rows, include_subgoal=arm == "subgoal")
         torch.manual_seed(args.seed)
         model = Policy(arm, len(vocab)).to(device)
         model.state_mean.copy_(mean)

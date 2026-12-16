@@ -1,0 +1,331 @@
+{
+  "summaries": {
+    "current": {
+      "history": {
+        "episodes": 12,
+        "successes": 6,
+        "episode_success": 0.5,
+        "pairs": 6,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "wrong_target": 6,
+        "paired_first_action_mean_absolute_change": 0.0,
+        "policy_step_seconds": {
+          "n": 1547,
+          "p50": 0.010873885941691697,
+          "p95": 0.010979723557829855
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 0.011767597519792616,
+          "p95": 0.2537373441678934
+        }
+      },
+      "tool": {
+        "episodes": 12,
+        "successes": 6,
+        "episode_success": 0.5,
+        "pairs": 6,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "wrong_target": 6,
+        "paired_first_action_mean_absolute_change": 0.0,
+        "policy_step_seconds": {
+          "n": 1547,
+          "p50": 0.010878728004172444,
+          "p95": 0.010987919324543327
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 0.011801297077909112,
+          "p95": 0.012455046857940032
+        }
+      }
+    },
+    "subgoal": {
+      "history": {
+        "episodes": 12,
+        "successes": 11,
+        "episode_success": 0.9166666666666666,
+        "pairs": 6,
+        "both_success": 5,
+        "pair_success": 0.8333333333333334,
+        "pair_success_ci95": [
+          0.5,
+          1.0
+        ],
+        "wrong_target": 0,
+        "paired_first_action_mean_absolute_change": 0.0701354444026947,
+        "policy_step_seconds": {
+          "n": 1289,
+          "p50": 0.011104148929007351,
+          "p95": 0.011210114578716457
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 1.3842417215346359,
+          "p95": 1.5980008557031393
+        }
+      },
+      "tool": {
+        "episodes": 12,
+        "successes": 11,
+        "episode_success": 0.9166666666666666,
+        "pairs": 6,
+        "both_success": 5,
+        "pair_success": 0.8333333333333334,
+        "pair_success_ci95": [
+          0.5,
+          1.0
+        ],
+        "wrong_target": 0,
+        "paired_first_action_mean_absolute_change": 0.0701354444026947,
+        "policy_step_seconds": {
+          "n": 1289,
+          "p50": 0.01110270491335541,
+          "p95": 0.011223949794657528
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 1.2056972805294208,
+          "p95": 1.2111009778280277
+        }
+      }
+    },
+    "text": {
+      "history": {
+        "episodes": 12,
+        "successes": 10,
+        "episode_success": 0.8333333333333334,
+        "pairs": 6,
+        "both_success": 5,
+        "pair_success": 0.8333333333333334,
+        "pair_success_ci95": [
+          0.5,
+          1.0
+        ],
+        "wrong_target": 0,
+        "paired_first_action_mean_absolute_change": 0.06518969507444473,
+        "policy_step_seconds": {
+          "n": 1332,
+          "p50": 0.011068022984545678,
+          "p95": 0.011197785229887814
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 1.3842807905748487,
+          "p95": 1.5968254245410205
+        }
+      },
+      "tool": {
+        "episodes": 12,
+        "successes": 12,
+        "episode_success": 1.0,
+        "pairs": 6,
+        "both_success": 6,
+        "pair_success": 1.0,
+        "pair_success_ci95": [
+          1.0,
+          1.0
+        ],
+        "wrong_target": 0,
+        "paired_first_action_mean_absolute_change": 0.06251006750833421,
+        "policy_step_seconds": {
+          "n": 1155,
+          "p50": 0.011053220019675791,
+          "p95": 0.011169356456957758
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 1.2056951069971547,
+          "p95": 1.2110852078418248
+        }
+      }
+    },
+    "structured": {
+      "history": {
+        "episodes": 12,
+        "successes": 10,
+        "episode_success": 0.8333333333333334,
+        "pairs": 6,
+        "both_success": 4,
+        "pair_success": 0.6666666666666666,
+        "pair_success_ci95": [
+          0.3333333333333333,
+          1.0
+        ],
+        "wrong_target": 0,
+        "paired_first_action_mean_absolute_change": 0.06813802463667733,
+        "policy_step_seconds": {
+          "n": 1462,
+          "p50": 0.01118508103536442,
+          "p95": 0.011300539661897346
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 1.3843171720509417,
+          "p95": 1.647038599767256
+        }
+      },
+      "tool": {
+        "episodes": 12,
+        "successes": 10,
+        "episode_success": 0.8333333333333334,
+        "pairs": 6,
+        "both_success": 4,
+        "pair_success": 0.6666666666666666,
+        "pair_success_ci95": [
+          0.3333333333333333,
+          1.0
+        ],
+        "wrong_target": 0,
+        "paired_first_action_mean_absolute_change": 0.06813802463667733,
+        "policy_step_seconds": {
+          "n": 1462,
+          "p50": 0.011181555455550551,
+          "p95": 0.011284960195189342
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 1.2057683944585733,
+          "p95": 1.2110436829912943
+        }
+      }
+    },
+    "latent": {
+      "history": {
+        "episodes": 12,
+        "successes": 12,
+        "episode_success": 1.0,
+        "pairs": 6,
+        "both_success": 6,
+        "pair_success": 1.0,
+        "pair_success_ci95": [
+          1.0,
+          1.0
+        ],
+        "wrong_target": 0,
+        "paired_first_action_mean_absolute_change": 0.06982561945915222,
+        "policy_step_seconds": {
+          "n": 1414,
+          "p50": 0.011194387509021908,
+          "p95": 0.011331942764809356
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 1.5969843629281968,
+          "p95": 1.838308061828138
+        }
+      },
+      "tool": {
+        "episodes": 12,
+        "successes": 11,
+        "episode_success": 0.9166666666666666,
+        "pairs": 6,
+        "both_success": 5,
+        "pair_success": 0.8333333333333334,
+        "pair_success_ci95": [
+          0.5,
+          1.0
+        ],
+        "wrong_target": 0,
+        "paired_first_action_mean_absolute_change": 0.06794906797863189,
+        "policy_step_seconds": {
+          "n": 1376,
+          "p50": 0.011186311021447182,
+          "p95": 0.011325714294798672
+        },
+        "staged_first_action_seconds": {
+          "n": 12,
+          "p50": 1.4124274900532328,
+          "p95": 1.419190641649766
+        }
+      }
+    }
+  },
+  "latent_minus": {
+    "current": {
+      "history": {
+        "pairs": 6,
+        "pair_success_difference": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "tool": {
+        "pairs": 6,
+        "pair_success_difference": 0.8333333333333334,
+        "ci95": [
+          0.5,
+          1.0
+        ]
+      }
+    },
+    "subgoal": {
+      "history": {
+        "pairs": 6,
+        "pair_success_difference": 0.16666666666666666,
+        "ci95": [
+          0.0,
+          0.5
+        ]
+      },
+      "tool": {
+        "pairs": 6,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          -0.5,
+          0.5
+        ]
+      }
+    },
+    "text": {
+      "history": {
+        "pairs": 6,
+        "pair_success_difference": 0.16666666666666666,
+        "ci95": [
+          0.0,
+          0.5
+        ]
+      },
+      "tool": {
+        "pairs": 6,
+        "pair_success_difference": -0.16666666666666666,
+        "ci95": [
+          -0.5,
+          0.0
+        ]
+      }
+    },
+    "structured": {
+      "history": {
+        "pairs": 6,
+        "pair_success_difference": 0.3333333333333333,
+        "ci95": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      "tool": {
+        "pairs": 6,
+        "pair_success_difference": 0.16666666666666666,
+        "ci95": [
+          -0.3333333333333333,
+          0.6666666666666666
+        ]
+      }
+    }
+  },
+  "uncertainty": "2000 paired scene bootstrap resamples within family, seed 7",
+  "nuisance_first_action_change": null,
+  "latency_note": "First-action times sum separately measured stages and exclude simulation reset and process startup."
+}

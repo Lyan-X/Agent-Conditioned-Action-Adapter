@@ -1,0 +1,662 @@
+{
+  "latent_last": {
+    "arm": "latent_last",
+    "split": "validation",
+    "swap_context": false,
+    "checkpoint_sha256": "f259b5a62d520e459d70564b8616263bb6b299e6a2353051d4fd687e8474812e",
+    "max_steps": 180,
+    "replan_steps": 1,
+    "release_guard": true,
+    "stable_checks": 10,
+    "episodes": [
+      {
+        "key": "024_far_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.013068570623526198,
+          "height_difference": 0.04523868312610069,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.920415329979733,
+        "first_action": [
+          0.5601611733436584,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995819926261902
+        ],
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011123687960207462,
+          "p95": 0.011194416746729986
+        }
+      },
+      {
+        "key": "024_near_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 91,
+        "outcome": {
+          "xy_error": 0.015112510237440525,
+          "height_difference": 0.004812297916762409,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.3319337388966233,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.999494731426239
+        ],
+        "policy_latency": {
+          "n": 91,
+          "p50": 0.011136114015243948,
+          "p95": 0.011342348996549845
+        }
+      },
+      {
+        "key": "024_far_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 109,
+        "outcome": {
+          "xy_error": 0.014894067176610794,
+          "height_difference": 0.005001703464112439,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.8888461759779602,
+        "first_action": [
+          0.3372862935066223,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995311498641968
+        ],
+        "policy_latency": {
+          "n": 109,
+          "p50": 0.011108625098131597,
+          "p95": 0.011225024028681219
+        }
+      },
+      {
+        "key": "024_near_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 89,
+        "outcome": {
+          "xy_error": 0.011014984509249658,
+          "height_difference": 0.004189518088959288,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.1820482639595866,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9994538426399231
+        ],
+        "policy_latency": {
+          "n": 89,
+          "p50": 0.01111447298899293,
+          "p95": 0.011177518381737172
+        }
+      },
+      {
+        "key": "025_far_history",
+        "initial": 25,
+        "family": "history",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.11202876448750386,
+          "height_difference": 0.03857555635356591,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.437654586974531,
+        "first_action": [
+          0.6516861915588379,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995697736740112
+        ],
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011074859008658677,
+          "p95": 0.011160047946032136
+        }
+      },
+      {
+        "key": "025_near_history",
+        "initial": 25,
+        "family": "history",
+        "steps": 89,
+        "outcome": {
+          "xy_error": 0.011817654558245237,
+          "height_difference": 0.0042938590246237585,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.1981028959853575,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.999550461769104
+        ],
+        "policy_latency": {
+          "n": 89,
+          "p50": 0.011080996016971767,
+          "p95": 0.011154855252243578
+        }
+      },
+      {
+        "key": "025_far_tool",
+        "initial": 25,
+        "family": "tool",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.14688619442532924,
+          "height_difference": 0.051212790100895744,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.477354424889199,
+        "first_action": [
+          0.6236541271209717,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995426535606384
+        ],
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011088238505180925,
+          "p95": 0.011163185536861419
+        }
+      },
+      {
+        "key": "025_near_tool",
+        "initial": 25,
+        "family": "tool",
+        "steps": 89,
+        "outcome": {
+          "xy_error": 0.011079906296566954,
+          "height_difference": 0.003840487368552692,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.2059395880205557,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9994059205055237
+        ],
+        "policy_latency": {
+          "n": 89,
+          "p50": 0.011089676059782505,
+          "p95": 0.01132217717822641
+        }
+      },
+      {
+        "key": "026_far_history",
+        "initial": 26,
+        "family": "history",
+        "steps": 109,
+        "outcome": {
+          "xy_error": 0.012187563332158334,
+          "height_difference": 0.004537132724738102,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.854760824004188,
+        "first_action": [
+          0.5608752369880676,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995611310005188
+        ],
+        "policy_latency": {
+          "n": 109,
+          "p50": 0.011067669955082238,
+          "p95": 0.011130483192391693
+        }
+      },
+      {
+        "key": "026_near_history",
+        "initial": 26,
+        "family": "history",
+        "steps": 88,
+        "outcome": {
+          "xy_error": 0.011187601064722,
+          "height_difference": 0.004369935981633155,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.151836500968784,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9994865655899048
+        ],
+        "policy_latency": {
+          "n": 88,
+          "p50": 0.01107716845581308,
+          "p95": 0.01114927043672651
+        }
+      },
+      {
+        "key": "026_far_tool",
+        "initial": 26,
+        "family": "tool",
+        "steps": 109,
+        "outcome": {
+          "xy_error": 0.010536106077703899,
+          "height_difference": 0.004220431327460639,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.8653517600614578,
+        "first_action": [
+          0.4111066460609436,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995216727256775
+        ],
+        "policy_latency": {
+          "n": 109,
+          "p50": 0.011055641924031079,
+          "p95": 0.011116808443330229
+        }
+      },
+      {
+        "key": "026_near_tool",
+        "initial": 26,
+        "family": "tool",
+        "steps": 89,
+        "outcome": {
+          "xy_error": 0.010734863586951688,
+          "height_difference": 0.004144031929025904,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.1857682490954176,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9993761777877808
+        ],
+        "policy_latency": {
+          "n": 89,
+          "p50": 0.011052920948714018,
+          "p95": 0.011129418993368745
+        }
+      },
+      {
+        "key": "027_far_history",
+        "initial": 27,
+        "family": "history",
+        "steps": 110,
+        "outcome": {
+          "xy_error": 0.014638614463817787,
+          "height_difference": 0.004902682913694889,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.9472131070215255,
+        "first_action": [
+          0.6845375895500183,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995574355125427
+        ],
+        "policy_latency": {
+          "n": 110,
+          "p50": 0.011050446948502213,
+          "p95": 0.011143065465148538
+        }
+      },
+      {
+        "key": "027_near_history",
+        "initial": 27,
+        "family": "history",
+        "steps": 91,
+        "outcome": {
+          "xy_error": 0.0111545722163792,
+          "height_difference": 0.004274994703447388,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.2895316230133176,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995409846305847
+        ],
+        "policy_latency": {
+          "n": 91,
+          "p50": 0.011049505090340972,
+          "p95": 0.011235098005272448
+        }
+      },
+      {
+        "key": "027_far_tool",
+        "initial": 27,
+        "family": "tool",
+        "steps": 111,
+        "outcome": {
+          "xy_error": 0.013978704634811963,
+          "height_difference": 0.004723463300613129,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.8846880429191515,
+        "first_action": [
+          0.6335744261741638,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.999525785446167
+        ],
+        "policy_latency": {
+          "n": 111,
+          "p50": 0.011055940994992852,
+          "p95": 0.011148682504426688
+        }
+      },
+      {
+        "key": "027_near_tool",
+        "initial": 27,
+        "family": "tool",
+        "steps": 91,
+        "outcome": {
+          "xy_error": 0.014024906445269894,
+          "height_difference": 0.004785813016523255,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.328701985999942,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9993800520896912
+        ],
+        "policy_latency": {
+          "n": 91,
+          "p50": 0.011051547015085816,
+          "p95": 0.011140672955662012
+        }
+      },
+      {
+        "key": "028_far_history",
+        "initial": 28,
+        "family": "history",
+        "steps": 107,
+        "outcome": {
+          "xy_error": 0.014450357760288794,
+          "height_difference": 0.004859542982777687,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.8477681410731748,
+        "first_action": [
+          0.43738991022109985,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995628595352173
+        ],
+        "policy_latency": {
+          "n": 107,
+          "p50": 0.011048529064282775,
+          "p95": 0.01112126981606707
+        }
+      },
+      {
+        "key": "028_near_history",
+        "initial": 28,
+        "family": "history",
+        "steps": 90,
+        "outcome": {
+          "xy_error": 0.017040933492213133,
+          "height_difference": 0.005353338034029487,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.2180928180459887,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995352029800415
+        ],
+        "policy_latency": {
+          "n": 90,
+          "p50": 0.01105289749102667,
+          "p95": 0.011111844936385751
+        }
+      },
+      {
+        "key": "028_far_tool",
+        "initial": 28,
+        "family": "tool",
+        "steps": 110,
+        "outcome": {
+          "xy_error": 0.011949349673108697,
+          "height_difference": 0.00433461543081759,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 4.079694636981003,
+        "first_action": [
+          0.36774754524230957,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995487928390503
+        ],
+        "policy_latency": {
+          "n": 110,
+          "p50": 0.011071761953644454,
+          "p95": 0.011142162495525553
+        }
+      },
+      {
+        "key": "028_near_tool",
+        "initial": 28,
+        "family": "tool",
+        "steps": 89,
+        "outcome": {
+          "xy_error": 0.015539958353149275,
+          "height_difference": 0.004916212425678745,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.216358150006272,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9994393587112427
+        ],
+        "policy_latency": {
+          "n": 89,
+          "p50": 0.011063785059377551,
+          "p95": 0.011154978652484715
+        }
+      },
+      {
+        "key": "029_far_history",
+        "initial": 29,
+        "family": "history",
+        "steps": 108,
+        "outcome": {
+          "xy_error": 0.014229084200448322,
+          "height_difference": 0.004780756601739378,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.823448527022265,
+        "first_action": [
+          0.6892305612564087,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995867609977722
+        ],
+        "policy_latency": {
+          "n": 108,
+          "p50": 0.011067580024246126,
+          "p95": 0.011122145969420672
+        }
+      },
+      {
+        "key": "029_near_history",
+        "initial": 29,
+        "family": "history",
+        "steps": 88,
+        "outcome": {
+          "xy_error": 0.011443496551346966,
+          "height_difference": 0.004355197510782283,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.137563692056574,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9994894862174988
+        ],
+        "policy_latency": {
+          "n": 88,
+          "p50": 0.011058737523853779,
+          "p95": 0.011222462798468768
+        }
+      },
+      {
+        "key": "029_far_tool",
+        "initial": 29,
+        "family": "tool",
+        "steps": 107,
+        "outcome": {
+          "xy_error": 0.013380833529449947,
+          "height_difference": 0.004510870841418102,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.803423468954861,
+        "first_action": [
+          0.6686580181121826,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995647668838501
+        ],
+        "policy_latency": {
+          "n": 107,
+          "p50": 0.011056807008571923,
+          "p95": 0.011126320133917034
+        }
+      },
+      {
+        "key": "029_near_tool",
+        "initial": 29,
+        "family": "tool",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.11693715659397248,
+          "height_difference": -0.004095684477930739,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.332841229974292,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9993646144866943
+        ],
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011069191503338516,
+          "p95": 0.011127051879884674
+        }
+      }
+    ]
+  }
+}

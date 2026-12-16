@@ -1,53 +1,66 @@
 \documentclass[10pt]{article}
 \usepackage[margin=1in]{geometry}
 \usepackage{amsmath,amssymb,booktabs,graphicx}
-\usepackage{hyperref}
+\usepackage[hidelinks]{hyperref}
 \title{Agent-Conditioned Action Adapter}
 \author{Lyan-X}
-\date{Concept and compatibility draft, 2026-12-16}
+\date{Stage 1 technical report, 2026-12-16}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study whether a separately learned continuous-action policy can use the contextualized representations of a robot-use agent after an executed tool return. We propose paired manipulation tasks that hold the current scene, instruction and proprioception fixed while changing task-relevant interaction evidence. An initial Fast-RUA compatibility gate generated a native tool call, replayed its actual read-only result and exposed aligned hidden states. A first paired benchmark and trained policies are reported. A one-scene closed-loop pilot failed for all interfaces.
+We study the handoff from a robot-use agent to a separately trained continuous-action policy. A frozen Fast-RUA model executes controlled tools, and a learned adapter consumes selected states from the replay of their actual returns. We compare this interface with current-only, textual, and structured alternatives on paired simulated placements. The study measures stable closed-loop behavior, context perturbations, resource use and observation-to-action latency. The findings apply to controlled, prompted tasks and a shared waypoint controller.
 \end{abstract}
 
 \section{Introduction}
-Robot-use agents observe, reason, invoke tools and receive feedback. A downstream controller often consumes a compact textual instruction. We ask whether a learned policy can directly use contextualized representations formed after the agent processes its interaction history. Language and tool use remain available to the agent.
+A robot-use agent can obtain task information through interaction. A downstream policy can use an explicit subgoal, a structured field, the full text of the interaction, or contextualized model states. We ask whether a separate action policy can use the final route to act on information absent from the current observation.
 
-\section{Prior work and scope}
-ActMem conditions an action expert on latent history-derived memory \cite{dong2026actmem}. Unified-RUA integrates tools and continuous trajectories \cite{zhan2026unifiedrua}. RoboLive probes VLM internals for action targets \cite{li2026robolive}. Related approaches review actions using interaction history \cite{chen2026emergeicl}, steer policies using explicit memory \cite{hu2026agentmem}, or supply grounded structured language \cite{yang2026vlatal}. VLA-Adapter establishes a related action-bridge mechanism \cite{wang2025vlaadapter}. The proposed contribution is a controlled comparison of interfaces after actual tool execution. Its value remains to be tested.
+Latent memory conditioning and integrated trajectory generation have close precedents in ActMem and Unified-RUA \cite{dong2026actmem,zhan2026unifiedrua}. Related systems examine internal action grounding, interaction feedback and explicit memory \cite{li2026robolive,chen2026emergeicl,hu2026agentmem,yang2026vlatal}. VLA-Adapter motivates the action-query interface \cite{wang2025vlaadapter}. Our contribution is a controlled, provenance-audited comparison after executed tool returns, with matched counterfactual placements. The architecture itself has substantial overlap with prior work.
 
-\section{Method}
-Let $C_t$ denote the ordered interaction context, $I_t$ the current images, $G$ the task instruction and $s_t$ robot proprioception. The pinned processor $T_\theta$ creates input tokens and visual tensors. A model forward produces
+\section{Interface and method}
+Let $C_t$ be the interaction record, $I_t$ the current image and $s_t$ the proprioceptive state. The pinned processor creates $X_t=T_\theta(I_t,C_t)$ and the frozen agent yields $Z_t^\ell=F_\theta^\ell(X_t)$. External history becomes available to the model only when included in $X_t$. We select layers $\mathcal L=\{8,16,24,32\}$ over the tool-return token span and the final prompt positions. This representation is distinct from a key-value cache.
+
+The adapter projects each selected state, adds a layer embedding and cross-attends with state-conditioned action queries to the projected agent states and current visual tokens. A head predicts $H=8$ Cartesian goals and gripper logits. For goal $g_h$ and end-effector position $p_h$, the shared controller computes
 \[
-X_t=T_\theta(I_t,G,C_t),\qquad Z_t^\ell=F_\theta^\ell(X_t).
+a_h^{xyz}=\operatorname{clip}((g_h-p_h)/0.05,-1,1).
 \]
-For selected layers $\ell\in\mathcal L$ and current visual features $V_t$, the trainable adapter predicts an action chunk
-\[
-U_t=P_\phi(\{Z_t^\ell\}_{\ell\in\mathcal L},V_t,s_t),\qquad
-\widehat A_{t:t+H-1}=\pi_\psi(U_t)\in\mathbb R^{H\times d}.
-\]
-The implemented prototype projects each selected layer, adds layer embeddings and cross-attends with state-conditioned action queries. Backbone parameters are frozen in the initial design. The controller contract and action normalization must be audited for each benchmark.
+The remaining outputs are zero rotation and a bounded gripper command. The predicted chunk uses a simple position update. Evaluation executes the first action and replans. Training minimizes masked normalized goal MSE plus $0.15$ times binary gripper cross-entropy. Goals are reconstructed from expert actions and proprioception. The expert uses privileged simulator poses, which are excluded from policy inputs.
 
 \begin{figure}[ht]
 \centering
 \resizebox{0.95\linewidth}{!}{\input{figures/interface.tex}}
-\caption{Proposed interface. Actual tool returns are included in the model forward before selected states reach the adapter.}
+\caption{Agent handoff after an executed tool return.}
+\end{figure}
+\begin{figure}[ht]
+\centering
+\resizebox{0.95\linewidth}{!}{\input{figures/adapter.tex}}
+\caption{The learned action adapter and shared waypoint controller.}
 \end{figure}
 
-\section{Evaluation protocol}
-Compare current-only, structured, full-text, generated-subgoal and latent inputs using the same source evidence and paired scenes. Include stale, swapped and irrelevant context controls. Report paired closed-loop success, action error, failure types, end-to-end latency and resource use. Keep paired episodes within the same split and exclude future state from policy inputs. The full protocol is maintained alongside the code.
+\section{Benchmark and controls}
+We recast two LIBERO-Spatial scene tasks as paired two-bowl placements \cite{liu2023libero}. Each pair holds the current view, instruction and initial robot state fixed while changing a controlled assignment or prior inspection. The model is explicitly prompted to invoke the registered tool. The same demonstrations are used across context families. The task-0 split contains 24 training, six validation and 20 test scenes. Task 1 is held out from training. Four of its 48 expert attempts failed, leaving 20 complete scene pairs from 24 scenes.
 
-\section{Compatibility evidence}
-On one RTX 4090, a prompted Fast-RUA-4B-SFT call executed a read-only simulator-state query in the native sandbox. After replay, the model returned 33 hidden-state entries. Five selected layers over 193 return-span tokens had shape $5\times193\times2560$. One replay forward took 0.279 seconds and peaked at 10.24 GiB of allocated CUDA memory. This single measurement establishes runtime compatibility. The public run report records the model revision and token digest.
+\begin{figure}[ht]
+\centering
+\resizebox{0.95\linewidth}{!}{\input{figures/counterfactual.tex}}
+\caption{Paired contexts change the assigned target with fixed initial observations.}
+\end{figure}
 
-\section{Initial benchmark and training}
-We collected 100 successful scripted demonstrations in 50 LIBERO-Spatial scenes. Two controlled context families used the same demonstrations. The split held out 20 initial scenes, while the underlying task family remained shared. A privileged simulator-state expert supplied the actions. Policies received RGB, proprioception and the designated context.
-Four interfaces were trained for 60 epochs with validation-selected checkpoints. Best validation weighted mean squared errors were 0.00919 for current-only, 0.00877 for text, 0.00726 for structured and 0.00895 for latent. A pilot on one held-out scene yielded zero successes in 16 episodes under eight-action replanning. This result motivates control diagnosis and does not rank the interfaces.
+We compare current-only, deterministic textual subgoal, full text, structured descriptor and latent interfaces. All use the same training demonstrations, seed, budget and controller. Their parameter counts differ. The text encoder is learned from scratch. The latent route receives pretrained model features. Swapped contexts test target sensitivity. An irrelevant tool audit marker tests nuisance sensitivity. A last-layer ablation tests the value of multiple layers.
+
+The shared release guard uses only commanded gripper state, observed end-effector motion and predicted waypoint error. It releases after sustained closure, transport and descent. Stable success requires the bowl to remain in the placement region with an open command for ten checks. Guard thresholds were chosen during validation diagnostics. The task-0 pilot informed controller redesign, making its test results exploratory.
+
+\section{Results}
+\input{results.tex}
+
+\section{Agent preservation}
+The regression test hashes every named model parameter before and after a sidecar optimizer step. The hash stayed unchanged. Fixed-input logits had maximum absolute difference zero and greedy tool generation was identical. The sidecar had nonzero gradients while agent parameters had no gradients. This verifies the tested route and does not establish preservation for every task.
 
 \section{Limitations}
-The query was explicitly prompted and returned robot state. It does not demonstrate task reasoning or causal use of context. No reliable comparative closed-loop success rate or interface speedup is established in this draft. The first task and scene family are shared across splits. Existing VLA-Adapter results belong to a separate project. The novelty boundary is provisional and overlap with prior work is substantial.
+The registry and inspection tools supply controlled information. The agent is prompted to call them, and no autonomous discovery is established. Task 1 shares object categories and the same placement objective with task 0. Both context families reuse trajectories. A single training seed limits inference. The release guard imposes task-specific motion assumptions. Latent extraction replays the full input and the text subgoal is deterministically rendered. Latency measurements use resident models and exclude camera acquisition and reset. The data do not establish a general latency advantage or a first latent-to-action method.
+
+\section{Conclusion}
+The paired protocol measures how a separate action policy responds to actual tool returns and interaction history. Results and failures should be interpreted within the controlled task and controller scope. Further work can test less constrained tool choices, additional object categories and stronger pretrained text baselines.
 
 \bibliographystyle{plain}
-\bibliography{../literature_registry}
+\bibliography{references}
 \end{document}

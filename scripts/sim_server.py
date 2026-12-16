@@ -1,4 +1,5 @@
 """JSON-lines simulator service. Only RGB/proprioception reach the policy."""
+import argparse
 import base64
 import contextlib
 import json
@@ -8,9 +9,12 @@ from libero_runtime import LiberoScene
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--task", type=int, default=0)
+    args = parser.parse_args()
     protocol = sys.stdout
     with contextlib.redirect_stdout(sys.stderr):
-        scene = LiberoScene(0)
+        scene = LiberoScene(args.task)
     def observation():
         image, state = scene.observation()
         return {"image": base64.b64encode(image.tobytes()).decode(), "state": state.tolist()}

@@ -27,3 +27,11 @@ The prompted read-only state query and subsequent hidden-state capture passed in
 ## 2026-12-16 · D7 · Initial benchmark scope
 
 Use fixed initial-state splits for the first two controlled context families. Report that the underlying task family is shared across splits. The first pilot found no successful closed-loop episodes under eight-action replanning, so inspect control errors before interpreting interface differences.
+
+## 2026-12-16 · D8 · Shared waypoint control
+
+Direct action-chunk rollouts failed in G6. G7 predicts waypoints and a gripper logit. The shared release guard addresses a validation failure in which the latent policy held the gripper closed. It uses end-effector motion and predicted goals. Its task-specific assumptions and a no-guard ablation must be reported.
+
+## 2026-12-16 · D9 · Holdout and comparison
+
+Use task 1 only for evaluation. Preserve failed expert attempts and evaluate complete pairs. The task shares object categories with task 0. Compare five interfaces with the same data and training budget. The text baseline learns its encoder from scratch and the subgoal is a deterministic rendering. The latent model receives pretrained features.

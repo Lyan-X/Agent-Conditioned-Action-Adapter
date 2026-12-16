@@ -1,0 +1,813 @@
+{
+  "original_manifest_sha256": "59ad6a09c6bb7a339dc9e5c09268503c3eeb33fe5b5ea7fa67ba81148c324c09",
+  "variant_manifest_sha256": "af3b3cc1f8d83fe55fc4515ff9bb923c5deb6d94384fd5a85d815000b2ad6cf3",
+  "replays": 80,
+  "checks_passed": 80,
+  "marker_counts": {
+    "amber": 40,
+    "violet": 40
+  },
+  "scope": "Recorded agent calls were re-executed in the controlled registry with irrelevant audit metadata. The original replay token hash was verified before the changed replay.",
+  "checks": [
+    {
+      "key": "030_near_tool",
+      "family": "tool",
+      "initial": 30,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "030_near_history",
+      "family": "history",
+      "initial": 30,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "030_far_tool",
+      "family": "tool",
+      "initial": 30,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "030_far_history",
+      "family": "history",
+      "initial": 30,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "031_near_tool",
+      "family": "tool",
+      "initial": 31,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "031_near_history",
+      "family": "history",
+      "initial": 31,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "031_far_tool",
+      "family": "tool",
+      "initial": 31,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "031_far_history",
+      "family": "history",
+      "initial": 31,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "032_near_tool",
+      "family": "tool",
+      "initial": 32,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "032_near_history",
+      "family": "history",
+      "initial": 32,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "032_far_tool",
+      "family": "tool",
+      "initial": 32,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "032_far_history",
+      "family": "history",
+      "initial": 32,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "033_near_tool",
+      "family": "tool",
+      "initial": 33,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "033_near_history",
+      "family": "history",
+      "initial": 33,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "033_far_tool",
+      "family": "tool",
+      "initial": 33,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "033_far_history",
+      "family": "history",
+      "initial": 33,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "034_near_tool",
+      "family": "tool",
+      "initial": 34,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "034_near_history",
+      "family": "history",
+      "initial": 34,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "034_far_tool",
+      "family": "tool",
+      "initial": 34,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "034_far_history",
+      "family": "history",
+      "initial": 34,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "035_near_tool",
+      "family": "tool",
+      "initial": 35,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "035_near_history",
+      "family": "history",
+      "initial": 35,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "035_far_tool",
+      "family": "tool",
+      "initial": 35,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "035_far_history",
+      "family": "history",
+      "initial": 35,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "036_near_tool",
+      "family": "tool",
+      "initial": 36,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "036_near_history",
+      "family": "history",
+      "initial": 36,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "036_far_tool",
+      "family": "tool",
+      "initial": 36,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "036_far_history",
+      "family": "history",
+      "initial": 36,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "037_near_tool",
+      "family": "tool",
+      "initial": 37,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "037_near_history",
+      "family": "history",
+      "initial": 37,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "037_far_tool",
+      "family": "tool",
+      "initial": 37,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "037_far_history",
+      "family": "history",
+      "initial": 37,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "038_near_tool",
+      "family": "tool",
+      "initial": 38,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "038_near_history",
+      "family": "history",
+      "initial": 38,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "038_far_tool",
+      "family": "tool",
+      "initial": 38,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "038_far_history",
+      "family": "history",
+      "initial": 38,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "039_near_tool",
+      "family": "tool",
+      "initial": 39,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "039_near_history",
+      "family": "history",
+      "initial": 39,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "039_far_tool",
+      "family": "tool",
+      "initial": 39,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "039_far_history",
+      "family": "history",
+      "initial": 39,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "040_near_tool",
+      "family": "tool",
+      "initial": 40,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "040_near_history",
+      "family": "history",
+      "initial": 40,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "040_far_tool",
+      "family": "tool",
+      "initial": 40,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "040_far_history",
+      "family": "history",
+      "initial": 40,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "041_near_tool",
+      "family": "tool",
+      "initial": 41,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "041_near_history",
+      "family": "history",
+      "initial": 41,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "041_far_tool",
+      "family": "tool",
+      "initial": 41,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "041_far_history",
+      "family": "history",
+      "initial": 41,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "042_near_tool",
+      "family": "tool",
+      "initial": 42,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "042_near_history",
+      "family": "history",
+      "initial": 42,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "042_far_tool",
+      "family": "tool",
+      "initial": 42,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "042_far_history",
+      "family": "history",
+      "initial": 42,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "043_near_tool",
+      "family": "tool",
+      "initial": 43,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "043_near_history",
+      "family": "history",
+      "initial": 43,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "043_far_tool",
+      "family": "tool",
+      "initial": 43,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "043_far_history",
+      "family": "history",
+      "initial": 43,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "044_near_tool",
+      "family": "tool",
+      "initial": 44,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "044_near_history",
+      "family": "history",
+      "initial": 44,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "044_far_tool",
+      "family": "tool",
+      "initial": 44,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "044_far_history",
+      "family": "history",
+      "initial": 44,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "045_near_tool",
+      "family": "tool",
+      "initial": 45,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "045_near_history",
+      "family": "history",
+      "initial": 45,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "045_far_tool",
+      "family": "tool",
+      "initial": 45,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "045_far_history",
+      "family": "history",
+      "initial": 45,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "046_near_tool",
+      "family": "tool",
+      "initial": 46,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "046_near_history",
+      "family": "history",
+      "initial": 46,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "046_far_tool",
+      "family": "tool",
+      "initial": 46,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "046_far_history",
+      "family": "history",
+      "initial": 46,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "047_near_tool",
+      "family": "tool",
+      "initial": 47,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "047_near_history",
+      "family": "history",
+      "initial": 47,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "047_far_tool",
+      "family": "tool",
+      "initial": 47,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "047_far_history",
+      "family": "history",
+      "initial": 47,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "048_near_tool",
+      "family": "tool",
+      "initial": 48,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "048_near_history",
+      "family": "history",
+      "initial": 48,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "048_far_tool",
+      "family": "tool",
+      "initial": 48,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "048_far_history",
+      "family": "history",
+      "initial": 48,
+      "marker": "amber",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "049_near_tool",
+      "family": "tool",
+      "initial": 49,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "049_near_history",
+      "family": "history",
+      "initial": 49,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "049_far_tool",
+      "family": "tool",
+      "initial": 49,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    },
+    {
+      "key": "049_far_history",
+      "family": "history",
+      "initial": 49,
+      "marker": "violet",
+      "same_target": true,
+      "same_result": true,
+      "same_original_token_hash": true,
+      "changed_token_hash": true
+    }
+  ]
+}

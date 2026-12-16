@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="258" viewBox="0 0 920 258">
+<rect width="920" height="258" rx="12" fill="#f6f8fc"/>
+<g font-family="Arial,sans-serif" font-size="16" fill="#18324b">
+<text x="24" y="34" font-size="18" font-weight="bold">Matched evidence</text>
+<text x="24" y="66">Actual tool</text><text x="24" y="87">return and history</text>
+<g fill="#fff" stroke="#6485a5" stroke-width="1.5">
+<rect x="244" y="26" width="238" height="36" rx="7"/><rect x="244" y="72" width="238" height="36" rx="7"/>
+<rect x="244" y="118" width="238" height="36" rx="7"/><rect x="244" y="164" width="238" height="36" rx="7"/>
+<rect x="244" y="210" width="238" height="36" rx="7"/>
+</g>
+<g text-anchor="middle"><text x="363" y="50">Current only</text><text x="363" y="96">Textual subgoal</text>
+<text x="363" y="142">Full text</text><text x="363" y="188">Structured field</text>
+<text x="363" y="234">Post-return hidden states</text></g>
+<path d="M168 90h28v138h48m-48-92h48m-48 46h48m-48-92h48" fill="none" stroke="#6485a5" stroke-width="1.5"/>
+<path d="M482 44h49v184h-49m0-138h49m-49 46h49m-49 46h49m0-46h49" fill="none" stroke="#6485a5" stroke-width="1.5"/>
+<rect x="580" y="105" width="154" height="62" rx="8" fill="#dceafb" stroke="#4679ae"/>
+<text x="657" y="131" text-anchor="middle">Learned policy</text><text x="657" y="151" text-anchor="middle">+ RGB and state</text>
+<path d="M734 136h34" stroke="#6485a5" stroke-width="1.5"/>
+<rect x="768" y="105" width="130" height="62" rx="8" fill="#dff3e7" stroke="#438661"/>
+<text x="833" y="131" text-anchor="middle">Continuous</text><text x="833" y="151" text-anchor="middle">actions</text>
+</g>
+</svg>

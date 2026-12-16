@@ -18,3 +18,5 @@ Release descriptions will state changes since the previous version, experiment s
 ## Published milestones
 
 [v0.1-concept](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept) and [v0.2-architecture](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.2-architecture) are published. Later versions require the corresponding evidence described above.
+
+[v0.3-prototype](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.3-prototype) records the first paired benchmark and trained direct-action pilot. The later waypoint and independent-task audit are documented in the research log. The project-wide license remains undecided.

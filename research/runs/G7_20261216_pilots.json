@@ -1,0 +1,458 @@
+{
+  "current": {
+    "arm": "current",
+    "split": "validation",
+    "swap_context": false,
+    "checkpoint_sha256": "72520813f2bb29eac589ba7602c230e4f927dcd4c22ecec780204658bdffc9c3",
+    "max_steps": 180,
+    "replan_steps": 1,
+    "release_guard": null,
+    "stable_checks": null,
+    "episodes": [
+      {
+        "key": "024_far_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.2758407970745056,
+          "height_difference": -0.004089482803678046,
+          "success": false
+        },
+        "wrong_target": true,
+        "wall_seconds": 6.938335238024592,
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.010791804001200944,
+          "p95": 0.01101471908041276
+        }
+      },
+      {
+        "key": "024_near_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 89,
+        "outcome": {
+          "xy_error": 0.016171965814966438,
+          "height_difference": 0.0013329432497847238,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.1914215949364007,
+        "policy_latency": {
+          "n": 89,
+          "p50": 0.010781405959278345,
+          "p95": 0.010892820032313465
+        }
+      },
+      {
+        "key": "024_far_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.2758407970745056,
+          "height_difference": -0.004089482803678046,
+          "success": false
+        },
+        "wrong_target": true,
+        "wall_seconds": 6.358732306980528,
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.010764838545583189,
+          "p95": 0.010926761582959443
+        }
+      },
+      {
+        "key": "024_near_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 89,
+        "outcome": {
+          "xy_error": 0.016171965814966438,
+          "height_difference": 0.0013329432497847238,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.1815633319783956,
+        "policy_latency": {
+          "n": 89,
+          "p50": 0.010761940036900342,
+          "p95": 0.010860323929227889
+        }
+      }
+    ]
+  },
+  "structured": {
+    "arm": "structured",
+    "split": "validation",
+    "swap_context": false,
+    "checkpoint_sha256": "5423f9508b0158363b840392b59fe65818b152098343d6eec145329ded8e7a8f",
+    "max_steps": 180,
+    "replan_steps": 1,
+    "release_guard": null,
+    "stable_checks": null,
+    "episodes": [
+      {
+        "key": "024_far_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 164,
+        "outcome": {
+          "xy_error": 0.0595146054889956,
+          "height_difference": 0.01406516531388391,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.3307677609846,
+        "policy_latency": {
+          "n": 164,
+          "p50": 0.011192196980118752,
+          "p95": 0.011326063412707298
+        }
+      },
+      {
+        "key": "024_near_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.04388225872467024,
+          "height_difference": 0.06242456481306613,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.496501276968047,
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011220751504879445,
+          "p95": 0.011331038258504122
+        }
+      },
+      {
+        "key": "024_far_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 164,
+        "outcome": {
+          "xy_error": 0.0595146054889956,
+          "height_difference": 0.01406516531388391,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 5.814348464016803,
+        "policy_latency": {
+          "n": 164,
+          "p50": 0.011195200961083174,
+          "p95": 0.01130254755844362
+        }
+      },
+      {
+        "key": "024_near_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.04388225872467024,
+          "height_difference": 0.06242456481306613,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.478085460024886,
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011164557072333992,
+          "p95": 0.011291365860961378
+        }
+      }
+    ]
+  },
+  "latent": {
+    "arm": "latent",
+    "split": "validation",
+    "swap_context": false,
+    "checkpoint_sha256": "ba219366c04cb6fa2b4f5f776e703d8a685625b3a4d7bfcd50b5cd4d4b8b49bb",
+    "max_steps": 180,
+    "replan_steps": 1,
+    "release_guard": null,
+    "stable_checks": null,
+    "episodes": [
+      {
+        "key": "024_far_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.013845344579531163,
+          "height_difference": 0.01834758336993869,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 7.011954222922213,
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011173317965585738,
+          "p95": 0.011463962425477802
+        }
+      },
+      {
+        "key": "024_near_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.016583056293519985,
+          "height_difference": 0.02092511245913875,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.484369297977537,
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011173527978826314,
+          "p95": 0.011279581289272755
+        }
+      },
+      {
+        "key": "024_far_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.013396033217330634,
+          "height_difference": 0.01847603478239568,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.3954003260005265,
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011153322935570031,
+          "p95": 0.011271980445599183
+        }
+      },
+      {
+        "key": "024_near_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 180,
+        "outcome": {
+          "xy_error": 0.015004373887196026,
+          "height_difference": 0.013074572230679316,
+          "success": false
+        },
+        "wrong_target": false,
+        "wall_seconds": 6.536850553005934,
+        "policy_latency": {
+          "n": 180,
+          "p50": 0.011119697999674827,
+          "p95": 0.01121240818174556
+        }
+      }
+    ]
+  },
+  "guarded_latent": {
+    "arm": "latent",
+    "split": "validation",
+    "swap_context": false,
+    "checkpoint_sha256": "ba219366c04cb6fa2b4f5f776e703d8a685625b3a4d7bfcd50b5cd4d4b8b49bb",
+    "max_steps": 180,
+    "replan_steps": 1,
+    "release_guard": true,
+    "stable_checks": 10,
+    "episodes": [
+      {
+        "key": "024_far_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 110,
+        "outcome": {
+          "xy_error": 0.019927868113044936,
+          "height_difference": 0.005751222234826714,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 4.446110857068561,
+        "first_action": [
+          0.38319677114486694,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995898604393005
+        ],
+        "policy_latency": {
+          "n": 110,
+          "p50": 0.011264262488111854,
+          "p95": 0.011403251107549296
+        }
+      },
+      {
+        "key": "024_near_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 88,
+        "outcome": {
+          "xy_error": 0.016873528948821406,
+          "height_difference": 0.005338224017153781,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.1846878778887913,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995881915092468
+        ],
+        "policy_latency": {
+          "n": 88,
+          "p50": 0.011257573030889034,
+          "p95": 0.01143442992470227
+        }
+      },
+      {
+        "key": "024_far_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 109,
+        "outcome": {
+          "xy_error": 0.019882077396961764,
+          "height_difference": 0.0056332795031264205,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.9336615120992064,
+        "first_action": [
+          0.4214400053024292,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9995959997177124
+        ],
+        "policy_latency": {
+          "n": 109,
+          "p50": 0.011234745034016669,
+          "p95": 0.011355519597418606
+        }
+      },
+      {
+        "key": "024_near_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 87,
+        "outcome": {
+          "xy_error": 0.015721877408438938,
+          "height_difference": 0.005039661822385244,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.1544615569291636,
+        "first_action": [
+          1.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.9994190335273743
+        ],
+        "policy_latency": {
+          "n": 87,
+          "p50": 0.011247350019402802,
+          "p95": 0.011423401616048068
+        }
+      }
+    ]
+  },
+  "text": {
+    "arm": "text",
+    "split": "validation",
+    "swap_context": false,
+    "checkpoint_sha256": "fbd60f02bce5e5de0709b4a49e88f7915837871ef67bf2adfde664c48f69c23b",
+    "max_steps": 180,
+    "replan_steps": 1,
+    "release_guard": null,
+    "stable_checks": null,
+    "episodes": [
+      {
+        "key": "024_far_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 108,
+        "outcome": {
+          "xy_error": 0.020474110389537035,
+          "height_difference": 0.006746939663093476,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 4.4113931430038065,
+        "policy_latency": {
+          "n": 108,
+          "p50": 0.011274308955762535,
+          "p95": 0.011602817208040503
+        }
+      },
+      {
+        "key": "024_near_history",
+        "initial": 24,
+        "family": "history",
+        "steps": 72,
+        "outcome": {
+          "xy_error": 0.03210473740638918,
+          "height_difference": 0.007963067386609013,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 2.6100512569537386,
+        "policy_latency": {
+          "n": 72,
+          "p50": 0.011292787501588464,
+          "p95": 0.011939590302063152
+        }
+      },
+      {
+        "key": "024_far_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 107,
+        "outcome": {
+          "xy_error": 0.02104613514647229,
+          "height_difference": 0.008799240187316926,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.7883613579906523,
+        "policy_latency": {
+          "n": 107,
+          "p50": 0.01127772789914161,
+          "p95": 0.011456727108452469
+        }
+      },
+      {
+        "key": "024_near_tool",
+        "initial": 24,
+        "family": "tool",
+        "steps": 86,
+        "outcome": {
+          "xy_error": 0.024433339612062423,
+          "height_difference": 0.010299306023232369,
+          "success": true
+        },
+        "wrong_target": false,
+        "wall_seconds": 3.0484310450265184,
+        "policy_latency": {
+          "n": 86,
+          "p50": 0.011278064455837011,
+          "p95": 0.011450124264229089
+        }
+      }
+    ]
+  }
+}

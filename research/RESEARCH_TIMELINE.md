@@ -24,3 +24,10 @@ This entry documents a proposal. No ACAA training or closed-loop measurements ar
 - G4_20261216_002 captured 200 executed tool and history contexts. [Aggregate and pair audits](runs/G3_G4_20261216_summary.json).
 - G5_20261216_002 trained four interfaces and saved validation-selected checkpoints. [Training report](runs/G5_20261216_002_training.json).
 - G6pilot_20261216 evaluated one held-out scene. All 16 episodes failed. Further control diagnosis is ongoing.
+
+## 2026-12-16 · Stable control and interface audit
+
+- G7 and G7sub trained waypoint policies. The shared release controller passed the initial validation pilot after unguarded latent release failed.
+- G8 and G9 added task 1 with 20 complete scene pairs per family after four expert failures. G10 captured irrelevant tool metadata for the task-0 test contexts.
+- G11_002 measured live observation-to-action times and verified the frozen agent route. The earlier G11_001 report assembly failed.
+- G12 completed the six-scene validation comparison. G13 trained a last-layer ablation. The fixed two-task test matrix follows.

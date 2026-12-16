@@ -29,8 +29,7 @@ Compare no agent context, an agent-generated subgoal, full available text, struc
 
 Trace one actual tool request and response through the model input. Verify the hidden states were captured after the return. Swap the return while fixing the scene and check that the conditioned action path receives the updated representation. Only closed-loop trials can establish task success.
 
-**Status** — The compatibility gate passed in G1_20261216_008. Paired demonstrations and context capture are complete. Four policy interfaces were trained. A one-scene closed-loop pilot failed across all 16 episodes. Full held-out evaluation remains in progress. The gate used recorded simulator proprioception and a prompted query.
-
+**Status** — The compatibility gate, paired data collection, five interface training runs and validation comparison are complete. A second task supplies an evaluation holdout. The fixed test matrix and ablations are tracked in the [research log](RESEARCH_LOG.md). The textual subgoal is a deterministic rendering of the actual returned descriptor. The guard and its limits are described in [the controller note](WAYPOINT_CONTROLLER.md).
 
 ## Stage gates
 

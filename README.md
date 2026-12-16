@@ -1,16 +1,12 @@
 # Agent-Conditioned Action Adapter
 
-**ACAA** is an open study of how a learned continuous-action policy can use the contextual representations of a robot-use agent after real tool interactions.
+ACAA studies how a learned continuous-action policy can use a robot-use agent's internal representations after an actual tool interaction.
 
-[Concept v0.1](research/CONCEPT_V0.1.md) · [Experiment protocol](research/EXPERIMENT_PROTOCOL.md) · [Research timeline](research/RESEARCH_TIMELINE.md) · [Research log](research/RESEARCH_LOG.md) · [Technical manuscript](paper/main.tex)
-
-## Overview
-
-Robot-use agents interpret goals, call tools and incorporate feedback. A continuous-action policy can consume images, robot state and an explicit instruction. ACAA tests an additional interface that exposes selected contextualized agent states to a learned action adapter.
+[Concept](research/CONCEPT_V0.1.md) · [Technical report](paper/main.tex) · [Benchmark](research/BENCHMARK.md) · [Research timeline](research/RESEARCH_TIMELINE.md) · [Research log](research/RESEARCH_LOG.md) · [中文说明](research/README.zh-CN.md)
 
 ## Research motivation
 
-Imagine two identical views of a table and the same instruction, “Move the customer’s cup to the tray.” A lookup identifies the customer’s cup. If the lookup changes, can the policy switch targets while the image, instruction and robot state stay fixed? This example describes the proposed experiment.
+A robot may see the same two objects and receive the same instruction while a tool result or earlier interaction determines the correct target. This project tests whether a policy can act on that context through a learned interface.
 
 ## Core research question
 
@@ -18,98 +14,73 @@ Imagine two identical views of a table and the same instruction, “Move the cus
 
 ## Architecture
 
-§§§text
-Task + observation + interaction history
-                 |
-          Robot-use agent
-          |             |
-   actual tool call     original language/tool route
-          |
-   returned result -> updated model input
-          |
-   selected contextual hidden states
-          |
-   trainable action adapter <- current image + robot state
-          |
-   continuous action chunk -> controller
-§§§
+![Agent handoff and action adapter](research/figures/architecture.svg)
+
+The frozen Fast-RUA model executes a prompted tool call. The actual return is replayed through the model. The adapter receives selected hidden states, current RGB and proprioception. The waypoint controller produces normalized continuous actions.
 
 ## Agent-to-policy interface
 
-The agent interprets the task and executes registered calls. The policy produces bounded continuous controls from its inputs. The adapter projects selected hidden states and cross-attends to them alongside current visual features. The first model gate reads states after the executed tool return has been reprocessed. External memory becomes available only when supplied to the model.
+![Compared information routes](research/figures/interfaces.svg)
 
-The [compatibility report](research/runs/G1_20261216_008.json) records a prompted native Python tool call, actual execution of a read-only simulator-state query, and a subsequent model forward. Five layers were captured over the tool-return span, with shape 5 × 193 × 2560. This single gate does not establish task reasoning, target selection or manipulation performance.
+All informed interfaces start with the same controlled evidence. The textual subgoal is a deterministic rendering of the returned descriptor. Full text and structured fields are separate baselines. The latent route uses four model layers after the tool return.
 
 ## Research hypotheses
 
-- Context after a real tool return contains information relevant to action selection.
-- A learned adapter can use that information when current observations and instructions are fixed.
-- Under matched evidence, latent conditioning may be competitive with complete text and structured fields.
-- Any efficiency benefit depends on measured end-to-end time, including agent inference and tool execution.
-- A sidecar can preserve the original agent tool and language route, subject to evaluation.
-
-## Related work
-
-[ActMem](https://arxiv.org/abs/2611.25461) already conditions a continuous action expert on latent history-derived memory. [Unified-RUA](https://arxiv.org/abs/2612.16356) integrates tool use and continuous trajectories. [RoboLive](https://arxiv.org/abs/2612.15093) probes VLM internals for action targets. The candidate contribution is a controlled interface study with executed tool returns and paired counterfactual actions. The [related-work review](research/RELATED_WORK.md) discusses other close methods.
+- Context can change the correct action when the current observation is fixed.
+- A learned sidecar can use post-return states for paired manipulation.
+- Text and structured interfaces may perform as well as or better than latent states.
+- End-to-end latency depends on agent generation, tool execution, replay and policy inference.
+- The original agent route can remain available with a frozen backbone.
 
 ## Research roadmap
 
-1. **Proposed** — matched tool and history counterfactual tasks, with negative controls.
-2. **Implemented** — tensor-level adapter, provenance helpers, and pinned Fast-RUA compatibility gate.
-3. **Experimentally validated** — one prompted native tool execution and post-return hidden-state capture on a recorded LIBERO observation.
-4. **Implemented** — two controlled context families, 100 successful scripted demonstrations and 200 actual tool calls. Four policy interfaces have trained checkpoints.
-5. **Ongoing** — held-out closed-loop comparisons, control diagnostics, ablations and the technical report.
+| Status | Evidence |
+|---|---|
+| Proposed | Autonomous tool selection, broader tasks and multiple training seeds |
+| Implemented | Five interfaces, a paired benchmark, waypoint control and a last-layer ablation |
+| Experimentally validated | Prompted tool execution, post-return extraction, trained checkpoints and validation rollouts |
+| Ongoing | Full paired test evaluation and stage-one technical report |
+| Failed | The first direct-action closed-loop pilot and unguarded latent release |
 
 ## Research timeline
 
-The first public commit was recorded on 2026-12-16 at 05:47:29 UTC. [v0.1-concept](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept) preserves the initial proposal. The [timeline](research/RESEARCH_TIMELINE.md) distinguishes proposal, document, commit and run dates.
+The first public commit was [b74ff1c](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/b74ff1cc186e3221397c32abd099b2325c77ca93) on 2026-12-16 at 05:47:29 UTC. The [v0.1-concept release](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept) preserves the initial proposal. See the [timeline](research/RESEARCH_TIMELINE.md) for later evidence.
 
 ## Implementation
 
-The prototype contains a cross-attention action adapter, context records, masked action loss and checkpoint helpers. The real Fast-RUA gate uses a pinned checkpoint and the upstream tool schema and sandbox with a custom read-only dispatcher. The checkpoint is downloaded separately under its own terms. The gate used PyTorch's fallback attention implementation.
+The repository contains the adapter, controlled tool dispatch and provenance capture, training and simulator evaluation. Models, raw images and external assets are acquired separately under their own terms. The agent is prompted to use the controlled tools. The two context families reuse expert demonstrations.
 
 ## Experimental results
 
-The compatibility gate passed on one RTX 4090. One prompted tool call returned recorded simulator proprioception and the replay yielded 33 hidden-state entries. The measured replay forward took 0.279 seconds and peak PyTorch allocated memory was 10.24 GiB. This is a single compatibility measurement. The [paired benchmark](research/BENCHMARK.md) contains 50 initial scenes and two controlled context families. Four policies were trained on fixed splits. The first one-scene closed-loop pilot failed in all 16 episodes, so a full success-rate comparison remains pending.
+G3 and G4 produced 100 successful expert trajectories and 200 real tool calls in task 0. G8 and G9 added a held-out task with 20 complete pairs per context family after four expert failures. The first direct-action pilot failed in all 16 episodes.
 
-![Measured validation losses](research/figures/training_validation.svg)
+The waypoint controller and shared release guard were evaluated on six validation scenes. The latent arm achieved 23 of 24 episode successes. Full test results are being collected. See the [validation summary](research/runs/G12_20261216_validation_summary.json), [training curves](research/figures/waypoint_validation.svg) and [failure analysis](research/NEGATIVE_RESULTS.md).
 
-[Training report](research/runs/G5_20261216_002_training.json) · [Benchmark summary](research/runs/G3_G4_20261216_summary.json)
+In ten live trials per interface, median observation-to-action time was 1.281 s for full text and 1.567 s for latent context. The measurements include actual agent calls and tool dispatch, with replay for the latent route. They exclude camera acquisition and reset. [Timing and regression report](research/runs/G11_20261216_002_interfaces.json)
 
 ## Demo videos
 
-No successful ACAA closed-loop video is available. Future videos will be recorded from actual simulator or robot executions with linked run records.
+Recorded simulator clips will be linked with their run and target identifiers when the paired evaluation is complete. No generated video is used as experimental evidence.
 
 ## Reproduction instructions
 
-Run the CPU unit tests from the repository root.
+Run CPU checks from the repository root.
 
-§§§bash
+```bash
 python -m pip install -e .
 python -m unittest discover -s tests -v
-§§§
+```
 
-For the model gate, prepare a separate Python environment and download the pinned public checkpoint. The weights and upstream harness are not included in this repository.
-
-§§§bash
-bash scripts/setup_backbone.sh
-.venv/bin/python scripts/fetch_backbone.py --output models/Fast-RUA-4B-SFT
-§§§
-
-Use the [Fast-RUA harness](https://github.com/roboterax/Fast-RUA) at revision §ff50c03655fc18ed111396f810a199d93b56a0b9§ and a configured LIBERO runtime to create a scene with §scripts/probe_libero.py§. Then run §scripts/fast_rua_gate.py§ with §--model§, §--harness§, §--scene§ and a new §--output§ directory. Select a verified idle CUDA device before launching. See the [protocol](research/EXPERIMENT_PROTOCOL.md) for the evaluation contract.
+The [benchmark guide](research/BENCHMARK.md) covers the simulator, data capture, training and evaluation. The [controller note](research/WAYPOINT_CONTROLLER.md) describes the shared release guard. Use an idle GPU and separate environments for the pinned agent and simulator. External weights and assets are not included.
 
 ## Citation
 
-Use [CITATION.cff](CITATION.cff) to cite the public concept. The confirmed public author identifier is Lyan-X. No DOI has been assigned.
+Use [CITATION.cff](CITATION.cff) for the public concept. The confirmed public author identifier is Lyan-X. No DOI has been assigned.
 
 ## License
 
-No project-wide code license has been selected. A license will be added after authority to grant it is confirmed. External models, code and datasets retain their respective terms.
+No project-wide license has been selected pending confirmation of licensing authority. Third-party models, software and assets retain their respective terms. See [attribution](research/ATTRIBUTION.md).
 
 ## Acknowledgments
 
-This research builds on the public Fast-RUA and LIBERO ecosystems and the related work cited in the manuscript.
-
-## 中文研究说明
-
-ACAA 研究通用机器人智能体如何将实际工具返回和交互历史形成的内部表征传递给连续动作策略。当前已完成一次 Fast-RUA 原生工具调用与返回后隐藏状态提取验证。已完成配对基准采集和四种接口训练。首次单场景闭环试验全部失败，正在诊断并推进留出场景对照。所有实验状态、失败记录和复现条件见[公开研究日志](research/RESEARCH_LOG.md)。
+This work uses Fast-RUA and LIBERO. Related methods and their overlap are reviewed in [related work](research/RELATED_WORK.md).

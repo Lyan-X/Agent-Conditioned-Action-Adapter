@@ -20,8 +20,16 @@ def canonical_text(row):
     return "\n".join(lines)
 
 
-def vocabulary(records):
-    words = sorted({t for row in records for t in tokens(canonical_text(row))})
+def subgoal_text(row):
+    """Render the observed target descriptor as a complete textual subgoal."""
+    return "Move the black bowl " + row["structured_descriptor"] + " onto the plate."
+
+
+def vocabulary(records, include_subgoal=False):
+    texts = [canonical_text(row) for row in records]
+    if include_subgoal:
+        texts.extend(subgoal_text(row) for row in records)
+    words = sorted({t for text in texts for t in tokens(text)})
     return {"<pad>": 0, "<unk>": 1, **{w: i + 2 for i, w in enumerate(words)}}
 
 
@@ -60,22 +68,22 @@ class Policy(nn.Module):
         self.vision = ImageEncoder(width)
         self.register_buffer("state_mean", torch.zeros(11))
         self.register_buffer("state_std", torch.ones(11))
-        if arm == "text":
+        if arm in ("text", "subgoal"):
             self.context_embedding = nn.Embedding(vocab_size, width, padding_idx=0)
         elif arm == "structured":
             self.context_embedding = nn.Embedding(2, width)
-        elif arm not in ("current", "latent"):
+        elif arm not in ("current", "latent", "latent_last"):
             raise ValueError(arm)
-        self.core = ActionAdapter(hidden_size=hidden_size if arm == "latent" else width,
+        self.core = ActionAdapter(hidden_size=hidden_size if arm in ("latent", "latent_last") else width,
             vision_size=width, state_size=11, width=width, heads=4, decoder_layers=2,
             max_context_layers=4, horizon=8, action_dim=7)
 
     def forward(self, image, state, context=None, mask=None):
         vision = self.vision(image)
         state = (state - self.state_mean) / self.state_std.clamp_min(0.02)
-        if self.arm in ("text", "structured"):
+        if self.arm in ("text", "subgoal", "structured"):
             context = self.context_embedding(context.long())
-        elif self.arm == "latent":
+        elif self.arm in ("latent", "latent_last"):
             context = context.float()
         return self.core(context, vision, state, agent_padding_mask=mask)
 
@@ -86,8 +94,9 @@ def context_bank(rows, arm, directory, vocab):
     if arm == "structured":
         values = [0 if r["structured_descriptor"] == "closer to the plate" else 1 for r in rows]
         return torch.tensor(values, dtype=torch.long).unsqueeze(1), None
-    if arm == "text":
-        encoded = [[vocab.get(t, 1) for t in tokens(canonical_text(r))] for r in rows]
+    if arm in ("text", "subgoal"):
+        render = canonical_text if arm == "text" else subgoal_text
+        encoded = [[vocab.get(t, 1) for t in tokens(render(r))] for r in rows]
         length = max(map(len, encoded))
         bank = torch.zeros(len(rows), length, dtype=torch.long)
         mask = torch.ones(len(rows), length, dtype=torch.bool)
@@ -95,8 +104,12 @@ def context_bank(rows, arm, directory, vocab):
             bank[i, :len(ids)] = torch.tensor(ids)
             mask[i, :len(ids)] = False
         return bank, mask
+    if arm not in ("latent", "latent_last"):
+        raise ValueError(arm)
     loaded = [torch.load(directory / (r["key"] + ".pt"), map_location="cpu", weights_only=True)["states"]
               for r in rows]
+    if arm == "latent_last":
+        loaded = [x[-1:] for x in loaded]
     length = max(x.shape[1] for x in loaded)
     bank = torch.zeros(len(rows), loaded[0].shape[0], length, loaded[0].shape[-1], dtype=loaded[0].dtype)
     mask = torch.ones(len(rows), length, dtype=torch.bool)

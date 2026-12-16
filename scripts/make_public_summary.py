@@ -42,6 +42,10 @@ def main():
                        "image_sha256": pair[0]["image_sha256"], "state_max_abs_difference": state_error,
                        "first_chunk_mean_abs_action_difference": first_action_difference})
     counts = Counter((r["split"], r["family"]) for r in contexts)
+    groups = {}
+    for r in contexts:
+        groups.setdefault((r["split"], r["family"], r["initial"]), set()).add(r["structured_descriptor"])
+    complete = Counter((split, family) for (split, family, _), targets in groups.items() if len(targets) == 2)
     report = {
         "demo_run": args.demos.name, "context_run": args.contexts.name,
         "suite": dm["suite"], "task": dm["task"], "expert": dm["expert"],
@@ -52,6 +56,8 @@ def main():
         "demonstrations": len(demos), "expert_successes": sum(r["outcome"]["success"] for r in demos),
         "scenes": len(audits), "context_calls": len(contexts), "context_failures": len(cm["failures"]),
         "context_counts": {f"{s}/{f}": n for (s, f), n in sorted(counts.items())},
+        "complete_pairs": {f"{s}/{f}": n for (s, f), n in sorted(complete.items())},
+        "context_failure_reasons": dict(Counter(r["reason"] for r in cm["failures"])),
         "expert_xy_error_metres": stats([r["outcome"]["xy_error"] for r in demos]),
         "agent_seconds": stats([r["agent_seconds"] for r in contexts]),
         "replay_seconds": stats([r["replay_seconds"] for r in contexts]),

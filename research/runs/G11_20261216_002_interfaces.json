@@ -1,0 +1,1154 @@
+{
+  "seed": 7,
+  "summary": {
+    "current": {
+      "agent_seconds": {
+        "n": 10,
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "tool_seconds": {
+        "n": 10,
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "interface_seconds": {
+        "n": 10,
+        "p50": 0.0,
+        "p95": 0.0
+      },
+      "action_seconds": {
+        "n": 10,
+        "p50": 0.0029604100272990763,
+        "p95": 0.0032404767174739387
+      },
+      "observation_to_action_seconds": {
+        "n": 10,
+        "p50": 0.002967102511320263,
+        "p95": 0.0032476724707521496
+      }
+    },
+    "subgoal": {
+      "agent_seconds": {
+        "n": 10,
+        "p50": 1.2764574715401977,
+        "p95": 1.3896614096767734
+      },
+      "tool_seconds": {
+        "n": 10,
+        "p50": 8.964096195995808e-05,
+        "p95": 0.0002533347578719258
+      },
+      "interface_seconds": {
+        "n": 10,
+        "p50": 9.293400216847658e-05,
+        "p95": 0.0001686006668023764
+      },
+      "action_seconds": {
+        "n": 10,
+        "p50": 0.0032733334810473025,
+        "p95": 0.0034209503210149705
+      },
+      "observation_to_action_seconds": {
+        "n": 10,
+        "p50": 1.2800288434955291,
+        "p95": 1.3933928863436449
+      }
+    },
+    "text": {
+      "agent_seconds": {
+        "n": 10,
+        "p50": 1.2773556595202535,
+        "p95": 1.3838272302877157
+      },
+      "tool_seconds": {
+        "n": 10,
+        "p50": 8.921755943447351e-05,
+        "p95": 0.00023876854102127242
+      },
+      "interface_seconds": {
+        "n": 10,
+        "p50": 0.00016362499445676804,
+        "p95": 0.00019503795774653552
+      },
+      "action_seconds": {
+        "n": 10,
+        "p50": 0.0032418755581602454,
+        "p95": 0.0034194539592135695
+      },
+      "observation_to_action_seconds": {
+        "n": 10,
+        "p50": 1.2808652579551563,
+        "p95": 1.387582098256098
+      }
+    },
+    "structured": {
+      "agent_seconds": {
+        "n": 10,
+        "p50": 1.2784434399800375,
+        "p95": 1.3854339349723888
+      },
+      "tool_seconds": {
+        "n": 10,
+        "p50": 9.205698734149337e-05,
+        "p95": 0.00018609347171150148
+      },
+      "interface_seconds": {
+        "n": 10,
+        "p50": 7.206748705357313e-05,
+        "p95": 8.772457949817181e-05
+      },
+      "action_seconds": {
+        "n": 10,
+        "p50": 0.003165455535054207,
+        "p95": 0.003387140901759267
+      },
+      "observation_to_action_seconds": {
+        "n": 10,
+        "p50": 1.2817173289950006,
+        "p95": 1.3888949536310975
+      }
+    },
+    "latent": {
+      "agent_seconds": {
+        "n": 10,
+        "p50": 1.349289491015952,
+        "p95": 1.6192347298143428
+      },
+      "tool_seconds": {
+        "n": 10,
+        "p50": 8.287903619930148e-05,
+        "p95": 0.00018362210248596967
+      },
+      "interface_seconds": {
+        "n": 10,
+        "p50": 0.213533828034997,
+        "p95": 0.2165297627216205
+      },
+      "action_seconds": {
+        "n": 10,
+        "p50": 0.0032018040074035525,
+        "p95": 0.034264750196598415
+      },
+      "observation_to_action_seconds": {
+        "n": 10,
+        "p50": 1.5670245770015754,
+        "p95": 1.8686022568843321
+      }
+    }
+  },
+  "records": [
+    {
+      "arm": "latent",
+      "key": "024_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.8083925880491734,
+      "tool_seconds": 8.06199386715889e-06,
+      "interface_seconds": 0.2141168749658391,
+      "action_seconds": 0.05949893803335726,
+      "observation_to_action_seconds": 2.082358767045662,
+      "peak_allocated_bytes_all_resident": 9284660736,
+      "action": [
+        0.4214400053024292,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995959997177124
+      ],
+      "adapter_step_checked": true
+    },
+    {
+      "arm": "current",
+      "key": "024_far_tool",
+      "family": "tool",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.003413966973312199,
+      "observation_to_action_seconds": 0.0034217500360682607,
+      "peak_allocated_bytes_all_resident": 9138695168,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9996563792228699
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "024_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.2121226489543915,
+      "tool_seconds": 8.61496664583683e-06,
+      "interface_seconds": 6.314192432910204e-05,
+      "action_seconds": 0.0031335700768977404,
+      "observation_to_action_seconds": 1.2153747209813446,
+      "peak_allocated_bytes_all_resident": 9262884352,
+      "action": [
+        0.3540906310081482,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998301863670349
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "024_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.1993075370555744,
+      "tool_seconds": 8.25605820864439e-06,
+      "interface_seconds": 0.00021777802612632513,
+      "action_seconds": 0.0033987100468948483,
+      "observation_to_action_seconds": 1.202989456942305,
+      "peak_allocated_bytes_all_resident": 9263468032,
+      "action": [
+        0.3640061616897583,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9997578859329224
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "024_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.1963994280667976,
+      "tool_seconds": 7.465016096830368e-06,
+      "interface_seconds": 0.00018149602692574263,
+      "action_seconds": 0.003268640022724867,
+      "observation_to_action_seconds": 1.1998984270030633,
+      "peak_allocated_bytes_all_resident": 9262884352,
+      "action": [
+        0.4461878538131714,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994640946388245
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "024_near_tool",
+      "family": "tool",
+      "agent_seconds": 1.203580603003502,
+      "tool_seconds": 1.97970075532794e-05,
+      "interface_seconds": 0.00016092800069600344,
+      "action_seconds": 0.0033349699806421995,
+      "observation_to_action_seconds": 1.2071557899471372,
+      "peak_allocated_bytes_all_resident": 9263468032,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9991447925567627
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "024_near_tool",
+      "family": "tool",
+      "agent_seconds": 1.203428135951981,
+      "tool_seconds": 8.60204454511404e-06,
+      "interface_seconds": 7.163395639508963e-05,
+      "action_seconds": 0.0033379109809175134,
+      "observation_to_action_seconds": 1.2069045869866386,
+      "peak_allocated_bytes_all_resident": 9262884352,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998573064804077
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "024_near_tool",
+      "family": "tool",
+      "agent_seconds": 1.2073411049786955,
+      "tool_seconds": 9.55001451075077e-06,
+      "interface_seconds": 8.378096390515566e-05,
+      "action_seconds": 0.0033343619434162974,
+      "observation_to_action_seconds": 1.2108497800072655,
+      "peak_allocated_bytes_all_resident": 9263468032,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9997944235801697
+      ]
+    },
+    {
+      "arm": "latent",
+      "key": "024_near_tool",
+      "family": "tool",
+      "agent_seconds": 1.2048154450021684,
+      "tool_seconds": 8.30506905913353e-06,
+      "interface_seconds": 0.20962196204345673,
+      "action_seconds": 0.0032026420813053846,
+      "observation_to_action_seconds": 1.4177053540479392,
+      "peak_allocated_bytes_all_resident": 9301839872,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994190335273743
+      ]
+    },
+    {
+      "arm": "current",
+      "key": "024_near_tool",
+      "family": "tool",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.002941744984127581,
+      "observation_to_action_seconds": 0.002949147019535303,
+      "peak_allocated_bytes_all_resident": 9138695168,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9996563792228699
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "025_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.2046955610858276,
+      "tool_seconds": 1.8273014575242996e-05,
+      "interface_seconds": 6.40740618109703e-05,
+      "action_seconds": 0.003162453998811543,
+      "observation_to_action_seconds": 1.2079830990405753,
+      "peak_allocated_bytes_all_resident": 9263468032,
+      "action": [
+        0.7005751132965088,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998461604118347
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "025_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.207394611905329,
+      "tool_seconds": 1.0380987077951431e-05,
+      "interface_seconds": 0.00018238299526274204,
+      "action_seconds": 0.0034407569328323007,
+      "observation_to_action_seconds": 1.2110940749989823,
+      "peak_allocated_bytes_all_resident": 9262884352,
+      "action": [
+        0.683104395866394,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.999476432800293
+      ]
+    },
+    {
+      "arm": "current",
+      "key": "025_far_tool",
+      "family": "tool",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.0029790750704705715,
+      "observation_to_action_seconds": 0.002985058003105223,
+      "peak_allocated_bytes_all_resident": 9138695168,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995242357254028
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "025_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.209858073038049,
+      "tool_seconds": 7.953960448503494e-06,
+      "interface_seconds": 7.892493158578873e-05,
+      "action_seconds": 0.0033431960036978126,
+      "observation_to_action_seconds": 1.213338437024504,
+      "peak_allocated_bytes_all_resident": 9263468032,
+      "action": [
+        0.6679120659828186,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9997913241386414
+      ]
+    },
+    {
+      "arm": "latent",
+      "key": "025_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.2055610310053453,
+      "tool_seconds": 7.585040293633938e-06,
+      "interface_seconds": 0.208726956974715,
+      "action_seconds": 0.003249353962019086,
+      "observation_to_action_seconds": 1.4175912210484967,
+      "peak_allocated_bytes_all_resident": 9301839872,
+      "action": [
+        0.6171083450317383,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995695948600769
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "025_near_tool",
+      "family": "tool",
+      "agent_seconds": 1.2088679160224274,
+      "tool_seconds": 9.500072337687016e-06,
+      "interface_seconds": 8.31099459901452e-05,
+      "action_seconds": 0.003263039980083704,
+      "observation_to_action_seconds": 1.2122769129928201,
+      "peak_allocated_bytes_all_resident": 9263468032,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998102188110352
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "025_near_tool",
+      "family": "tool",
+      "agent_seconds": 1.2077987779630348,
+      "tool_seconds": 6.860936991870403e-06,
+      "interface_seconds": 0.0001473840093240142,
+      "action_seconds": 0.0032842460786923766,
+      "observation_to_action_seconds": 1.211285377969034,
+      "peak_allocated_bytes_all_resident": 9262884352,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9991359710693359
+      ]
+    },
+    {
+      "arm": "current",
+      "key": "025_near_tool",
+      "family": "tool",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.0030047090258449316,
+      "observation_to_action_seconds": 0.0030106210615485907,
+      "peak_allocated_bytes_all_resident": 9138695168,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995242357254028
+      ]
+    },
+    {
+      "arm": "latent",
+      "key": "025_near_tool",
+      "family": "tool",
+      "agent_seconds": 1.2009096619440243,
+      "tool_seconds": 6.438931450247765e-06,
+      "interface_seconds": 0.20818412397056818,
+      "action_seconds": 0.003057154011912644,
+      "observation_to_action_seconds": 1.412201244966127,
+      "peak_allocated_bytes_all_resident": 9301839872,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.999506413936615
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "025_near_tool",
+      "family": "tool",
+      "agent_seconds": 1.2064770290162414,
+      "tool_seconds": 7.970025762915611e-06,
+      "interface_seconds": 7.080507930368185e-05,
+      "action_seconds": 0.0034274199279025197,
+      "observation_to_action_seconds": 1.2100383390206844,
+      "peak_allocated_bytes_all_resident": 9262884352,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998531937599182
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "026_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.2076135700335726,
+      "tool_seconds": 9.78400930762291e-06,
+      "interface_seconds": 7.678498513996601e-05,
+      "action_seconds": 0.003172812983393669,
+      "observation_to_action_seconds": 1.2109270700020716,
+      "peak_allocated_bytes_all_resident": 9262884352,
+      "action": [
+        0.47095805406570435,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9997625946998596
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "026_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.2070031450130045,
+      "tool_seconds": 7.416936568915844e-06,
+      "interface_seconds": 0.0001449580304324627,
+      "action_seconds": 0.003071228042244911,
+      "observation_to_action_seconds": 1.21027267689351,
+      "peak_allocated_bytes_all_resident": 9262884352,
+      "action": [
+        0.5081552267074585,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994401931762695
+      ]
+    },
+    {
+      "arm": "latent",
+      "key": "026_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.202561182086356,
+      "tool_seconds": 7.841037586331367e-06,
+      "interface_seconds": 0.20966617506928742,
+      "action_seconds": 0.0031646479619666934,
+      "observation_to_action_seconds": 1.415445921011269,
+      "peak_allocated_bytes_all_resident": 9301450752,
+      "action": [
+        0.4851338267326355,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995694756507874
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "026_far_tool",
+      "family": "tool",
+      "agent_seconds": 1.1986778270220384,
+      "tool_seconds": 7.466995157301426e-06,
+      "interface_seconds": 6.444600876420736e-05,
+      "action_seconds": 0.0030068239429965615,
+      "observation_to_action_seconds": 1.2018023470882326,
+      "peak_allocated_bytes_all_resident": 9262884352,
+      "action": [
+        0.4789319634437561,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998237490653992
+      ]
+    },
+    {
+      "arm": "current",
+      "key": "026_far_tool",
+      "family": "tool",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.002852377947419882,
+      "observation_to_action_seconds": 0.002858127001672983,
+      "peak_allocated_bytes_all_resident": 9138695168,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995846152305603
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "024_far_history",
+      "family": "history",
+      "agent_seconds": 1.3447642310056835,
+      "tool_seconds": 0.0001840749755501747,
+      "interface_seconds": 7.525109685957432e-05,
+      "action_seconds": 0.002993035945110023,
+      "observation_to_action_seconds": 1.3480599370086566,
+      "peak_allocated_bytes_all_resident": 9262591488,
+      "action": [
+        0.3540906310081482,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998301863670349
+      ]
+    },
+    {
+      "arm": "latent",
+      "key": "024_far_history",
+      "family": "history",
+      "agent_seconds": 1.3468645520042628,
+      "tool_seconds": 0.00018207496032118797,
+      "interface_seconds": 0.2153813550248742,
+      "action_seconds": 0.0032682869350537658,
+      "observation_to_action_seconds": 1.5657467549899593,
+      "peak_allocated_bytes_all_resident": 9317124096,
+      "action": [
+        0.38319677114486694,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995898604393005
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "024_far_history",
+      "family": "history",
+      "agent_seconds": 1.3469125410774723,
+      "tool_seconds": 0.00017978600226342678,
+      "interface_seconds": 0.00016030494589358568,
+      "action_seconds": 0.0031424190383404493,
+      "observation_to_action_seconds": 1.3504451379412785,
+      "peak_allocated_bytes_all_resident": 9262593024,
+      "action": [
+        0.4288068413734436,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994821548461914
+      ]
+    },
+    {
+      "arm": "current",
+      "key": "024_far_history",
+      "family": "history",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.0028525880770757794,
+      "observation_to_action_seconds": 0.0028583339881151915,
+      "peak_allocated_bytes_all_resident": 9138696704,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9996563792228699
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "024_far_history",
+      "family": "history",
+      "agent_seconds": 1.3430568700423464,
+      "tool_seconds": 0.0002742350334301591,
+      "interface_seconds": 9.541003964841366e-05,
+      "action_seconds": 0.0032383439829573035,
+      "observation_to_action_seconds": 1.3467192499665543,
+      "peak_allocated_bytes_all_resident": 9262649344,
+      "action": [
+        0.3640061616897583,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9997578859329224
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "024_near_history",
+      "family": "history",
+      "agent_seconds": 1.387901221984066,
+      "tool_seconds": 0.00018774496857076883,
+      "interface_seconds": 8.774804882705212e-05,
+      "action_seconds": 0.003266107989475131,
+      "observation_to_action_seconds": 1.3914963509887457,
+      "peak_allocated_bytes_all_resident": 9262593024,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998573064804077
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "024_near_history",
+      "family": "history",
+      "agent_seconds": 1.3887360088992864,
+      "tool_seconds": 0.00028702698182314634,
+      "interface_seconds": 0.0002053920179605484,
+      "action_seconds": 0.003393416991457343,
+      "observation_to_action_seconds": 1.3926963600097224,
+      "peak_allocated_bytes_all_resident": 9262649344,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9991940855979919
+      ]
+    },
+    {
+      "arm": "latent",
+      "key": "024_near_history",
+      "family": "history",
+      "agent_seconds": 1.388041791971773,
+      "tool_seconds": 0.00016527902334928513,
+      "interface_seconds": 0.21376001101452857,
+      "action_seconds": 0.003115698928013444,
+      "observation_to_action_seconds": 1.6051264780107886,
+      "peak_allocated_bytes_all_resident": 9317316608,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995881915092468
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "024_near_history",
+      "family": "history",
+      "agent_seconds": 1.3921661650529131,
+      "tool_seconds": 0.00022778997663408518,
+      "interface_seconds": 0.0001084950054064393,
+      "action_seconds": 0.003439146908931434,
+      "observation_to_action_seconds": 1.3959966209949926,
+      "peak_allocated_bytes_all_resident": 9262649344,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9997944235801697
+      ]
+    },
+    {
+      "arm": "current",
+      "key": "024_near_history",
+      "family": "history",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.003028433071449399,
+      "observation_to_action_seconds": 0.0030349110020324588,
+      "peak_allocated_bytes_all_resident": 9138696704,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9996563792228699
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "025_far_history",
+      "family": "history",
+      "agent_seconds": 1.355511020985432,
+      "tool_seconds": 0.0001808319939300418,
+      "interface_seconds": 9.455194231122732e-05,
+      "action_seconds": 0.0031064581125974655,
+      "observation_to_action_seconds": 1.3589404469821602,
+      "peak_allocated_bytes_all_resident": 9262649344,
+      "action": [
+        0.6679120659828186,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9997913241386414
+      ]
+    },
+    {
+      "arm": "latent",
+      "key": "025_far_history",
+      "family": "history",
+      "agent_seconds": 1.3524249999318272,
+      "tool_seconds": 0.00018370000179857016,
+      "interface_seconds": 0.21614331402815878,
+      "action_seconds": 0.0034229650627821684,
+      "observation_to_action_seconds": 1.5722294519655406,
+      "peak_allocated_bytes_all_resident": 9316852736,
+      "action": [
+        0.5948507785797119,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995839595794678
+      ]
+    },
+    {
+      "arm": "current",
+      "key": "025_far_history",
+      "family": "history",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.0029977100202813745,
+      "observation_to_action_seconds": 0.003005490987561643,
+      "peak_allocated_bytes_all_resident": 9138696704,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995242357254028
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "025_far_history",
+      "family": "history",
+      "agent_seconds": 1.349538099952042,
+      "tool_seconds": 0.00017697399016469717,
+      "interface_seconds": 7.250101771205664e-05,
+      "action_seconds": 0.003223415929824114,
+      "observation_to_action_seconds": 1.3530528409173712,
+      "peak_allocated_bytes_all_resident": 9262649344,
+      "action": [
+        0.7005751132965088,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998461604118347
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "025_far_history",
+      "family": "history",
+      "agent_seconds": 1.3488918929360807,
+      "tool_seconds": 0.00016524898819625378,
+      "interface_seconds": 0.00016536598559468985,
+      "action_seconds": 0.003215111093595624,
+      "observation_to_action_seconds": 1.3524815309792757,
+      "peak_allocated_bytes_all_resident": 9262593024,
+      "action": [
+        0.6622767448425293,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994943141937256
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "025_near_history",
+      "family": "history",
+      "agent_seconds": 1.386600041994825,
+      "tool_seconds": 0.00017608306370675564,
+      "interface_seconds": 0.00010497297625988722,
+      "action_seconds": 0.003283626982010901,
+      "observation_to_action_seconds": 1.3902105439919978,
+      "peak_allocated_bytes_all_resident": 9262649344,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998102188110352
+      ]
+    },
+    {
+      "arm": "current",
+      "key": "025_near_history",
+      "family": "history",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.00288508296944201,
+      "observation_to_action_seconds": 0.0028908710228279233,
+      "peak_allocated_bytes_all_resident": 9138696704,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995242357254028
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "025_near_history",
+      "family": "history",
+      "agent_seconds": 1.3824183619581163,
+      "tool_seconds": 0.00016584096010774374,
+      "interface_seconds": 7.290695793926716e-05,
+      "action_seconds": 0.0030128570506349206,
+      "observation_to_action_seconds": 1.3857154679717496,
+      "peak_allocated_bytes_all_resident": 9262593024,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998531937599182
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "025_near_history",
+      "family": "history",
+      "agent_seconds": 1.377827611984685,
+      "tool_seconds": 0.0001650169724598527,
+      "interface_seconds": 0.00017219595611095428,
+      "action_seconds": 0.003126799943856895,
+      "observation_to_action_seconds": 1.3813313338905573,
+      "peak_allocated_bytes_all_resident": 9262649344,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9991920590400696
+      ]
+    },
+    {
+      "arm": "latent",
+      "key": "025_near_history",
+      "family": "history",
+      "agent_seconds": 1.3870683549903333,
+      "tool_seconds": 0.0001835268922150135,
+      "interface_seconds": 0.216845948016271,
+      "action_seconds": 0.0032009659335017204,
+      "observation_to_action_seconds": 1.6073443000204861,
+      "peak_allocated_bytes_all_resident": 9317316608,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995256662368774
+      ]
+    },
+    {
+      "arm": "text",
+      "key": "026_far_history",
+      "family": "history",
+      "agent_seconds": 1.3482756719458848,
+      "tool_seconds": 0.00015863811131566763,
+      "interface_seconds": 0.00016188400331884623,
+      "action_seconds": 0.0030686419922858477,
+      "observation_to_action_seconds": 1.3517132180277258,
+      "peak_allocated_bytes_all_resident": 9262649344,
+      "action": [
+        0.49072474241256714,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994596242904663
+      ]
+    },
+    {
+      "arm": "latent",
+      "key": "026_far_history",
+      "family": "history",
+      "agent_seconds": 1.3517144300276414,
+      "tool_seconds": 0.00015745300333946943,
+      "interface_seconds": 0.2133076450554654,
+      "action_seconds": 0.003075613989494741,
+      "observation_to_action_seconds": 1.5683023990131915,
+      "peak_allocated_bytes_all_resident": 9316852736,
+      "action": [
+        0.46530425548553467,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995636343955994
+      ]
+    },
+    {
+      "arm": "structured",
+      "key": "026_far_history",
+      "family": "history",
+      "agent_seconds": 1.3509310430381447,
+      "tool_seconds": 0.00018008006736636162,
+      "interface_seconds": 8.769589476287365e-05,
+      "action_seconds": 0.0031684570712968707,
+      "observation_to_action_seconds": 1.3544180039316416,
+      "peak_allocated_bytes_all_resident": 9262649344,
+      "action": [
+        0.4789319634437561,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9998237490653992
+      ]
+    },
+    {
+      "arm": "subgoal",
+      "key": "026_far_history",
+      "family": "history",
+      "agent_seconds": 1.3529363468987867,
+      "tool_seconds": 0.00016949791461229324,
+      "interface_seconds": 9.131606202572584e-05,
+      "action_seconds": 0.0030901440186426044,
+      "observation_to_action_seconds": 1.3563351110788062,
+      "peak_allocated_bytes_all_resident": 9262593024,
+      "action": [
+        0.47095805406570435,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9997625946998596
+      ]
+    },
+    {
+      "arm": "current",
+      "key": "026_far_history",
+      "family": "history",
+      "agent_seconds": 0.0,
+      "tool_seconds": 0.0,
+      "interface_seconds": 0.0,
+      "action_seconds": 0.00289646303281188,
+      "observation_to_action_seconds": 0.0029024180257692933,
+      "peak_allocated_bytes_all_resident": 9138696704,
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995846152305603
+      ]
+    }
+  ],
+  "failures": [],
+  "regression": {
+    "parameter_sha256_before": "770e060e84793960525a864c9e6869e38181e719c1705ad5c601fae629d618eb",
+    "parameter_sha256_after": "770e060e84793960525a864c9e6869e38181e719c1705ad5c601fae629d618eb",
+    "parameters_unchanged": true,
+    "fixed_logits_max_abs_difference": 0.0,
+    "fixed_tool_generation_identical": true,
+    "adapter_step_has_gradients_and_no_agent_gradients": true
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "scope": "In-memory observation to first action, loaded models; excludes camera acquisition and reset. Text subgoals are deterministic renderings. All models are resident."
+}

@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-message: "If you use the public concept or research record, cite this project version."
+message: "If you use this research record, cite the corresponding project version."
 title: "Agent-Conditioned Action Adapter"
-version: "0.1-concept"
+version: "0.4-benchmark"
 authors:
   - name: "Lyan-X"
 url: "https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter"
 abstract: >-
   An open research project exploring direct interfaces between general-purpose
-  robot-use agents and learned continuous-action policies. Concept v0.1. The cited release documents the initial proposal.
+  robot-use agents and learned continuous-action policies. The cited version documents the public benchmark and interface prototype.

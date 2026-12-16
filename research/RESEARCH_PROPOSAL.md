@@ -1,6 +1,6 @@
 # ACAA Research Proposal
 
-**Status:** proposed interface study. A prompted Fast-RUA compatibility gate passed in G1_20261216_008. Manipulation performance remains untested.
+**Status:** this document preserves the original proposal. The [research log](RESEARCH_LOG.md) and [benchmark](BENCHMARK.md) record subsequent experiments.
 
 ## Question
 

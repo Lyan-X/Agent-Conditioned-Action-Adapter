@@ -1,0 +1,227 @@
+{
+  "demo_run": "G8_20261216_003",
+  "context_run": "G9_20261216_001",
+  "suite": "libero_spatial",
+  "task": 1,
+  "expert": "privileged simulator pose and Cartesian servo",
+  "policy_observations": "RGB and 9D proprioception only",
+  "demo_manifest_sha256": "8ab4970fea99dec8e1180900f8f1c7f8b13e25a8dcd1b8ed312087e5e4f633a3",
+  "context_manifest_sha256": "97bd041e55189e15bbbb51ba01ef0dc561aecda87985c3f3dc0c60cca2b4d080",
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "layers": [
+    8,
+    16,
+    24,
+    32
+  ],
+  "demonstrations": 48,
+  "expert_successes": 44,
+  "scenes": 24,
+  "context_calls": 88,
+  "context_failures": 4,
+  "context_counts": {
+    "test/history": 44,
+    "test/tool": 44
+  },
+  "complete_pairs": {
+    "test/history": 20,
+    "test/tool": 20
+  },
+  "context_failure_reasons": {
+    "expert_failure": 4
+  },
+  "expert_xy_error_metres": {
+    "n": 48,
+    "median": 0.00531290507766085,
+    "p95": 0.012264830314381706,
+    "maximum": 0.014205618810177121
+  },
+  "agent_seconds": {
+    "n": 88,
+    "median": 1.351221653050743,
+    "p95": 1.3970031255623325,
+    "maximum": 3.1151172820245847
+  },
+  "replay_seconds": {
+    "n": 88,
+    "median": 0.2138030685018748,
+    "p95": 0.21775798703893087,
+    "maximum": 0.2802137259859592
+  },
+  "pair_audits": [
+    {
+      "initial": 0,
+      "split": "test",
+      "image_sha256": "bad61460987524896596210259c6ead6fa03081da88c6dbc2e0d25d5e6290838",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.3318701386451721
+    },
+    {
+      "initial": 1,
+      "split": "test",
+      "image_sha256": "f599b458aa5370be0a42551aa3437fd96f6ece4e6f613e1d7566190237672cc5",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.2699982523918152
+    },
+    {
+      "initial": 2,
+      "split": "test",
+      "image_sha256": "6ac57f043a4630c6e9406d0499c849a888ea15001a462727d8d7ba651838c246",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.27563807368278503
+    },
+    {
+      "initial": 3,
+      "split": "test",
+      "image_sha256": "7b5e0198bafa82bc68125a63be83a30c3dd9f26da72cdd692f50db4db77355de",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.3240571618080139
+    },
+    {
+      "initial": 4,
+      "split": "test",
+      "image_sha256": "2c1346294a32de00ac4c9eabb42e2405d6e7ae88a7dde6ac59973b853bb07f5a",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.26228955388069153
+    },
+    {
+      "initial": 5,
+      "split": "test",
+      "image_sha256": "ec6e65cb308c4077170743d2da1cb8a55810f8b107ace68617cda3e158294420",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.3285236358642578
+    },
+    {
+      "initial": 6,
+      "split": "test",
+      "image_sha256": "6dbdca0ee45cf99dcfb04a739101a0b4878e5bd954fdc4be530d144c4b0c0d21",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.23481591045856476
+    },
+    {
+      "initial": 7,
+      "split": "test",
+      "image_sha256": "46dac57b7bd8fd7b469edc66fa7f465985a046bdbe4bc82af734b88e94af35ca",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.289980947971344
+    },
+    {
+      "initial": 8,
+      "split": "test",
+      "image_sha256": "0097b3b69c215d66482e11f7c65d8ea9d90d29f264c8cdc48552333cbbd6819a",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.3100082278251648
+    },
+    {
+      "initial": 9,
+      "split": "test",
+      "image_sha256": "a10562789088b43b1f3b8fb0d15098ca68ff14c44812973abd0fb0c962f855e2",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.3051024079322815
+    },
+    {
+      "initial": 10,
+      "split": "test",
+      "image_sha256": "4ed95e19347f908cedf9d9981e29e884d74391da5ec6f2eebbaca6b01ba8618c",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.256621390581131
+    },
+    {
+      "initial": 11,
+      "split": "test",
+      "image_sha256": "bd32b309a7ac74e6513adb9f19e4391aac0c012a998dc986e0d8a2de9464c54c",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.26517289876937866
+    },
+    {
+      "initial": 12,
+      "split": "test",
+      "image_sha256": "9bacf8c6fe024c1cdf1707f5bae26444a0414daf692493cfdba96438556f0809",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.2513454556465149
+    },
+    {
+      "initial": 13,
+      "split": "test",
+      "image_sha256": "fb4b9ed6deac9cae1d07d2359b4188b24e1c2ae7ed61bfa8113e0bbdfc64d643",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.28111106157302856
+    },
+    {
+      "initial": 14,
+      "split": "test",
+      "image_sha256": "b68b0b00621d9086c3893bf39a07a5820dcc3c7adb4f4ebbf4597951f0df4bae",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.2517940104007721
+    },
+    {
+      "initial": 15,
+      "split": "test",
+      "image_sha256": "1d0d1690e5e44fd9b5a967578c7cfa02cd23bd09d931af13681f347b584e257b",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.29198119044303894
+    },
+    {
+      "initial": 16,
+      "split": "test",
+      "image_sha256": "c97103de888ce459ac6a7d8b9ebdb0c8ad0bf6fee02ac7c93190aee0af94fc2d",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.3163645565509796
+    },
+    {
+      "initial": 17,
+      "split": "test",
+      "image_sha256": "cb4efd3c2014e333f32a3bee990e37dd1ef3c567bf0a52d372d7a03c2b582fbd",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.27074354887008667
+    },
+    {
+      "initial": 18,
+      "split": "test",
+      "image_sha256": "5c37b78819c1582e16895884bc9696be29ca1fa57c1de08b71b031388af20445",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.2707487642765045
+    },
+    {
+      "initial": 19,
+      "split": "test",
+      "image_sha256": "c2d8e548bd18db72bfc00be49cb3e2c8b95cddd531df461e4c3a85b9b07b3999",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.28179219365119934
+    },
+    {
+      "initial": 20,
+      "split": "test",
+      "image_sha256": "d14f485bd310b3668e357f1310f26dd793bb2428c7f6184fa3bdb8e7878685ba",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.2899567186832428
+    },
+    {
+      "initial": 21,
+      "split": "test",
+      "image_sha256": "937ee60adaf3b0922728454362a17cd7200db6179dbd86060fa540bfbb7db237",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.30574125051498413
+    },
+    {
+      "initial": 22,
+      "split": "test",
+      "image_sha256": "46df26c0594440852d0c1968a2a1670bb7e98a63fc61403158d173016c19ac37",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.2623111605644226
+    },
+    {
+      "initial": 23,
+      "split": "test",
+      "image_sha256": "47b17bf6cfc9f3db7bb8ebd5fea266999379da727ff547d439d8950a82470ee9",
+      "state_max_abs_difference": 0.0,
+      "first_chunk_mean_abs_action_difference": 0.30883365869522095
+    }
+  ],
+  "limitations": [
+    "One LIBERO-Spatial task and one scene family. Splits hold out initial states.",
+    "Expert actions use privileged simulator object poses. Policies receive RGB and proprioception.",
+    "The lookup and inspection tools use a controlled scene catalog and assignment registry.",
+    "No third-party images, weights or raw simulator assets are included."
+  ]
+}

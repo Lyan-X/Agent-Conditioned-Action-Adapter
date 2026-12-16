@@ -37,4 +37,4 @@ Keep the original language/tool route available. Validate model hashes, fixed-in
 
 ## Compatibility evidence
 
-The Fast-RUA gate captured layers 0, 8, 16, 24 and 32 over the executed tool-return span. The resulting tensor has shape [5, 193, 2560] for the single recorded trial. See [the run report](runs/G1_20261216_008.json). The state vector for the scripted simulator work contains end-effector position, quaternion and two gripper positions. Image encoding and policy training remain under development.
+The Fast-RUA gate captured layers 0, 8, 16, 24 and 32 over the executed tool-return span. The resulting tensor has shape [5, 193, 2560] for the single recorded trial. See [the run report](runs/G1_20261216_008.json). The state vector for the scripted simulator work contains end-effector position, quaternion and two gripper positions. The current policy uses a learned RGB encoder and a waypoint head. See [the controller note](WAYPOINT_CONTROLLER.md) and [training evidence](runs/G7_20261216_001_training.json).

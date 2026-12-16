@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="260" viewBox="0 0 920 260">
+<rect width="920" height="260" rx="12" fill="#f6f8fc"/>
+<g font-family="Arial,sans-serif" font-size="16" text-anchor="middle" fill="#18324b" stroke-width="1.6">
+<g fill="#fff" stroke="#6485a5">
+<rect x="20" y="34" width="145" height="54" rx="8"/><rect x="202" y="34" width="144" height="54" rx="8"/>
+<rect x="385" y="34" width="145" height="54" rx="8"/><rect x="569" y="34" width="145" height="54" rx="8"/>
+<rect x="755" y="34" width="145" height="54" rx="8"/>
+</g>
+<g fill="#dceafb" stroke="#4679ae"><rect x="385" y="149" width="145" height="61" rx="8"/>
+<rect x="202" y="149" width="144" height="61" rx="8"/></g>
+<g fill="#dff3e7" stroke="#438661"><rect x="569" y="149" width="145" height="61" rx="8"/>
+<rect x="755" y="149" width="145" height="61" rx="8"/></g>
+<g stroke="none">
+<text x="92" y="56">Task and view</text><text x="92" y="76">+ history</text>
+<text x="274" y="56">Frozen agent</text><text x="274" y="76">tool call</text>
+<text x="458" y="56">Actual tool</text><text x="458" y="76">return</text>
+<text x="641" y="56">Replay through</text><text x="641" y="76">frozen agent</text>
+<text x="827" y="56">Selected hidden</text><text x="827" y="76">states</text>
+<text x="274" y="174">Current RGB</text><text x="274" y="195">and state</text>
+<text x="458" y="174">Visual and state</text><text x="458" y="195">features</text>
+<text x="641" y="174">Learned action</text><text x="641" y="195">adapter</text>
+<text x="827" y="174">Waypoint servo</text><text x="827" y="195">and release</text>
+</g>
+<g stroke="#45677e" fill="none">
+<path d="M165 61h37m144 0h39m145 0h39m145 0h41M346 180h39m145 0h39m145 0h41M827 88v31H641v30"/>
+</g>
+</g>
+<g font-family="Arial,sans-serif" font-size="13" fill="#526b80" text-anchor="middle"><text x="460" y="242">Context is captured at the initial handoff. The policy replans from current observations.</text></g>
+</svg>
