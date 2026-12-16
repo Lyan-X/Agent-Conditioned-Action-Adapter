@@ -35,3 +35,7 @@ Direct action-chunk rollouts failed in G6. G7 predicts waypoints and a gripper l
 ## 2026-12-16 · D9 · Holdout and comparison
 
 Use task 1 only for evaluation. Preserve failed expert attempts and evaluate complete pairs. The task shares object categories with task 0. Compare five interfaces with the same data and training budget. The text baseline learns its encoder from scratch and the subgoal is a deterministic rendering. The latent model receives pretrained features.
+
+## 2026-12-16 · D10 · Narrow the contribution
+
+The [planner-to-VLA study](https://arxiv.org/abs/2612.23105) already tests text content, format, planner outputs and context interventions across multiple VLA families. ActMem also compares latent and text conditions. The claim is limited to this implementation, controlled tool-return provenance and measured tradeoffs. See the [method review](closest_work_analysis/README.md).

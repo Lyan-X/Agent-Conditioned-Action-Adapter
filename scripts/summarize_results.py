@@ -44,6 +44,8 @@ def summarize(report, contexts, include_staged=True):
                 overhead = 0.0 if report["arm"] == "current" else row["agent_seconds"] + row["tool_seconds"]
                 if report["arm"] in ("latent", "latent_last"):
                     overhead += row["replay_seconds"]
+                if report["arm"] == "generated":
+                    overhead += row["subgoal_seconds"]
                 staged.append(overhead + ep["policy_latency_seconds"][0])
         action_changes = [float(np.mean(np.abs(np.asarray(pair[0]["first_action"]) -
                             np.asarray(pair[1]["first_action"]))))

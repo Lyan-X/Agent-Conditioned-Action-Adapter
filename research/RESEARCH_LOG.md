@@ -63,3 +63,7 @@ This ledger records substantive research decisions, evidence and limitations. Ru
 The preregistered matrix retains the deterministic descriptor-to-subgoal baseline. A separately tracked comparison generates a new textual subgoal with the frozen agent after the same executed tool turn. Generation failures and malformed text remain part of this comparison. Its training and test reports will be identified separately.
 
 An evaluator-only lift proxy records sustained object rise, gripper closure and end-effector proximity. Object poses are never given to the policy. The proxy is not a contact measurement. Early matrix jobs that lack this instrumentation will be repeated under new run identifiers and checked against the original outcomes.
+
+## 2026-12-16 · Additional literature review
+
+The method-level review identified a close planner-to-VLA context study. It includes context replacements, feature probes and planner-output experiments. The [review](closest_work_analysis/README.md) records overlap with ACAA and the limits of our comparison. The fixed experiments continue without changing the benchmark.

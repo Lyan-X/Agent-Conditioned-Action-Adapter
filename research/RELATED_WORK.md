@@ -4,6 +4,7 @@ This review is provisional and based on the cited papers and public repositories
 
 | Work | Established method | Relationship and distinction |
 |---|---|---|
+| Liu et al., 2026 | A six-family study varies textual context content, format and training distribution, including context replacement and planner outputs. | Close empirical precedent. ACAA tests post-tool hidden states against explicit routes in a smaller controlled setting. [Paper](https://arxiv.org/abs/2612.23105) · [Code](https://github.com/choiszt/context-for-vla) |
 | ActMem, Dong et al., 2026 | History-conditioned subtask inference; final-layer hidden states form latent Memory CoT conditioning a flow-matching action expert. | Closest latent history-to-action precedent. ACAA cannot claim this bridge is new. Potential difference: actual robot-use tool-result turns and a separate policy interface evaluated against matched complete text/structured routes. [Paper](https://arxiv.org/abs/2611.25461) |
 | Unified-RUA, Zhan et al., 2026 | One VLM integrates multimodal reasoning, tool use and continuous trajectory chunks using action tokens and prefix reuse. | Closes broad RUA/tool-to-continuous-action space. ACAA studies an external policy sidecar, which requires proof of utility beyond architecture difference. [Paper](https://arxiv.org/abs/2612.16356) |
 | RoboLive, Li et al., 2026 | A learned probe reads target points from frozen VLM prefill attention; an agent composes motion blocks and a programmed controller executes them. | Establishes latent grounding for action targets, but not an independently learned general action-chunk policy. [Paper](https://arxiv.org/abs/2612.15093) |
@@ -17,4 +18,6 @@ This review is provisional and based on the cited papers and public repositories
 
 ## Position
 
-The only defensible candidate contribution is empirical and conditional: a provenance-audited, executed RUA tool-return representation interface; paired counterfactual manipulation trials; and fair, end-to-end comparisons against text and structured context. If the latent arm is not useful or does not show a distinct tradeoff, the project will report that and narrow or stop the claim.
+The candidate contribution is empirical and conditional: a provenance-audited, executed RUA tool-return representation interface; paired counterfactual manipulation trials; and fair, end-to-end comparisons against text and structured context. If the latent arm is not useful or does not show a distinct tradeoff, the project will report that and narrow or stop the claim.
+
+[Method-level review](closest_work_analysis/README.md) records training, interfaces, evaluation and overlap for the closest works.
