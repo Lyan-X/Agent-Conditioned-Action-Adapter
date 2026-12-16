@@ -8,7 +8,11 @@ from pathlib import Path
 
 TASKS = (0, 1, 2, 8)
 METHODS = (
+    ("current_only", "Current only"),
+    ("stage1_subgoal", "Stage 1 rendered subgoal"),
+    ("stage1_generated", "Stage 1 generated subgoal"),
     ("stage1_latent", "Stage 1 latent"),
+    ("stage1_latent_last", "Stage 1 latent, last layer"),
     ("stage1_text", "Stage 1 full text"),
     ("stage1_structured", "Stage 1 structured"),
     ("pretrained_text", "Pretrained text"),
@@ -18,7 +22,10 @@ METHODS = (
     ("anchored_tool_clean", "Tool span, clean"),
     ("anchored_tool_last", "Tool span, last layer"),
     ("anchored_final_last", "Final tokens, last layer"),
+    ("relative_anchored", "Relative control, tool span"),
+    ("relative_oracle", "Relative control, oracle"),
     ("oracle_identity", "Oracle identity"),
+    ("oracle_pixel", "Oracle pixel"),
     ("oracle_position", "Oracle position"),
     ("oracle_waypoint", "Scripted waypoint"),
 )
@@ -92,7 +99,7 @@ def figures(summary, training, folder):
     save(fig, "training.svg")
 
     chosen = ("stage1_latent", "stage1_text", "pretrained_text", "latent_invariant",
-              "anchored_tool", "anchored_tool_clean", "oracle_position", "oracle_waypoint")
+              "anchored_tool", "relative_anchored", "oracle_position", "relative_oracle", "oracle_waypoint")
     labels = dict(METHODS)
     fig, axes = plt.subplots(2, 2, figsize=(11, 7), sharex=True)
     for ax, task in zip(axes.flat, TASKS):
@@ -115,7 +122,7 @@ def figures(summary, training, folder):
 
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.6), sharey=True)
     for ax, task in zip(axes, (0, 1)):
-        for mode in ("latent_invariant", "anchored_tool", "anchored_tool_clean"):
+        for mode in ("latent_invariant", "anchored_tool", "anchored_tool_clean", "relative_anchored"):
             ys = []
             for variant in VARIANTS:
                 row = lookup(summary, task, mode, "tool", variant)
