@@ -1,0 +1,804 @@
+{
+  "scope": "Post hoc first translation action versus the intended and alternate scripted expert. A rank tie uses a 1e-6 MSE tolerance. Lift is an evaluator-only proxy.",
+  "runs": {
+    "G14_t0_current": {
+      "task": 0,
+      "arm": "current",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.026862822091224,
+          "first_translation_mse_other": 0.026862822091224,
+          "first_action_rank": {
+            "other": 20,
+            "target": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "wrong": 20,
+            "correct": 20
+          },
+          "failure_type": {
+            "wrong_first_lift": 20,
+            "success": 20
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.026862822091224,
+          "first_translation_mse_other": 0.026862822091224,
+          "first_action_rank": {
+            "other": 20,
+            "target": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "wrong": 20,
+            "correct": 20
+          },
+          "failure_type": {
+            "wrong_first_lift": 20,
+            "success": 20
+          }
+        }
+      }
+    },
+    "G14_t0_subgoal": {
+      "task": 0,
+      "arm": "subgoal",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.002859545997615524,
+          "first_translation_mse_other": 0.0591099673538229,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 34,
+            "none": 6
+          },
+          "failure_type": {
+            "success": 33,
+            "placement_failure": 1,
+            "no_detected_lift": 6
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.002859545997615524,
+          "first_translation_mse_other": 0.0591099673538229,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 34,
+            "none": 6
+          },
+          "failure_type": {
+            "success": 33,
+            "placement_failure": 1,
+            "no_detected_lift": 6
+          }
+        }
+      }
+    },
+    "G14_t0_text": {
+      "task": 0,
+      "arm": "text",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.003612553045403806,
+          "first_translation_mse_other": 0.05933651110855649,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 40
+          },
+          "failure_type": {
+            "success": 40
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.0033413438813282813,
+          "first_translation_mse_other": 0.05678792850434585,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 39,
+            "none": 1
+          },
+          "failure_type": {
+            "success": 39,
+            "no_detected_lift": 1
+          }
+        }
+      }
+    },
+    "G14_t0_structured": {
+      "task": 0,
+      "arm": "structured",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.0033667839148360757,
+          "first_translation_mse_other": 0.0577605550769756,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 36,
+            "none": 4
+          },
+          "failure_type": {
+            "success": 36,
+            "no_detected_lift": 4
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.0033667839148360757,
+          "first_translation_mse_other": 0.0577605550769756,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 36,
+            "none": 4
+          },
+          "failure_type": {
+            "success": 36,
+            "no_detected_lift": 4
+          }
+        }
+      }
+    },
+    "G14_t0_latent": {
+      "task": 0,
+      "arm": "latent",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.00299886390486009,
+          "first_translation_mse_other": 0.05996741830314141,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 40
+          },
+          "failure_type": {
+            "success": 38,
+            "placement_failure": 2
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.0026171911107805666,
+          "first_translation_mse_other": 0.059215306009350835,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 39,
+            "none": 1
+          },
+          "failure_type": {
+            "success": 38,
+            "placement_failure": 1,
+            "no_detected_lift": 1
+          }
+        }
+      }
+    },
+    "G14_t1_current": {
+      "task": 1,
+      "arm": "current",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5070075872224973,
+          "first_translation_mse_other": 0.5070075872224973,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 3,
+            "wrong": 3,
+            "none": 34
+          },
+          "failure_type": {
+            "success": 3,
+            "wrong_first_lift": 3,
+            "no_detected_lift": 34
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5070075872224973,
+          "first_translation_mse_other": 0.5070075872224973,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 3,
+            "wrong": 3,
+            "none": 34
+          },
+          "failure_type": {
+            "success": 3,
+            "wrong_first_lift": 3,
+            "no_detected_lift": 34
+          }
+        }
+      }
+    },
+    "G14_t1_subgoal": {
+      "task": 1,
+      "arm": "subgoal",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5191526288059846,
+          "first_translation_mse_other": 0.5085420869804123,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 5,
+            "none": 20,
+            "wrong": 15
+          },
+          "failure_type": {
+            "success": 5,
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5191526288059846,
+          "first_translation_mse_other": 0.5085420869804123,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 5,
+            "none": 20,
+            "wrong": 15
+          },
+          "failure_type": {
+            "success": 5,
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15
+          }
+        }
+      }
+    },
+    "G14_t1_text": {
+      "task": 1,
+      "arm": "text",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.51490489723795,
+          "first_translation_mse_other": 0.5056062009005301,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 5,
+            "none": 20,
+            "wrong": 15
+          },
+          "failure_type": {
+            "success": 5,
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5132477601753743,
+          "first_translation_mse_other": 0.5044839330981319,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "none": 21,
+            "wrong": 15,
+            "correct": 4
+          },
+          "failure_type": {
+            "no_detected_lift": 21,
+            "wrong_first_lift": 15,
+            "success": 4
+          }
+        }
+      }
+    },
+    "G14_t1_structured": {
+      "task": 1,
+      "arm": "structured",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5134781458602026,
+          "first_translation_mse_other": 0.5064999826806487,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 5,
+            "none": 20,
+            "wrong": 15
+          },
+          "failure_type": {
+            "success": 5,
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5134781458602026,
+          "first_translation_mse_other": 0.5064999826806487,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 5,
+            "none": 20,
+            "wrong": 15
+          },
+          "failure_type": {
+            "success": 5,
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15
+          }
+        }
+      }
+    },
+    "G14_t1_latent": {
+      "task": 1,
+      "arm": "latent",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5150829921599893,
+          "first_translation_mse_other": 0.5055693779484086,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 5,
+            "none": 20,
+            "wrong": 15
+          },
+          "failure_type": {
+            "success": 5,
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5315835164859161,
+          "first_translation_mse_other": 0.5185218096093319,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 5,
+            "none": 20,
+            "wrong": 15
+          },
+          "failure_type": {
+            "success": 5,
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15
+          }
+        }
+      }
+    },
+    "G15_t0_latent_swap": {
+      "task": 0,
+      "arm": "latent",
+      "variant": "swap",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.05996741830314141,
+          "first_translation_mse_other": 0.00299886390486009,
+          "first_action_rank": {
+            "other": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "wrong": 40
+          },
+          "failure_type": {
+            "wrong_first_lift": 40
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.059215306009350835,
+          "first_translation_mse_other": 0.0026171911107805666,
+          "first_action_rank": {
+            "other": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "wrong": 39,
+            "none": 1
+          },
+          "failure_type": {
+            "wrong_first_lift": 39,
+            "no_detected_lift": 1
+          }
+        }
+      }
+    },
+    "G15_t1_latent_swap": {
+      "task": 1,
+      "arm": "latent",
+      "variant": "swap",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5055693779484086,
+          "first_translation_mse_other": 0.5150829921599893,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "none": 20,
+            "wrong": 5,
+            "correct": 15
+          },
+          "failure_type": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 5,
+            "success": 15
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5185218096093319,
+          "first_translation_mse_other": 0.5315835164859161,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "none": 20,
+            "wrong": 5,
+            "correct": 15
+          },
+          "failure_type": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 5,
+            "success": 15
+          }
+        }
+      }
+    },
+    "G15_t0_text_swap": {
+      "task": 0,
+      "arm": "text",
+      "variant": "swap",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.05933651110855649,
+          "first_translation_mse_other": 0.003612553045403806,
+          "first_action_rank": {
+            "other": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "wrong": 40
+          },
+          "failure_type": {
+            "wrong_first_lift": 40
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.05678792850434585,
+          "first_translation_mse_other": 0.0033413438813282813,
+          "first_action_rank": {
+            "other": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "wrong": 39,
+            "none": 1
+          },
+          "failure_type": {
+            "wrong_first_lift": 39,
+            "no_detected_lift": 1
+          }
+        }
+      }
+    },
+    "G15_t0_structured_swap": {
+      "task": 0,
+      "arm": "structured",
+      "variant": "swap",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.0577605550769756,
+          "first_translation_mse_other": 0.0033667839148360757,
+          "first_action_rank": {
+            "other": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "wrong": 36,
+            "none": 4
+          },
+          "failure_type": {
+            "wrong_first_lift": 36,
+            "no_detected_lift": 4
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.0577605550769756,
+          "first_translation_mse_other": 0.0033667839148360757,
+          "first_action_rank": {
+            "other": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "wrong": 36,
+            "none": 4
+          },
+          "failure_type": {
+            "wrong_first_lift": 36,
+            "no_detected_lift": 4
+          }
+        }
+      }
+    },
+    "G15_t0_nuisance": {
+      "task": 0,
+      "arm": "latent",
+      "variant": "nuisance",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.004855045387834744,
+          "first_translation_mse_other": 0.06887727796388583,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 39,
+            "none": 1
+          },
+          "failure_type": {
+            "success": 39,
+            "no_detected_lift": 1
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.004680013585522518,
+          "first_translation_mse_other": 0.06676659494414872,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 34,
+            "none": 6
+          },
+          "failure_type": {
+            "success": 30,
+            "placement_failure": 4,
+            "no_detected_lift": 6
+          }
+        }
+      }
+    },
+    "G16_t0_last": {
+      "task": 0,
+      "arm": "latent_last",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.002023455572447963,
+          "first_translation_mse_other": 0.05276196551519704,
+          "first_action_rank": {
+            "target": 39,
+            "other": 1
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 39,
+            "none": 1
+          },
+          "failure_type": {
+            "success": 36,
+            "no_detected_lift": 1,
+            "placement_failure": 3
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.0019513802741002596,
+          "first_translation_mse_other": 0.05698879629159529,
+          "first_action_rank": {
+            "target": 38,
+            "other": 2
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 40
+          },
+          "failure_type": {
+            "success": 37,
+            "placement_failure": 3
+          }
+        }
+      }
+    },
+    "G16_t1_last": {
+      "task": 1,
+      "arm": "latent_last",
+      "variant": "normal",
+      "guard": true,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.511720699182501,
+          "first_translation_mse_other": 0.5032833717245099,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 5,
+            "none": 20,
+            "wrong": 15
+          },
+          "failure_type": {
+            "placement_failure": 2,
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "success": 3
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.5074854705753664,
+          "first_translation_mse_other": 0.5011272253714854,
+          "first_action_rank": {
+            "target": 20,
+            "other": 20
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 5,
+            "none": 20,
+            "wrong": 15
+          },
+          "failure_type": {
+            "success": 5,
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15
+          }
+        }
+      }
+    },
+    "G16_t0_noguard": {
+      "task": 0,
+      "arm": "latent",
+      "variant": "normal",
+      "guard": false,
+      "families": {
+        "history": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.00299886390486009,
+          "first_translation_mse_other": 0.05996741830314141,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 40
+          },
+          "failure_type": {
+            "placement_failure": 40
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "first_translation_mse_target": 0.0026171911107805666,
+          "first_translation_mse_other": 0.059215306009350835,
+          "first_action_rank": {
+            "target": 40
+          },
+          "lift_diagnostics_count": 40,
+          "first_lift": {
+            "correct": 39,
+            "none": 1
+          },
+          "failure_type": {
+            "placement_failure": 38,
+            "success": 1,
+            "no_detected_lift": 1
+          }
+        }
+      }
+    }
+  }
+}

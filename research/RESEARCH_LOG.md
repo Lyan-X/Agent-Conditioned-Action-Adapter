@@ -77,3 +77,11 @@ On task 0, the four-layer latent policy succeeded on both assignments in 18 of 2
 On task 1, every primary arm had zero successful pairs in each family. The latent policy succeeded in 5 of 40 episodes per family, while its swapped control succeeded in 15 of 40. Lift diagnostics across both families recorded 10 correct first lifts, 30 wrong first lifts and 40 episodes without a detected lift for the normal latent policy. The proxy uses object rise, gripper command and end-effector proximity. It does not establish contact.
 
 The test does not support reliable transfer to task 1. The task-0 result is exploratory because a pilot informed controller selection. After observing boundary estimates, the final report will add pointwise Wilson intervals for individual pair rates. Paired bootstrap differences remain the original analysis and can collapse at zero. No model, controller or task was changed in response to these outcomes.
+
+## 2026-12-17 · Post hoc failure analysis
+
+[The diagnostic summary](runs/STAGE1_failure_analysis_primary.json) compares each recorded first translation action with the intended and alternate scripted expert actions. It also reports the evaluator-only lift proxy. No training or controller changes were made.
+
+On task 0, the latent policy's mean first-action translation MSE against the target was about 0.003 in both families. On task 1 it was 0.532 for tools and 0.515 for history. In each task-1 family, 20 of 40 first actions were closer to the intended expert action and 20 to the alternate. The metric uses normalized translation commands and can be insensitive to goals when actions saturate.
+
+Task 1 produced 20 episodes per family without a detected lift, 15 with a wrong first lift and five with a correct first lift for the latent policy. Swapping contexts changed these counts to 20, five and 15. The same broad failure pattern occurs with text and structured inputs. These observations identify a transfer failure. They do not establish a single cause.

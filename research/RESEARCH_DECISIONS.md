@@ -39,3 +39,7 @@ Use task 1 only for evaluation. Preserve failed expert attempts and evaluate com
 ## 2026-12-16 · D10 · Narrow the contribution
 
 The [planner-to-VLA study](https://arxiv.org/abs/2612.23105) already tests text content, format, planner outputs and context interventions across multiple VLA families. ActMem also compares latent and text conditions. The claim is limited to this implementation, controlled tool-return provenance and measured tradeoffs. See the [method review](closest_work_analysis/README.md).
+
+## 2026-12-17 · D11 · Interpret the transfer failure
+
+The fixed task-1 evaluation has no successful primary scene pairs. The normal latent policy's first actions and lift proxies show substantial failure on this scene task. Context swapping improves episode counts without producing a successful pair. Keep the fixed results and avoid tuning against this test set. A future study should register new scene tasks and inspect the source of the transfer gap.
