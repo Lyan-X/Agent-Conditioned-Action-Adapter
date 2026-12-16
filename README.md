@@ -2,6 +2,8 @@
 
 **ACAA · Concept v0.1 · Research proposal**
 
+[Concept v0.1](research/CONCEPT_V0.1.md) · [Experiment protocol](research/EXPERIMENT_PROTOCOL.md) · [Research timeline](research/RESEARCH_TIMELINE.md)
+
 How can a learned continuous-action policy use a robot agent’s task reasoning, interaction history and tool results without first asking the agent to write a new textual subgoal?
 
 Imagine two identical views of a table. The instruction in both trials is “Move the customer’s cup to the tray.” A lookup tells the agent which cup belongs to the customer. If the lookup changes, can the policy switch targets while the image, instruction and robot state stay fixed?
