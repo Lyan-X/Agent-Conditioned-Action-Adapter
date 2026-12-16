@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np
 
 from stage2_compare import DESCRIPTORS, compare, values
-from stage2_statistics import bootstrap
+from stage2_statistics import bootstrap, wilson_interval
 
 
 def digest(path):
@@ -69,6 +69,9 @@ def summarize(groups):
                     "per_seed": {s: float(x[j].mean()) for j, s in enumerate(names)},
                     "raw_per_seed": {s: {"numerator": int(round(x[j].sum() * (1 if metric == "paired_success" else 2))),
                                          "denominator": denominator} for j, s in enumerate(names)}}
+                if metric == "paired_success":
+                    metrics[metric]["ci95_wilson_per_seed"] = {
+                        s: wilson_interval(int(round(x[j].sum())), denominator) for j, s in enumerate(names)}
             result.append({"task": task, "variant": variant, "guard": guard, "mode": mode, "family": family,
                 "seeds": names, "scenes": scenes, "pairs_per_seed": len(scenes),
                 "excluded_noncommon_pairs": [len(v - set(scenes)) for v in available], "metrics": metrics})

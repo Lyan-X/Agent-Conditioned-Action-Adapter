@@ -29,6 +29,13 @@ class Stage2ComparisonTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             bootstrap([])
 
+    def test_wilson_boundary_intervals(self):
+        from stage2_statistics import wilson_interval
+        self.assertAlmostEqual(wilson_interval(0, 20)[1], 0.161125, places=5)
+        self.assertAlmostEqual(wilson_interval(20, 20)[0], 0.838875, places=5)
+        with self.assertRaises(ValueError):
+            wilson_interval(1, 0)
+
     def test_fixed_reference_and_shared_pairs(self):
         left = {str(s): {(1, "tool"): pair(True), (2, "tool"): pair(False)} for s in (7, 19)}
         right = {"fixed": {(1, "shared"): pair(False), (2, "shared"): pair(False)}}

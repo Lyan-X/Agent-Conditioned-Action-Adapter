@@ -3,6 +3,7 @@ import argparse
 import json
 from collections import defaultdict
 from functools import lru_cache
+from math import sqrt
 from pathlib import Path
 
 import numpy as np
@@ -36,6 +37,17 @@ def bootstrap(matrix, seed=913, repeats=5000):
     if x.ndim != 2 or not x.size or repeats < 1:
         raise ValueError("A nonempty seed-by-scene matrix and positive repeats are required")
     return list(_bootstrap(x.shape, x.tobytes(), seed, repeats))
+
+
+def wilson_interval(successes, total, z=1.959963984540054):
+    """Conditional binomial interval for independent scene-level pairs."""
+    if total < 1 or not 0 <= successes <= total:
+        raise ValueError("Invalid binomial counts")
+    p = successes / total
+    denom = 1 + z * z / total
+    center = (p + z * z / (2 * total)) / denom
+    half = z * sqrt(p * (1 - p) / total + z * z / (4 * total * total)) / denom
+    return [max(0., center - half), min(1., center + half)]
 
 
 def paired_values(episodes):
