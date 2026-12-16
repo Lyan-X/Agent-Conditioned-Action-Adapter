@@ -44,3 +44,7 @@ The planned native trajectory comparison depends on a compatible evaluator. Chan
 ## Actual first benchmark
 
 See [the benchmark specification](BENCHMARK.md) for the scene-level split, controlled tool and history families, action contract and limits. The underlying task family is shared across splits.
+
+## Stage 1 completion
+
+The primary matrix, generated-subgoal comparison, live timing, context swaps and selected ablations are complete. [Results](STAGE1_RESULTS.md) and the [technical report](../FINAL_REPORT.md) document the fixed evaluation and subsequent diagnostic analysis. The first task is exploratory because a pilot informed controller selection. The second task was held out from training, with two scenes inspected for expert feasibility. The paired bootstrap intervals describe scene variation conditional on a single trained checkpoint per arm.

@@ -1,0 +1,302 @@
+{
+  "G14_t0_current": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 104,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 26.0,
+    "peak_power_w": 81.81,
+    "disk_free_change_bytes": -749568,
+    "wall_seconds": 520.2635391079821,
+    "exit_code": 0
+  },
+  "G14_t0_subgoal": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 96,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 22.0,
+    "peak_power_w": 81.72,
+    "disk_free_change_bytes": -26365952,
+    "wall_seconds": 479.55888666491956,
+    "exit_code": 0
+  },
+  "G14_t0_text": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 87,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 28.0,
+    "peak_power_w": 82.06,
+    "disk_free_change_bytes": -36626432,
+    "wall_seconds": 433.4925953189377,
+    "exit_code": 0
+  },
+  "G14_t0_structured": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 99,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 24.0,
+    "peak_power_w": 82.47,
+    "disk_free_change_bytes": -25427968,
+    "wall_seconds": 495.1324914059369,
+    "exit_code": 0
+  },
+  "G14_t0_latent": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 101,
+    "peak_device_memory_mib": 1113.0,
+    "peak_utilization_pct": 26.0,
+    "peak_power_w": 82.68,
+    "disk_free_change_bytes": -1634304,
+    "wall_seconds": 505.2436522759963,
+    "exit_code": 0
+  },
+  "G14_t1_current": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 126,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 23.0,
+    "peak_power_w": 82.06,
+    "disk_free_change_bytes": -1835008,
+    "wall_seconds": 632.8836464269552,
+    "exit_code": 0
+  },
+  "G14_t1_subgoal": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 129,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 24.0,
+    "peak_power_w": 82.81,
+    "disk_free_change_bytes": -2437120,
+    "wall_seconds": 648.1680327620124,
+    "exit_code": 0
+  },
+  "G14_t1_text": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 128,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 19.0,
+    "peak_power_w": 82.32,
+    "disk_free_change_bytes": -2015232,
+    "wall_seconds": 643.2915416170144,
+    "exit_code": 0
+  },
+  "G14_t1_structured": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 129,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 25.0,
+    "peak_power_w": 82.5,
+    "disk_free_change_bytes": -1835008,
+    "wall_seconds": 648.5669100870145,
+    "exit_code": 0
+  },
+  "G14_t1_latent": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 129,
+    "peak_device_memory_mib": 1113.0,
+    "peak_utilization_pct": 24.0,
+    "peak_power_w": 82.34,
+    "disk_free_change_bytes": -2015477760,
+    "wall_seconds": 648.3741491859546,
+    "exit_code": 0
+  },
+  "G15_t0_latent_swap": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 136,
+    "peak_device_memory_mib": 1113.0,
+    "peak_utilization_pct": 27.0,
+    "peak_power_w": 82.19,
+    "disk_free_change_bytes": -2015469568,
+    "wall_seconds": 683.9998136060312,
+    "exit_code": 0
+  },
+  "G15_t1_latent_swap": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 118,
+    "peak_device_memory_mib": 1113.0,
+    "peak_utilization_pct": 23.0,
+    "peak_power_w": 82.28,
+    "disk_free_change_bytes": -1867776,
+    "wall_seconds": 592.085784328985,
+    "exit_code": 0
+  },
+  "G15_t0_text_swap": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 135,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 27.0,
+    "peak_power_w": 82.01,
+    "disk_free_change_bytes": -1908736,
+    "wall_seconds": 678.8305010789772,
+    "exit_code": 0
+  },
+  "G15_t0_structured_swap": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 136,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 22.0,
+    "peak_power_w": 82.21,
+    "disk_free_change_bytes": -1921024,
+    "wall_seconds": 684.0092856750125,
+    "exit_code": 0
+  },
+  "G15_t0_nuisance": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 100,
+    "peak_device_memory_mib": 1125.0,
+    "peak_utilization_pct": 23.0,
+    "peak_power_w": 81.95,
+    "disk_free_change_bytes": -1392640,
+    "wall_seconds": 500.17746136093047,
+    "exit_code": 0
+  },
+  "G16_t0_last": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 92,
+    "peak_device_memory_mib": 1077.0,
+    "peak_utilization_pct": 25.0,
+    "peak_power_w": 82.11,
+    "disk_free_change_bytes": -1298432,
+    "wall_seconds": 459.45526484097354,
+    "exit_code": 0
+  },
+  "G16_t1_last": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 130,
+    "peak_device_memory_mib": 1077.0,
+    "peak_utilization_pct": 25.0,
+    "peak_power_w": 82.31,
+    "disk_free_change_bytes": -1826816,
+    "wall_seconds": 653.2077855389798,
+    "exit_code": 0
+  },
+  "G16_t0_noguard": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 135,
+    "peak_device_memory_mib": 1113.0,
+    "peak_utilization_pct": 25.0,
+    "peak_power_w": 82.55,
+    "disk_free_change_bytes": -1945600,
+    "wall_seconds": 678.7843730150489,
+    "exit_code": 0
+  },
+  "G17_t0": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 5,
+    "peak_device_memory_mib": 617.0,
+    "peak_utilization_pct": 6.0,
+    "peak_power_w": 85.3,
+    "disk_free_change_bytes": -16384,
+    "wall_seconds": 15.312604279024526,
+    "exit_code": 0
+  },
+  "G17_t1": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 3,
+    "peak_device_memory_mib": 16.0,
+    "peak_utilization_pct": 10.0,
+    "peak_power_w": 94.92,
+    "disk_free_change_bytes": -12288,
+    "wall_seconds": 5.11426128691528,
+    "exit_code": 0
+  },
+  "G18_G14_t0_current": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 105,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 23.0,
+    "peak_power_w": 82.74,
+    "disk_free_change_bytes": -1470464,
+    "wall_seconds": 525.5933703629998,
+    "exit_code": 0
+  },
+  "G18_G14_t0_subgoal": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 98,
+    "peak_device_memory_mib": 1057.0,
+    "peak_utilization_pct": 24.0,
+    "peak_power_w": 82.51,
+    "disk_free_change_bytes": -930598912,
+    "wall_seconds": 489.954922577017,
+    "exit_code": 0
+  },
+  "G19": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 45,
+    "peak_device_memory_mib": 11073.0,
+    "peak_utilization_pct": 44.0,
+    "peak_power_w": 176.9,
+    "disk_free_change_bytes": -563466240,
+    "wall_seconds": 219.4637522189878,
+    "exit_code": 0
+  },
+  "G20": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 16,
+    "peak_device_memory_mib": 11073.0,
+    "peak_utilization_pct": 42.0,
+    "peak_power_w": 177.52,
+    "disk_free_change_bytes": -430080,
+    "wall_seconds": 71.46032604796346,
+    "exit_code": 0
+  },
+  "G21": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 18,
+    "peak_device_memory_mib": 719.0,
+    "peak_utilization_pct": 13.0,
+    "peak_power_w": 98.74,
+    "disk_free_change_bytes": -9846784,
+    "wall_seconds": 81.67613209597766,
+    "exit_code": 0
+  },
+  "G22": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 20,
+    "peak_device_memory_mib": 11091.0,
+    "peak_utilization_pct": 41.0,
+    "peak_power_w": 172.86,
+    "disk_free_change_bytes": -348160,
+    "wall_seconds": 91.88246919494122,
+    "exit_code": 0
+  },
+  "G23_t0": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 95,
+    "peak_device_memory_mib": 1073.0,
+    "peak_utilization_pct": 29.0,
+    "peak_power_w": 82.57,
+    "disk_free_change_bytes": -272474112,
+    "wall_seconds": 474.8410561400233,
+    "exit_code": 0
+  },
+  "G23_t1": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 131,
+    "peak_device_memory_mib": 1073.0,
+    "peak_utilization_pct": 27.0,
+    "peak_power_w": 82.32,
+    "disk_free_change_bytes": -557182976,
+    "wall_seconds": 658.4998744819313,
+    "exit_code": 0
+  },
+  "G24_t0": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 3,
+    "peak_device_memory_mib": 32.0,
+    "peak_utilization_pct": 0.0,
+    "peak_power_w": 80.45,
+    "disk_free_change_bytes": -1720320,
+    "wall_seconds": 5.544067354989238,
+    "exit_code": 0
+  },
+  "G24_t1": {
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "sample_count": 3,
+    "peak_device_memory_mib": 32.0,
+    "peak_utilization_pct": 0.0,
+    "peak_power_w": 79.95,
+    "disk_free_change_bytes": -1437696,
+    "wall_seconds": 5.114166033919901,
+    "exit_code": 0
+  }
+}

@@ -1,1 +1,29 @@
-The closed-loop comparison is in progress. In ten live trials per interface, median observation-to-action times were 0.003 s for current-only, 1.280 s for subgoal, 1.281 s for full text, 1.282 s for structured context and 1.567 s for latent context. All informed routes include actual agent generation and tool dispatch. The latent route also replays the returned context. These measurements exclude camera acquisition and reset.
+The primary endpoint requires both assignments in a matched scene pair to succeed. Each column contains 20 pairs. Task 0 is exploratory because its pilot informed the controller design.
+
+\begin{table}[ht]\centering
+\caption{Stable paired successes by task and context.}
+\begin{tabular}{lrrrr}\toprule
+Interface & T0 tool & T0 history & T1 tool & T1 history \\\midrule
+Current only & 0/20 & 0/20 & 0/20 & 0/20 \\
+Rendered subgoal & 13/20 & 13/20 & 0/20 & 0/20 \\
+Generated subgoal & 15/20 & 17/20 & 0/20 & 0/20 \\
+Full text & 19/20 & 20/20 & 0/20 & 0/20 \\
+Structured & 16/20 & 16/20 & 0/20 & 0/20 \\
+Latent four layers & 18/20 & 18/20 & 0/20 & 0/20 \\
+Latent last layer & 17/20 & 16/20 & 0/20 & 0/20 \\
+\bottomrule\end{tabular}\end{table}
+
+Paired bootstrap intervals, episode outcomes and context-swap controls are reported in the public results. All methods share a release guard. The generated-subgoal comparison was added after the primary matrix was fixed.
+
+\begin{table}[ht]\centering
+\caption{Live observation-to-action timing in seconds.}
+\begin{tabular}{lrrr}\toprule
+Interface & $n$ & Median & p95 \\\midrule
+Current only & 10 & 0.003 & 0.004 \\
+Rendered subgoal & 10 & 1.296 & 1.460 \\
+Generated subgoal & 10 & 1.963 & 2.080 \\
+Full text & 10 & 1.296 & 1.402 \\
+Structured & 10 & 1.291 & 1.416 \\
+Latent four layers & 10 & 1.577 & 2.415 \\
+\bottomrule\end{tabular}\end{table}
+Timing includes actual tool dispatch and model generation where applicable. Latent extraction replays the full input. Model loading, camera acquisition and reset are excluded.

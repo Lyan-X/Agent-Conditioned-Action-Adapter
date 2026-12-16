@@ -7,6 +7,7 @@ import csv
 import html
 import json
 import math
+from build_training_plot import load_arms, training_svg
 from pathlib import Path
 
 METHODS = ("current", "subgoal", "generated", "text", "structured", "latent", "latent_last")
@@ -25,7 +26,8 @@ def read(path):
 
 def write(path, text):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(text, encoding="utf-8")
+    with path.open("w", encoding="utf-8", newline="\n") as stream:
+        stream.write(text)
 
 
 def percent(value):
@@ -306,7 +308,7 @@ figure{margin:0;background:#f4f7fa;padding:8px;border-radius:8px}figcaption{font
 <table><thead><tr><th>Task</th><th>Context</th><th>Interface</th><th>Pairs</th><th>Episodes</th><th>Wrong target</th></tr></thead>
 <tbody>""" + "\n".join(rows) + """</tbody></table></section>
 <section><h2>Latency</h2><img src="figures/latency.svg" alt="Live interface latency"><img src="figures/latency_breakdown.svg" alt="Mean latency components"></section>
-<section><h2>Training</h2><img src="figures/waypoint_validation.svg" alt="Validation loss by epoch"></section>
+<section><h2>Training</h2><img src="figures/stage1_training.svg" alt="Validation loss by epoch"></section>
 <section><h2>Recorded episodes</h2><p>Prespecified scenes and both targets, including failures.</p>
 <div class="gallery">""" + cards + """</div></section>
 <script>
@@ -333,7 +335,7 @@ def main():
         offline.append(arms)
     columns, rows = csv_data(tasks)
     with (root / "METRICS.csv").open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.DictWriter(stream, fieldnames=columns)
+        writer = csv.DictWriter(stream, fieldnames=columns, lineterminator="\n")
         writer.writeheader()
         writer.writerows(rows)
     write(root / "research/figures/pair_success.svg", success_svg(tasks))
@@ -341,6 +343,7 @@ def main():
     write(root / "research/figures/latency_breakdown.svg", latency_breakdown(timing))
     write(root / "research/STAGE1_RESULTS.md", result_markdown(tasks, timing, offline))
     write(root / "paper/results.tex", latex_results(tasks, timing))
+    write(root / "research/figures/stage1_training.svg", training_svg(load_arms(runs)))
     videos, cards = gallery(root, tasks)
     write(root / "research/VIDEOS.md", videos)
     write(root / "research/dashboard.html", dashboard(tasks, cards))

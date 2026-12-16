@@ -37,3 +37,7 @@ PYTHONPATH=src .venv/bin/python scripts/evaluate_policy.py --demos outputs/demos
 ```
 
 Repeat the evaluation for all interfaces and add `--swap-context` for the informed arms. The task-1 reserve is collected with `--task 1 --split test` over scenes 20 through 23 and combined with `scripts/merge_demos.py`. Raw assets and weights are acquired under their own terms and are excluded from Git.
+
+## Stage 1 evaluation
+
+The [complete results](STAGE1_RESULTS.md) include a rendered subgoal and a separate generated subgoal. The latter uses a second Fast-RUA generation after the verified tool return. The fixed primary matrix was completed before the generated-subgoal comparison was added. Both context families reuse the same expert trajectories. The evaluation includes 20 complete scene pairs per task and family, with a single training seed. Diagnostic repeats are attached only after keys, first actions, steps and outcomes match. The [failure analysis](runs/STAGE1_failure_analysis.json) is post hoc.

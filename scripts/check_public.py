@@ -28,7 +28,7 @@ def inspect(name, data):
     if path.suffix.lower() in RESTRICTED or path.name in {".env", ".netrc", "id_rsa", "id_ed25519"}:
         issues.append("restricted artifact")
     if b"\0" not in data:
-        text = data.decode("utf-8", errors="replace")
+        text = data.decode("utf-8", errors="replace").replace("\r\n", "\n").replace("\r", "\n")
         # Exact package pins can look like IPv4 addresses, for example a CUDA
         # library version. Remove only full requirement lines for the address
         # check in version locks. All other patterns still inspect the full text.

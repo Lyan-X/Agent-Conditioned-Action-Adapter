@@ -1,0 +1,86 @@
+{
+  "method": "First public commit containing every recorded normalized source hash",
+  "missing": "Null means the corresponding source hashes were not recorded",
+  "runs": {
+    "STAGE1_G14_t0_current_rollouts.json": {
+      "original_source_commit": null,
+      "repeat_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588"
+    },
+    "STAGE1_G14_t0_latent_rollouts.json": {
+      "original_source_commit": null,
+      "repeat_source_commit": null
+    },
+    "STAGE1_G14_t0_structured_rollouts.json": {
+      "original_source_commit": null,
+      "repeat_source_commit": null
+    },
+    "STAGE1_G14_t0_subgoal_rollouts.json": {
+      "original_source_commit": null,
+      "repeat_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588"
+    },
+    "STAGE1_G14_t0_text_rollouts.json": {
+      "original_source_commit": null,
+      "repeat_source_commit": null
+    },
+    "STAGE1_G14_t1_current_rollouts.json": {
+      "original_source_commit": null,
+      "repeat_source_commit": null
+    },
+    "STAGE1_G14_t1_latent_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G14_t1_structured_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G14_t1_subgoal_rollouts.json": {
+      "original_source_commit": null,
+      "repeat_source_commit": null
+    },
+    "STAGE1_G14_t1_text_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G15_t0_latent_swap_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G15_t0_nuisance_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G15_t0_structured_swap_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G15_t0_text_swap_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G15_t1_latent_swap_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G16_t0_last_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G16_t0_noguard_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G16_t1_last_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G23_t0_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    },
+    "STAGE1_G23_t1_rollouts.json": {
+      "original_source_commit": "8ef4fe69537803c62420baccf8a3879347a5f588",
+      "repeat_source_commit": null
+    }
+  }
+}

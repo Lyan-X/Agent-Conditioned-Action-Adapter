@@ -86,3 +86,39 @@ The matrix supports verified completed-job reuse with `--reuse-from` into a new 
 ```
 
 Review the candidate's sanitized metrics and actual simulator recordings before copying its `runs` and `videos` into `research`. Then run `python scripts/build_stage1_views.py` and the CPU tests. Check the staged diff with `python scripts/check_public.py --staged`. See [the maintenance guide](MAINTENANCE.md) for release and provenance steps.
+
+## Stage 1 public artifacts
+
+The [policy archive](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/download/v0.6-comparison/ACAA-stage1-policies.zip) contains seven sidecars. Verify its SHA-256 against the [policy guide](POLICY_ARTIFACTS.md) before extraction. These are the exported inference policies, not optimizer checkpoints. The evaluation reports retain hashes of the original training checkpoints, and the export manifest connects the two.
+
+The public result views can be rebuilt from the checked-in sanitized reports, figures and video files.
+
+    python scripts/build_stage1_views.py
+    python scripts/analyze_stage1_failures.py --help
+    python -m unittest discover -s tests -v
+    python scripts/check_public.py --tracked
+
+For a new full run, generate the additional subgoal policy and the supplement's generated inputs using the commands recorded by the Stage 1 runner. Preserve the original outputs and use new directories. The supplement evaluates the six original checkpoints and trains the generated-subgoal policy under the same recipe. Its GPU jobs require the same idle-device checks as the primary matrix.
+
+The candidate assembler collects the sanitized run records and actual simulator clips. Build the annotated comparison panels from that candidate with ffmpeg and a local font. Resolve the recorded source hashes against the public Git history. Run the following commands with the specified paths replaced by the new output locations.
+
+    python scripts/build_comparison_video.py --candidate outputs/public-candidate --font /path/to/font.ttf
+    python scripts/map_source_revisions.py --runs outputs/public-candidate/runs --output outputs/public-candidate/runs/STAGE1_source_revisions.json
+
+Review the candidate before copying its runs and videos to the public tree. The checked-in [source map](runs/STAGE1_source_revisions.json) marks missing early source hashes explicitly. Video captions are derived from recorded tool results. See [the video index](VIDEOS.md) for the selected scenes and outcomes.
+
+The supplement can be executed after the primary matrix with the six original checkpoints. It generates subgoals, trains the seventh policy, measures live interfaces and evaluates the generated policy. Use the `CHECKPOINTS` array and `BACKBONE` from the fixed-evaluation example above.
+
+    "$MODEL" scripts/run_stage1_supplement.py --primary outputs/primary \
+      --task0-demos outputs/demos0 --task0-contexts outputs/contexts0 \
+      --task1-demos outputs/demos1 --task1-contexts outputs/contexts1 \
+      --nuisance-contexts outputs/nuisance --checkpoints "${CHECKPOINTS[@]}" \
+      --sim-python "$SIM" --model "$BACKBONE" --gpu 0 --output outputs/supplement
+
+To reproduce the post hoc first-action analysis from the completed runs, use a new output file.
+
+    "$MODEL" scripts/analyze_stage1_failures.py --primary outputs/primary \
+      --supplement outputs/supplement --task0-demos outputs/demos0 \
+      --task1-demos outputs/demos1 --include-generated --output outputs/failure-analysis.json
+
+The file checksum manifest covers the frozen Stage 1 evidence. Verify it with `python scripts/verify_checksums.py`. Public release assets have their own hashes in the policy guide.

@@ -93,3 +93,17 @@ G19 and G20 generated textual subgoals after replaying verified actual tool retu
 G21 trained the generated-subgoal policy under the same seed and budget. [Training](runs/G21_generated_training.json) selected a validation checkpoint with loss 0.007385. G23 closed-loop evaluation remains in progress.
 
 G22 measured ten live trials per interface with resident models and actual tool dispatch. Median observation-to-action time was 1.2958 s for full text, 1.5765 s for latent and 1.9629 s for generated subgoal. The latent route replayed the full input. The timer excludes camera acquisition, reset and model loading. [Live records](runs/G22_live_interfaces.json) and the [mean stage breakdown](figures/latency_breakdown.svg) retain the measured components.
+
+## 2026-12-17 · Stage 1 evidence and review
+
+G23 completed both generated-subgoal evaluation jobs. The generated interface achieved 15/20 tool and 17/20 history pairs on task 0, with 0/20 in each task-1 family. [Task 0](runs/STAGE1_G23_t0_rollouts.json) and [task 1](runs/STAGE1_G23_t1_rollouts.json) retain episode outcomes.
+
+G24 measured offline errors for the generated-subgoal policy on both tasks. [Task 0](runs/G24_t0_offline.json) and [task 1](runs/G24_t1_offline.json) accompany the other interface diagnostics. The completed [Stage 1 results](STAGE1_RESULTS.md) include paired intervals, timing and transfer failures. The generated-subgoal arm was added after the primary matrix.
+
+The public [failure analysis](runs/STAGE1_failure_analysis.json) shows a strong task-1 mismatch between first actions and intended expert actions. The lift proxy and swapped controls suggest a transfer problem. Its cause remains unresolved. No further tuning used the test outcomes.
+
+The [resource summary](runs/STAGE1_resources.json) covers 30 successful wrapped jobs, about 3.68 hours in total with a sampled peak of 11,091 MiB. Earlier collection and training are outside this subtotal. The [source map](runs/STAGE1_source_revisions.json) records exact matches where source hashes exist and marks missing early records. Seven exported policies passed strict loading and matching CPU probes. The [technical report](../FINAL_REPORT.md) is ready for user review.
+
+## 2026-12-17 · Closed-loop release
+
+[v0.5-closed-loop](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.5-closed-loop) was published at 2026-12-16 17:46:25 UTC, or 2026-12-17 01:46:25 in Shanghai. Its [tagged commit](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/6903469103b7669126bd38b1c1a0705d08cd6711) preserves the primary episode records, control outcomes and actual simulator recordings. The original concept release remains unchanged.

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ACAA Stage 1 research dashboard</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;color:#203044;background:#f4f7fa;margin:0}
+main{max-width:1120px;margin:auto;padding:24px}section{background:white;border-radius:12px;padding:20px;margin:16px 0}
+a{color:#086b83}img,video{max-width:100%}table{border-collapse:collapse;width:100%}
+td,th{text-align:left;padding:7px;border-bottom:1px solid #d9e1e8}select{padding:7px;margin:6px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+figure{margin:0;background:#f4f7fa;padding:8px;border-radius:8px}figcaption{font-size:13px}
+[hidden]{display:none!important}
+</style></head><body><main>
+<h1>Agent-Conditioned Action Adapter</h1><p>Stage 1 research dashboard</p>
+<nav><a href="STAGE1_RESULTS.md">Results</a> · <a href="../FINAL_REPORT.md">Technical report</a> ·
+<a href="../paper/Agent-Conditioned-Action-Adapter_stage1.pdf">Paper PDF</a> ·
+<a href="RESEARCH_TIMELINE.md">Timeline</a> · <a href="NEGATIVE_RESULTS.md">Failures</a> ·
+<a href="runs/STAGE1_video_tool_traces.json">Recorded tool traces</a></nav>
+<section><h2>Architecture</h2><img src="figures/architecture.svg" alt="Agent to policy architecture"></section>
+<section><h2>Paired success</h2><img src="figures/pair_success.svg" alt="Paired success by task and context">
+<label>Task <select id="task"><option value="">All</option><option>0</option><option>1</option></select></label>
+<label>Context <select id="family"><option value="">All</option><option>tool</option><option>history</option></select></label>
+<table><thead><tr><th>Task</th><th>Context</th><th>Interface</th><th>Pairs</th><th>Episodes</th><th>Wrong target</th></tr></thead>
+<tbody><tr data-task="0" data-family="tool"><td>0</td><td>tool</td><td>Current only</td><td>0/20</td><td>20/40</td><td>20</td></tr>
+<tr data-task="0" data-family="history"><td>0</td><td>history</td><td>Current only</td><td>0/20</td><td>20/40</td><td>20</td></tr>
+<tr data-task="0" data-family="tool"><td>0</td><td>tool</td><td>Rendered subgoal</td><td>13/20</td><td>33/40</td><td>0</td></tr>
+<tr data-task="0" data-family="history"><td>0</td><td>history</td><td>Rendered subgoal</td><td>13/20</td><td>33/40</td><td>0</td></tr>
+<tr data-task="0" data-family="tool"><td>0</td><td>tool</td><td>Generated subgoal</td><td>15/20</td><td>35/40</td><td>0</td></tr>
+<tr data-task="0" data-family="history"><td>0</td><td>history</td><td>Generated subgoal</td><td>17/20</td><td>37/40</td><td>0</td></tr>
+<tr data-task="0" data-family="tool"><td>0</td><td>tool</td><td>Full text</td><td>19/20</td><td>39/40</td><td>0</td></tr>
+<tr data-task="0" data-family="history"><td>0</td><td>history</td><td>Full text</td><td>20/20</td><td>40/40</td><td>0</td></tr>
+<tr data-task="0" data-family="tool"><td>0</td><td>tool</td><td>Structured</td><td>16/20</td><td>36/40</td><td>0</td></tr>
+<tr data-task="0" data-family="history"><td>0</td><td>history</td><td>Structured</td><td>16/20</td><td>36/40</td><td>0</td></tr>
+<tr data-task="0" data-family="tool"><td>0</td><td>tool</td><td>Latent, four layers</td><td>18/20</td><td>38/40</td><td>0</td></tr>
+<tr data-task="0" data-family="history"><td>0</td><td>history</td><td>Latent, four layers</td><td>18/20</td><td>38/40</td><td>0</td></tr>
+<tr data-task="0" data-family="tool"><td>0</td><td>tool</td><td>Latent, last layer</td><td>17/20</td><td>37/40</td><td>0</td></tr>
+<tr data-task="0" data-family="history"><td>0</td><td>history</td><td>Latent, last layer</td><td>16/20</td><td>36/40</td><td>0</td></tr>
+<tr data-task="1" data-family="tool"><td>1</td><td>tool</td><td>Current only</td><td>0/20</td><td>3/40</td><td>3</td></tr>
+<tr data-task="1" data-family="history"><td>1</td><td>history</td><td>Current only</td><td>0/20</td><td>3/40</td><td>3</td></tr>
+<tr data-task="1" data-family="tool"><td>1</td><td>tool</td><td>Rendered subgoal</td><td>0/20</td><td>5/40</td><td>12</td></tr>
+<tr data-task="1" data-family="history"><td>1</td><td>history</td><td>Rendered subgoal</td><td>0/20</td><td>5/40</td><td>12</td></tr>
+<tr data-task="1" data-family="tool"><td>1</td><td>tool</td><td>Generated subgoal</td><td>0/20</td><td>5/40</td><td>11</td></tr>
+<tr data-task="1" data-family="history"><td>1</td><td>history</td><td>Generated subgoal</td><td>0/20</td><td>5/40</td><td>15</td></tr>
+<tr data-task="1" data-family="tool"><td>1</td><td>tool</td><td>Full text</td><td>0/20</td><td>4/40</td><td>15</td></tr>
+<tr data-task="1" data-family="history"><td>1</td><td>history</td><td>Full text</td><td>0/20</td><td>5/40</td><td>15</td></tr>
+<tr data-task="1" data-family="tool"><td>1</td><td>tool</td><td>Structured</td><td>0/20</td><td>5/40</td><td>15</td></tr>
+<tr data-task="1" data-family="history"><td>1</td><td>history</td><td>Structured</td><td>0/20</td><td>5/40</td><td>15</td></tr>
+<tr data-task="1" data-family="tool"><td>1</td><td>tool</td><td>Latent, four layers</td><td>0/20</td><td>5/40</td><td>15</td></tr>
+<tr data-task="1" data-family="history"><td>1</td><td>history</td><td>Latent, four layers</td><td>0/20</td><td>5/40</td><td>15</td></tr>
+<tr data-task="1" data-family="tool"><td>1</td><td>tool</td><td>Latent, last layer</td><td>0/20</td><td>5/40</td><td>14</td></tr>
+<tr data-task="1" data-family="history"><td>1</td><td>history</td><td>Latent, last layer</td><td>0/20</td><td>3/40</td><td>11</td></tr></tbody></table></section>
+<section><h2>Latency</h2><img src="figures/latency.svg" alt="Live interface latency"><img src="figures/latency_breakdown.svg" alt="Mean latency components"></section>
+<section><h2>Training</h2><img src="figures/stage1_training.svg" alt="Validation loss by epoch"></section>
+<section><h2>Recorded episodes</h2><p>Prespecified scenes and both targets, including failures.</p>
+<div class="gallery"><figure data-task="0" data-family="tool"><video controls preload="none" src="videos/G14_t0_text/030_far_tool.mp4"></video><figcaption>Task 0 · Full text · 030_far_tool · success</figcaption></figure>
+<figure data-task="0" data-family="tool"><video controls preload="none" src="videos/G14_t0_text/030_near_tool.mp4"></video><figcaption>Task 0 · Full text · 030_near_tool · success</figcaption></figure>
+<figure data-task="0" data-family="tool"><video controls preload="none" src="videos/G14_t0_text/031_far_tool.mp4"></video><figcaption>Task 0 · Full text · 031_far_tool · success</figcaption></figure>
+<figure data-task="0" data-family="tool"><video controls preload="none" src="videos/G14_t0_text/031_near_tool.mp4"></video><figcaption>Task 0 · Full text · 031_near_tool · success</figcaption></figure>
+<figure data-task="0" data-family="tool"><video controls preload="none" src="videos/G14_t0_latent/030_far_tool.mp4"></video><figcaption>Task 0 · Latent, four layers · 030_far_tool · success</figcaption></figure>
+<figure data-task="0" data-family="tool"><video controls preload="none" src="videos/G14_t0_latent/030_near_tool.mp4"></video><figcaption>Task 0 · Latent, four layers · 030_near_tool · success</figcaption></figure>
+<figure data-task="0" data-family="tool"><video controls preload="none" src="videos/G14_t0_latent/031_far_tool.mp4"></video><figcaption>Task 0 · Latent, four layers · 031_far_tool · success</figcaption></figure>
+<figure data-task="0" data-family="tool"><video controls preload="none" src="videos/G14_t0_latent/031_near_tool.mp4"></video><figcaption>Task 0 · Latent, four layers · 031_near_tool · success</figcaption></figure>
+<figure data-task="1" data-family="tool"><video controls preload="none" src="videos/G14_t1_text/000_far_tool.mp4"></video><figcaption>Task 1 · Full text · 000_far_tool · failure</figcaption></figure>
+<figure data-task="1" data-family="tool"><video controls preload="none" src="videos/G14_t1_text/000_near_tool.mp4"></video><figcaption>Task 1 · Full text · 000_near_tool · failure</figcaption></figure>
+<figure data-task="1" data-family="tool"><video controls preload="none" src="videos/G14_t1_text/001_far_tool.mp4"></video><figcaption>Task 1 · Full text · 001_far_tool · failure</figcaption></figure>
+<figure data-task="1" data-family="tool"><video controls preload="none" src="videos/G14_t1_text/001_near_tool.mp4"></video><figcaption>Task 1 · Full text · 001_near_tool · failure</figcaption></figure>
+<figure data-task="1" data-family="tool"><video controls preload="none" src="videos/G14_t1_latent/000_far_tool.mp4"></video><figcaption>Task 1 · Latent, four layers · 000_far_tool · success</figcaption></figure>
+<figure data-task="1" data-family="tool"><video controls preload="none" src="videos/G14_t1_latent/000_near_tool.mp4"></video><figcaption>Task 1 · Latent, four layers · 000_near_tool · failure</figcaption></figure>
+<figure data-task="1" data-family="tool"><video controls preload="none" src="videos/G14_t1_latent/001_far_tool.mp4"></video><figcaption>Task 1 · Latent, four layers · 001_far_tool · failure</figcaption></figure>
+<figure data-task="1" data-family="tool"><video controls preload="none" src="videos/G14_t1_latent/001_near_tool.mp4"></video><figcaption>Task 1 · Latent, four layers · 001_near_tool · failure</figcaption></figure>
+<figure data-task="0" data-family="tool"><video controls preload="none" src="videos/comparisons/task0_scene030_interfaces.mp4"></video><figcaption>Task 0 · scene 30 · text and latent · annotated recording</figcaption></figure>
+<figure data-task="1" data-family="tool"><video controls preload="none" src="videos/comparisons/task1_scene000_interfaces.mp4"></video><figcaption>Task 1 · scene 0 · text and latent · annotated recording</figcaption></figure></div></section>
+<script>
+function filter(){const t=document.getElementById('task').value,f=document.getElementById('family').value;
+document.querySelectorAll('[data-task]').forEach(e=>{e.hidden=!!((t&&e.dataset.task!==t)||(f&&e.dataset.family!==f))})}
+document.getElementById('task').addEventListener('change',filter);
+document.getElementById('family').addEventListener('change',filter);
+</script></main></body></html>

@@ -4,26 +4,26 @@
 \usepackage[hidelinks]{hyperref}
 \title{Agent-Conditioned Action Adapter}
 \author{Lyan-X}
-\date{Stage 1 technical report, 2026-12-16}
+\date{Stage 1 technical report, 17 December 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We study the handoff from a robot-use agent to a separately trained continuous-action policy. A frozen Fast-RUA model executes controlled tools, and a learned adapter consumes selected states from the replay of their actual returns. We compare this interface with current-only, textual, and structured alternatives on paired simulated placements. The study measures stable closed-loop behavior, context perturbations, resource use and observation-to-action latency. The findings apply to controlled, prompted tasks and a shared waypoint controller.
+We test whether a separate continuous-action policy can use a robot-use agent's contextualized states after an executed tool return. A frozen Fast-RUA model supplies states to a learned waypoint adapter. We compare current-only, rendered and generated subgoals, full text, structured fields and latent states on paired simulated placements. On the exploratory first task, the four-layer interface completed 18 of 20 pairs in each context family. Full text completed 19 and 20. No interface completed a pair on the held-out second task. Live latent handoff was faster than a second subgoal generation and slower than full text. The study identifies a transfer failure and provides a reproducible protocol for examining the handoff.
 \end{abstract}
 
 \section{Introduction}
-A robot-use agent can obtain task information through interaction. A downstream policy can use an explicit subgoal, a structured field, the full text of the interaction, or contextualized model states. We ask whether a separate action policy can use the final route to act on information absent from the current observation.
+A robot-use agent can acquire task information through interaction. A downstream policy may receive the result as text, a structured field or contextualized states. We ask whether a separately trained policy can use the last route when the current view and instruction leave the target ambiguous.
 
-A recent study isolates textual context and planner-output effects across VLA families \cite{liu2026plannercontext}. Latent memory conditioning and integrated trajectory generation have close precedents in ActMem and Unified-RUA \cite{dong2026actmem,zhan2026unifiedrua}. Related systems examine internal action grounding, interaction feedback and explicit memory \cite{li2026robolive,chen2026emergeicl,hu2026agentmem,yang2026vlatal}. VLA-Adapter motivates the action-query interface \cite{wang2025vlaadapter}. We report a small, provenance-audited study of a separate policy after executed tool returns, with paired counterfactual placements. Prior work already studies latent conditioning, explicit interfaces and context interventions.
+Latent memory conditioning and integrated robot agents have close precedents in ActMem and Unified-RUA \cite{dong2026actmem,zhan2026unifiedrua}. A planner-to-VLA study examines textual context and planner outputs across policy families \cite{liu2026plannercontext}. Related work examines internal action grounding, interaction feedback and explicit memory \cite{li2026robolive,chen2026emergeicl,hu2026agentmem,yang2026vlatal}. VLA-Adapter motivates the action-query interface \cite{wang2025vlaadapter}. Our contribution is a controlled, provenance-audited comparison after executed external tool returns.
 
-\section{Interface and method}
-Let $C_t$ be the interaction record, $I_t$ the current image and $s_t$ the proprioceptive state. The pinned processor creates $X_t=T_\theta(I_t,C_t)$ and the frozen agent yields $Z_t^\ell=F_\theta^\ell(X_t)$. External history becomes available to the model only when included in $X_t$. We select layers $\mathcal L=\{8,16,24,32\}$ over the tool-return token span and the final prompt positions. This representation is distinct from a key-value cache.
+\section{Method}
+Let $C_t$ be the harness record, $I_t$ the agent image and $T_\theta$ the pinned processor. The actual input is $X_t=T_\theta(I_t,C_t)$, and the frozen Fast-RUA agent \cite{guo2026fastrua} yields $Z_t^\ell=F_\theta^\ell(X_t)$. External history influences these states only when encoded in $X_t$. We select layers $\{8,16,24,32\}$ over the tool-return span and the last 12 prompt positions. This representation is distinct from a key-value cache. The implementation replays the full input.
 
-The adapter projects each selected state, adds a layer embedding and cross-attends with state-conditioned action queries to the projected agent states and current visual tokens. A head predicts $H=8$ Cartesian goals and gripper logits. For goal $g_h$ and end-effector position $p_h$, the shared controller computes
+The adapter projects the selected states, adds layer embeddings and cross-attends with state-conditioned queries to those states and current visual tokens. A head predicts $H=8$ Cartesian goals and gripper logits. For goal $g_h$ and end-effector position $p_h$, the common controller computes
 \[
 a_h^{xyz}=\operatorname{clip}((g_h-p_h)/0.05,-1,1).
 \]
-The remaining outputs are zero rotation and a bounded gripper command. The predicted chunk uses a simple position update. Evaluation executes the first action and replans. Training minimizes masked normalized goal MSE plus $0.15$ times binary gripper cross-entropy. Goals are reconstructed from expert actions and proprioception. The expert uses privileged simulator poses, which are excluded from policy inputs.
+Rotation commands are zero and the gripper command is $\tanh(b_h/2)$. The rollout executes the first action and replans. Training minimizes masked normalized goal MSE plus $0.15$ times binary gripper cross-entropy. The scripted expert uses simulator object poses. These poses are excluded from policy inputs.
 
 \begin{figure}[ht]
 \centering
@@ -37,29 +37,37 @@ The remaining outputs are zero rotation and a bounded gripper command. The predi
 \end{figure}
 
 \section{Benchmark and controls}
-We recast two LIBERO-Spatial scene tasks as paired two-bowl placements \cite{liu2023libero}. Each pair holds the current view, instruction and initial robot state fixed while changing a controlled assignment or prior inspection. The model is explicitly prompted to invoke the registered tool. The same demonstrations are used across context families. The task-0 split contains 24 training, six validation and 20 test scenes. Task 1 is held out from training. Four of its 48 expert attempts failed, leaving 20 complete scene pairs from 24 scenes.
+Two LIBERO-Spatial scene tasks are recast as paired two-bowl placements \cite{liu2023libero}. Each pair fixes the current view, instruction and initial robot state. The tool family changes an assignment returned by a real lookup. The history family changes an earlier inspection. The model is prompted to call the controlled tool. Reasoning mode is disabled for capture, and the context is held fixed during control.
+
+Task 0 contains 24 training, six validation and 20 test scenes. Task 1 has no training examples. Four of 48 expert attempts failed, leaving 20 complete scene pairs per family from 24 prespecified scenes. The task-0 pilot informed controller redesign and the first two task-1 scenes were inspected for expert feasibility.
 
 \begin{figure}[ht]
 \centering
 \resizebox{0.95\linewidth}{!}{\input{figures/counterfactual.tex}}
-\caption{Paired contexts change the assigned target with fixed initial observations.}
+\caption{Paired contexts change the assigned target with the initial view and current instruction fixed.}
 \end{figure}
 
-We compare current-only, deterministic textual subgoal, full text, structured descriptor and latent interfaces. All use the same training demonstrations, seed, budget and controller. Their parameter counts differ. The text encoder is learned from scratch. The latent route receives pretrained model features. Swapped contexts test target sensitivity. An irrelevant tool audit marker tests nuisance sensitivity. A last-layer ablation tests the value of multiple layers.
+The compared routes use current observations alone, a rendered subgoal, a generated subgoal, full text, structured fields or latent states. The generated subgoal uses a second model generation after the actual return. The textual encoders are trained from scratch and the latent route uses pretrained features. Parameter counts differ. All policies share demonstrations, seed, training budget and controller. Swapped context, irrelevant metadata, last-layer and no-guard controls probe the implementation.
 
-The shared release guard uses only commanded gripper state, observed end-effector motion and predicted waypoint error. It releases after sustained closure, transport and descent. Stable success requires the bowl to remain in the placement region with an open command for ten checks. Guard thresholds were chosen during validation diagnostics. The task-0 pilot informed controller redesign, making its test results exploratory.
+Stable success requires the target bowl within 0.06 m horizontally of the plate and a height difference from $-0.01$ to $0.10$ m, with an open command for ten consecutive checks. Each rollout is capped at 180 steps. The shared release guard uses commanded closure, transport, descent and predicted waypoint error. Its thresholds were selected during validation. Paired success requires both assignments to succeed. Differences use 2,000 paired scene bootstrap resamples within each family. Pointwise Wilson intervals for individual proportions are provided with the public metrics.
 
 \section{Results}
 \input{results.tex}
 
-\section{Agent preservation}
-The regression test hashes every named model parameter before and after a sidecar optimizer step. The hash stayed unchanged. Fixed-input logits had maximum absolute difference zero and greedy tool generation was identical. The sidecar had nonzero gradients while agent parameters had no gradients. This verifies the tested route and does not establish preservation for every task.
+On task 0, latent conditioning completed 18 of 20 pairs in each family. Full text completed 19 tool pairs and 20 history pairs. The latent-minus-text differences were $-5$ and $-10$ percentage points, with paired intervals of $[-20,10]$ and $[-25,0]$. The latent-minus-generated differences were $15$ and $5$ points. The comparisons do not establish latent superiority.
 
-\section{Limitations}
-The registry and inspection tools supply controlled information. The agent is prompted to call them, and no autonomous discovery is established. Task 1 shares object categories and the same placement objective with task 0. Both context families reuse trajectories. A single training seed limits inference. The release guard imposes task-specific motion assumptions. Latent extraction replays the full input and the text subgoal is deterministically rendered. Latency measurements use resident models and exclude camera acquisition and reset. The data do not establish a general latency advantage or a first latent-to-action method.
+On task 1, no arm completed a pair. The latent policy succeeded in five of 40 episodes per family. Swapping its context produced 15 of 40 successes per family. The normal latent route recorded 20 episodes with no detected lift, 15 wrong first lifts and five correct first lifts per family. The lift proxy uses object rise, gripper command and proximity. It does not measure physical contact. Bootstrap differences can collapse at zero when every observed pair fails.
 
-\section{Conclusion}
-The paired protocol measures how a separate action policy responds to actual tool returns and interaction history. Results and failures should be interpreted within the controlled task and controller scope. Further work can test less constrained tool choices, additional object categories and stronger pretrained text baselines.
+\subsection{Ablations and failure analysis}
+The task-0 nuisance marker reduced latent tool pair success from 18 to ten. The unguarded latent route succeeded in one of 80 task-0 episodes. The shared controller strongly affects the outcome. These findings limit claims about nuisance robustness and learned release behavior.
+
+\section{Agent compatibility}
+A regression test hashed every named model parameter before and after a sidecar optimizer step. The hash was unchanged, fixed-input logits had maximum absolute difference zero and greedy tool generation was identical. The sidecar had nonzero gradients while the agent had none. This checks the tested path.
+
+\section{Limitations and conclusion}
+The tasks share object categories and a placement objective. Both context families reuse expert trajectories. The policy uses one training seed, a task-specific guard and a separately learned text encoder. The model is prompted to call controlled tools. The study does not isolate free-form reasoning transfer or autonomous discovery. Live timing excludes camera acquisition, reset and model loading. It includes tool dispatch and full-input replay for latent states.
+
+The results show context-sensitive closed-loop behavior on the exploratory task and a substantial failure on the held-out scene task. A broader evaluation with new task families, multiple seeds and stronger text encoders is needed to establish where this interface is useful.
 
 \bibliographystyle{plain}
 \bibliography{references}

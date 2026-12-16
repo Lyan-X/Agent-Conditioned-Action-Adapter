@@ -1,0 +1,767 @@
+{
+  "summaries": {
+    "current": {
+      "history": {
+        "episodes": 40,
+        "successes": 3,
+        "episode_success": 0.075,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 3,
+        "lift_proxy": {
+          "target_lifts": 3,
+          "correct_first_lifts": 3,
+          "wrong_first_lifts": 3,
+          "no_first_lift": 34,
+          "failure_types": {
+            "no_detected_lift": 34,
+            "wrong_first_lift": 3,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.0,
+        "policy_step_seconds": {
+          "n": 6944,
+          "p50": 0.0106593570089899,
+          "p95": 0.011362234328407795
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 0.011403898533899337,
+          "p95": 0.011563916184240953
+        }
+      },
+      "tool": {
+        "episodes": 40,
+        "successes": 3,
+        "episode_success": 0.075,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 3,
+        "lift_proxy": {
+          "target_lifts": 3,
+          "correct_first_lifts": 3,
+          "wrong_first_lifts": 3,
+          "no_first_lift": 34,
+          "failure_types": {
+            "no_detected_lift": 34,
+            "wrong_first_lift": 3,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.0,
+        "policy_step_seconds": {
+          "n": 6944,
+          "p50": 0.010658157989382744,
+          "p95": 0.01135187191539444
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 0.0093527315184474,
+          "p95": 0.011621843714965507
+        }
+      }
+    },
+    "subgoal": {
+      "history": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 12,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.06457135038716452,
+        "policy_step_seconds": {
+          "n": 6861,
+          "p50": 0.01112067000940442,
+          "p95": 0.01181167596951127
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.397223397041671,
+          "p95": 1.4131191327003763
+        }
+      },
+      "tool": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 12,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.06457135038716452,
+        "policy_step_seconds": {
+          "n": 6861,
+          "p50": 0.011121577001176775,
+          "p95": 0.011823727982118726
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.217799180012662,
+          "p95": 1.23229537444422
+        }
+      }
+    },
+    "text": {
+      "history": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 15,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.05801789334842137,
+        "policy_step_seconds": {
+          "n": 6841,
+          "p50": 0.011073059984482825,
+          "p95": 0.011769328033551574
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.3967044480377808,
+          "p95": 1.413101912755519
+        }
+      },
+      "tool": {
+        "episodes": 40,
+        "successes": 4,
+        "episode_success": 0.1,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 15,
+        "lift_proxy": {
+          "target_lifts": 4,
+          "correct_first_lifts": 4,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 21,
+          "failure_types": {
+            "no_detected_lift": 21,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.05527603455952236,
+        "policy_step_seconds": {
+          "n": 6907,
+          "p50": 0.01107112702447921,
+          "p95": 0.011730471474584192
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.2174637855496258,
+          "p95": 1.23235931340605
+        }
+      }
+    },
+    "structured": {
+      "history": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 15,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.058420597655432574,
+        "policy_step_seconds": {
+          "n": 6909,
+          "p50": 0.011144219082780182,
+          "p95": 0.01180799719877541
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.3966501815011725,
+          "p95": 1.4131177600298541
+        }
+      },
+      "tool": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 15,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.058420597655432574,
+        "policy_step_seconds": {
+          "n": 6909,
+          "p50": 0.011139172012917697,
+          "p95": 0.011793495155870914
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.21777204395039,
+          "p95": 1.2322197377041444
+        }
+      }
+    },
+    "latent": {
+      "history": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 15,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.05792486156736102,
+        "policy_step_seconds": {
+          "n": 6852,
+          "p50": 0.011204786016605794,
+          "p95": 0.011914293898735195
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.6121817750972696,
+          "p95": 1.6286991339118686
+        }
+      },
+      "tool": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 15,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.07936561959130425,
+        "policy_step_seconds": {
+          "n": 6853,
+          "p50": 0.011194713995791972,
+          "p95": 0.01190548192244023
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.42755878996104,
+          "p95": 1.4431193916359912
+        }
+      }
+    },
+    "latent_swap": {
+      "history": {
+        "episodes": 40,
+        "successes": 15,
+        "episode_success": 0.375,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 5,
+        "lift_proxy": {
+          "target_lifts": 15,
+          "correct_first_lifts": 15,
+          "wrong_first_lifts": 5,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 5,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.05792486156736102,
+        "policy_step_seconds": {
+          "n": 6152,
+          "p50": 0.011158722452819347,
+          "p95": 0.011845532385632396
+        },
+        "staged_first_action_seconds": null
+      },
+      "tool": {
+        "episodes": 40,
+        "successes": 15,
+        "episode_success": 0.375,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 5,
+        "lift_proxy": {
+          "target_lifts": 15,
+          "correct_first_lifts": 15,
+          "wrong_first_lifts": 5,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 5,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.07936561959130425,
+        "policy_step_seconds": {
+          "n": 6143,
+          "p50": 0.011160822003148496,
+          "p95": 0.011841575778089464
+        },
+        "staged_first_action_seconds": null
+      }
+    },
+    "latent_last": {
+      "history": {
+        "episodes": 40,
+        "successes": 3,
+        "episode_success": 0.075,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 11,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 2
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.050693585617201664,
+        "policy_step_seconds": {
+          "n": 6987,
+          "p50": 0.011179856956005096,
+          "p95": 0.011838970729149878
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.6104659521370195,
+          "p95": 1.6286739405186381
+        }
+      },
+      "tool": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 14,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.043348418814795356,
+        "policy_step_seconds": {
+          "n": 6848,
+          "p50": 0.011183816939592361,
+          "p95": 0.01184065020061098
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.4275845590163954,
+          "p95": 1.4432935346791052
+        }
+      }
+    },
+    "generated": {
+      "history": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 15,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.05865445094449179,
+        "policy_step_seconds": {
+          "n": 6839,
+          "p50": 0.011168743018060923,
+          "p95": 0.011876002547796815
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 2.057029521034565,
+          "p95": 2.2049789255892387
+        }
+      },
+      "tool": {
+        "episodes": 40,
+        "successes": 5,
+        "episode_success": 0.125,
+        "pairs": 20,
+        "both_success": 0,
+        "pair_success": 0.0,
+        "pair_success_ci95": [
+          0.0,
+          0.0
+        ],
+        "pair_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ],
+        "wrong_target": 11,
+        "lift_proxy": {
+          "target_lifts": 5,
+          "correct_first_lifts": 5,
+          "wrong_first_lifts": 15,
+          "no_first_lift": 20,
+          "failure_types": {
+            "no_detected_lift": 20,
+            "wrong_first_lift": 15,
+            "placement_failure": 0
+          }
+        },
+        "paired_first_action_mean_absolute_change": 0.055700595038277755,
+        "policy_step_seconds": {
+          "n": 6859,
+          "p50": 0.011137377005070448,
+          "p95": 0.011838282051030546
+        },
+        "staged_first_action_seconds": {
+          "n": 40,
+          "p50": 1.8377592010074295,
+          "p95": 1.9746717143454589
+        }
+      }
+    }
+  },
+  "latent_minus": {
+    "current": {
+      "history": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "tool": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "subgoal": {
+      "history": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "tool": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "text": {
+      "history": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "tool": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "structured": {
+      "history": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "tool": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "latent_swap": {
+      "history": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "tool": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "latent_last": {
+      "history": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "tool": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "generated": {
+      "history": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "tool": {
+        "pairs": 20,
+        "pair_success_difference": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "uncertainty": "2000 paired scene bootstrap resamples within family, seed 7",
+  "nuisance_first_action_change": null,
+  "latency_note": "Staged estimates sum separately measured stages. See G22 for live timings."
+}

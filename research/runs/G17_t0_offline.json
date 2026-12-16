@@ -1,0 +1,50 @@
+{
+  "split": "test",
+  "stride": 4,
+  "batch_size": 64,
+  "normalization": "Seven normalized OSC actions, valid horizon positions",
+  "arms": {
+    "current": {
+      "valid_actions": 20036,
+      "action_mse": 0.05769963508643274,
+      "translation_mae": 0.19929829703331184,
+      "gripper_accuracy": 0.9891195847474545,
+      "checkpoint_sha256": "72520813f2bb29eac589ba7602c230e4f927dcd4c22ecec780204658bdffc9c3"
+    },
+    "subgoal": {
+      "valid_actions": 20036,
+      "action_mse": 0.05621589748510512,
+      "translation_mae": 0.196188759342071,
+      "gripper_accuracy": 0.9897185066879617,
+      "checkpoint_sha256": "4e83d0dbe26e1f646ecbf33201bff2f9609ca5de47c12192d8e9b91579cefc99"
+    },
+    "text": {
+      "valid_actions": 20036,
+      "action_mse": 0.05673116130204371,
+      "translation_mae": 0.19595059541247994,
+      "gripper_accuracy": 0.9894190457177081,
+      "checkpoint_sha256": "fbd60f02bce5e5de0709b4a49e88f7915837871ef67bf2adfde664c48f69c23b"
+    },
+    "structured": {
+      "valid_actions": 20036,
+      "action_mse": 0.055836908449358416,
+      "translation_mae": 0.19563107410574845,
+      "gripper_accuracy": 0.9897185066879617,
+      "checkpoint_sha256": "5423f9508b0158363b840392b59fe65818b152098343d6eec145329ded8e7a8f"
+    },
+    "latent": {
+      "valid_actions": 20036,
+      "action_mse": 0.05688483702205902,
+      "translation_mae": 0.19915325804893355,
+      "gripper_accuracy": 0.9887203034537831,
+      "checkpoint_sha256": "ba219366c04cb6fa2b4f5f776e703d8a685625b3a4d7bfcd50b5cd4d4b8b49bb"
+    },
+    "latent_last": {
+      "valid_actions": 20036,
+      "action_mse": 0.05608888580594907,
+      "translation_mae": 0.19541787401505112,
+      "gripper_accuracy": 0.9894190457177081,
+      "checkpoint_sha256": "f259b5a62d520e459d70564b8616263bb6b299e6a2353051d4fd687e8474812e"
+    }
+  }
+}

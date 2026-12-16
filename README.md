@@ -1,86 +1,114 @@
 # Agent-Conditioned Action Adapter
 
-ACAA studies how a learned continuous-action policy can use a robot-use agent's internal representations after an actual tool interaction.
+ACAA studies how a learned continuous-action policy can use a robot-use agent's contextualized states after an executed tool return.
 
-[Concept](research/CONCEPT_V0.1.md) · [Concept manuscript PDF](paper/Agent-Conditioned-Action-Adapter_v0.1.pdf) · [Technical report](paper/main.tex) · [Benchmark](research/BENCHMARK.md) · [Research timeline](research/RESEARCH_TIMELINE.md) · [Research log](research/RESEARCH_LOG.md) · [中文说明](research/README.zh-CN.md)
+[Stage 1 report](FINAL_REPORT.md) · [Paper PDF](paper/Agent-Conditioned-Action-Adapter_stage1.pdf) · [Results](research/STAGE1_RESULTS.md) · [Timeline](research/RESEARCH_TIMELINE.md) · [中文说明](research/README.zh-CN.md)
+
+## Overview
+
+The same view and instruction can require different actions when a tool assignment or earlier inspection changes. We test a separate learned policy that receives selected frozen Fast-RUA states alongside current RGB and robot state.
+
+The study uses controlled, prompted tool calls and two simulated scene tasks. The first task informed controller development. The second task was held out from training and showed a substantial transfer failure.
 
 ## Research motivation
 
-A robot may see the same two objects and receive the same instruction while a tool result or earlier interaction determines the correct target. This project tests whether a policy can act on that context through a learned interface.
+Text and structured interfaces are useful ways to pass agent context. The question is when direct contextual representations offer an effective alternative. The comparison includes a generated subgoal and reports the cost of replaying the agent input.
 
 ## Core research question
 
 > How can learned continuous-action policies directly leverage the reasoning, memory, and tool-interaction context of general-purpose robot-use agents, without requiring these contexts to be re-encoded as explicit textual subgoals?
 
+The current study tests tool and interaction-history conditioning. Free-form reasoning transfer remains untested.
+
 ## Architecture
 
 ![Agent handoff and action adapter](research/figures/architecture.svg)
 
-The frozen Fast-RUA model executes a prompted tool call. The actual return is replayed through the model. The adapter receives selected hidden states, current RGB and proprioception. The waypoint controller produces normalized continuous actions.
+The agent executes a registered tool. Its actual result is replayed through the frozen backbone. The adapter combines selected states with current visual tokens and proprioception. A shared waypoint controller converts the predicted goals into normalized actions.
 
 ## Agent-to-policy interface
 
 ![Compared information routes](research/figures/interfaces.svg)
 
-All informed interfaces start with the same controlled evidence. The textual subgoal is a deterministic rendering of the returned descriptor. Full text and structured fields are separate baselines. The latent route uses four model layers after the tool return.
+The comparison includes current-only, rendered subgoal, generated subgoal, full text, structured fields and four-layer latent states. A last-layer ablation and context swaps test the implementation. [Methods](research/STAGE1_METHODS.md) specify the information and training differences.
 
 ## Research hypotheses
 
-- Context can change the correct action when the current observation is fixed.
-- A learned sidecar can use post-return states for paired manipulation.
-- Text and structured interfaces may perform as well as or better than latent states.
-- End-to-end latency depends on agent generation, tool execution, replay and policy inference.
-- The original agent route can remain available with a frozen backbone.
+| Hypothesis | Stage 1 finding |
+|---|---|
+| Context grounding | Supported on task 0 under controlled interventions. Task-1 transfer failed. |
+| Latent effectiveness | Successful task-0 pairs. Full text had higher observed pair success. |
+| Context-dependent manipulation | Both tool and history interventions affected task-0 behavior. |
+| Interface efficiency | Latent median was lower than a second generated subgoal and higher than full text. |
+| Agent compatibility | The tested frozen parameter, logit and tool-generation regression passed. |
+
+## Related work
+
+ActMem uses latent memory for action conditioning. Unified-RUA integrates tools and continuous trajectories. A planner-to-VLA study examines textual context across policy families. The [method-level review](research/closest_work_analysis/README.md) records overlap with these and other approaches.
 
 ## Research roadmap
 
-| Status | Evidence |
+| Status | Work |
 |---|---|
-| Proposed | Autonomous tool selection, broader tasks and multiple training seeds |
-| Implemented | Five interfaces, a paired benchmark, waypoint control and a last-layer ablation |
-| Experimentally validated | Prompted tool execution, post-return extraction, trained checkpoints and validation rollouts |
-| Ongoing | Full paired test evaluation and stage-one technical report |
-| Failed | The first direct-action closed-loop pilot and unguarded latent release |
+| Proposed | New held-out tasks, multiple seeds, stronger text encoders and cached handoff |
+| Implemented | Tool capture, context replay, waypoint policies, paired evaluator and reporting |
+| Experimentally validated | Prompted tool execution, trained policies and controlled task-0 closed loop |
+| Ongoing | No additional stage is claimed complete. [Next research decision](NEXT_RESEARCH_DECISION.md) records proposed work. |
+| Failed | Task-1 paired transfer, the initial direct-action pilot and unguarded release |
 
 ## Research timeline
 
-The first public commit was [b74ff1c](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/b74ff1cc186e3221397c32abd099b2325c77ca93) on 2026-12-16 at 05:47:29 UTC. The [v0.1-concept release](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept) preserves the initial proposal. See the [timeline](research/RESEARCH_TIMELINE.md) for later evidence.
+The [first public commit](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/b74ff1cc186e3221397c32abd099b2325c77ca93) appeared on 16 December 2026 at 05:47:29 UTC. The [v0.1-concept release](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept) preserves the initial concept. The [timeline](research/RESEARCH_TIMELINE.md) and [research log](research/RESEARCH_LOG.md) record subsequent decisions and runs.
 
 ## Implementation
 
-The repository contains the adapter, controlled tool dispatch and provenance capture, training and simulator evaluation. Models, raw images and external assets are acquired separately under their own terms. The agent is prompted to use the controlled tools. The two context families reuse expert demonstrations.
+The repository contains the agent harness, tool and context capture, trainable adapter, waypoint policy, simulator evaluator and reporting scripts. The [policy archive](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/download/v0.6-comparison/ACAA-stage1-policies.zip) contains seven verified project-trained sidecars. The [export manifest](research/runs/STAGE1_policy_exports.json) records their hashes. External backbone and simulator assets are acquired separately.
 
 ## Experimental results
 
-G3 and G4 produced 100 successful expert trajectories and 200 real tool calls in task 0. G8 and G9 added a held-out task with 20 complete pairs per context family after four expert failures. The first direct-action pilot failed in all 16 episodes.
+Both assignments must succeed for a pair to count. Each column contains 20 scene pairs.
 
-The waypoint controller and shared release guard were evaluated on six validation scenes. The latent arm achieved 23 of 24 episode successes. Full test results are being collected. See the [validation summary](research/runs/G12_20261216_validation_summary.json), [training curves](research/figures/waypoint_validation.svg) and [failure analysis](research/NEGATIVE_RESULTS.md).
+| Interface | Task 0 tool | Task 0 history | Task 1 tool | Task 1 history |
+|---|---:|---:|---:|---:|
+| Current only | 0/20 | 0/20 | 0/20 | 0/20 |
+| Rendered subgoal | 13/20 | 13/20 | 0/20 | 0/20 |
+| Generated subgoal | 15/20 | 17/20 | 0/20 | 0/20 |
+| Full text | 19/20 | 20/20 | 0/20 | 0/20 |
+| Structured | 16/20 | 16/20 | 0/20 | 0/20 |
+| Latent, four layers | 18/20 | 18/20 | 0/20 | 0/20 |
+| Latent, last layer | 17/20 | 16/20 | 0/20 | 0/20 |
 
-In ten live trials per interface, median observation-to-action time was 1.281 s for full text and 1.567 s for latent context. The measurements include actual agent calls and tool dispatch, with replay for the latent route. They exclude camera acquisition and reset. [Timing and regression report](research/runs/G11_20261216_002_interfaces.json)
+![Paired success](research/figures/pair_success.svg)
+
+The task-0 latent-minus-text differences were −5 and −10 percentage points. The paired intervals and boundary uncertainty are in the [results](research/STAGE1_RESULTS.md) and [metrics](METRICS.csv). Full text had the highest observed task-0 pair success. Task-1 transfer remains unresolved.
+
+![Live latency breakdown](research/figures/latency_breakdown.svg)
+
+![Training and validation](research/figures/stage1_training.svg)
 
 ## Demo videos
 
-Recorded simulator clips will be linked with their run and target identifiers when the paired evaluation is complete. No generated video is used as experimental evidence.
+[Annotated task-0 comparison](research/videos/comparisons/task0_scene030_interfaces.mp4) · [Annotated task-1 comparison](research/videos/comparisons/task1_scene000_interfaces.mp4) · [All original clips and tool traces](research/VIDEOS.md)
+
+The clips contain actual simulator observations. The annotated panels align rollout starts and hold the final frame of shorter clips. Captions summarize recorded tool calls and returns. The [local dashboard](research/dashboard.html) presents the figures and videos.
 
 ## Reproduction instructions
 
-Run CPU checks from the repository root.
+Run the CPU checks from the repository root.
 
-```bash
-python -m pip install -e .
-python -m unittest discover -s tests -v
-```
+    python -m pip install -e .
+    python -m unittest discover -s tests -v
 
-The [benchmark guide](research/BENCHMARK.md) covers the simulator, data capture, training and evaluation. The [controller note](research/WAYPOINT_CONTROLLER.md) describes the shared release guard. Use an idle GPU and separate environments for the pinned agent and simulator. External weights and assets are not included.
+The [reproduction guide](research/REPRODUCTION.md) specifies pinned environments, external assets, collection, training and evaluation. The [policy guide](research/POLICY_ARTIFACTS.md) covers loading and hash verification. Use an idle GPU for model jobs and preserve existing run directories.
 
 ## Citation
 
-Use [CITATION.cff](CITATION.cff) for the public concept. The confirmed public author identifier is Lyan-X. No DOI has been assigned.
+Use [CITATION.cff](CITATION.cff) to cite the corresponding version. Lyan-X is the confirmed public author identifier. No DOI is assigned.
 
 ## License
 
-No project-wide license has been selected pending confirmation of licensing authority. Third-party models, software and assets retain their respective terms. See [attribution](research/ATTRIBUTION.md).
+No project-wide license has been selected pending confirmation of licensing authority. Third-party models, software and assets retain their own terms. See [attribution](research/ATTRIBUTION.md).
 
 ## Acknowledgments
 
-This work uses Fast-RUA and LIBERO. Related methods and their overlap are reviewed in [related work](research/RELATED_WORK.md).
+The experiments use Fast-RUA and LIBERO. Related methods are credited in the [literature review](research/RELATED_WORK.md) and [paper bibliography](paper/references.bib).

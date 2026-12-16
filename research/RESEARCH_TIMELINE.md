@@ -35,3 +35,13 @@ This entry documents a proposal. No ACAA training or closed-loop measurements ar
 ## 2026-12-17 · Fixed primary evaluation
 
 The 18 primary jobs completed. [Task 0](runs/PRIMARY_task0.json) and [task 1](runs/PRIMARY_task1.json) record paired outcomes. The latent policy achieved 18 of 20 pairs in each task-0 family. No primary arm completed a task-1 pair. The generated-subgoal comparison and final report remain in progress.
+
+## 2026-12-17 · Stage 1 comparison and report
+
+The generated-subgoal evaluation and offline diagnostics completed. [Stage 1 results](STAGE1_RESULTS.md) compare seven interfaces and controls across two scene tasks. The four-layer policy achieved 18/20 task-0 pairs in each family. No interface completed a task-1 pair.
+
+The [technical report](../FINAL_REPORT.md), [reproduction guide](REPRODUCTION.md), [recordings](VIDEOS.md) and [export manifest](runs/STAGE1_policy_exports.json) document the evidence and limitations. The [next research decision](../NEXT_RESEARCH_DECISION.md) proposes new held-out tasks and multiple seeds. Stage 1 is ready for user review.
+
+## 2026-12-17 · Closed-loop release
+
+[v0.5-closed-loop](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.5-closed-loop) was published at 2026-12-16 17:46:25 UTC, or 2026-12-17 01:46:25 in Shanghai. Its [tagged commit](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/commit/6903469103b7669126bd38b1c1a0705d08cd6711) preserves the primary episode records, control outcomes and actual simulator recordings. The original concept release remains unchanged.

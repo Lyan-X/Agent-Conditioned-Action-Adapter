@@ -47,3 +47,7 @@ The fixed task-1 evaluation has no successful primary scene pairs. The normal la
 ## 2026-12-17 · D12 · Interpret latency by comparator
 
 G22 shows a lower median for latent than for a second generated subgoal in this implementation. Full text was faster than latent. Report both comparisons with the full replay cost and the restricted timing boundary. A cached implementation remains a separate untested route.
+
+## 2026-12-17 · D13 · Preserve the fixed evaluation
+
+Keep the task-1 failures and single-seed comparisons as reported. The post hoc first-action and lift analysis identifies a transfer gap without isolating its cause. Future work should preregister new scene tasks and multiple seeds, with a stronger text baseline and a separate cached handoff measurement. See [the next research decision](../NEXT_RESEARCH_DECISION.md).

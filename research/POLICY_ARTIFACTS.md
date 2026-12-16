@@ -17,3 +17,7 @@ Use the following command with the actual training checkpoint paths. The output 
 Each export manifest records the original and exported SHA-256, configuration, parameter count and strict-load verification. To load a policy, construct `WaypointPolicy(**checkpoint["config"])` and apply `load_state_dict(checkpoint["model"], strict=True)`. Use `torch.load(path, map_location="cpu", weights_only=True)`. The policy requires the corresponding context and current observation. The latent arms also require separately acquired Fast-RUA features.
 
 The exports contain no backbone weights, raw demonstrations or simulator assets. Third-party assets remain subject to their respective terms. No project-wide license is asserted here.
+
+## Published Stage 1 archive
+
+[Download the seven inference sidecars](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/download/v0.6-comparison/ACAA-stage1-policies.zip) from the v0.6 comparison release. The archive SHA-256 is `17aa44322334d933688afe2db1e42f2385df0f08b117d4d793c9fbef7042123e`. Its internal manifest and the [public export record](runs/STAGE1_policy_exports.json) list individual hashes. The archive contains only project-trained policies and their manifest. Acquire the frozen agent separately under its terms.

@@ -1,0 +1,15 @@
+{
+  "split": "test",
+  "stride": 4,
+  "batch_size": 64,
+  "normalization": "Seven normalized OSC actions, valid horizon positions",
+  "arms": {
+    "generated": {
+      "valid_actions": 20036,
+      "action_mse": 0.057120865394217596,
+      "translation_mae": 0.19805185293622968,
+      "gripper_accuracy": 0.9890696745857457,
+      "checkpoint_sha256": "4edd52e9c36cdc5a4696d665248436edec03945ba3f8c75dcfb66737552e781a"
+    }
+  }
+}

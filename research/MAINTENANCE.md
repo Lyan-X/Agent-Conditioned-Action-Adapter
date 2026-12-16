@@ -34,3 +34,7 @@ Pass the confirmed Git identity for the commit. The reviewed flag records the ag
       --files research/RESEARCH_LOG.md research/RESEARCH_TIMELINE.md
 
 If a push fails after the commit, inspect the preserved local commit and reconcile remote changes before an ordinary push. Never rewrite published history.
+
+## Stage 1 checks
+
+The GitHub Actions workflow verifies the frozen evidence manifest with `python scripts/verify_checksums.py`. Update the manifest only when deliberately publishing a new evidence version. Preserve previous releases and record new results in separate files. Verify release asset hashes against their public manifests after upload.
