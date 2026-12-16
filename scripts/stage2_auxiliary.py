@@ -52,6 +52,41 @@ def plan(a, config):
                     "--text-features", features / f"t{task}.pt",
                     "--text-readout", readouts / f"seed_{seed}.pt", "--modes", "pretrained_text",
                     "--output", dest], dest, "clean_pretrained_text/report.json")
+    elif a.phase in ("relative_diagnostic", "relative_holdout"):
+        tasks_to_run = (0, 1) if a.phase == "relative_diagnostic" else (2, 8)
+        audit = read(a.audit) if a.phase == "relative_holdout" and a.audit else None
+        if a.phase == "relative_holdout" and not audit:
+            raise ValueError("The preregistered holdout audit is required")
+        for task in tasks_to_run:
+            spec = tasks[str(task)]
+            excluded = audit["holdouts"][f"t{task}"]["diagnostic_image_overlap"] if audit else []
+            exclusion = ["--exclude-scenes", *map(str, excluded)] if excluded else []
+            contexts = ["clean=" + spec["contexts"]]
+            if task in (0, 1):
+                contexts += [v + "=" + str(root / f"stage2_context_test_t{task}_001" / v)
+                             for v in ("metadata", "format", "paraphrase", "history", "position",
+                                       "distractor_tool", "distractor_object")]
+            for seed in (7, 19, 31):
+                checkpoint = root / f"stage2_relative_train_002/seed_{seed}.pt"
+                physical = root / f"stage2_relative_rollouts_t{task}_s{seed}_001"
+                add(f"relative_rollouts_t{task}_s{seed}", [py, "scripts/stage2_relative_control.py", "rollouts",
+                    "--demos", spec["demos"], "--checkpoint", checkpoint, "--sim-python", sim,
+                    *exclusion, "--output", physical], physical, "report.json")
+                dest = root / f"stage2_relative_materialized_t{task}_s{seed}_001"
+                add(f"relative_context_t{task}_s{seed}", [py, "scripts/stage2_relative_control.py", "materialize",
+                    "--rollouts", physical, "--checkpoint", checkpoint, "--contexts", *contexts,
+                    "--output", dest], dest, "clean_relative_anchored/report.json")
+                oracle = root / f"stage2_relative_oracle_t{task}_s{seed}_001"
+                add(f"relative_oracle_t{task}_s{seed}", [py, "scripts/stage2_relative_control.py", "evaluate",
+                    "--mode", "oracle", "--demos", spec["demos"], "--contexts", spec["contexts"],
+                    "--checkpoint", checkpoint, "--sim-python", sim, *exclusion, "--output", oracle],
+                    oracle, "report.json")
+                if task in (2, 8) or seed != 7:
+                    original = root / f"stage2_original_oracle_t{task}_s{seed}_001"
+                    add(f"original_oracle_t{task}_s{seed}", [py, "scripts/stage2_evaluate.py",
+                        "--mode", "oracle_position", "--device", "cpu", "--demos", spec["demos"],
+                        "--contexts", spec["contexts"], "--checkpoint", Path(config["grounded_dir"]) / f"seed_{seed}.pt",
+                        "--sim-python", sim, *exclusion, "--output", original], original, "report.json")
     elif a.phase == "noguard":
         for task in (0, 1):
             for seed in (19, 31):
@@ -133,8 +168,9 @@ def plan(a, config):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--phase", choices=("generated", "text", "anchored", "noguard", "spatial", "video"), required=True)
+    p.add_argument("--phase", choices=("generated", "text", "anchored", "noguard", "relative_diagnostic", "relative_holdout", "spatial", "video"), required=True)
     p.add_argument("--config", type=Path, required=True)
+    p.add_argument("--audit", type=Path)
     p.add_argument("--model", required=True)
     p.add_argument("--sim-python", required=True)
     p.add_argument("--gpu", type=int, required=True)

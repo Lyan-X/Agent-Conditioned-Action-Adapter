@@ -92,3 +92,22 @@ python scripts/stage2_render_results.py \
   --training research/stage2/runs/stage2_train_grounded_001.json \
   --tables paper/stage2_tables.tex --figure-dir research/stage2/figures
 ```
+
+
+## 2026-12-17 · Relative controller protocol
+
+Train the relative controller on the same Task 0 expert trajectories and validation split as the grounded controller. The combined checkpoint includes the frozen per-seed visual detector and tool-span readout. The report records the input checkpoint hashes and validation curves. No third-party model weights are included.
+
+```bash
+python scripts/stage2_relative_control.py train \
+  --demos "$TASK0_DEMOS" --scene-report "$TASK0_SCENE_REPORT" --calibration "$CALIBRATION" \
+  --contexts "$TASK0_CONTEXTS" --augmented "$METADATA_CONTEXTS" "$FORMAT_CONTEXTS" \
+  --grounded "$GROUNDED_CHECKPOINTS" --anchored "$ANCHORED_CHECKPOINTS" \
+  --output "$RELATIVE_CHECKPOINTS"
+python scripts/stage2_auxiliary.py --phase relative_diagnostic --config research/stage2/run_matrix.json \
+  --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
+python scripts/stage2_auxiliary.py --phase relative_holdout --config research/stage2/run_matrix.json \
+  --audit "$HOLDOUT_AUDIT" --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
+```
+
+The diagnostic phase compares the relative controller and the original controller using true positions, alongside the fixed anchored readout. The holdout phase uses the preregistered scene exclusions. The relative context evaluation reuses physical binary-choice trajectories, with the same scoring rule as the grounded experiment.

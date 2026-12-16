@@ -31,6 +31,16 @@ class Stage2AuxiliaryTests(unittest.TestCase):
         self.assertTrue(all("--no-guard" in command for _, command in physical))
         self.assertEqual(len(jobs), 12)
 
+    def test_relative_holdout_requires_audit_and_has_matched_seeds(self):
+        config = json.loads((ROOT / "research/stage2/run_matrix.json").read_text())
+        args = SimpleNamespace(phase="relative_holdout", sim_python="sim", model="model", audit=None)
+        with self.assertRaises(ValueError):
+            plan(args, config)
+        args.audit = ROOT / "research/stage2/runs/stage2_holdout_audit_001.json"
+        jobs = plan(args, config)
+        self.assertEqual(len(jobs), 24)
+        self.assertEqual(len([n for n, _, _, _ in jobs if n.startswith("original_oracle")]), 6)
+
     def test_counts_use_pairs_or_episodes_as_appropriate(self):
         descriptors = ("closer to the plate", "farther from the plate")
         pair = {d: {"success": i == 0, "first_lift_correct": i == 0, "approached": True,

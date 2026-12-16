@@ -84,11 +84,14 @@ def differences(groups):
         ("anchored_tool", "latent_invariant"), ("anchored_tool", "latent_plain"),
         ("anchored_tool", "pretrained_text"), ("anchored_tool", "stage1_structured"),
         ("anchored_tool", "anchored_tool_clean"), ("anchored_tool", "anchored_tool_last"),
-        ("anchored_tool_last", "anchored_final_last"))
+        ("anchored_tool_last", "anchored_final_last"), ("relative_anchored", "anchored_tool"),
+        ("relative_oracle", "oracle_position"))
     def side(mode, values, selected=None):
-        if mode.startswith("stage1_") or mode.startswith("oracle_") or mode == "current_only":
+        if mode.startswith("stage1_") or mode == "current_only":
             if len(values) != 1:
                 raise ValueError("Fixed reference has multiple seeds")
+            return {"fixed": next(iter(values.values()))}
+        if mode.startswith("oracle_") and len(values) == 1:
             return {"fixed": next(iter(values.values()))}
         return {s: v for s, v in values.items() if selected is None or s in selected}
     for (task, variant, guard, left), l in sorted(groups.items()):
@@ -96,7 +99,13 @@ def differences(groups):
             if m1 != left or (task, variant, guard, right) not in groups:
                 continue
             r = groups[(task, variant, guard, right)]
-            ls, rs = side(left, l), side(right, r)
+            if left.startswith("oracle_") and right.startswith("oracle_"):
+                common = set(l) & set(r)
+                if not common:
+                    continue
+                ls, rs = ({s: v for s, v in group.items() if s in common} for group in (l, r))
+            else:
+                ls, rs = side(left, l), side(right, r)
             if "fixed" not in ls and "fixed" not in rs:
                 common = set(ls) & set(rs)
                 ls, rs = ({s: v for s, v in side.items() if s in common} for side in (ls, rs))
@@ -105,7 +114,7 @@ def differences(groups):
             result.append({"task": task, "variant": variant, "guard": guard,
                 "left": left, "right": right, "results": compare(ls, rs)})
         clean_key = (task, "clean", guard, left)
-        if variant != "clean" and left.startswith(("latent_", "anchored_")) and clean_key in groups:
+        if variant != "clean" and left.startswith(("latent_", "anchored_", "relative_")) and clean_key in groups:
             r = groups[clean_key]
             common = set(l) & set(r)
             if common:
