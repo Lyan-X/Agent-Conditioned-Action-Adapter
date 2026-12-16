@@ -33,3 +33,7 @@ Stable success requires a bowl within 0.06 m horizontally of the plate, height d
 Swapped contexts test sensitivity to relevant evidence. An irrelevant audit marker tests nuisance sensitivity. The last-layer and no-guard ablations test components of the implementation. An evaluator-only lift proxy requires a rise of at least 0.04 m, a closed command and end-effector proximity for three checks. It is a proxy for a lift and does not measure contact. For early rollouts without this instrumentation, a repeat is used only after checking the original outcome, step count and first action.
 
 Live timing starts with an in-memory observation and resident models. It includes actual model generation and tool dispatch, plus replay or subgoal generation when required. Camera acquisition, reset and model loading are excluded. The [reproduction guide](REPRODUCTION.md) lists the environments, pinned assets and commands.
+
+## Source snapshot provenance
+
+The server's simulator adapter had one additional trailing newline compared with the earlier public source. The file was synchronized to preserve the exact recorded source hash. The executable code was unchanged. This public commit was created after the relevant runs. It does not change their timestamps or original reports.

@@ -113,3 +113,4 @@ def expert_rollout(scene, target, max_steps=180):
     outcome.update(phase=phase, steps=step + 1, success=outcome["success"] and phase == "release")
     return {"images": np.stack(images), "states": np.stack(states), "actions": np.stack(actions),
             "phases": np.asarray(phases)}, outcome
+
