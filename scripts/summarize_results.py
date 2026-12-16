@@ -1,6 +1,7 @@
 """Summarize matched closed-loop reports with paired bootstrap intervals."""
 import argparse
 import json
+import math
 from collections import defaultdict
 from pathlib import Path
 import numpy as np
@@ -14,6 +15,16 @@ def interval(values, seed=7):
     estimates = np.asarray([rng.choice(values, len(values), replace=True).mean() for _ in range(2000)])
     return [float(x) for x in np.quantile(estimates, [0.025, 0.975])]
 
+
+def wilson_interval(successes, count, z=1.959963984540054):
+    """Pointwise Wilson interval for a single pair-success proportion."""
+    if count <= 0 or not 0 <= successes <= count:
+        raise ValueError("Invalid binomial counts")
+    p = successes / count
+    denominator = 1 + z * z / count
+    center = (p + z * z / (2 * count)) / denominator
+    radius = z * math.sqrt(p * (1 - p) / count + z * z / (4 * count * count)) / denominator
+    return [max(0.0, center - radius), min(1.0, center + radius)]
 
 def percentiles(values):
     return {"n": len(values), "p50": float(np.percentile(values, 50)),
@@ -64,6 +75,7 @@ def summarize(report, contexts, include_staged=True):
             "episode_success": float(np.mean([ep["outcome"]["success"] for ep in episodes])),
             "pairs": len(pairs), "both_success": sum(pair_success),
             "pair_success": float(np.mean(pair_success)), "pair_success_ci95": interval(pair_success),
+            "pair_success_wilson_ci95": wilson_interval(sum(pair_success), len(pair_success)),
             "wrong_target": sum(ep["wrong_target"] for ep in episodes), "lift_proxy": lift_summary,
             "paired_first_action_mean_absolute_change": float(np.mean(action_changes)) if action_changes else None,
             "policy_step_seconds": percentiles(policy),

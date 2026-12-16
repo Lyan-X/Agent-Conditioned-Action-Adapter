@@ -7,6 +7,7 @@ import copy
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from build_stage1_views import METHODS, LIVE, FAMILIES, csv_data, latex_results, latency_svg, success_svg
 from merge_diagnostics import merge
+from summarize_results import wilson_interval
 from assemble_stage1 import public_report
 
 
@@ -20,7 +21,7 @@ def sample_report():
 
 
 def view_fixture():
-    e = {"both_success": 10, "pairs": 20, "pair_success": 0.5, "pair_success_ci95": [0.2, 0.8],
+    e = {"both_success": 10, "pairs": 20, "pair_success": 0.5, "pair_success_ci95": [0.2, 0.8], "pair_success_wilson_ci95": [0.3, 0.7],
          "episodes": 40, "successes": 25, "wrong_target": 0, "lift_proxy": None,
          "paired_first_action_mean_absolute_change": 0.1, "policy_step_seconds": {"p50": 0.01, "p95": 0.02}}
     comparison = {"pair_success_difference": 0.0, "ci95": [-0.1, 0.1]}
@@ -33,6 +34,14 @@ def view_fixture():
 
 
 class ReportingTests(unittest.TestCase):
+    def test_wilson_interval_handles_boundary_counts(self):
+        low, high = wilson_interval(0, 20)
+        self.assertAlmostEqual(low, 0.0)
+        self.assertAlmostEqual(high, 0.1611, places=3)
+        self.assertAlmostEqual(wilson_interval(20, 20)[0], 1 - high)
+        with self.assertRaises(ValueError):
+            wilson_interval(1, 0)
+
     def test_diagnostics_require_equivalent_replay(self):
         original = sample_report()
         replay = copy.deepcopy(original)

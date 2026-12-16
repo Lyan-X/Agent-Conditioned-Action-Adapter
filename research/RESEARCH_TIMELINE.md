@@ -31,3 +31,7 @@ This entry documents a proposal. No ACAA training or closed-loop measurements ar
 - G8 and G9 added task 1 with 20 complete scene pairs per family after four expert failures. G10 captured irrelevant tool metadata for the task-0 test contexts.
 - G11_002 measured live observation-to-action times and verified the frozen agent route. The earlier G11_001 report assembly failed.
 - G12 completed the six-scene validation comparison. G13 trained a last-layer ablation. The fixed two-task test matrix follows.
+
+## 2026-12-17 · Fixed primary evaluation
+
+The 18 primary jobs completed. [Task 0](runs/PRIMARY_task0.json) and [task 1](runs/PRIMARY_task1.json) record paired outcomes. The latent policy achieved 18 of 20 pairs in each task-0 family. No primary arm completed a task-1 pair. The generated-subgoal comparison and final report remain in progress.

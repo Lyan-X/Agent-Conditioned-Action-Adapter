@@ -67,3 +67,13 @@ An evaluator-only lift proxy records sustained object rise, gripper closure and 
 ## 2026-12-16 · Additional literature review
 
 The method-level review identified a close planner-to-VLA context study. It includes context replacements, feature probes and planner-output experiments. The [review](closest_work_analysis/README.md) records overlap with ACAA and the limits of our comparison. The fixed experiments continue without changing the benchmark.
+
+## 2026-12-17 · Fixed primary matrix
+
+The 18 fixed jobs completed with 80 episodes per job. Each task and context family contains 20 matched scene pairs. [Task 0](runs/PRIMARY_task0.json) and [task 1](runs/PRIMARY_task1.json) contain the aggregate outcomes and paired bootstrap differences. The generated-subgoal comparison is still running.
+
+On task 0, the four-layer latent policy succeeded on both assignments in 18 of 20 tool pairs and 18 of 20 history pairs. Full text achieved 19 of 20 and 20 of 20 respectively. The latent-minus-text differences were −5 percentage points for tools and −10 for history, with paired 95% bootstrap intervals of −20 to +10 and −25 to 0. Swapped latent contexts produced no successful pairs. The irrelevant audit marker reduced tool pair success from 18 of 20 to 10 of 20.
+
+On task 1, every primary arm had zero successful pairs in each family. The latent policy succeeded in 5 of 40 episodes per family, while its swapped control succeeded in 15 of 40. Lift diagnostics across both families recorded 10 correct first lifts, 30 wrong first lifts and 40 episodes without a detected lift for the normal latent policy. The proxy uses object rise, gripper command and end-effector proximity. It does not establish contact.
+
+The test does not support reliable transfer to task 1. The task-0 result is exploratory because a pilot informed controller selection. After observing boundary estimates, the final report will add pointwise Wilson intervals for individual pair rates. Paired bootstrap differences remain the original analysis and can collapse at zero. No model, controller or task was changed in response to these outcomes.

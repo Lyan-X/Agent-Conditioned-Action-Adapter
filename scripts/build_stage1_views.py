@@ -90,7 +90,7 @@ def latency_svg(timing):
 
 def csv_data(tasks):
     columns = ("task", "family", "interface", "episodes", "successes", "pairs", "both_success",
-               "pair_ci_low", "pair_ci_high", "wrong_target", "target_lifts", "correct_first_lifts",
+               "pair_ci_low", "pair_ci_high", "pair_wilson_low", "pair_wilson_high", "wrong_target", "target_lifts", "correct_first_lifts",
                "wrong_first_lifts", "no_first_lift", "no_detected_lift_failures", "wrong_first_lift_failures",
                "placement_failures", "first_action_change", "policy_p50_s", "policy_p95_s")
     rows = []
@@ -100,7 +100,7 @@ def csv_data(tasks):
                 lift = e["lift_proxy"] or {}
                 failures = lift.get("failure_types", {})
                 rows.append(dict(zip(columns, (task, family, method, e["episodes"], e["successes"], e["pairs"],
-                    e["both_success"], *e["pair_success_ci95"], e["wrong_target"], lift.get("target_lifts"),
+                    e["both_success"], *e["pair_success_ci95"], *e["pair_success_wilson_ci95"], e["wrong_target"], lift.get("target_lifts"),
                     lift.get("correct_first_lifts"), lift.get("wrong_first_lifts"), lift.get("no_first_lift"),
                     failures.get("no_detected_lift"), failures.get("wrong_first_lift"), failures.get("placement_failure"),
                     e["paired_first_action_mean_absolute_change"], e["policy_step_seconds"]["p50"],
@@ -123,7 +123,8 @@ def result_markdown(tasks, timing, offline):
         "lift proxies, policy-step latency and first-action changes are in [METRICS.csv](../METRICS.csv).",
         "", "## Paired differences", "",
         "Differences are four-layer latent minus the named interface in percentage points. "
-        "Intervals use 2,000 paired scene bootstrap resamples within each family with seed 7.", "",
+        "Intervals use 2,000 paired scene bootstrap resamples within each family with seed 7. "
+        "Individual Wilson intervals are in the CSV. Bootstrap intervals can collapse at the boundary and do not establish equivalence.", "",
         "| Comparator | Task 0 tool | Task 0 history | Task 1 tool | Task 1 history |",
         "|---|---:|---:|---:|---:|"]
     for method in ("current", "subgoal", "generated", "text", "structured", "latent_last", "latent_swap"):
