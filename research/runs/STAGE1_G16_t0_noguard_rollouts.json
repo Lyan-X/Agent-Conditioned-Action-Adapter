@@ -1,0 +1,2743 @@
+{
+  "arm": "latent",
+  "split": "test",
+  "swap_context": false,
+  "checkpoint_sha256": "ba219366c04cb6fa2b4f5f776e703d8a685625b3a4d7bfcd50b5cd4d4b8b49bb",
+  "max_steps": 180,
+  "replan_steps": 1,
+  "release_guard": false,
+  "stable_checks": 10,
+  "diagnostic_version": "lift-proxy-v1",
+  "source_sha256_normalized_utf8": {
+    "scripts/evaluate_policy.py": "4e09a5190e884a0aef973fe33960430c8f523792fefdef2aac2f9cf618b68c74",
+    "scripts/sim_server.py": "4a3d8f8678c7cf3b20601a8c8f9161a3315856babe7068fe0eefc9527a9fefab",
+    "scripts/libero_runtime.py": "09e64613906b75ae7dc6c24e34a21356518990784ad88c231b05ebd0332590e0",
+    "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+    "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+    "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+    "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+  },
+  "diagnostic_source_sha256_normalized_utf8": null,
+  "episodes": [
+    {
+      "key": "030_far_history",
+      "initial": 30,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.017970001581126018,
+        "height_difference": 0.023852337438504567,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.870684366906062,
+      "first_action": [
+        0.4220631718635559,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995733499526978
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.010890348523389548,
+        "p95": 0.011724807205609976
+      },
+      "video": null
+    },
+    {
+      "key": "030_near_history",
+      "initial": 30,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.021322522237535804,
+        "height_difference": 0.013022755173601963,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.454139250912704,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.999493420124054
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011081520467996597,
+        "p95": 0.01184812595602125
+      },
+      "video": null
+    },
+    {
+      "key": "030_far_tool",
+      "initial": 30,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.017160140191327996,
+        "height_difference": 0.023145916694295665,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.649610552936792,
+      "first_action": [
+        0.45554935932159424,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995841383934021
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011200512410141528,
+        "p95": 0.012745106779038895
+      },
+      "video": null
+    },
+    {
+      "key": "030_near_tool",
+      "initial": 30,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.07602110370924346,
+        "height_difference": 0.05882062989113568,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.599980233004317,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.999440610408783
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011173226521350443,
+        "p95": 0.01284365155152045
+      },
+      "video": null
+    },
+    {
+      "key": "031_far_history",
+      "initial": 31,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.03242871002849859,
+        "height_difference": 0.04826090650609349,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.620739023084752,
+      "first_action": [
+        0.728079080581665,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995734691619873
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01115361147094518,
+        "p95": 0.011913002922665328
+      },
+      "video": null
+    },
+    {
+      "key": "031_near_history",
+      "initial": 31,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.008717782550126996,
+        "height_difference": 0.012992800420236539,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.535617714980617,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994801878929138
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011155277490615845,
+        "p95": 0.01192269172752276
+      },
+      "video": null
+    },
+    {
+      "key": "031_far_tool",
+      "initial": 31,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.014552619334071171,
+        "height_difference": 0.03225545984316214,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.687208176939748,
+      "first_action": [
+        0.6764107942581177,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995408058166504
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011118119989987463,
+        "p95": 0.011895314994035289
+      },
+      "video": null
+    },
+    {
+      "key": "031_near_tool",
+      "initial": 31,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.010674403903559154,
+        "height_difference": 0.018746886010368446,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.48306858597789,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994716644287109
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 50,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011127922974992543,
+        "p95": 0.011723922850796953
+      },
+      "video": null
+    },
+    {
+      "key": "032_far_history",
+      "initial": 32,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.02067592345712197,
+        "height_difference": 0.019937552126662927,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.515274665085599,
+      "first_action": [
+        0.5834183096885681,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995577931404114
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 61,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011119713948573917,
+        "p95": 0.011732918029883877
+      },
+      "video": null
+    },
+    {
+      "key": "032_near_history",
+      "initial": 32,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.02343370751841904,
+        "height_difference": 0.010833232924994274,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.671522313961759,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995626211166382
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 50,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011105146433692425,
+        "p95": 0.011740626860409975
+      },
+      "video": null
+    },
+    {
+      "key": "032_far_tool",
+      "initial": 32,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.022214528585152254,
+        "height_difference": 0.017767435273009724,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.437133276020177,
+      "first_action": [
+        0.5002132058143616,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995195865631104
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 63,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011133537977002561,
+        "p95": 0.011763664282625541
+      },
+      "video": null
+    },
+    {
+      "key": "032_near_tool",
+      "initial": 32,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.01573283440909841,
+        "height_difference": 0.016500398772778424,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.579370366991498,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994964003562927
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 49,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011136320477817208,
+        "p95": 0.012171953800134357
+      },
+      "video": null
+    },
+    {
+      "key": "033_far_history",
+      "initial": 33,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.01439651063637836,
+        "height_difference": 0.01992467905431583,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.447087981970981,
+      "first_action": [
+        0.7771632075309753,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995942115783691
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011103531520348042,
+        "p95": 0.01216718123760074
+      },
+      "video": null
+    },
+    {
+      "key": "033_near_history",
+      "initial": 33,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.015381747361354125,
+        "height_difference": 0.011628231017866142,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.600053175003268,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.99954754114151
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 49,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011112774023786187,
+        "p95": 0.011783424654277041
+      },
+      "video": null
+    },
+    {
+      "key": "033_far_tool",
+      "initial": 33,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.013337646135455591,
+        "height_difference": 0.01979835575487099,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.396997384028509,
+      "first_action": [
+        0.8086135983467102,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9996000528335571
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 58,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011125168995931745,
+        "p95": 0.011866983876097947
+      },
+      "video": null
+    },
+    {
+      "key": "033_near_tool",
+      "initial": 33,
+      "family": "tool",
+      "steps": 169,
+      "outcome": {
+        "xy_error": 0.02387620988406636,
+        "height_difference": 0.008655686814444619,
+        "success": true
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.228398719918914,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994868636131287
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 47,
+        "failure_type": null
+      },
+      "policy_latency": {
+        "n": 169,
+        "p50": 0.011114830966107547,
+        "p95": 0.011970291542820633
+      },
+      "video": null
+    },
+    {
+      "key": "034_far_history",
+      "initial": 34,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.006939215027858729,
+        "height_difference": 0.015725584568595297,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.477792204008438,
+      "first_action": [
+        0.6601747870445251,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995962381362915
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 61,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011133079475257546,
+        "p95": 0.011739025422139093
+      },
+      "video": null
+    },
+    {
+      "key": "034_near_history",
+      "initial": 34,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.00475422418690178,
+        "height_difference": 0.021253891086447596,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.455236363923177,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995085000991821
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 50,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011124384473077953,
+        "p95": 0.011865995480911806
+      },
+      "video": null
+    },
+    {
+      "key": "034_far_tool",
+      "initial": 34,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.00960799784665939,
+        "height_difference": 0.009397948533713452,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.6174080789787695,
+      "first_action": [
+        0.6499123573303223,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995743036270142
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 61,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011105943529400975,
+        "p95": 0.011764229700202121
+      },
+      "video": null
+    },
+    {
+      "key": "034_near_tool",
+      "initial": 34,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.012930161117996072,
+        "height_difference": 0.0168619616912834,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.592881524004042,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995208382606506
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 51,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011122032534331083,
+        "p95": 0.011862435488728805
+      },
+      "video": null
+    },
+    {
+      "key": "035_far_history",
+      "initial": 35,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.008156537452562897,
+        "height_difference": 0.01798116458814214,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.4856862790184096,
+      "first_action": [
+        0.3914794325828552,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995631575584412
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011103307537268847,
+        "p95": 0.011702912393957376
+      },
+      "video": null
+    },
+    {
+      "key": "035_near_history",
+      "initial": 35,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.016510258231817242,
+        "height_difference": 0.010909309756328867,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.580049711978063,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.999541163444519
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 47,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01112756400834769,
+        "p95": 0.01177348330966197
+      },
+      "video": null
+    },
+    {
+      "key": "035_far_tool",
+      "initial": 35,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.006777607902049998,
+        "height_difference": 0.02050981542510988,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.481162993004546,
+      "first_action": [
+        0.40042608976364136,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995609521865845
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011097753944341093,
+        "p95": 0.013021030131494625
+      },
+      "video": null
+    },
+    {
+      "key": "035_near_tool",
+      "initial": 35,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.012619591828089133,
+        "height_difference": 0.01571966946793757,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.560251443996094,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994861483573914
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 50,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011126664525363594,
+        "p95": 0.011814981524366884
+      },
+      "video": null
+    },
+    {
+      "key": "036_far_history",
+      "initial": 36,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.015188003433039568,
+        "height_difference": 0.014888275240326654,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.416800579056144,
+      "first_action": [
+        0.6537547707557678,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995869398117065
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 61,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011094064568169415,
+        "p95": 0.011646683880826458
+      },
+      "video": null
+    },
+    {
+      "key": "036_near_history",
+      "initial": 36,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.018952170391194467,
+        "height_difference": 0.012544556994926737,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.668016109033488,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995612502098083
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 51,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011091833526734263,
+        "p95": 0.011909650464076547
+      },
+      "video": null
+    },
+    {
+      "key": "036_far_tool",
+      "initial": 36,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.013518992580657134,
+        "height_difference": 0.015759746452232437,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.465877352049574,
+      "first_action": [
+        0.7225233316421509,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995954632759094
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 61,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011111810454167426,
+        "p95": 0.011774414393585175
+      },
+      "video": null
+    },
+    {
+      "key": "036_near_tool",
+      "initial": 36,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.01264802201362256,
+        "height_difference": 0.008323598759253814,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.748230624943972,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995309710502625
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011137785448227078,
+        "p95": 0.011801884882152081
+      },
+      "video": null
+    },
+    {
+      "key": "037_far_history",
+      "initial": 37,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.015426176503175543,
+        "height_difference": 0.017377579829494172,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.415571596007794,
+      "first_action": [
+        0.48180729150772095,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995680451393127
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011134306958410889,
+        "p95": 0.01173144404310733
+      },
+      "video": null
+    },
+    {
+      "key": "037_near_history",
+      "initial": 37,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.017484135637266203,
+        "height_difference": 0.020279137949862136,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.482510244008154,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995306134223938
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 50,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01110420748591423,
+        "p95": 0.011681807285640389
+      },
+      "video": null
+    },
+    {
+      "key": "037_far_tool",
+      "initial": 37,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.015053156208582621,
+        "height_difference": 0.013331142869590695,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.519044613931328,
+      "first_action": [
+        0.5512937903404236,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.999574601650238
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011122537485789508,
+        "p95": 0.012727204186376184
+      },
+      "video": null
+    },
+    {
+      "key": "037_near_tool",
+      "initial": 37,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.008291005140488352,
+        "height_difference": 0.012825935412723921,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.639582331059501,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994677901268005
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 47,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011138022411614656,
+        "p95": 0.011810043040895835
+      },
+      "video": null
+    },
+    {
+      "key": "038_far_history",
+      "initial": 38,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.0015128572105691702,
+        "height_difference": 0.015200489657052785,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.654659649939276,
+      "first_action": [
+        0.5003133416175842,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995946288108826
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 61,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011104967969004065,
+        "p95": 0.011726323602488263
+      },
+      "video": null
+    },
+    {
+      "key": "038_near_history",
+      "initial": 38,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.010704372311676534,
+        "height_difference": 0.011672466130089876,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.688800923991948,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995388388633728
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 49,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011109101527836174,
+        "p95": 0.011827678815461694
+      },
+      "video": null
+    },
+    {
+      "key": "038_far_tool",
+      "initial": 38,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.0026752131924442806,
+        "height_difference": 0.01734377576980617,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.490503094973974,
+      "first_action": [
+        0.5649116635322571,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995898008346558
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011097843991592526,
+        "p95": 0.011729079124052078
+      },
+      "video": null
+    },
+    {
+      "key": "038_near_tool",
+      "initial": 38,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.0903244153733563,
+        "height_difference": 0.07581914320653949,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.704726534080692,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994897842407227
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 46,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011115528061054647,
+        "p95": 0.011738326610065996
+      },
+      "video": null
+    },
+    {
+      "key": "039_far_history",
+      "initial": 39,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.0031480419448873752,
+        "height_difference": 0.018385093916852835,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.405277892015874,
+      "first_action": [
+        0.4626816511154175,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995836019515991
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01112766592996195,
+        "p95": 0.011765080684563145
+      },
+      "video": null
+    },
+    {
+      "key": "039_near_history",
+      "initial": 39,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.0031071043397650567,
+        "height_difference": 0.022947166757236515,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.487648892914876,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995072484016418
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011115287546999753,
+        "p95": 0.011735263280570507
+      },
+      "video": null
+    },
+    {
+      "key": "039_far_tool",
+      "initial": 39,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.002966979304096938,
+        "height_difference": 0.014091500290110526,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.407619021018036,
+      "first_action": [
+        0.4411262273788452,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995642900466919
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01111827150452882,
+        "p95": 0.011769874446326866
+      },
+      "video": null
+    },
+    {
+      "key": "039_near_tool",
+      "initial": 39,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.011846447862930763,
+        "height_difference": 0.029465923060885357,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.552210750058293,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994408488273621
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 46,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01112619147170335,
+        "p95": 0.011792730016168205
+      },
+      "video": null
+    },
+    {
+      "key": "040_far_history",
+      "initial": 40,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.005737135030820884,
+        "height_difference": 0.019351116124626144,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.549518440035172,
+      "first_action": [
+        0.7037883996963501,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995829463005066
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 58,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011124996526632458,
+        "p95": 0.011639705195557326
+      },
+      "video": null
+    },
+    {
+      "key": "040_near_history",
+      "initial": 40,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.009410668066564262,
+        "height_difference": 0.021975709155020118,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.561970412032679,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995428323745728
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 49,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011105337529443204,
+        "p95": 0.011655816226266325
+      },
+      "video": null
+    },
+    {
+      "key": "040_far_tool",
+      "initial": 40,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.005639487480160169,
+        "height_difference": 0.019874869672222184,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.555197032983415,
+      "first_action": [
+        0.7485419511795044,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995912313461304
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 58,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011090642481576651,
+        "p95": 0.011674297566059977
+      },
+      "video": null
+    },
+    {
+      "key": "040_near_tool",
+      "initial": 40,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.007471360718023107,
+        "height_difference": 0.021532998738393205,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.679567106999457,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995046854019165
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011088193510659039,
+        "p95": 0.011685600323835388
+      },
+      "video": null
+    },
+    {
+      "key": "041_far_history",
+      "initial": 41,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.0095432255387777,
+        "height_difference": 0.018162436351749855,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.4317840409930795,
+      "first_action": [
+        0.4223686456680298,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995598793029785
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01112124597420916,
+        "p95": 0.01171388667426072
+      },
+      "video": null
+    },
+    {
+      "key": "041_near_history",
+      "initial": 41,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.009268376395870888,
+        "height_difference": 0.019477118334117027,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.46950204402674,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995479583740234
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011078064504545182,
+        "p95": 0.011683382716728374
+      },
+      "video": null
+    },
+    {
+      "key": "041_far_tool",
+      "initial": 41,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.011017711204443588,
+        "height_difference": 0.01687982825837664,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.43438493902795,
+      "first_action": [
+        0.3584197163581848,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995242953300476
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 62,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01108683948405087,
+        "p95": 0.011693375272443518
+      },
+      "video": null
+    },
+    {
+      "key": "041_near_tool",
+      "initial": 41,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.01588405179445739,
+        "height_difference": 0.013865220103203901,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.644760070019402,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994596242904663
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01109919254668057,
+        "p95": 0.011734658607747405
+      },
+      "video": null
+    },
+    {
+      "key": "042_far_history",
+      "initial": 42,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.02364068309656616,
+        "height_difference": 0.016883444487897914,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.880108449026011,
+      "first_action": [
+        0.5292868614196777,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995735883712769
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011075667047407478,
+        "p95": 0.01178279545274563
+      },
+      "video": null
+    },
+    {
+      "key": "042_near_history",
+      "initial": 42,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.026608199786658272,
+        "height_difference": 0.018127674839648944,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.574478822993115,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995201826095581
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 49,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011082186945714056,
+        "p95": 0.012868588202400132
+      },
+      "video": null
+    },
+    {
+      "key": "042_far_tool",
+      "initial": 42,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.02315660101887936,
+        "height_difference": 0.01758972106899359,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.410313855973072,
+      "first_action": [
+        0.5401292443275452,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995731115341187
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011161889473441988,
+        "p95": 0.011790390440728514
+      },
+      "video": null
+    },
+    {
+      "key": "042_near_tool",
+      "initial": 42,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.02510063245857411,
+        "height_difference": 0.0199118517024216,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.517171951942146,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995085000991821
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 47,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011119068483822048,
+        "p95": 0.011713048338424414
+      },
+      "video": null
+    },
+    {
+      "key": "043_far_history",
+      "initial": 43,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.011486432224257973,
+        "height_difference": 0.01782542985592528,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.37505373894237,
+      "first_action": [
+        0.39671003818511963,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995831847190857
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011101232026703656,
+        "p95": 0.011744994932087138
+      },
+      "video": null
+    },
+    {
+      "key": "043_near_history",
+      "initial": 43,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.009657551203909119,
+        "height_difference": 0.009484668189339462,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 7.245561808114871,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995388984680176
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011110153514891863,
+        "p95": 0.011688776133814825
+      },
+      "video": null
+    },
+    {
+      "key": "043_far_tool",
+      "initial": 43,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.009674746821754844,
+        "height_difference": 0.02273824733806673,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.433129521086812,
+      "first_action": [
+        0.4593244194984436,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995895028114319
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 58,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01107760495506227,
+        "p95": 0.011664932960411534
+      },
+      "video": null
+    },
+    {
+      "key": "043_near_tool",
+      "initial": 43,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.01845503136264128,
+        "height_difference": 0.02194594559465035,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.558069742983207,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.99947589635849
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 47,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011074542009737343,
+        "p95": 0.011694171006092801
+      },
+      "video": null
+    },
+    {
+      "key": "044_far_history",
+      "initial": 44,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.00755928843653378,
+        "height_difference": 0.012373930178778969,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.5068678190000355,
+      "first_action": [
+        0.5383598804473877,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995880126953125
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011079905438236892,
+        "p95": 0.011856880935374648
+      },
+      "video": null
+    },
+    {
+      "key": "044_near_history",
+      "initial": 44,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.010433560261046394,
+        "height_difference": 0.023112558933431226,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.509545149980113,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995388388633728
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011085056466981769,
+        "p95": 0.011745126830646766
+      },
+      "video": null
+    },
+    {
+      "key": "044_far_tool",
+      "initial": 44,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.006691653283275891,
+        "height_difference": 0.00756830883222992,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 7.2553938259370625,
+      "first_action": [
+        0.5991506576538086,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995872974395752
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 58,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011090767511632293,
+        "p95": 0.01166726826922968
+      },
+      "video": null
+    },
+    {
+      "key": "044_near_tool",
+      "initial": 44,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.006502733710710973,
+        "height_difference": 0.013042269116736449,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.589295175974257,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994813799858093
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 46,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011095413472503424,
+        "p95": 0.011830443085636943
+      },
+      "video": null
+    },
+    {
+      "key": "045_far_history",
+      "initial": 45,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.0009472844578918125,
+        "height_difference": 0.014964161124320086,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.486827397020534,
+      "first_action": [
+        0.7507973909378052,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.999585747718811
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011070639069657773,
+        "p95": 0.01168903189827688
+      },
+      "video": null
+    },
+    {
+      "key": "045_near_history",
+      "initial": 45,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.003914571823427585,
+        "height_difference": 0.018376330343953806,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.44261039304547,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995494484901428
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 51,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011058596544899046,
+        "p95": 0.01173310275771655
+      },
+      "video": null
+    },
+    {
+      "key": "045_far_tool",
+      "initial": 45,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.00035613879482612027,
+        "height_difference": 0.014440931809100888,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.664499939070083,
+      "first_action": [
+        0.7152515649795532,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995675683021545
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011077371542342007,
+        "p95": 0.011896964820334687
+      },
+      "video": null
+    },
+    {
+      "key": "045_near_tool",
+      "initial": 45,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.016125416471370464,
+        "height_difference": 0.028006301748560447,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.582092043943703,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995155930519104
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011066078033763915,
+        "p95": 0.011687882116530091
+      },
+      "video": null
+    },
+    {
+      "key": "046_far_history",
+      "initial": 46,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.02124990336185089,
+        "height_difference": 0.018087416420609737,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.434604556998238,
+      "first_action": [
+        0.8362546563148499,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995818138122559
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01108074199873954,
+        "p95": 0.011744610953610391
+      },
+      "video": null
+    },
+    {
+      "key": "046_near_history",
+      "initial": 46,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.028376206691145368,
+        "height_difference": 0.007506451017185167,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.668184331967495,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995308518409729
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 50,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01110238052206114,
+        "p95": 0.012011601618723942
+      },
+      "video": null
+    },
+    {
+      "key": "046_far_tool",
+      "initial": 46,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.020045791477542187,
+        "height_difference": 0.02121177807694985,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.9796670760260895,
+      "first_action": [
+        0.8458352088928223,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995828866958618
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 58,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011104709468781948,
+        "p95": 0.01181972494232468
+      },
+      "video": null
+    },
+    {
+      "key": "046_near_tool",
+      "initial": 46,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.03236254391510736,
+        "height_difference": 0.010751767601954287,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.700545993051492,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994460344314575
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 48,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011104586999863386,
+        "p95": 0.011735946679254993
+      },
+      "video": null
+    },
+    {
+      "key": "047_far_history",
+      "initial": 47,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.01670916437354449,
+        "height_difference": 0.0163386255269925,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.486197095946409,
+      "first_action": [
+        0.448375940322876,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995850324630737
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 61,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01109234697651118,
+        "p95": 0.01185343165998347
+      },
+      "video": null
+    },
+    {
+      "key": "047_near_history",
+      "initial": 47,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.008994113721000237,
+        "height_difference": 0.014518575144710666,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.558916861889884,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.999511182308197
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 47,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01106029946822673,
+        "p95": 0.01172918037045747
+      },
+      "video": null
+    },
+    {
+      "key": "047_far_tool",
+      "initial": 47,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.01657480848007985,
+        "height_difference": 0.017880656427582076,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.441014915006235,
+      "first_action": [
+        0.35728663206100464,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995560050010681
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 61,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011077577422838658,
+        "p95": 0.011719978722976521
+      },
+      "video": null
+    },
+    {
+      "key": "047_near_tool",
+      "initial": 47,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.15391859304394526,
+        "height_difference": -0.004095684477930739,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.288735131034628,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994428157806396
+      ],
+      "lift_diagnostics": {
+        "target_lifted": false,
+        "first_lift_correct": null,
+        "first_lift_step": null,
+        "failure_type": "no_detected_lift"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01107307948404923,
+        "p95": 0.011673300166148691
+      },
+      "video": null
+    },
+    {
+      "key": "048_far_history",
+      "initial": 48,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.005942813032328535,
+        "height_difference": 0.007587283254986699,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.742830490926281,
+      "first_action": [
+        0.5751308798789978,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995922446250916
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.0110885045141913,
+        "p95": 0.011811416823184116
+      },
+      "video": null
+    },
+    {
+      "key": "048_near_history",
+      "initial": 48,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.003059931255869224,
+        "height_difference": 0.008038815848855463,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.819959811982699,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995195865631104
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 47,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011074184032622725,
+        "p95": 0.011986652133055031
+      },
+      "video": null
+    },
+    {
+      "key": "048_far_tool",
+      "initial": 48,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.004891808612624631,
+        "height_difference": 0.009209874354772607,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.583888917928562,
+      "first_action": [
+        0.6085863709449768,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995890855789185
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01108017354272306,
+        "p95": 0.011721548589412122
+      },
+      "video": null
+    },
+    {
+      "key": "048_near_tool",
+      "initial": 48,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.005564493939234629,
+        "height_difference": 0.004759189721006529,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.877621683990583,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994860291481018
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 46,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.0110729985171929,
+        "p95": 0.011691818316467106
+      },
+      "video": null
+    },
+    {
+      "key": "049_far_history",
+      "initial": 49,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.02342587428850204,
+        "height_difference": 0.01833282082907306,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.511037531075999,
+      "first_action": [
+        0.6324955821037292,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995720386505127
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 59,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.01108011999167502,
+        "p95": 0.011785618332214653
+      },
+      "video": null
+    },
+    {
+      "key": "049_near_history",
+      "initial": 49,
+      "family": "history",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.026136465696544948,
+        "height_difference": 0.014329941339845886,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 7.217735987971537,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995651841163635
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 50,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011022744001820683,
+        "p95": 0.011598141875583678
+      },
+      "video": null
+    },
+    {
+      "key": "049_far_tool",
+      "initial": 49,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.019476590284629697,
+        "height_difference": 0.012227260329634504,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.5196577770402655,
+      "first_action": [
+        0.6503686308860779,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9995763897895813
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 60,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011060222517699003,
+        "p95": 0.011737422534497454
+      },
+      "video": null
+    },
+    {
+      "key": "049_near_tool",
+      "initial": 49,
+      "family": "tool",
+      "steps": 180,
+      "outcome": {
+        "xy_error": 0.024486862170123528,
+        "height_difference": 0.02194404847814846,
+        "success": false
+      },
+      "wrong_target": false,
+      "wall_seconds": 6.5848141009919345,
+      "first_action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.9994704127311707
+      ],
+      "lift_diagnostics": {
+        "target_lifted": true,
+        "first_lift_correct": true,
+        "first_lift_step": 46,
+        "failure_type": "placement_failure"
+      },
+      "policy_latency": {
+        "n": 180,
+        "p50": 0.011107149999588728,
+        "p95": 0.012437562819104638
+      },
+      "video": null
+    }
+  ]
+}

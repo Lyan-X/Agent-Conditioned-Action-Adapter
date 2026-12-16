@@ -1,0 +1,96 @@
+{
+  "tasks": {
+    "0": {
+      "030_far_tool": {
+        "tool": "lookup_assignment",
+        "arguments": {
+          "order_id": "current"
+        },
+        "result": {
+          "assigned_bowl": "farther from the plate"
+        },
+        "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>",
+        "input_sha256": "5f93b32505c91ab849f31247e03bcdcf578daa012e5b18563348acf2d898594c"
+      },
+      "030_near_tool": {
+        "tool": "lookup_assignment",
+        "arguments": {
+          "order_id": "current"
+        },
+        "result": {
+          "assigned_bowl": "closer to the plate"
+        },
+        "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>",
+        "input_sha256": "690c8654477aa3cfc625e9791520dafd659f869ca05aaf7ccaecb65c52f5e373"
+      },
+      "031_far_tool": {
+        "tool": "lookup_assignment",
+        "arguments": {
+          "order_id": "current"
+        },
+        "result": {
+          "assigned_bowl": "farther from the plate"
+        },
+        "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>",
+        "input_sha256": "5f93b32505c91ab849f31247e03bcdcf578daa012e5b18563348acf2d898594c"
+      },
+      "031_near_tool": {
+        "tool": "lookup_assignment",
+        "arguments": {
+          "order_id": "current"
+        },
+        "result": {
+          "assigned_bowl": "closer to the plate"
+        },
+        "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>",
+        "input_sha256": "690c8654477aa3cfc625e9791520dafd659f869ca05aaf7ccaecb65c52f5e373"
+      }
+    },
+    "1": {
+      "000_far_tool": {
+        "tool": "lookup_assignment",
+        "arguments": {
+          "order_id": "current"
+        },
+        "result": {
+          "assigned_bowl": "farther from the plate"
+        },
+        "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>",
+        "input_sha256": "5f93b32505c91ab849f31247e03bcdcf578daa012e5b18563348acf2d898594c"
+      },
+      "000_near_tool": {
+        "tool": "lookup_assignment",
+        "arguments": {
+          "order_id": "current"
+        },
+        "result": {
+          "assigned_bowl": "closer to the plate"
+        },
+        "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>",
+        "input_sha256": "690c8654477aa3cfc625e9791520dafd659f869ca05aaf7ccaecb65c52f5e373"
+      },
+      "001_far_tool": {
+        "tool": "lookup_assignment",
+        "arguments": {
+          "order_id": "current"
+        },
+        "result": {
+          "assigned_bowl": "farther from the plate"
+        },
+        "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>",
+        "input_sha256": "5f93b32505c91ab849f31247e03bcdcf578daa012e5b18563348acf2d898594c"
+      },
+      "001_near_tool": {
+        "tool": "lookup_assignment",
+        "arguments": {
+          "order_id": "current"
+        },
+        "result": {
+          "assigned_bowl": "closer to the plate"
+        },
+        "generated_call": "<tool_call>\n<function=lookup_assignment>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call>",
+        "input_sha256": "690c8654477aa3cfc625e9791520dafd659f869ca05aaf7ccaecb65c52f5e373"
+      }
+    }
+  }
+}

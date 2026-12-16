@@ -1,0 +1,61 @@
+{
+  "note": "Actual 10 fps simulator clips, aligned at rollout start. Shorter clips hold their last frame. Captions summarize recorded tool calls and outcomes.",
+  "comparisons": [
+    {
+      "task": 0,
+      "scene": 30,
+      "output": "videos/comparisons/task0_scene030_interfaces.mp4",
+      "duration_seconds": 5.9,
+      "sources": [
+        {
+          "key": "030_far_tool",
+          "interface": "text",
+          "source": "G14_t0_text/030_far_tool.mp4"
+        },
+        {
+          "key": "030_far_tool",
+          "interface": "latent",
+          "source": "G14_t0_latent/030_far_tool.mp4"
+        },
+        {
+          "key": "030_near_tool",
+          "interface": "text",
+          "source": "G14_t0_text/030_near_tool.mp4"
+        },
+        {
+          "key": "030_near_tool",
+          "interface": "latent",
+          "source": "G14_t0_latent/030_near_tool.mp4"
+        }
+      ]
+    },
+    {
+      "task": 1,
+      "scene": 0,
+      "output": "videos/comparisons/task1_scene000_interfaces.mp4",
+      "duration_seconds": 9.1,
+      "sources": [
+        {
+          "key": "000_far_tool",
+          "interface": "text",
+          "source": "G14_t1_text/000_far_tool.mp4"
+        },
+        {
+          "key": "000_far_tool",
+          "interface": "latent",
+          "source": "G14_t1_latent/000_far_tool.mp4"
+        },
+        {
+          "key": "000_near_tool",
+          "interface": "text",
+          "source": "G14_t1_text/000_near_tool.mp4"
+        },
+        {
+          "key": "000_near_tool",
+          "interface": "latent",
+          "source": "G14_t1_latent/000_near_tool.mp4"
+        }
+      ]
+    }
+  ]
+}
