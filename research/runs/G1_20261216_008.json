@@ -1,0 +1,69 @@
+{
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "scene_suite": "libero_spatial",
+  "scene_task": 0,
+  "scene_initial": 0,
+  "prompted_tool": true,
+  "generated_reply": "<tool_call>\n<function=python>\n<parameter=code>\nprint(robot.state())\n</parameter>\n</function>\n</tool_call><|im_end|>",
+  "load_seconds": 6.514062097994611,
+  "generation_seconds": 3.5939463400281966,
+  "tool": {
+    "code": "print(robot.state())",
+    "output": "{'eef_position': [-0.2108148623929717, -0.01515982145785171, 1.1756771209255328], 'eef_quaternion': [0.9993743055619546, -0.026609451583890387, -0.02257722155216463, -0.005762250944626783], 'gripper': [0.020833, -0.020833], 'control_hz': 20}\n",
+    "error": null,
+    "calls": [
+      {
+        "name": "state",
+        "result": {
+          "eef_position": [
+            -0.2108148623929717,
+            -0.01515982145785171,
+            1.1756771209255328
+          ],
+          "eef_quaternion": [
+            0.9993743055619546,
+            -0.026609451583890387,
+            -0.02257722155216463,
+            -0.005762250944626783
+          ],
+          "gripper": [
+            0.020833,
+            -0.020833
+          ],
+          "control_hz": 20
+        }
+      }
+    ],
+    "kernel_calls": [
+      {
+        "name": "state",
+        "t": 0.0,
+        "args": "",
+        "s": 4.8e-05
+      }
+    ]
+  },
+  "status": "pass",
+  "replay_tokens": 854,
+  "replay_input_sha256": "409e3e226517aedcf7b9a1340617d99c84c606a46786cfe3090310c9d8c2aead",
+  "tool_token_span": [
+    652,
+    845
+  ],
+  "hidden_layer_count": 33,
+  "selected_layers": [
+    0,
+    8,
+    16,
+    24,
+    32
+  ],
+  "selected_shape": [
+    5,
+    193,
+    2560
+  ],
+  "forward_seconds": 0.27918767207302153,
+  "peak_cuda_allocated_bytes": 10998246912,
+  "gpu_name": "NVIDIA GeForce RTX 4090"
+}

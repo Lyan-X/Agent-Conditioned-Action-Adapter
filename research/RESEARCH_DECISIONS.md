@@ -1,0 +1,25 @@
+# Research decisions
+
+## 2026-12-16 · D1 · Scope of the contribution
+
+ActMem already uses history-derived latent memory to condition continuous actions. Unified-RUA integrates tools and continuous trajectories. The proposed contribution is a controlled study of a separate policy interface after executed tool returns.
+
+## 2026-12-16 · D2 · Backbone selection
+
+Use the pinned Fast-RUA-4B-SFT checkpoint with its native tool schema and sandbox. A custom read-only dispatcher connects the compatibility gate to LIBERO state. The model and harness remain separately identifiable.
+
+## 2026-12-16 · D3 · Provenance of context
+
+A tool call becomes evidence only after the registered function executes and its result is included in the model forward. Record token spans, layers, checkpoint revision and run identifiers.
+
+## 2026-12-16 · D4 · Matched interfaces
+
+Compare current-only, structured, complete text, generated subgoal and post-return latent routes using the same underlying evidence. Report differences in parameters, tokens and end-to-end cost.
+
+## 2026-12-16 · D5 · Licensing and public artifacts
+
+Publish cleared project documentation and original code. Select a project-wide license only after authority to grant it is confirmed. Exclude third-party weights, datasets and source copies.
+
+## 2026-12-16 · D6 · Compatibility evidence
+
+The prompted read-only state query and subsequent hidden-state capture passed in G1_20261216_008. The gate establishes runtime compatibility. A counterfactual task and a trained policy remain necessary to test the research hypothesis.

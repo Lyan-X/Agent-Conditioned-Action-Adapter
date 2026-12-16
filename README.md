@@ -1,25 +1,111 @@
 # Agent-Conditioned Action Adapter
 
-**ACAA · Concept v0.1 · Research proposal**
+**ACAA** is an open study of how a learned continuous-action policy can use the contextual representations of a robot-use agent after real tool interactions.
 
-[Concept v0.1](research/CONCEPT_V0.1.md) · [Experiment protocol](research/EXPERIMENT_PROTOCOL.md) · [Research timeline](research/RESEARCH_TIMELINE.md)
+[Concept v0.1](research/CONCEPT_V0.1.md) · [Experiment protocol](research/EXPERIMENT_PROTOCOL.md) · [Research timeline](research/RESEARCH_TIMELINE.md) · [Research log](research/RESEARCH_LOG.md) · [Technical manuscript](paper/main.tex)
 
-How can a learned continuous-action policy use a robot agent’s task reasoning, interaction history and tool results without first asking the agent to write a new textual subgoal?
+## Overview
 
-Imagine two identical views of a table. The instruction in both trials is “Move the customer’s cup to the tray.” A lookup tells the agent which cup belongs to the customer. If the lookup changes, can the policy switch targets while the image, instruction and robot state stay fixed?
+Robot-use agents interpret goals, call tools and incorporate feedback. A continuous-action policy can consume images, robot state and an explicit instruction. ACAA tests an additional interface that exposes selected contextualized agent states to a learned action adapter.
 
-## Proposed interface
+## Research motivation
 
-1. A robot agent queries a tool and incorporates its return into the model input.
-2. An adapter reads contextual hidden states after the return, before any new motion subgoal is generated.
-3. A learned policy combines the adapter output with live camera images and proprioception to predict continuous action chunks.
+Imagine two identical views of a table and the same instruction, “Move the customer’s cup to the tray.” A lookup identifies the customer’s cup. If the lookup changes, can the policy switch targets while the image, instruction and robot state stay fixed? This example describes the proposed experiment.
 
-The first study will compare this interface with generated subgoals, full text and structured fields from the same evidence. We will measure paired task success and the time from observation to the first executable action. A no-context control tests whether the task requires the evidence at all.
+## Core research question
 
-## Research status
+> How can learned continuous-action policies directly leverage the reasoning, memory, and tool-interaction context of general-purpose robot-use agents, without requiring these contexts to be re-encoded as explicit textual subgoals?
 
-The proposal and evaluation design are public. Agent integration, training, checkpoints and closed-loop results are pending. We make no claim of priority, speedup or improved success. This release covers research documents only. No code license has been selected.
+## Architecture
 
-## 中文说明
+§§§text
+Task + observation + interaction history
+                 |
+          Robot-use agent
+          |             |
+   actual tool call     original language/tool route
+          |
+   returned result -> updated model input
+          |
+   selected contextual hidden states
+          |
+   trainable action adapter <- current image + robot state
+          |
+   continuous action chunk -> controller
+§§§
 
-ACAA 研究通用机器人智能体如何把任务推理、交互历史和工具查询结果传递给连续动作策略。第一项实验固定视觉场景、原始指令和机器人状态，只改变工具返回的目标归属。我们将比较不同接口能否让机器人正确切换目标，以及各自需要多少响应时间。当前版本记录研究构想与实验计划，尚无 ACAA 实验结果。
+## Agent-to-policy interface
+
+The agent interprets the task and executes registered calls. The policy produces bounded continuous controls from its inputs. The adapter projects selected hidden states and cross-attends to them alongside current visual features. The first model gate reads states after the executed tool return has been reprocessed. External memory becomes available only when supplied to the model.
+
+The [compatibility report](research/runs/G1_20261216_008.json) records a prompted native Python tool call, actual execution of a read-only simulator-state query, and a subsequent model forward. Five layers were captured over the tool-return span, with shape 5 × 193 × 2560. This single gate does not establish task reasoning, target selection or manipulation performance.
+
+## Research hypotheses
+
+- Context after a real tool return contains information relevant to action selection.
+- A learned adapter can use that information when current observations and instructions are fixed.
+- Under matched evidence, latent conditioning may be competitive with complete text and structured fields.
+- Any efficiency benefit depends on measured end-to-end time, including agent inference and tool execution.
+- A sidecar can preserve the original agent tool and language route, subject to evaluation.
+
+## Related work
+
+[ActMem](https://arxiv.org/abs/2611.25461) already conditions a continuous action expert on latent history-derived memory. [Unified-RUA](https://arxiv.org/abs/2612.16356) integrates tool use and continuous trajectories. [RoboLive](https://arxiv.org/abs/2612.15093) probes VLM internals for action targets. The candidate contribution is a controlled interface study with executed tool returns and paired counterfactual actions. The [related-work review](research/RELATED_WORK.md) discusses other close methods.
+
+## Research roadmap
+
+1. **Proposed** — matched tool and history counterfactual tasks, with negative controls.
+2. **Implemented** — tensor-level adapter, provenance helpers, and pinned Fast-RUA compatibility gate.
+3. **Experimentally validated** — one prompted native tool execution and post-return hidden-state capture on a real LIBERO observation.
+4. **Ongoing** — scripted demonstrations, paired benchmark, adapter training and closed-loop evaluation.
+5. **Planned** — matched text, structured and latent comparisons, ablations and a technical report.
+
+## Research timeline
+
+The first public commit was recorded on 2026-12-16 at 05:47:29 UTC. [v0.1-concept](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept) preserves the initial proposal. The [timeline](research/RESEARCH_TIMELINE.md) distinguishes proposal, document, commit and run dates.
+
+## Implementation
+
+The prototype contains a cross-attention action adapter, context records, masked action loss and checkpoint helpers. The real Fast-RUA gate uses a pinned checkpoint and the upstream tool schema and sandbox with a custom read-only dispatcher. The checkpoint is downloaded separately under its own terms. The gate used PyTorch's fallback attention implementation.
+
+## Experimental results
+
+The compatibility gate passed on one RTX 4090. One prompted tool call returned recorded simulator proprioception and the replay yielded 33 hidden-state entries. The measured replay forward took 0.279 seconds and peak PyTorch allocated memory was 10.24 GiB. This is a single compatibility measurement. No trained ACAA checkpoint, closed-loop success rate or comparative latency has been established.
+
+## Demo videos
+
+No ACAA closed-loop video is available. Future videos will be recorded from actual simulator or robot executions with linked run records.
+
+## Reproduction instructions
+
+Run the CPU unit tests from the repository root.
+
+§§§bash
+python -m pip install -e .
+python -m unittest discover -s tests -v
+§§§
+
+For the model gate, prepare a separate Python environment and download the pinned public checkpoint. The weights and upstream harness are not included in this repository.
+
+§§§bash
+bash scripts/setup_backbone.sh
+.venv/bin/python scripts/fetch_backbone.py --output models/Fast-RUA-4B-SFT
+§§§
+
+Use the [Fast-RUA harness](https://github.com/roboterax/Fast-RUA) at revision §ff50c03655fc18ed111396f810a199d93b56a0b9§ and a configured LIBERO runtime to create a scene with §scripts/probe_libero.py§. Then run §scripts/fast_rua_gate.py§ with §--model§, §--harness§, §--scene§ and a new §--output§ directory. Select a verified idle CUDA device before launching. See the [protocol](research/EXPERIMENT_PROTOCOL.md) for the evaluation contract.
+
+## Citation
+
+Use [CITATION.cff](CITATION.cff) to cite the public concept. The confirmed public author identifier is Lyan-X. No DOI has been assigned.
+
+## License
+
+No project-wide code license has been selected. A license will be added after authority to grant it is confirmed. External models, code and datasets retain their respective terms.
+
+## Acknowledgments
+
+This research builds on the public Fast-RUA and LIBERO ecosystems and the related work cited in the manuscript.
+
+## 中文研究说明
+
+ACAA 研究通用机器人智能体如何将实际工具返回和交互历史形成的内部表征传递给连续动作策略。当前已完成一次 Fast-RUA 原生工具调用与返回后隐藏状态提取验证。反事实抓放基准、策略训练及闭环对照仍在进行。所有实验状态、失败记录和复现条件见[公开研究日志](research/RESEARCH_LOG.md)。

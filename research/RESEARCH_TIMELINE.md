@@ -9,3 +9,10 @@ The initial proposal and public summary were recorded on December 16. GitHub rep
 - Next milestone — capture a tool return and its corresponding hidden states in a working agent, then test a counterfactual swap.
 
 This entry documents a proposal. No ACAA training or closed-loop measurements are reported. Future entries should link the corresponding code revision, protocol, run identifiers and outcomes, including unsuccessful attempts.
+
+
+## 2026-12-16 · Public release and compatibility
+
+- The [v0.1-concept release](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.1-concept) was published at 05:50:28 UTC. Its tag and the first public commit remain unchanged.
+- G1_20261216_008 passed a prompted native Fast-RUA tool call and post-return hidden-state extraction. [Run report](runs/G1_20261216_008.json). The public commit introducing this entry contains the corresponding code.
+- Scripted grasp diagnostics are ongoing. No learned manipulation result is claimed.

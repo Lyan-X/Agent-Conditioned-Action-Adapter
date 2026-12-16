@@ -29,4 +29,15 @@ Compare no agent context, an agent-generated subgoal, full available text, struc
 
 Trace one actual tool request and response through the model input. Verify the hidden states were captured after the return. Swap the return while fixing the scene and check that the conditioned action path receives the updated representation. Only closed-loop trials can establish task success.
 
-**Status** — Planned. No ACAA episodes have been reported.
+**Status** — The compatibility gate passed in G1_20261216_008. Paired benchmark evaluation remains planned. The gate used recorded simulator proprioception and a prompted query.
+
+
+## Stage gates
+
+1. Pin the model and processor, execute a real tool, replay the result and record exact token and layer spans.
+2. Audit action units, gripper semantics, camera frames, controller frequency and success predicates.
+3. Collect successful demonstrations with provenance and split paired scenes before feature extraction. Label any privileged-state expert explicitly.
+4. Train and reload each interface under matched evidence, labels and budgets.
+5. Evaluate held-out pairs in closed loop and report controls, uncertainty, failures and end-to-end costs.
+
+The planned native trajectory comparison depends on a compatible evaluator. Changes to this protocol should be dated and explained.
