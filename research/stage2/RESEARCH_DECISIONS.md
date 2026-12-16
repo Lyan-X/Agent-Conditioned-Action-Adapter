@@ -30,3 +30,8 @@ The grounded candidate has a binary context interface, so the same physical roll
 Task 1 failed in paired success even with true positions, while the scripted waypoint schedule succeeded on all 40 episodes. Prioritize separating learned execution failures from context selection. Retain the shared-controller and no-guard tests. A change in phase scheduling accompanies the waypoint oracle, so avoid assigning the entire gap to one learned component.
 
 Register the tool-return-span readout as an exploratory candidate. Diagnostic decoding is stable across the tested nuisance variants, and clean-only and last-layer tool readouts perform equally well. The explicit descriptor in the tool response makes a structured interface an essential control. The independent-task results remain reserved for the fixed evaluation.
+
+
+## 2026-12-17 · Guarded context results
+
+The clean and paired readouts reached the same 90% Task 0 tool paired success in clean context. Under the position perturbation the paired readout reached 26.7% and the clean readout 90%. Both failed the object-note condition. The paired loss did not generalize to the tested nuisance shifts. The tool-span alternative is a focused control, with an explicit descriptor and a known response boundary. The relative controller remains fixed for its diagnostic comparison.

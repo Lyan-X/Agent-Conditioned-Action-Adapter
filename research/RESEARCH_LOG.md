@@ -148,3 +148,8 @@ The two preregistered holdout tasks contained 47/50 and 44/50 complete expert pa
 Completed eight guarded oracle runs. On Task 1, true positions gave 10/40 successful episodes and 0/20 successful pairs. Scripted waypoint execution gave 40/40 and 20/20. The difference motivates separate execution analysis. [Oracle records and statistics](stage2/ORACLE_EXPERIMENTS.md)
 
 A tool-span readout decoded all 80 Task 0 and 88 Task 1 diagnostic records across the tested variants. Last-layer and clean-only tool-span controls matched it. The tool result explicitly contains the descriptor. Closed-loop comparisons remain underway. [Candidate design](stage2/METHOD_CANDIDATES.md)
+
+
+## 2026-12-17 · Guarded context comparisons
+
+Completed the three-seed grounded physical rollouts and materialized the preregistered contexts. On diagnostic Task 0, clean and paired readouts both reached 90% tool paired success. The position shift reduced the paired readout to 26.7%, and the archived object note reduced both to zero. Task 1 paired success was zero throughout. [Records](stage2/runs/stage2_diagnostic_guard_records_001.jsonl) and [statistics](stage2/runs/stage2_diagnostic_guard_summary_001.json) include the matched results.

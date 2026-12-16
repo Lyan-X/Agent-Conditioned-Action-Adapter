@@ -95,3 +95,10 @@ Spatial pilots exposed collision and simulator-reset issues. The revised collect
 - Completed the eight guarded oracle conditions and exported paired records and resource summaries.
 - Registered and tested tool-return-span readouts on diagnostic tasks.
 - Continued three-seed grounded and no-guard evaluation.
+
+
+## 2026-12-17 · Three-seed diagnostic context results
+
+- Completed guarded physical rollouts for the fixed tasks and seeds.
+- Exported diagnostic Tasks 0 and 1 with paired context and nuisance conditions.
+- Found that the paired consistency loss failed to preserve performance under a new context position.

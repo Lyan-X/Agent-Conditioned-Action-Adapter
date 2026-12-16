@@ -14,6 +14,21 @@ def pair(success):
 
 
 class Stage2ComparisonTests(unittest.TestCase):
+    def test_crossed_bootstrap_matches_original_draws(self):
+        import numpy as np
+        from stage2_statistics import bootstrap
+        x = np.array([[0., 1., 0.5], [1., 0., 1.]])
+        rng = np.random.default_rng(913)
+        draws = []
+        for _ in range(200):
+            seeds = rng.integers(0, x.shape[0], x.shape[0])
+            scenes = rng.integers(0, x.shape[1], x.shape[1])
+            draws.append(x[np.ix_(seeds, scenes)].mean())
+        self.assertTrue(np.allclose(bootstrap(x, repeats=200), np.quantile(draws, [0.025, 0.975])))
+        self.assertEqual(bootstrap([[1., 1.]], repeats=200), [1., 1.])
+        with self.assertRaises(ValueError):
+            bootstrap([])
+
     def test_fixed_reference_and_shared_pairs(self):
         left = {str(s): {(1, "tool"): pair(True), (2, "tool"): pair(False)} for s in (7, 19)}
         right = {"fixed": {(1, "shared"): pair(False), (2, "shared"): pair(False)}}

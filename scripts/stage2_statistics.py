@@ -2,6 +2,7 @@
 import argparse
 import json
 from collections import defaultdict
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -13,16 +14,28 @@ def read_run(path):
     return report, episodes
 
 
+@lru_cache(maxsize=2048)
+def _bootstrap(shape, data, seed, repeats):
+    x = np.frombuffer(data, dtype=np.float64).reshape(shape)
+    if np.all(x == x.flat[0]):
+        return (float(x.flat[0]), float(x.flat[0]))
+    rng = np.random.default_rng(seed)
+    s = np.empty((repeats, x.shape[0]), dtype=np.intp)
+    n = np.empty((repeats, x.shape[1]), dtype=np.intp)
+    # Preserve the original alternating sequence of random draws.
+    for i in range(repeats):
+        s[i] = rng.integers(0, x.shape[0], x.shape[0])
+        n[i] = rng.integers(0, x.shape[1], x.shape[1])
+    estimates = x[s[:, :, None], n[:, None, :]].mean(axis=(1, 2))
+    return tuple(np.quantile(estimates, [0.025, 0.975]).tolist())
+
+
 def bootstrap(matrix, seed=913, repeats=5000):
     """Crossed bootstrap over training seeds and the same scene pairs."""
-    x = np.asarray(matrix, dtype=float)
-    rng = np.random.default_rng(seed)
-    estimates = []
-    for _ in range(repeats):
-        s = rng.integers(0, x.shape[0], x.shape[0])
-        n = rng.integers(0, x.shape[1], x.shape[1])
-        estimates.append(x[np.ix_(s, n)].mean())
-    return np.quantile(estimates, [0.025, 0.975]).tolist()
+    x = np.ascontiguousarray(matrix, dtype=np.float64)
+    if x.ndim != 2 or not x.size or repeats < 1:
+        raise ValueError("A nonempty seed-by-scene matrix and positive repeats are required")
+    return list(_bootstrap(x.shape, x.tobytes(), seed, repeats))
 
 
 def paired_values(episodes):
