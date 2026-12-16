@@ -6,6 +6,7 @@ must review the resulting candidate before any public Git commit.
 import argparse
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -61,6 +62,7 @@ def main():
     reports = [{}, {}]
     resources = {}
     video_count = 0
+    video_traces = {"0": {}, "1": {}}
     for label, task, arm, variant, guard in jobs():
         path = args.primary / label / "report.json"
         report = read(path)
@@ -88,8 +90,17 @@ def main():
                 raise ValueError("Missing recorded video")
             destination.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(source, destination)
+            if ep["key"] not in video_traces[str(task)]:
+                row = contexts[task][ep["key"]]
+                call = re.search(r"<tool_call>.*?</tool_call>", row["generated_reply"], re.S)
+                if not call or row["family"] != "tool":
+                    raise ValueError("Missing recorded tool call for video")
+                video_traces[str(task)][ep["key"]] = {
+                    "tool": row["tool"], "arguments": row["arguments"], "result": row["result"],
+                    "generated_call": call.group(0), "input_sha256": row["input_sha256"]}
             video_count += 1
         resources[label] = read(args.primary / (label + ".resources.json"))
+    write(runs / "STAGE1_video_tool_traces.json", {"tasks": video_traces})
     if video_count != 16:
         raise ValueError("Expected 16 prespecified simulator recordings, found " + str(video_count))
     for task in (0, 1):
