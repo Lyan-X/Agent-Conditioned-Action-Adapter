@@ -15,3 +15,18 @@ Other candidates include token selection and cached handoff. They remain deferre
 The candidate was trained with seeds 7, 19 and 31 on Task 0 scenes 0–23. Scenes 24–29 selected visual and controller checkpoints. It predicts the two bowl centers and plate from RGB, reconstructs world positions on calibrated planes, and uses a linear readout of pooled Agent states to choose near or far. A learned goal-conditioned controller executes the action. The clean and paired-consistency readouts share each seed's visual model and controller.
 
 The visual model and controller receive privileged training keypoints and positions. The geometric selection rule is explicit. The robust readout was trained on clean, metadata and format examples with a consistency penalty. It was less stable than the clean readout under the held-out position perturbation. The archived object note disrupted both. The candidate remains unproven and may be rejected after closed-loop and independent-layout tests. Training histories and checkpoint hashes are in `runs/stage2_train_grounded_001.json`.
+
+
+## 2026-12-17 · Pre-registered tool-return readout
+
+The observed position and object-note perturbations motivate a minimal alternative to pooling the final twelve tokens. Select the recorded first task-tool response span by tool identity and order, before any archive response. The selector does not inspect the target descriptor at inference. Average its hidden states, then train the same linear readout with the same clean, metadata and formatting training examples and consistency loss as the original candidate. This requires reliable tool-span provenance and may not generalize to agents with multiple relevant responses.
+
+Compare four fixed variants, with seeds 7, 19 and 31 and the unchanged grounded vision/controller for each seed. The primary variant uses all four layers and paired consistency. Ablations use clean-only training, the last layer of the tool span, and the last layer of the final-token span. Train only on Task 0 scenes 0–23. Evaluate all variants on diagnostic Tasks 0 and 1 and the preregistered Tasks 2 and 8 without selecting among them on holdout results. Report relevant-context sensitivity alongside nuisance invariance. No claim of novelty or success is made before testing.
+
+
+
+## 2026-12-17 · Diagnostic tool-span readout result
+
+On Task 0 test scenes, all three seeds decoded 80/80 descriptor records from the tool span for every tested variant. The original final-token readout decoded 66/80, 65/80 and 65/80 under the position perturbation and 60/80 for each seed with the archived object note. The last-layer tool-span variant and clean-only tool-span variant also reached 80/80. The result is consistent with the explicit descriptor appearing in the selected tool response. It does not establish an advantage from multiple layers or consistency training.
+
+Task 1 descriptor decoding was 88/88 for each tool-span variant and seed. This measures the descriptor, not visual grounding or successful execution. The selected span is the first task-tool response, so multi-call settings with ambiguous relevance remain outside this test. The closed-loop comparison and independent-task results are pending. Full per-family counts and source hashes are in `runs/stage2_anchored_probe_001.json`.

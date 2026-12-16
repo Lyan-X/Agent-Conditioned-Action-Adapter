@@ -14,3 +14,21 @@ Primary sources reviewed on 2026-12-17. The descriptions below summarize the aut
 | [What Should a Planner Tell an Action Model?](https://arxiv.org/pdf/2612.23105) | Study content and format of planner context across VLA families | Textual planner context, probes and context replacement | Separates visible information, memory, prediction and format | Six VLA families and three benchmarks. Reports dependence on training distribution | Closest context-content analysis. ACAA adds real tool-return state interventions and spatial diagnostics |
 
 The [Planner study code](https://github.com/choiszt/context-for-vla) and [ActMem project](https://github.com/LigphiDonk/ActMem) are useful follow-up sources. The present review does not support a priority claim for latent handoff, spatial steering or counterfactual robustness in general.
+
+## 2026-12-17 · Additional close work
+
+The following comparison uses the papers or the authors' institutional publication pages. Results are reported by the authors and have not been independently reproduced here.
+
+| Dimension | ProGAL-VLA | In-Context VLA | Breaking Modality Entanglement | Learning What Not to See |
+|---|---|---|---|---|
+| Primary source | [Paper](https://arxiv.org/abs/2604.09824) and [CVF PDF](https://openaccess.thecvf.com/content/CVPR2026F/papers/Darabi_ProGAL-VLA_Grounded_Alignment_through_Prospective_Reasoning_in_Vision-Language-Action_Models_CVPRF_2026_paper.pdf) | [Paper](https://arxiv.org/html/2608.05738) | [MERL report](https://www.merl.com/publications/TR2026-170) | [Paper](https://arxiv.org/html/2612.24176) |
+| Research question | Bind symbolic goals to perceptual entities and detect ambiguity | Make a VLA consume grounded language and tool evidence | Reduce reliance on uninformative sensor correlations | Reduce visual nuisance sensitivity under distribution shift |
+| Agent architecture | Slow symbolic planner, grounded state module and fast policy | VLA-Talker with agentic tool use | Multimodal VLA with a training-time regularizer | Existing VLA with training-time augmentation |
+| Context source | Instructions, observations and memory | Language and detector, depth and VLM evidence | Camera and other sensor streams | Training scenes and perturbed image regions |
+| Representation and interface | 3D entity graph, symbolic goal and cross-attention | Structured grounded context injected into action conditioning | Sensor features and evidence-gated loss | Image recomposition guided by action-loss saliency |
+| Grounding | Entity alignment with a contrastive objective | Evidence-conditioned spatial descriptions | Task knowledge identifies informative sensors | Action gradients select regions for replacement |
+| Robustness and intervention | Layout and ambiguity tests, alignment ablations | Matched evidence and tool cascade ablations | Sensor perturbation and single-sensor fallback | Counterfactual image edits and invariance supervision |
+| Benchmark and limits | LIBERO-Plus and ambiguity benchmark, as reported | RoboCasa-GR1, SimplerEnv, LIBERO and robot tasks, as reported | BEHAVIOR-1K and two robots, as reported | RoboTwin and robot experiments, as reported |
+| Difference from ACAA | Strong overlap with visual binding. ACAA measures a separate frozen agent's post-tool hidden states | Strong overlap with agentic tool handoff. ACAA compares hidden-state and text readouts under shared execution | Strong overlap with nuisance invariance. ACAA varies post-tool context while preserving the action target | Strong overlap with counterfactual consistency. ACAA also changes relevant context and measures target binding |
+
+These works further narrow the claim. The binary grounded readout and consistency loss have close precedents. An independent contribution would need evidence from matched agent-context interventions, spatial transfer and execution diagnostics. If simple structured or text interfaces explain the observed gain, the method claim should be withdrawn.
