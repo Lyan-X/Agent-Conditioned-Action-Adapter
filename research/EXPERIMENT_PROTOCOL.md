@@ -1,0 +1,32 @@
+# Paired manipulation protocol · v0.1
+
+[Concept](CONCEPT_V0.1.md) · [Overview](../README.md)
+
+## Design
+
+Plan at least 20 held-out pairs per task family and interface. Register the scene IDs, initial states, seeds, instructions and valid targets before evaluation. Keep both members of each pair in the same split. Separate demonstration and evaluation scenes and vary language templates.
+
+| Family | Intervention | Expected behavior |
+| --- | --- | --- |
+| Tool result | A real call to a controlled lookup returns a different owner-to-object mapping | Move the corresponding object |
+| Interaction history | An earlier instruction assigns a different object to the same user | Follow the earlier assignment |
+| Negative control | Change an irrelevant record while holding the assignment fixed | Preserve the target |
+
+For each pair, compare the initial image hashes, robot state and current instruction. Counterbalance positions and object identities. Keep success labels, simulator metadata and expert actions out of the policy inputs.
+
+## Interfaces
+
+Compare no agent context, an agent-generated subgoal, full available text, structured fields and post-return hidden states. Give the four informed methods access to the same source evidence. Derive structured fields without privileged labels. Report both the agent’s decision accuracy and policy performance. Keep controller, demonstrations and training budget matched and disclose differences.
+
+## Analysis
+
+- Count a pair as successful only when both episodes satisfy their respective task predicates. Report numerator, denominator, per-episode success and wrong-target selections separately.
+- Use the same held-out pairs to compare interfaces. Resample pairs together within task family for uncertainty estimates.
+- Time the handoff from availability of common evidence to the first executable command. Also measure end-to-end latency from observation, including agent inference and tool time. Report sample counts, median, p95 and hardware. Charge any extra forward pass to the method that needs it.
+- Retain policy failures. Record infrastructure errors and retries separately. Publish exclusions, negative results and protocol changes with their reasons.
+
+## First implementation check
+
+Trace one actual tool request and response through the model input. Verify the hidden states were captured after the return. Swap the return while fixing the scene and check that the conditioned action path receives the updated representation. Only closed-loop trials can establish task success.
+
+**Status** — Planned. No ACAA episodes have been reported.
