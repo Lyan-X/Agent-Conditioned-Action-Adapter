@@ -57,3 +57,9 @@ This ledger records substantive research decisions, evidence and limitations. Ru
 - G12 evaluated the fixed guard on six validation scenes. Latent succeeded in 23 of 24 episodes. Full text and subgoal each succeeded in 22 of 24. Structured succeeded in 20 of 24 and current-only in 12 of 24. [Validation pairs](runs/G12_20261216_validation_summary.json).
 - G13 trained a last-layer ablation with the same budget. Its best validation loss was 0.00840. The guarded validation rollout succeeded in 20 of 24 episodes. [Training](runs/G13_20261216_001_training.json).
 - Decision — Freeze the controller and evaluate all five interfaces, swaps, nuisance replay and the last-layer and no-guard ablations. Task-0 test results remain exploratory because its first scene informed the direct-action diagnosis.
+
+## 2026-12-16 · Additional comparison and diagnostics
+
+The preregistered matrix retains the deterministic descriptor-to-subgoal baseline. A separately tracked comparison generates a new textual subgoal with the frozen agent after the same executed tool turn. Generation failures and malformed text remain part of this comparison. Its training and test reports will be identified separately.
+
+An evaluator-only lift proxy records sustained object rise, gripper closure and end-effector proximity. Object poses are never given to the policy. The proxy is not a contact measurement. Early matrix jobs that lack this instrumentation will be repeated under new run identifiers and checked against the original outcomes.

@@ -10,6 +10,7 @@ import numpy as np
 import torch
 from policy_runtime import Policy, context_bank, eligible_records, gripper_history
 from waypoint_runtime import ReleaseGuard, WaypointPolicy
+from lift_diagnostics import LiftDetector
 
 
 class Simulator:
@@ -110,6 +111,8 @@ def main():
         for i, row in enumerate(rows):
             obs = sim.call("reset", initial=row["initial"])
             image, state = decode(obs)
+            target_name = targets[(row["initial"], row["structured_descriptor"])]
+            detector = LiftDetector(obs["evaluation_positions"], target_name)
             previous, age, steps, stable = -1.0, 0, 0, 0
             latencies = []
             trace = []
@@ -149,6 +152,7 @@ def main():
                 obs = sim.call("step", actions=action.tolist())
                 image, state = decode(obs)
                 steps += len(action)
+                detector.update(obs["evaluation_positions"], state, previous, steps)
                 if record_video and steps % 2 == 0:
                     frames.append(image.copy())
                 outcome = sim.call("evaluate", target=targets[(row["initial"], row["structured_descriptor"])])
@@ -164,7 +168,8 @@ def main():
             if record_video:
                 video = "videos/" + row["key"] + ".mp4"
                 encode_video(args.output / video, frames, 10)
-            results.append({"video": video, "wrong_target": bool(wrong["success"] and not outcome["success"]), "initial": row["initial"], "family": row["family"], "key": row["key"],
+            results.append({"video": video, "lift_diagnostics": detector.result(outcome["success"]),
+                "wrong_target": bool(wrong["success"] and not outcome["success"]), "initial": row["initial"], "family": row["family"], "key": row["key"],
                 "steps": steps, "outcome": outcome, "first_action": first_action, "wall_seconds": time.perf_counter() - started,
                 "policy_latency_seconds": latencies})
             (args.output / "partial.json").write_text(json.dumps(results, indent=2) + "\n")
@@ -172,7 +177,7 @@ def main():
     finally:
         sim.close()
     report = {"arm": model.arm, "split": args.split, "swap_context": args.swap_context, "checkpoint_sha256": hashlib.sha256(args.checkpoint.read_bytes()).hexdigest(),
-              "max_steps": args.max_steps, "replan_steps": args.execute_steps, "release_guard": args.release_guard, "stable_checks": args.stable_checks, "episodes": results}
+              "max_steps": args.max_steps, "replan_steps": args.execute_steps, "release_guard": args.release_guard, "stable_checks": args.stable_checks, "diagnostic_version": "lift-proxy-v1", "episodes": results}
     (args.output / "report.json").write_text(json.dumps(report, indent=2) + "\n")
 
 

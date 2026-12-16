@@ -17,7 +17,10 @@ def main():
         scene = LiberoScene(args.task)
     def observation():
         image, state = scene.observation()
-        return {"image": base64.b64encode(image.tobytes()).decode(), "state": state.tolist()}
+        positions = {name: scene.position(name).tolist() for name in
+                     ("akita_black_bowl_1", "akita_black_bowl_2")}
+        return {"image": base64.b64encode(image.tobytes()).decode(), "state": state.tolist(),
+                "evaluation_positions": positions}
     try:
         for line in sys.stdin:
             try:

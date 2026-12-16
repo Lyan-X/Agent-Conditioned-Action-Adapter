@@ -43,7 +43,7 @@ class WaypointPolicy(Policy):
     def predict(self, image, state, context=None, mask=None):
         vision = self.vision(image)
         state = (state - self.state_mean) / self.state_std.clamp_min(0.02)
-        if self.arm in ("text", "subgoal", "structured"):
+        if self.arm in ("text", "subgoal", "generated", "structured"):
             context = self.context_embedding(context.long())
         elif self.arm in ("latent", "latent_last"):
             context = context.float()

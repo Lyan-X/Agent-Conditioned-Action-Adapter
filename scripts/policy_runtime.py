@@ -25,12 +25,25 @@ def subgoal_text(row):
     return "Move the black bowl " + row["structured_descriptor"] + " onto the plate."
 
 
-def vocabulary(records, include_subgoal=False):
+SUBGOAL_PROMPT = ("State the next robot action as one concise textual subgoal. "
+                  "Include the bowl descriptor and destination. Answer in plain text without calling a tool.")
+
+
+def generated_tokens(row):
+    return tokens(row["generated_subgoal"]) or ["<empty>"]
+
+
+def vocabulary(records, include_subgoal=False, include_generated=False):
     texts = [canonical_text(row) for row in records]
     if include_subgoal:
         texts.extend(subgoal_text(row) for row in records)
+    if include_generated:
+        texts.extend(row["generated_subgoal"] or "<empty>" for row in records)
     words = sorted({t for text in texts for t in tokens(text)})
-    return {"<pad>": 0, "<unk>": 1, **{w: i + 2 for i, w in enumerate(words)}}
+    result = {"<pad>": 0, "<unk>": 1, **{w: i + 2 for i, w in enumerate(words)}}
+    if include_generated:
+        result["<empty>"] = len(result)
+    return result
 
 
 def gripper_history(actions):
@@ -68,7 +81,7 @@ class Policy(nn.Module):
         self.vision = ImageEncoder(width)
         self.register_buffer("state_mean", torch.zeros(11))
         self.register_buffer("state_std", torch.ones(11))
-        if arm in ("text", "subgoal"):
+        if arm in ("text", "subgoal", "generated"):
             self.context_embedding = nn.Embedding(vocab_size, width, padding_idx=0)
         elif arm == "structured":
             self.context_embedding = nn.Embedding(2, width)
@@ -81,7 +94,7 @@ class Policy(nn.Module):
     def forward(self, image, state, context=None, mask=None):
         vision = self.vision(image)
         state = (state - self.state_mean) / self.state_std.clamp_min(0.02)
-        if self.arm in ("text", "subgoal", "structured"):
+        if self.arm in ("text", "subgoal", "generated", "structured"):
             context = self.context_embedding(context.long())
         elif self.arm in ("latent", "latent_last"):
             context = context.float()
@@ -94,9 +107,10 @@ def context_bank(rows, arm, directory, vocab):
     if arm == "structured":
         values = [0 if r["structured_descriptor"] == "closer to the plate" else 1 for r in rows]
         return torch.tensor(values, dtype=torch.long).unsqueeze(1), None
-    if arm in ("text", "subgoal"):
+    if arm in ("text", "subgoal", "generated"):
         render = canonical_text if arm == "text" else subgoal_text
-        encoded = [[vocab.get(t, 1) for t in tokens(render(r))] for r in rows]
+        encoded = [[vocab.get(t, 1) for t in (generated_tokens(r) if arm == "generated"
+                    else tokens(render(r)))] for r in rows]
         length = max(map(len, encoded))
         bank = torch.zeros(len(rows), length, dtype=torch.long)
         mask = torch.ones(len(rows), length, dtype=torch.bool)

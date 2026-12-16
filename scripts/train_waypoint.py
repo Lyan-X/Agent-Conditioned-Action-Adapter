@@ -61,7 +61,7 @@ def main():
     goals = goals.to(device)
     reports = {}
     for arm in args.arms:
-        vocab = vocabulary(train_rows, include_subgoal=arm == "subgoal")
+        vocab = vocabulary(train_rows, include_subgoal=arm == "subgoal", include_generated=arm == "generated")
         torch.manual_seed(args.seed)
         model = WaypointPolicy(arm, len(vocab)).to(device)
         model.state_mean.copy_(mean)

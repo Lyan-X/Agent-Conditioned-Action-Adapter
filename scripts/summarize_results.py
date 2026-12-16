@@ -48,12 +48,21 @@ def summarize(report, contexts, include_staged=True):
         action_changes = [float(np.mean(np.abs(np.asarray(pair[0]["first_action"]) -
                             np.asarray(pair[1]["first_action"]))))
                           for pair in pairs if all(ep.get("first_action") is not None for ep in pair)]
+        lift = [ep["lift_diagnostics"] for ep in episodes if "lift_diagnostics" in ep]
+        lift_summary = None
+        if len(lift) == len(episodes):
+            lift_summary = {"target_lifts": sum(x["target_lifted"] for x in lift),
+                "correct_first_lifts": sum(x["first_lift_correct"] is True for x in lift),
+                "wrong_first_lifts": sum(x["first_lift_correct"] is False for x in lift),
+                "no_first_lift": sum(x["first_lift_correct"] is None for x in lift),
+                "failure_types": {kind: sum(x["failure_type"] == kind for x in lift)
+                    for kind in ("no_detected_lift", "wrong_first_lift", "placement_failure")}}
         result[family] = {
             "episodes": len(episodes), "successes": sum(ep["outcome"]["success"] for ep in episodes),
             "episode_success": float(np.mean([ep["outcome"]["success"] for ep in episodes])),
             "pairs": len(pairs), "both_success": sum(pair_success),
             "pair_success": float(np.mean(pair_success)), "pair_success_ci95": interval(pair_success),
-            "wrong_target": sum(ep["wrong_target"] for ep in episodes),
+            "wrong_target": sum(ep["wrong_target"] for ep in episodes), "lift_proxy": lift_summary,
             "paired_first_action_mean_absolute_change": float(np.mean(action_changes)) if action_changes else None,
             "policy_step_seconds": percentiles(policy),
             "staged_first_action_seconds": percentiles(staged)}

@@ -73,7 +73,7 @@ def main():
     weight = torch.tensor([1, 1, 1, 0.1, 0.1, 0.1, 1], device=device)
     reports = {}
     for arm in args.arms:
-        vocab = vocabulary(train_rows, include_subgoal=arm == "subgoal")
+        vocab = vocabulary(train_rows, include_subgoal=arm == "subgoal", include_generated=arm == "generated")
         torch.manual_seed(args.seed)
         model = Policy(arm, len(vocab)).to(device)
         model.state_mean.copy_(mean)

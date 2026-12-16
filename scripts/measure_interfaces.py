@@ -17,7 +17,7 @@ from PIL import Image
 import torch
 
 from capture_context import ControlledTools, find_span, parse_call, tool_schema
-from policy_runtime import canonical_text, subgoal_text, tokens
+from policy_runtime import SUBGOAL_PROMPT, canonical_text, subgoal_text, tokens
 from waypoint_runtime import WaypointPolicy
 
 
@@ -86,8 +86,9 @@ def main():
         policy = WaypointPolicy(**ckpt["config"]).cuda().eval()
         policy.load_state_dict(ckpt["model"])
         policies[arm] = (policy, ckpt["vocab"])
-    if set(policies) != {"current", "subgoal", "text", "structured", "latent"}:
-        raise ValueError("All five interfaces are required")
+    required = {"current", "subgoal", "text", "structured", "latent"}
+    if set(policies) not in (required, required | {"generated"}):
+        raise ValueError("Provide the five original interfaces and optionally generated")
     rows = [r for r in json.loads((args.contexts / "manifest.json").read_text())["records"]
             if r["split"] == "validation"]
     chosen = []
@@ -120,7 +121,7 @@ def main():
             sync()
             torch.cuda.reset_peak_memory_stats()
             start = time.perf_counter()
-            agent_s = tool_s = interface_s = 0.0
+            agent_s = tool_s = interface_s = subgoal_s = 0.0
             context = mask = None
             try:
                 if arm != "current":
@@ -155,7 +156,19 @@ def main():
                             message("tool", json.dumps(returned, sort_keys=True))])
                         if row["family"] == "history":
                             messages.append(message("user", "Move the previously inspected black bowl to the plate."))
-                        if arm == "text":
+                        if arm == "generated":
+                            messages.append(message("user", SUBGOAL_PROMPT))
+                            stage_subgoal = time.perf_counter()
+                            prompt = encode(messages, schema)
+                            with torch.inference_mode():
+                                output = agent.generate(**prompt, max_new_tokens=48, do_sample=False)
+                            sync()
+                            text = processor.tokenizer.decode(output[0, prompt["input_ids"].shape[1]:],
+                                                              skip_special_tokens=True).strip()
+                            subgoal_s = time.perf_counter() - stage_subgoal
+                            context = torch.tensor([[vocab.get(t, 1) for t in (tokens(text) or ["<empty>"])]],
+                                                   device="cuda")
+                        elif arm == "text":
                             text = "\n".join(m["role"] + ": " + " ".join(
                                 part["text"] for part in m["content"] if part.get("type") == "text")
                                 for m in messages) + "\nassistant tool call: " + name + " " + json.dumps(params, sort_keys=True)
@@ -193,6 +206,7 @@ def main():
                 total_s = time.perf_counter() - start
                 records.append({"arm": arm, "key": row["key"], "family": row["family"],
                     "agent_seconds": agent_s, "tool_seconds": tool_s, "interface_seconds": interface_s,
+                    "subgoal_generation_seconds": subgoal_s,
                     "action_seconds": action_s, "observation_to_action_seconds": total_s,
                     "peak_allocated_bytes_all_resident": torch.cuda.max_memory_allocated(),
                     "action": action.cpu().tolist()})
@@ -232,7 +246,7 @@ def main():
     summary = {}
     for arm in policies:
         subset = [r for r in records if r["arm"] == arm]
-        metrics = ("agent_seconds", "tool_seconds", "interface_seconds", "action_seconds",
+        metrics = ("agent_seconds", "tool_seconds", "interface_seconds", "subgoal_generation_seconds", "action_seconds",
                    "observation_to_action_seconds")
         summary[arm] = {k: {"n": len(subset), "p50": float(np.percentile([r[k] for r in subset], 50)),
                               "p95": float(np.percentile([r[k] for r in subset], 95))}
@@ -240,7 +254,7 @@ def main():
     report = {"seed": args.seed, "summary": summary, "records": records, "failures": failures,
               "regression": regression, "gpu": torch.cuda.get_device_name(0),
               "scope": "In-memory observation to first action, loaded models; excludes camera acquisition and reset. "
-                       "Text subgoals are deterministic renderings. All models are resident."}
+                       "subgoal is deterministic and generated uses a second model generation. All models are resident."}
     (args.output / "report.json").write_text(json.dumps(report, indent=2) + "\n")
 
 
