@@ -61,3 +61,7 @@ The [matrix index](runs/stage2_frozen_baseline_index_001.json), [records](runs/s
 The additional six Stage 1 baseline policies completed the fixed comparison. This replication was registered after holdout exposure and used the original training and validation splits. The tool-span method matched the pretrained-text readout and did not outperform structured context. The relative controller did not repair transfer. The final audit verifies 540 run entries and separates direct, reused and duplicate records.
 
 Submit the controlled mechanism findings and negative transfer results for review. Retain the candidate as a diagnostic baseline. Future method development should use new tasks and explicit execution controls. The current evidence does not establish broad novelty, autonomous reasoning transfer or real-robot performance. No formal submission or project-wide license is authorized by this decision.
+
+## 2026-12-18 · Owner acceptance and freeze
+
+The project owner accepted Goal 02 as PASS. Preserve the [frozen evidence](ACCEPTANCE.md), including negative results and the post hoc status of supplemental seeds. The independent ACAA-Residual branch receives the [sanitized handoff](RESIDUAL_HANDOFF_PUBLIC.md). No new large-scale experiment, controller tuning, Goal 03, submission or project-wide license is authorized.

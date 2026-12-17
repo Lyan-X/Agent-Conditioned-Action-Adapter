@@ -8,6 +8,8 @@ ACAA studies how a learned continuous-action policy can use a robot-use agent's 
 
 ## Stage 2 · Context grounding and transfer
 
+Goal 02 was formally accepted as PASS on 2026-12-18. The [acceptance record](research/stage2/ACCEPTANCE.md) and [public handoff](research/stage2/RESIDUAL_HANDOFF_PUBLIC.md) preserve the frozen scope and limitations.
+
 [English technical report](paper/Agent-Conditioned-Action-Adapter_stage2.pdf) · [中文研究总结](research/stage2/REPORT.zh-CN.md) · [Stage 2 protocol](research/stage2/EXPERIMENT_PROTOCOL.md) · [Reproduction](research/stage2/REPRODUCTION.md)
 
 Stage 2 separates information availability, context use, spatial grounding and execution. The [v0.8.2-ablation release](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.8.2-ablation) contains the final Stage 2 evidence package. The frozen Stage 1 release remains [v0.6.1](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6.1). The [diagnostic](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.7-diagnostics) and [candidate-method](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.8-method) releases preserve intermediate decisions.

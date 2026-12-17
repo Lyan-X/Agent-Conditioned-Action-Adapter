@@ -190,3 +190,9 @@ Completed 28 guarded frozen-policy evaluations across Tasks 0, 1, 2 and 8. All s
 Completed the additional Stage 1 baseline seeds and audited the final closed-loop export. On Task 0 tool pairs, latent reached 18/20, 14/20 and 10/20, full text 19/20, 19/20 and 16/20, and structured 16/20, 20/20 and 19/20. The tool-span candidate reached 16/20, 20/20 and 18/20. The comparison was registered after holdout exposure. No independent-task results selected checkpoints.
 
 The [final export audit](stage2/runs/stage2_closed_loop_audit_001.json) separates physical rollouts from reused scores and duplicate sources. The [Chinese report](stage2/REPORT.zh-CN.md), English report and [decision record](stage2/RESEARCH_DECISIONS.md) summarize the evidence, failed transfers and remaining limitations.
+
+## 2026-12-18 · Stage 2 formal acceptance
+
+The project owner accepted Goal 02 as PASS on 2026-12-18 (Asia/Shanghai). The [acceptance record](stage2/ACCEPTANCE.md) preserves the seven accepted conclusions and their limits. The [public handoff](stage2/RESIDUAL_HANDOFF_PUBLIC.md) links reusable interfaces and artifacts. Private paths and the operational inventory remain in the individual research directory.
+
+The frozen v0.8.2-ablation release and all historical results remain unchanged. Final integrity checks matched the recorded checkpoint and source fingerprints. No new method or large-scale experiment was started.

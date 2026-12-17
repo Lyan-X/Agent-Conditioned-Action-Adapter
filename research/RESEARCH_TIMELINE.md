@@ -110,3 +110,7 @@ Completed the controlled context, spatial and execution diagnostics. The tool-sp
 ## 2026-12-18 · Stage 2 report prepared
 
 Completed the replicated Stage 1 baseline comparison and final export audit. Prepared the [Stage 2 research report](stage2/REPORT.zh-CN.md), [English technical report](../paper/Agent-Conditioned-Action-Adapter_stage2.pdf) and [reproduction guide](stage2/REPRODUCTION.md). The candidate did not demonstrate reliable transfer to the independent layouts. User acceptance remains pending.
+
+## 2026-12-18 · Stage 2 accepted and frozen
+
+The project owner accepted [Goal 02](stage2/ACCEPTANCE.md) as PASS and froze [v0.8.2-ablation](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.8.2-ablation). The [sanitized handoff](stage2/RESIDUAL_HANDOFF_PUBLIC.md) records reuse boundaries and scene exposure. The original project enters maintenance and independent review.
