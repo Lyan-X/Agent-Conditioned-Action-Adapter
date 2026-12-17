@@ -63,13 +63,15 @@ def resource_report(root):
     folders = list(root.glob("stage2_aux_*_001_logs")) + [
         root / ("stage2_matrix_" + phase + "_001") / "logs"
         for phase in ("oracle", "grounded", "noguard", "baselines")]
-    for folder in sorted(folders):
-        for path in sorted(folder.glob("*.resource.json")):
-            record = json.loads(path.read_text(encoding="utf-8"))
-            if set(record) != RESOURCE_FIELDS:
-                raise ValueError("Unexpected public resource fields")
-            records.append({"group": folder.name, "attempt": path.name.removesuffix(".resource.json"),
-                            "measurements": record})
+    paths = [(folder.name, path) for folder in sorted(folders)
+             for path in sorted(folder.glob("*.resource.json"))]
+    paths += [("preliminary", path) for path in sorted(root.glob("stage2_*.resource.json"))]
+    for group, path in paths:
+        record = json.loads(path.read_text(encoding="utf-8"))
+        if set(record) != RESOURCE_FIELDS:
+            raise ValueError("Unexpected public resource fields")
+        records.append({"group": group, "attempt": path.name.removesuffix(".resource.json"),
+                        "measurements": record})
     return {"scope": "Per-job sanitized resource measurements, including failed attempts", "records": records}
 
 
