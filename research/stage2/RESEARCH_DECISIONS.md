@@ -49,3 +49,9 @@ The frozen candidates did not establish transferable paired manipulation. Retain
 The frozen Stage 1 latent, full-text and structured policies have only one training seed. Replicate these three architectures with seeds 19 and 31 using the original Task 0 demonstrations, splits, 60 epochs, batch size 64, stride 4, learning rate 0.0003 and validation-loss checkpoint selection. Retain the original seed 7 and its existing measured runs.
 
 This replication was decided after observing the Stage 2 holdout results. The additional baselines are therefore a post hoc fairness check. No training, checkpoint choice, scene selection or method tuning may use the holdout outcomes. Evaluate the fixed recipes on Tasks 0, 1, 2 and 8 with the existing exclusion lists and report all seeds.
+
+## 2026-12-17 · Frozen baseline matrix completed
+
+All seven frozen Stage 1 interfaces were evaluated on Tasks 0, 1, 2 and 8 with the shared guard. Each had zero paired successes on Tasks 1, 2 and 8 at seed 7. Task 0 full text achieved 19/20 tool and 20/20 history pairs, while latent achieved 18/20 in each. This reproduces the controlled Stage 1 comparison under the Stage 2 stable-placement evaluator.
+
+The [matrix index](runs/stage2_frozen_baseline_index_001.json), [records](runs/stage2_frozen_baseline_records_001.jsonl), [compressed traces](runs/stage2_frozen_baseline_traces_001.jsonl.gz) and [paired summary](runs/stage2_frozen_baseline_summary_001.json) preserve all 28 runs. Replication of the key latent, text and structured policies at seeds 19 and 31 is underway. These extra seeds were registered after holdout exposure and use the original training recipe.

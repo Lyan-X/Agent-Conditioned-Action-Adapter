@@ -180,3 +180,7 @@ The grounded controller's Task 0 tool paired success without the guard was 9/20,
 Fresh context capture and first-goal evaluation completed for identity swaps, joint translations, bowl shifts and visual distractors. The frozen Stage 1 latent policy retained nearest-target agreement on the feasible diagnostic layouts while its absolute target error increased after spatial shifts. Bowl-only shifts retained 12/20 expert pairs. [Spatial results](stage2/SPATIAL_GROUNDING.md) record all tested conditions.
 
 Four short clips were encoded from actual simulator RGB observations. They include a failed Task 1 near-target run. The [video manifest](stage2/VIDEOS.md) records the conditions and hashes.
+
+## 2026-12-17 · Frozen baseline matrix
+
+Completed 28 guarded frozen-policy evaluations across Tasks 0, 1, 2 and 8. All seven Stage 1 interfaces had zero paired successes on Tasks 1, 2 and 8 at seed 7. On Task 0 full text reached 19/20 tool and 20/20 history pairs, and latent reached 18/20 in each. [Raw records and statistics](stage2/runs/stage2_frozen_baseline_summary_001.json) are linked from the [matrix index](stage2/runs/stage2_frozen_baseline_index_001.json). The registered additional baseline seeds are running.
