@@ -1,0 +1,81 @@
+{
+  "source_sha256": {
+    "normal": "90c85ce2a280e49e43224e24a07e9e9092cad0e2d4021002449dcd421065f60b",
+    "swapped": "eb0c5f794ffa86c1df8bfbe1d927bc801730330995487aeda3686c25c864731c"
+  },
+  "scope": "Frozen Stage 1 Task 1, one training seed, paired original and swapped runs",
+  "families": {
+    "history": {
+      "normal": {
+        "episodes": 40,
+        "successes": 5,
+        "correct_first_lifts": 5,
+        "wrong_first_lifts": 15,
+        "no_first_lift": 20,
+        "paired_successes": 0,
+        "scene_pairs": 20,
+        "paired_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ]
+      },
+      "swapped": {
+        "episodes": 40,
+        "successes": 15,
+        "correct_first_lifts": 15,
+        "wrong_first_lifts": 5,
+        "no_first_lift": 20,
+        "paired_successes": 0,
+        "scene_pairs": 20,
+        "paired_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ]
+      },
+      "swapped_minus_normal_episode_success": 0.25,
+      "paired_scene_bootstrap_ci95": [
+        0.05,
+        0.4
+      ],
+      "opposite_first_action_max_abs_difference": 0.0,
+      "opposite_normal_wrong_success_matches": 40,
+      "opposite_normal_lift_reversal_matches": 40
+    },
+    "tool": {
+      "normal": {
+        "episodes": 40,
+        "successes": 5,
+        "correct_first_lifts": 5,
+        "wrong_first_lifts": 15,
+        "no_first_lift": 20,
+        "paired_successes": 0,
+        "scene_pairs": 20,
+        "paired_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ]
+      },
+      "swapped": {
+        "episodes": 40,
+        "successes": 15,
+        "correct_first_lifts": 15,
+        "wrong_first_lifts": 5,
+        "no_first_lift": 20,
+        "paired_successes": 0,
+        "scene_pairs": 20,
+        "paired_success_wilson_ci95": [
+          0.0,
+          0.16112515805281938
+        ]
+      },
+      "swapped_minus_normal_episode_success": 0.25,
+      "paired_scene_bootstrap_ci95": [
+        0.05,
+        0.4
+      ],
+      "opposite_first_action_max_abs_difference": 0.0,
+      "opposite_normal_wrong_success_matches": 40,
+      "opposite_normal_lift_reversal_matches": 40
+    }
+  }
+}

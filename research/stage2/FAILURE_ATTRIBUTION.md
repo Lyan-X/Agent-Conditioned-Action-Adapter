@@ -43,3 +43,13 @@ The preregistered Task 2 and Task 8 evaluations retained 47/50 and 44/50 complet
 The true-position oracle also had 0 paired successes for each seed on both tasks. The Task 2 oracle had no correct first lifts across the evaluated seeds. Task 8 had a mean 46.2% correct first-lift rate. The fixed relative controller produced 1/44, 0/44 and 3/44 successful Task 8 pairs. Its true-position version produced 0/44, 0/44 and 2/44. The Task 2 paired results remained zero. These interventions implicate execution and layout sensitivity while leaving their individual causes unresolved.
 
 [Holdout index](runs/stage2_holdout_index_001.json) · [Raw outcomes](runs/stage2_holdout_records_001.jsonl) · [Paired statistics](runs/stage2_holdout_summary_001.json) · [Audit](runs/stage2_holdout_audit_001.json)
+
+## 2026-12-17 · Why the swapped Task 1 episodes scored higher
+
+Reanalysis of the published normal and swapped Stage 1 latent rollouts uses the same checkpoint and matched scene, family and assignment. In each family the normal run had 5/40 successes, 5 correct first lifts, 15 wrong first lifts and 20 without a detected lift. The swapped run had 15/40 successes, 15 correct first lifts, 5 wrong first lifts and 20 without a detected lift. Both conditions had 0/20 paired successes.
+
+For all 80 assignments across both families, the swapped first action exactly matched the opposite assignment's normal first action. The swapped success flag matched that opposite normal run's wrong-target success flag, and the first-lift labels reversed when a lift occurred. The paired scene bootstrap difference in episode success was +25 percentage points with a 95% interval of +5 to +40 points in each family. The families share scenes and the checkpoint has one training seed.
+
+This shows how swapping the input can score better on one assignment when the original policy often selects the other target. It leaves the reason for the policy's incorrect spatial behavior unresolved. The first-action match and outcome checks do not prove that all later states match. The true-position oracle and spatial tests provide separate evidence about execution and layout sensitivity.
+
+[Analysis](runs/stage2_swap_analysis_001.json) · [Normal source](../runs/STAGE1_G14_t1_latent_rollouts.json) · [Swapped source](../runs/STAGE1_G15_t1_latent_swap_rollouts.json)
