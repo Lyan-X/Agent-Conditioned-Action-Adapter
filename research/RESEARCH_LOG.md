@@ -174,3 +174,9 @@ Tasks 2 and 8 yielded 47 and 44 complete expert pairs. The original grounded and
 ## 2026-12-17 · Release guard replication
 
 The grounded controller's Task 0 tool paired success without the guard was 9/20, 16/20 and 18/20, compared with 16/20, 20/20 and 18/20 with the guard. First-lift counts were unchanged. The guard effect varied by seed and the Task 1 paired outcome remained zero. [Paired results](stage2/runs/stage2_noguard_summary_002.json).
+
+## 2026-12-17 · Spatial interventions and video review
+
+Fresh context capture and first-goal evaluation completed for identity swaps, joint translations, bowl shifts and visual distractors. The frozen Stage 1 latent policy retained nearest-target agreement on the feasible diagnostic layouts while its absolute target error increased after spatial shifts. Bowl-only shifts retained 12/20 expert pairs. [Spatial results](stage2/SPATIAL_GROUNDING.md) record all tested conditions.
+
+Four short clips were encoded from actual simulator RGB observations. They include a failed Task 1 near-target run. The [video manifest](stage2/VIDEOS.md) records the conditions and hashes.

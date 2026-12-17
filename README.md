@@ -17,10 +17,12 @@ Stage 1 remains frozen at [v0.6.1](https://github.com/Lyan-X/Agent-Conditioned-A
 | Implemented | Scene audits, probes, context replays, layered oracles, grounded and relative controllers |
 | Experimentally validated | Guarded oracle ladder and diagnostic descriptor probes |
 | Failed | Task 1 paired success with true positions and the tested learned controller |
-| Ongoing | Independent layouts, multi-seed closed-loop comparisons, spatial interventions and release controls |
+| Ongoing | Full frozen-policy baseline comparison and final report |
 | Proposed | Broader agent reasoning and open-world transfer tests |
 
 On Task 1, the true-position oracle produced 10/40 successful episodes and 0/20 successful pairs. The scripted waypoint condition produced 40/40 episodes and 20/20 pairs. The intervention also changes the execution schedule. The tool-span readout decoded the explicit descriptor in diagnostic records, with clean-only and last-layer controls matching it. General robustness and method novelty remain unestablished.
+
+The [independent-layout evaluation](research/stage2/runs/stage2_holdout_summary_001.json) retained 47 and 44 complete scene pairs. The original grounded controller had zero paired successes on both tasks across three seeds. The relative controller had 1/44, 0/44 and 3/44 on Task 8. [Spatial diagnostics](research/stage2/SPATIAL_GROUNDING.md) and [real simulation videos](research/stage2/VIDEOS.md) record additional evidence.
 
 The grounded candidate combines a context readout, visual keypoints and a learned controller. It uses privileged training geometry, a calibrated camera and an explicit relative-distance rule. The relative controller removes absolute world XY from its inputs. Results are recorded in the [research decisions](research/stage2/RESEARCH_DECISIONS.md).
 

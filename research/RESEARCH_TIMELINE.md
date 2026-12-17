@@ -102,3 +102,7 @@ Spatial pilots exposed collision and simulator-reset issues. The revised collect
 - Completed guarded physical rollouts for the fixed tasks and seeds.
 - Exported diagnostic Tasks 0 and 1 with paired context and nuisance conditions.
 - Found that the paired consistency loss failed to preserve performance under a new context position.
+
+## 2026-12-17 · Stage 2 diagnostic milestone
+
+Completed the controlled context, spatial and execution diagnostics. The tool-span readout was stable under selected perturbations. Independent-layout paired transfer remained poor. The [v0.7 diagnostic record](stage2/releases/v0.7-diagnostics.md) preserves the results and limitations. The full baseline comparison and final report are in progress.

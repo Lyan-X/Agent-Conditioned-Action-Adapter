@@ -27,3 +27,18 @@ The revised translations use smaller reachability-screened offsets and a 300-ste
 ## 2026-12-17 · Revised translation verification
 
 The full revised translation run produced 20/20 physically valid layouts and 20/20 complete expert pairs with a 300-step budget. The smaller offsets and longer budget were chosen from expert feasibility checks before evaluating learned policies on those layouts. The manifest is retained on the research server pending export. Fresh tool calls will supply contexts for spatial policy tests. Identity swaps, bowl-only shifts and translations are reported separately.
+
+## 2026-12-17 · Spatial policy comparisons
+
+Fresh tool calls were captured for each transformed scene. The policy was evaluated at the initial observation. Identity swaps preserved the two visible bowl locations while exchanging object identities. The revised translation had 20/20 complete expert pairs. Bowl-only shifts retained 12/20 feasible pairs. The visual distractor had 20/20 feasible pairs. These results measure the first goal estimate and do not measure closed-loop success.
+
+| Intervention | Feasible pairs | Stage 1 latent nearest target | Mean target XY error | Grounded readout nearest target |
+|---|---:|---:|---:|---:|
+| Identity swap | 20/20 | 40/40 | 0.0111 m | 40/40 |
+| Joint translation | 20/20 | 40/40 | 0.0352 m | 40/40 |
+| Bowl-only shift | 12/20 | 24/24 | 0.0694 m | 24/24 |
+| Visual distractor | 20/20 | 40/40 | 0.0147 m | 40/40 |
+
+On these layouts, the frozen Stage 1 latent policy had larger absolute errors after translation and bowl-only shift. Nearest-target agreement remained high. Paired context swaps produced 0 correct nearest targets in each of these conditions. This supports context dependence at the initial step and leaves the cause of the closed-loop transfer failure open. The grounded readout uses privileged geometric supervision. The two bowls share appearance, so identity swaps alone cannot test semantic identity recognition.
+
+[Identity swap](runs/stage2_spatial_policy_identity_swap_001.json) · [Translation](runs/stage2_spatial_policy_translate_001.json) · [Bowl shift](runs/stage2_spatial_policy_bowl_shift_001.json) · [Visual distractor](runs/stage2_spatial_policy_visual_001.json) · [Physical identity audit](runs/stage2_spatial_identity_v5_001.json) · [Visual layout](runs/stage2_visual_layout_001.json)
