@@ -184,3 +184,9 @@ Four short clips were encoded from actual simulator RGB observations. They inclu
 ## 2026-12-17 · Frozen baseline matrix
 
 Completed 28 guarded frozen-policy evaluations across Tasks 0, 1, 2 and 8. All seven Stage 1 interfaces had zero paired successes on Tasks 1, 2 and 8 at seed 7. On Task 0 full text reached 19/20 tool and 20/20 history pairs, and latent reached 18/20 in each. [Raw records and statistics](stage2/runs/stage2_frozen_baseline_summary_001.json) are linked from the [matrix index](stage2/runs/stage2_frozen_baseline_index_001.json). The registered additional baseline seeds are running.
+
+## 2026-12-18 · Stage 2 final evidence
+
+Completed the additional Stage 1 baseline seeds and audited the final closed-loop export. On Task 0 tool pairs, latent reached 18/20, 14/20 and 10/20, full text 19/20, 19/20 and 16/20, and structured 16/20, 20/20 and 19/20. The tool-span candidate reached 16/20, 20/20 and 18/20. The comparison was registered after holdout exposure. No independent-task results selected checkpoints.
+
+The [final export audit](stage2/runs/stage2_closed_loop_audit_001.json) separates physical rollouts from reused scores and duplicate sources. The [Chinese report](stage2/REPORT.zh-CN.md), English report and [decision record](stage2/RESEARCH_DECISIONS.md) summarize the evidence, failed transfers and remaining limitations.

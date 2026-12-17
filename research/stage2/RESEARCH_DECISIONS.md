@@ -55,3 +55,9 @@ This replication was decided after observing the Stage 2 holdout results. The ad
 All seven frozen Stage 1 interfaces were evaluated on Tasks 0, 1, 2 and 8 with the shared guard. Each had zero paired successes on Tasks 1, 2 and 8 at seed 7. Task 0 full text achieved 19/20 tool and 20/20 history pairs, while latent achieved 18/20 in each. This reproduces the controlled Stage 1 comparison under the Stage 2 stable-placement evaluator.
 
 The [matrix index](runs/stage2_frozen_baseline_index_001.json), [records](runs/stage2_frozen_baseline_records_001.jsonl), [compressed traces](runs/stage2_frozen_baseline_traces_001.jsonl.gz) and [paired summary](runs/stage2_frozen_baseline_summary_001.json) preserve all 28 runs. Replication of the key latent, text and structured policies at seeds 19 and 31 is underway. These extra seeds were registered after holdout exposure and use the original training recipe.
+
+## 2026-12-18 · Stage 2 evidence review
+
+The additional six Stage 1 baseline policies completed the fixed comparison. This replication was registered after holdout exposure and used the original training and validation splits. The tool-span method matched the pretrained-text readout and did not outperform structured context. The relative controller did not repair transfer. The final audit verifies 540 run entries and separates direct, reused and duplicate records.
+
+Submit the controlled mechanism findings and negative transfer results for review. Retain the candidate as a diagnostic baseline. Future method development should use new tasks and explicit execution controls. The current evidence does not establish broad novelty, autonomous reasoning transfer or real-robot performance. No formal submission or project-wide license is authorized by this decision.

@@ -1,0 +1,112 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx,longtable}
+\usepackage[hidelinks]{hyperref}
+\title{Diagnosing Context Grounding and Cross-Task Transfer in Agent-Conditioned Action Policies}
+\author{Lyan-X}
+\date{Stage 2 technical report}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We study how a learned robot controller uses a frozen robot-use agent's internal states after an executed tool return. A controlled LIBERO study separates information availability, context use, spatial binding and execution. We compare frozen waypoint policies, layered oracles and a grounded candidate with clean and paired-consistency readouts. The tool-span readout was stable under selected text perturbations, while the learned execution chain failed to transfer across the tested layouts. A relative-coordinate controller did not resolve the failure. The results support a controlled diagnostic account with limited evidence for a broadly transferable method.
+\end{abstract}
+
+\section{Introduction}
+The Stage 1 study established that changing an agent's post-tool context can change a robot's target choice in a controlled two-bowl task. Transfer to a different layout failed, and successful placement depended strongly on a shared release rule. These observations motivate a decomposition of the handoff into information, grounding and execution. The study asks which information is accessible, which information affects actions, and which changes preserve the intended behavior.
+
+Latent memory conditioning and integrated agent architectures have close precedents \cite{dong2026actmem,zhan2026unifiedrua,bai2026latent,li2026trm}. TacitVLA studies the inference role of reasoning text, and IMPACT-VLA studies phase-specific closed-loop attribution \cite{lu2026tacit,kim2026impact}. Planner-context studies separate several types of textual information \cite{liu2026plannercontext}. Bridge Attention motivates the Stage 1 action interface \cite{wang2025vlaadapter}. Explicit grounding and counterfactual guidance have also been studied \cite{darabi2026progal,fang2026vision,zhang2026cofact}. Our contribution is a controlled examination of a separate post-tool agent handoff with matched spatial and execution diagnostics. The scope of the candidate method depends on the evidence below.
+
+\section{System and research questions}
+Let $C$ denote the recorded interaction, $I$ the agent image, $O$ the policy image and $S$ the proprioceptive state. A frozen agent produces selected hidden states
+\[
+H^\ell = F_\theta^\ell(C,I),\qquad \ell\in\{8,16,24,32\}.
+\]
+We retain tool-return tokens and the final prompt positions. The original model-selected tool call is executed against a controlled registry. Its return is included in the replayed input. The agent's context remains fixed during each control rollout.
+
+We distinguish four questions. Can a probe recover the target descriptor or object identity? Does changing paired context alter the policy's target prediction? Can the policy bind the descriptor to a location after a layout change? How sensitive is behavior to context changes that preserve the target?
+
+\section{Experimental system}
+We use LIBERO-Spatial scenes with a controlled near/far bowl assignment \cite{liu2023libero}. The original benchmark language goals are outside this evaluation. Each scene provides two assignments and two interaction families. The tool family queries an assignment registry. The history family uses an earlier inspection. The model is prompted to invoke the tool and reasoning mode is disabled. Controlled nuisance replays vary metadata, formatting, paraphrase, history, position, an archived tool return and an object note. Added history and notes are synthetic benchmark content. Added tool calls are dispatched.
+
+Tasks 0 and 1 are diagnostic. Tasks 2 and 8 with initial states 0--49 were reserved before policy evaluation. The holdout audit checks exact image overlap and expert feasibility. Training uses Task 0 scenes 0--23 and checkpoint selection uses scenes 24--29. Task 0 scenes 30--49 are diagnostic tests. No heldout policy result is used for model selection. The original Stage 1 policies have one training seed. Selected Stage 1 architectures are also replicated with two additional seeds as a post hoc fairness check. These replications follow the original training recipe and do not select models on the independent tasks.
+
+\section{Grounded candidate}
+The candidate combines a visual keypoint detector, a context readout and a goal-conditioned controller. Figure~\ref{fig:pipeline} shows the interfaces. The visual detector predicts two bowl centers and the plate center from a 64-pixel RGB image. A calibrated camera matrix and fixed object planes reconstruct world positions. A geometric rule selects the nearer or farther bowl relative to the plate.
+
+The readout averages the final selected token positions at each layer, concatenates the vectors and applies a normalized linear map. Let $z(H)$ be its logit and $y$ the binary descriptor. The clean objective is
+\[
+\mathcal L_{\rm clean}=\mathrm{BCE}(z(H),y)+0.01\|w\|_2^2.
+\]
+The paired objective adds binary supervision on nuisance variants and a consistency term,
+\[
+\mathcal L_{\rm paired}=\mathcal L_{\rm clean}
++\mathrm{BCE}(z(H'),y)+0.2\|z(H')-z(H)\|_2^2.
+\]
+Training variants alter metadata and formatting. The visual detector and controller use simulator keypoints and positions during training. Their supervision is shared by the two readouts. The controller predicts a Cartesian waypoint and gripper command from the robot state and selected positions. A shared release guard can modify the gripper command using proprioception. Its contribution is measured with a no-guard control.
+
+We also test a readout pooled over the recorded first task-tool response. The span is selected by tool provenance and order, without inspecting its descriptor at inference. The descriptor appears explicitly in this response. Matched ablations use clean-only training, the final layer of the tool span, or the final layer of the prompt. All share the visual detector and controller.
+
+A second execution candidate removes absolute world $x,y$ from the controller input. It receives target and plate offsets from the end effector, retains end-effector height and the remaining state, and predicts the next displacement. A common horizontal translation of the inputs leaves this action unchanged by construction. Physical robot dynamics can still depend on world position. The candidate uses the same training trajectories, loss weights and validation split as the original controller.
+
+\begin{figure}[ht]
+\centering
+\input{figures/stage2_pipeline}
+\caption{The grounded candidate uses a binary context readout and an explicit spatial selection rule. Simulator geometry provides training supervision and evaluation labels.}
+\label{fig:pipeline}
+\end{figure}
+
+\section{Diagnostics and controls}
+Probes compare linear, logistic and multilayer readouts across layers and token spans with random-feature and shuffled-label controls. The scene split keeps paired assignments together. Decoding measures availability. Paired swaps and token or layer interventions assess the frozen policy's dependence on the supplied states. Partial interventions can produce activations outside the training distribution.
+
+The oracle ladder supplies the correct descriptor, projected pixels, true initial positions or scripted waypoints. The first three conditions share the learned controller. The waypoint condition changes the execution rule. Spatial interventions swap object identities or move objects after physical screening. Fresh agent tool calls supply the transformed contexts. Visual distractors move an unrelated scene object.
+
+The pretrained text baseline encodes the recorded text without images using the frozen Fast-RUA backbone. It uses the same layer count, readout, visual detector and controller as the clean latent baseline. The Stage 1 text, subgoal, structured and current-only policies use their original training and architecture. Their comparisons therefore include differences in supervision and capacity.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.9\linewidth]{../research/stage2/figures/training.pdf}
+\caption{Validation losses for the three visual detector and controller training seeds. Checkpoints are selected on Task 0 validation scenes.}
+\label{fig:training}
+\end{figure}
+
+\section{Evaluation}
+A rollout has at most 180 steps. Stable placement requires horizontal error below 0.06 m, height difference between $-0.01$ and $0.10$ m, and an open command for ten consecutive checks. Paired success requires both target assignments to succeed. The lift proxy requires a closed gripper, a rise of at least 0.04 m and proximity within 0.11 m for three steps. We also measure approach, transport and release after transport. Release after transport is a command-based proxy.
+
+The grounded controller receives context only through a binary choice. We simulate both choices and score each trajectory against both intended targets. The materialized context comparisons reuse a trajectory when controller inputs and weights match. A direct closed-loop pilot checks this equivalence. Shared trajectories remain one physical run. We report paired differences by scene and crossed bootstrap intervals over training seeds and scenes. Three seeds provide limited information about training variability.
+
+\section{Results}
+\input{stage2_results}
+
+Figures~\ref{fig:transfer} and~\ref{fig:robustness} summarize the transfer and context tests. The full paired results are in the appendix.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{../research/stage2/figures/paired_transfer.pdf}
+\caption{Paired success by task for selected tool-context methods. Bars are seed means with crossed 95\% bootstrap intervals. Shared oracle conditions use one family. Unmeasured conditions are marked as not run.}
+\label{fig:transfer}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=\linewidth]{../research/stage2/figures/context_robustness.pdf}
+\caption{Paired success under controlled tool-context perturbations. Curves can overlap exactly. Markers are staggered across categories to distinguish methods with identical values. The relative controller and the context readouts share the same evaluated scenes.}
+\label{fig:robustness}
+\end{figure}
+
+\clearpage
+\section{Discussion}
+The intervention results distinguish the presence of a descriptor from its use in a target-correct action. The physical oracle comparisons help locate failures in perception, selection and execution. Results from the controlled near/far setting support claims within that setting. General reasoning transfer, autonomous multi-tool planning, open-world object selection and real-robot control remain untested.
+
+The candidate assumes two visible bowls, a plate, a known camera and approximately fixed object heights. It uses privileged geometric supervision and a hand-coded relative-distance rule. The release guard adds control logic. The closely related ProGAL-VLA, In-Context VLA, evidence-gated regularization and saliency-guided recomposition studies limit any broad novelty claim \cite{darabi2026progal,yang2026vlatal,yang2026egr,zhao2026sgcr}. A stronger method claim requires a measured gain over matched text and structured controls, alongside sensitivity to relevant changes.
+
+\section{Reproducibility and limitations}
+The repository contains the frozen Stage 1 references, Stage 2 code, protocols, public run exports and analysis scripts. The study uses a local Fast-RUA installation and LIBERO assets. Third-party weights and simulator assets are not redistributed. The study uses simulated scenes with controlled assignments and one fixed camera. Exact image de-duplication does not establish statistical independence of all layouts. Context replays test controlled inputs and do not establish that the agent would choose identical calls under every prompt.
+
+\bibliographystyle{plain}
+\bibliography{references,stage2_references}
+\clearpage
+\appendix
+\section{Full paired results}
+\input{stage2_tables}
+\end{document}

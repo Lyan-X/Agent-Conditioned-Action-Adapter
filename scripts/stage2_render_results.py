@@ -111,6 +111,7 @@ def figures(summary, training, folder):
         for i, mode in enumerate(chosen):
             row = lookup(summary, task, mode, "tool")
             if not row:
+                ax.text(0.015, i, "not run", va="center", fontsize=7, color="#68747a")
                 continue
             metric = row["metrics"]["paired_success"]
             mean = metric["mean"]
@@ -127,12 +128,17 @@ def figures(summary, training, folder):
 
     fig, axes = plt.subplots(1, 2, figsize=(11, 3.6), sharey=True)
     for ax, task in zip(axes, (0, 1)):
-        for mode in ("latent_invariant", "anchored_tool", "anchored_tool_clean", "relative_anchored"):
+        styles = (("latent_invariant", "#2767a2", "o", "-"),
+                  ("anchored_tool", "#d17a18", "s", "--"),
+                  ("anchored_tool_clean", "#287d35", "^", ":"),
+                  ("relative_anchored", "#b83c3c", "D", "-."))
+        for index, (mode, color, marker, style) in enumerate(styles):
             ys = []
             for variant in VARIANTS:
                 row = lookup(summary, task, mode, "tool", variant)
                 ys.append(row["metrics"]["paired_success"]["mean"] if row else float("nan"))
-            ax.plot(range(len(VARIANTS)), ys, marker="o", label=labels[mode])
+            ax.plot(range(len(VARIANTS)), ys, color=color, linestyle=style, marker=marker,
+                    markevery=(index, len(styles)), label=labels[mode])
         ax.set_xticks(range(len(VARIANTS)), [v.replace("_", " ") for v in VARIANTS], rotation=45, ha="right")
         ax.set(title=f"Task {task}", ylim=(-0.03, 1.03), ylabel="Paired success")
         ax.grid(axis="y", alpha=0.2)

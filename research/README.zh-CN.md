@@ -18,3 +18,9 @@ ACAA 研究机器人智能体在真实工具交互后形成的内部表征能否
 - [实验结果](STAGE1_RESULTS.md)、[真实录像与工具记录](VIDEOS.md)和[失败分析](runs/STAGE1_failure_analysis.json)
 - [基准定义](BENCHMARK.md)、[复现说明](REPRODUCTION.md)和[研究日志](RESEARCH_LOG.md)
 - [策略导出说明](POLICY_ARTIFACTS.md)与[后续研究决策](../NEXT_RESEARCH_DECISION.md)
+
+## 第二阶段
+
+第二阶段将信息可解码性、策略利用、空间接地与执行分开研究。工具片段在已测无关扰动下保持稳定，简单的单层和干净训练对照也达到相同结果。独立布局的可靠迁移尚未实现，文本和结构化对照未显示隐藏状态具有普遍优势。
+
+[中文研究总结](stage2/REPORT.zh-CN.md) · [英文技术报告](../paper/Agent-Conditioned-Action-Adapter_stage2.pdf) · [完整统计](stage2/runs/stage2_closed_loop_summary_001.json) · [复现指南](stage2/REPRODUCTION.md)

@@ -6,31 +6,34 @@ ACAA studies how a learned continuous-action policy can use a robot-use agent's 
 
 [Stage 2 diagnostics](research/stage2/STAGE2_GOAL.md) · [Failure attribution](research/stage2/FAILURE_ATTRIBUTION.md) · [Probe results](research/stage2/REPRESENTATION_PROBES.md)
 
-## Stage 2 research status
+## Stage 2 · Context grounding and transfer
 
-[Goal 02](research/stage2/STAGE2_GOAL.md) · [Protocol](research/stage2/EXPERIMENT_PROTOCOL.md) · [Oracle results](research/stage2/ORACLE_EXPERIMENTS.md) · [Candidate designs](research/stage2/METHOD_CANDIDATES.md) · [Related work](research/stage2/RELATED_WORK_UPDATE.md) · [Reproduction](research/stage2/REPRODUCTION.md)
+[English technical report](paper/Agent-Conditioned-Action-Adapter_stage2.pdf) · [中文研究总结](research/stage2/REPORT.zh-CN.md) · [Stage 2 protocol](research/stage2/EXPERIMENT_PROTOCOL.md) · [Reproduction](research/stage2/REPRODUCTION.md)
 
-Stage 1 remains frozen at [v0.6.1](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6.1). Stage 2 investigates information availability, use, spatial grounding and execution. The controlled tasks use near/far assignments in LIBERO scenes.
+Stage 2 separates information availability, context use, spatial grounding and execution. The [v0.8.2-ablation release](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.8.2-ablation) contains the final Stage 2 evidence package. The frozen Stage 1 release remains [v0.6.1](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.6.1). The [diagnostic](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.7-diagnostics) and [candidate-method](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.8-method) releases preserve intermediate decisions.
 
-| Status | Evidence |
+The tool-span readout remained stable under the tested position and archived-note perturbations on Task 0. Its clean-only and last-layer controls matched it. The tool response explicitly contains the target descriptor. The shared learned controller achieved zero paired successes on both independent tasks across three seeds. A relative-coordinate controller achieved 1/44, 0/44 and 3/44 pairs on Task 8 and reduced Task 0 performance.
+
+![Paired transfer results](research/stage2/figures/paired_transfer.svg)
+
+![Context perturbation results](research/stage2/figures/context_robustness.svg)
+
+| Status | Stage 2 evidence |
 |---|---|
-| Implemented | Scene audits, probes, context replays, layered oracles, grounded and relative controllers |
-| Experimentally validated | Guarded oracle ladder and diagnostic descriptor probes |
-| Failed | Task 1 paired success with true positions and the tested learned controller |
-| Ongoing | Full frozen-policy baseline comparison and final report |
-| Proposed | Broader agent reasoning and open-world transfer tests |
+| Implemented | Audits, probes, paired interventions, oracle ladder, spatial and context benchmarks, candidate controllers |
+| Experimentally validated | Controlled target use and stability under the reported tool-span perturbations |
+| Failed | Reliable paired transfer on the tested independent layouts |
+| Unestablished | General latent superiority, autonomous multi-tool reasoning transfer, real-robot performance |
 
-On Task 1, the true-position oracle produced 10/40 successful episodes and 0/20 successful pairs. The scripted waypoint condition produced 40/40 episodes and 20/20 pairs. The intervention also changes the execution schedule. The tool-span readout decoded the explicit descriptor in diagnostic records, with clean-only and last-layer controls matching it. General robustness and method novelty remain unestablished.
+The experiment uses controlled near/far assignments in LIBERO simulation. The candidate uses privileged geometric supervision, a calibrated camera, an explicit distance rule and a shared release guard. The [failure analysis](research/stage2/FAILURE_ATTRIBUTION.md), [ablation results](research/stage2/ABLATION_STUDIES.md), [novelty audit](research/stage2/NOVELTY_AUDIT.md) and [negative results](research/stage2/NEGATIVE_RESULTS.md) describe these limits.
 
-The [independent-layout evaluation](research/stage2/runs/stage2_holdout_summary_001.json) retained 47 and 44 complete scene pairs. The original grounded controller had zero paired successes on both tasks across three seeds. The relative controller had 1/44, 0/44 and 3/44 on Task 8. [Spatial diagnostics](research/stage2/SPATIAL_GROUNDING.md) and [real simulation videos](research/stage2/VIDEOS.md) record additional evidence.
+[Complete statistics](research/stage2/runs/stage2_closed_loop_summary_001.json) · [Run index](research/stage2/runs/stage2_closed_loop_index_001.json) · [Real simulation videos](research/stage2/VIDEOS.md) · [Policy artifacts](research/stage2/POLICY_ARTIFACTS.md)
 
-The grounded candidate combines a context readout, visual keypoints and a learned controller. It uses privileged training geometry, a calibrated camera and an explicit relative-distance rule. The relative controller removes absolute world XY from its inputs. Results are recorded in the [research decisions](research/stage2/RESEARCH_DECISIONS.md).
-
-## Overview
+## Stage 1 background
 
 The same view and instruction can require different actions when a tool assignment or earlier inspection changes. We test a separate learned policy that receives selected frozen Fast-RUA states alongside current RGB and robot state.
 
-The study uses controlled, prompted tool calls and two simulated scene tasks. The first task informed controller development. The second task was held out from training and showed a substantial transfer failure.
+Stage 1 used controlled, prompted tool calls in two simulated scene tasks. The first task informed controller development. The second task showed a substantial transfer failure. Stage 2 treats both as diagnostics and also evaluates two separately reserved task layouts.
 
 ## Research motivation
 

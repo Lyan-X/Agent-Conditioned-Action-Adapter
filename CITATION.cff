@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this research record, cite the corresponding project version."
 title: "Agent-Conditioned Action Adapter"
-version: "0.6-comparison"
+version: "0.8.2-ablation"
 authors:
   - name: "Lyan-X"
 url: "https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter"
 abstract: >-
-  A controlled Stage 1 study of a learned continuous-action policy using
-  contextualized robot-agent states after executed tool returns.
+  Controlled studies of robot-agent context handoff, spatial grounding,
+  execution and transfer in simulated manipulation.

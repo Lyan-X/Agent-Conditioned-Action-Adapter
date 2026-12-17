@@ -1,0 +1,43 @@
+{
+  "scope": "Exported matrix only. Reused scores and duplicate sources are not additional rollouts.",
+  "counts": {
+    "runs": 540,
+    "scored_or_physical_records": 48786,
+    "direct_episode_rollouts": 7634,
+    "trace_records": 160,
+    "physical_choice_rollouts": 866,
+    "duplicate_source_records": 1310,
+    "materialized_assignment_scores": 38976
+  },
+  "tasks": {
+    "0": {
+      "direct_episode_rollouts": 1360,
+      "physical_choice_rollouts": 160,
+      "duplicate_source_records": 200,
+      "materialized_assignment_scores": 15120
+    },
+    "1": {
+      "direct_episode_rollouts": 1360,
+      "physical_choice_rollouts": 160,
+      "duplicate_source_records": 200,
+      "materialized_assignment_scores": 15120
+    },
+    "2": {
+      "physical_choice_rollouts": 282,
+      "direct_episode_rollouts": 2538,
+      "duplicate_source_records": 470,
+      "materialized_assignment_scores": 4512
+    },
+    "8": {
+      "physical_choice_rollouts": 264,
+      "direct_episode_rollouts": 2376,
+      "duplicate_source_records": 440,
+      "materialized_assignment_scores": 4224
+    }
+  },
+  "resource_attempts": 215,
+  "failed_resource_attempts": 4,
+  "resource_wall_seconds_sum": 73192.47305160773,
+  "records_sha256": "ff5336424c154109973465ee063c005d3bff0d03766757fa1b8a6a876dd24437",
+  "uncompressed_traces_sha256": "206b7cbfed9edfd49c924aedfc83a9f731927f7fb3253ee1ec887e91c06517e8"
+}

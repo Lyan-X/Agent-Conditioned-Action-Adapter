@@ -106,3 +106,7 @@ Spatial pilots exposed collision and simulator-reset issues. The revised collect
 ## 2026-12-17 · Stage 2 diagnostic milestone
 
 Completed the controlled context, spatial and execution diagnostics. The tool-span readout was stable under selected perturbations. Independent-layout paired transfer remained poor. The [v0.7 diagnostic record](stage2/releases/v0.7-diagnostics.md) preserves the results and limitations. The full baseline comparison and final report are in progress.
+
+## 2026-12-18 · Stage 2 report prepared
+
+Completed the replicated Stage 1 baseline comparison and final export audit. Prepared the [Stage 2 research report](stage2/REPORT.zh-CN.md), [English technical report](../paper/Agent-Conditioned-Action-Adapter_stage2.pdf) and [reproduction guide](stage2/REPRODUCTION.md). The candidate did not demonstrate reliable transfer to the independent layouts. User acceptance remains pending.

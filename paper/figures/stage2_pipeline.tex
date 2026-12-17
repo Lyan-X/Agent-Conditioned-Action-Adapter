@@ -1,0 +1,14 @@
+\begin{tabular}{c@{\qquad}c}
+\fbox{\parbox{0.35\linewidth}{\centering Agent image and executed tool interaction}} &
+\fbox{\parbox{0.35\linewidth}{\centering Current policy RGB image}}\\[3pt]
+$\downarrow$ & $\downarrow$\\[3pt]
+\fbox{\parbox{0.35\linewidth}{\centering Frozen Fast-RUA states}} &
+\fbox{\parbox{0.35\linewidth}{\centering Visual keypoints}}\\[3pt]
+$\downarrow$ & $\downarrow$\\[3pt]
+\fbox{\parbox{0.35\linewidth}{\centering Linear readout: near or far}} &
+\fbox{\parbox{0.35\linewidth}{\centering Calibrated world positions}}\\[3pt]
+\multicolumn{2}{c}{$\downarrow$}\\[3pt]
+\multicolumn{2}{c}{\fbox{\parbox{0.67\linewidth}{\centering Geometric target selection and learned waypoint controller}}}\\[3pt]
+\multicolumn{2}{c}{$\downarrow$}\\[3pt]
+\multicolumn{2}{c}{\fbox{\parbox{0.67\linewidth}{\centering Optional release guard and simulated execution}}}
+\end{tabular}

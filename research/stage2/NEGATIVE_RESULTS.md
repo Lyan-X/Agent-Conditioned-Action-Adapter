@@ -31,3 +31,7 @@ Three Task 2 scenes and six Task 8 scenes lacked complete expert pairs. The hold
 ## 2026-12-17 · Release guard sensitivity
 
 The grounded no-guard Task 0 tool result varied across seeds. Its mean paired success decreased by 18.3 percentage points with a crossed interval reaching zero. This differs from the much larger drop of the frozen Stage 1 latent policy. The new controller still uses the guard in the primary results and its independent-layout paired transfer remained poor. [Raw comparison](runs/stage2_noguard_records_002.jsonl).
+
+## Final assessment
+
+The three-seed comparison did not establish superiority over full text or structured context. The tool-span candidate needs a known response span containing the explicit descriptor. The relative controller's small Task 8 gain did not transfer reliably and came with a substantial Task 0 decline. All zero-success conditions retain finite-sample uncertainty. See the [complete report](REPORT.zh-CN.md) and [raw records](runs/stage2_closed_loop_records_001.jsonl).

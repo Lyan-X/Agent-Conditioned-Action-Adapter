@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "scope": "Project-trained components only",
+  "excluded": [
+    "frozen agent backbone",
+    "simulator assets",
+    "demonstrations"
+  ],
+  "entries": [
+    {
+      "kind": "grounded",
+      "seed": 7,
+      "archive_name": "grounded/seed_7.pt",
+      "bytes": 1176417,
+      "sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3"
+    },
+    {
+      "kind": "grounded",
+      "seed": 19,
+      "archive_name": "grounded/seed_19.pt",
+      "bytes": 1179046,
+      "sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe"
+    },
+    {
+      "kind": "grounded",
+      "seed": 31,
+      "archive_name": "grounded/seed_31.pt",
+      "bytes": 1179046,
+      "sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa"
+    },
+    {
+      "kind": "anchored",
+      "seed": 7,
+      "archive_name": "anchored/seed_7.pt",
+      "bytes": 312157,
+      "sha256": "3a71f85102de32bdbf4dbe06ea13314915b2b9dbfb687c79dedddfc27f28371e"
+    },
+    {
+      "kind": "anchored",
+      "seed": 19,
+      "archive_name": "anchored/seed_19.pt",
+      "bytes": 312499,
+      "sha256": "d557ca6b9d7fdc7d8b8d5a1d84a351be51247ccba73d2610eba877d692def27f"
+    },
+    {
+      "kind": "anchored",
+      "seed": 31,
+      "archive_name": "anchored/seed_31.pt",
+      "bytes": 312499,
+      "sha256": "fa1d1c7dad6efe1d7e33126c7bbf8140dd5b817e90f99c76c073974de8fa5be9"
+    },
+    {
+      "kind": "relative",
+      "seed": 7,
+      "archive_name": "relative/seed_7.pt",
+      "bytes": 1051573,
+      "sha256": "6d6f193f6be1b493238ecd93d63a2ff2f481864b58cf8c2e78c3daf903dadf32"
+    },
+    {
+      "kind": "relative",
+      "seed": 19,
+      "archive_name": "relative/seed_19.pt",
+      "bytes": 1054005,
+      "sha256": "0e9c525c2b17455c43561aac13d2d3f7b9d0694d782832aca6ed8d55d4d71e28"
+    },
+    {
+      "kind": "relative",
+      "seed": 31,
+      "archive_name": "relative/seed_31.pt",
+      "bytes": 1054005,
+      "sha256": "322f506056695744dc4436cc15481e16b6f8ff48bf669d185d55d85c72af3a1f"
+    },
+    {
+      "kind": "text",
+      "seed": 7,
+      "archive_name": "text/seed_7.pt",
+      "bytes": 125139,
+      "sha256": "f1ea33104383a35e4277dcd558ff942a1e744194902f2038644b708879ce3125"
+    },
+    {
+      "kind": "text",
+      "seed": 19,
+      "archive_name": "text/seed_19.pt",
+      "bytes": 125149,
+      "sha256": "c2c436e5cd392183fd87f6058114deec81393f1d4e9d275e90f9c6938e42dca7"
+    },
+    {
+      "kind": "text",
+      "seed": 31,
+      "archive_name": "text/seed_31.pt",
+      "bytes": 125149,
+      "sha256": "022e6dcda60159bd1df1bdd6065b47091f342236c0a6a40706a4db5f80e5ba94"
+    }
+  ],
+  "archive_sha256": "59251ad6e8077a579a5ef35ee2cef927bae9cb1289c74264cc22e035e10a2ee6",
+  "archive_bytes": 7328447
+}

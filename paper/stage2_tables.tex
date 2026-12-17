@@ -1,0 +1,69 @@
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Method & Task 0 & Task 1 & Task 2 & Task 8 \\
+\midrule
+Current only & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 rendered subgoal & 65 [45, 85] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 generated subgoal & 75 [55, 90] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 latent & 90 [75, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 latent, last layer & 85 [70, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 full text & 95 [85, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 structured & 80 [60, 95] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 latent, 3 seeds & 70 [45, 90] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 text, 3 seeds & 90 [75, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 structured, 3 seeds & 92 [75, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Pretrained text & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Final tokens, clean & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Final tokens, paired & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Tool span, paired & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Tool span, clean & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Tool span, last layer & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Final tokens, last layer & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Relative control, tool span & 37 [20, 55] & 0 [0, 0] & 0 [0, 0] & 3 [0, 9] \\
+Relative control, oracle & 42 [25, 58] & 0 [0, 0] & 0 [0, 0] & 2 [0, 6] \\
+Oracle identity & 80 [60, 95] & 0 [0, 0] & -- & -- \\
+Oracle pixel & 70 [50, 90] & 0 [0, 0] & -- & -- \\
+Oracle position & 87 [68, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Scripted waypoint & 100 [100, 100] & 100 [100, 100] & -- & -- \\
+\bottomrule
+\end{tabular}
+\caption{Paired success percentage and 95\% crossed bootstrap interval, tool context. Shared oracle conditions are shown in both tables. Missing conditions are marked with dashes.}
+\end{table}
+
+\begin{table}[ht]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Method & Task 0 & Task 1 & Task 2 & Task 8 \\
+\midrule
+Current only & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 rendered subgoal & 65 [45, 85] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 generated subgoal & 85 [70, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 latent & 90 [75, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 latent, last layer & 80 [60, 95] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 full text & 100 [100, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 structured & 80 [60, 95] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 latent, 3 seeds & 80 [55, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 text, 3 seeds & 100 [100, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Stage 1 structured, 3 seeds & 92 [75, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Pretrained text & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Final tokens, clean & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Final tokens, paired & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Tool span, paired & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Tool span, clean & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Tool span, last layer & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Final tokens, last layer & 90 [73, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Relative control, tool span & 37 [20, 55] & 0 [0, 0] & 0 [0, 0] & 3 [0, 9] \\
+Relative control, oracle & 42 [25, 58] & 0 [0, 0] & 0 [0, 0] & 2 [0, 6] \\
+Oracle identity & 80 [60, 95] & 0 [0, 0] & -- & -- \\
+Oracle pixel & 70 [50, 90] & 0 [0, 0] & -- & -- \\
+Oracle position & 87 [68, 100] & 0 [0, 0] & 0 [0, 0] & 0 [0, 0] \\
+Scripted waypoint & 100 [100, 100] & 100 [100, 100] & -- & -- \\
+\bottomrule
+\end{tabular}
+\caption{Paired success percentage and 95\% crossed bootstrap interval, history context. Shared oracle conditions are shown in both tables. Missing conditions are marked with dashes.}
+\end{table}

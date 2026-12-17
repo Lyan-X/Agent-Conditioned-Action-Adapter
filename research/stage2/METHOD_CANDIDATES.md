@@ -51,3 +51,7 @@ The candidate's translation-invariant input did not improve the diagnostic tasks
 The relative controller was evaluated on Tasks 2 and 8 after recording its diagnostic failure. The original tool-span candidate achieved 0/47 and 0/44 pairs per seed. The relative candidate achieved 0/47 on Task 2 and 1/44, 0/44 and 3/44 on Task 8. Its Task 8 mean difference was +3.0 percentage points, with a crossed bootstrap interval of 0.0 to 9.1 points. Its Task 0 performance fell substantially.
 
 These results do not establish a general improvement. The relative parameterization is retained as a tested candidate. No model or checkpoint was selected using the holdout outcomes. The candidate remains dependent on privileged geometric supervision and the release guard.
+
+## Final candidate assessment
+
+The tool-span readout matched clean-only, last-layer and pretrained-text controls on the measured perturbations. The relative controller degraded Task 0 and achieved 1/44, 0/44 and 3/44 pairs on Task 8. These results support a focused diagnostic finding and leave broadly transferable method improvement unproven. The [final report](REPORT.zh-CN.md) includes the replicated baseline comparison.

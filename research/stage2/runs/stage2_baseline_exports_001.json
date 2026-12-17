@@ -1,0 +1,97 @@
+{
+  "format": "ACAA Stage 1 baseline replication sidecars v1",
+  "policies": {
+    "latent/seed_19.pt": {
+      "source_sha256": "80c3810a01117997e7ee64a8876f23b546bc8e54f77d736f500a586c41811846",
+      "export_sha256": "14b90eb3035fd1f9bfcb1480423b9668411e350694c0cfa37ea64c7e178e01cc",
+      "bytes": 4452802,
+      "seed": 19,
+      "epoch": 56,
+      "config": {
+        "arm": "latent",
+        "vocab_size": 48,
+        "width": 128,
+        "hidden_size": 2560
+      },
+      "parameters": 1106468,
+      "strict_load_and_cpu_probe": "identical"
+    },
+    "text/seed_19.pt": {
+      "source_sha256": "9b4a73c70819eafab8c1c25b24967e5ea5999d2d9a99bbce67edb006300ee1a7",
+      "export_sha256": "a0aa63e15727942f7b3bf1d5add5c5701bf16bb216a9fc155b34d803364ce0ae",
+      "bytes": 3232511,
+      "seed": 19,
+      "epoch": 60,
+      "config": {
+        "arm": "text",
+        "vocab_size": 48,
+        "width": 128,
+        "hidden_size": 2560
+      },
+      "parameters": 801316,
+      "strict_load_and_cpu_probe": "identical"
+    },
+    "structured/seed_19.pt": {
+      "source_sha256": "3733ab36276b25128a4d003220e2607617c5cb06cf742d45f6acf27cfa4512fe",
+      "export_sha256": "d945a2e69f075b86a34154034d14b7533715f5b44cdde8d9860298aa18ab8098",
+      "bytes": 3208959,
+      "seed": 19,
+      "epoch": 41,
+      "config": {
+        "arm": "structured",
+        "vocab_size": 48,
+        "width": 128,
+        "hidden_size": 2560
+      },
+      "parameters": 795428,
+      "strict_load_and_cpu_probe": "identical"
+    },
+    "latent/seed_31.pt": {
+      "source_sha256": "79c3c32a74dedd681a7539212bd9d13d9ae77bab66ca506916c086182e4886b4",
+      "export_sha256": "289effb6a0e44b3fe3b354758bf03f2cc1dd088b8b3054534e5eead620235308",
+      "bytes": 4452802,
+      "seed": 31,
+      "epoch": 37,
+      "config": {
+        "arm": "latent",
+        "vocab_size": 48,
+        "width": 128,
+        "hidden_size": 2560
+      },
+      "parameters": 1106468,
+      "strict_load_and_cpu_probe": "identical"
+    },
+    "text/seed_31.pt": {
+      "source_sha256": "ba4f92bcb69c6d70fc1328dd75f86611da810412b640991bbef4dfffef6c099f",
+      "export_sha256": "020ff7fbe3ddfecd234751e2253f70ebfdb045a5fbf94d98327cf2e6ca382881",
+      "bytes": 3232511,
+      "seed": 31,
+      "epoch": 44,
+      "config": {
+        "arm": "text",
+        "vocab_size": 48,
+        "width": 128,
+        "hidden_size": 2560
+      },
+      "parameters": 801316,
+      "strict_load_and_cpu_probe": "identical"
+    },
+    "structured/seed_31.pt": {
+      "source_sha256": "d58480d7dc95a7492515d62aa8c13517a744e2a14c75c3c8e065d723b75219f6",
+      "export_sha256": "6e9e22432ff76d8793c3ca1ead725f20579c94bf839718775f93637bf660fb26",
+      "bytes": 3208959,
+      "seed": 31,
+      "epoch": 25,
+      "config": {
+        "arm": "structured",
+        "vocab_size": 48,
+        "width": 128,
+        "hidden_size": 2560
+      },
+      "parameters": 795428,
+      "strict_load_and_cpu_probe": "identical"
+    }
+  },
+  "archive_sha256": "45bbfcd876d71e4328bf87f04f454f740828ac0a47759cf010d65eced2132cd1",
+  "archive_bytes": 19968513
+}

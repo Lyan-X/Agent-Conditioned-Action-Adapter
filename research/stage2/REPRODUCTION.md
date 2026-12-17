@@ -90,7 +90,7 @@ Generate the paper tables and figures from the completed public summary and trai
 python scripts/stage2_render_results.py \
   --summary research/stage2/runs/stage2_closed_loop_summary_001.json \
   --training research/stage2/runs/stage2_train_grounded_001.json \
-  --tables paper/stage2_tables.tex --figure-dir research/stage2/figures
+  --tables outputs/stage2_render_new.tex --figure-dir outputs/stage2_render_new_figures
 ```
 
 
@@ -131,3 +131,56 @@ python scripts/stage2_auxiliary.py --phase relative_holdout --config "$CONFIG" -
 ## 2026-12-17 · Initial action and waypoint analysis
 
 Run `scripts/stage2_action_consistency.py` with the recorded Task 0 and Task 1 demos, clean contexts, variant roots and scene-label reports. Supply the grounded, anchored, relative and frozen Stage 1 checkpoints. The script uses one CPU thread and records wall and process CPU time. Its output is checked against materialized closed-loop first actions by `scripts/stage2_verify_action_consistency.py`. The output is a fixed-observation analysis and adds no independent simulation trials.
+
+## Replicated Stage 1 baseline policies
+
+The original Stage 1 latent, text and structured policies are frozen at seed 7. The additional seeds 19 and 31 use the original Task 0 demonstration and context manifests, 60 epochs, batch size 64, stride 4 and learning rate 0.0003. This fairness check was added after observing the Stage 2 holdout results. Training and checkpoint selection use only the original training and validation splits.
+
+The runner checks available GPU and project storage before each job. Use the same configuration and holdout audit as the matrix. The collect phase checks the checkpoint seed and hash, preserves the original outputs and normalizes the exported seed field.
+
+~~~bash
+python scripts/stage2_replicate_stage1.py --config "$CONFIG" \
+  --audit "$HOLDOUT_AUDIT" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
+python scripts/stage2_replicate_stage1.py --config "$CONFIG" \
+  --audit "$HOLDOUT_AUDIT" --sim-python "$SIM_PY" --gpu "$GPU_INDEX" --phase collect
+~~~
+
+Use `--resume` on the run phase after inspecting any partial output. A completed report with a changed hash or an unjournaled output stops the runner. The original simulation results remain in place.
+
+## Final export and verification
+
+The export requires the fixed output directory names used by the documented matrix and auxiliary phases. It rejects missing completed runs. The record and trace hashes in the index refer to the uncompressed files.
+
+~~~bash
+python scripts/stage2_finalize_export.py --root outputs \
+  --output outputs/stage2_final_export_001 --resources outputs/stage2_final_resources_001.json
+python scripts/stage2_summarize_export.py --export outputs/stage2_final_export_001 \
+  --output outputs/stage2_final_summary_001.json
+python scripts/stage2_analyze_traces.py --export outputs/stage2_final_export_001 \
+  --output outputs/stage2_final_trace_summary_001.json
+python scripts/stage2_swap_analysis.py \
+  --normal research/runs/STAGE1_G14_t1_latent_rollouts.json \
+  --swapped research/runs/STAGE1_G15_t1_latent_swap_rollouts.json \
+  --output outputs/stage2_swap_analysis_001.json
+~~~
+
+To inspect the published compressed traces, decompress into a new file named `traces.jsonl` beside the published index and records. Verify its SHA-256 against `traces_sha256` before running the trace analysis. The summary uses 5,000 crossed scene and seed bootstrap draws. A boundary interval can be degenerate when all observations agree. Single-seed Wilson intervals describe the conditional scene-pair uncertainty.
+
+The [policy artifact guide](POLICY_ARTIFACTS.md) covers project-trained checkpoint exports. Actual simulator rollouts and feature extraction require the separately licensed local dependencies and frozen agent. The published records support analysis without a GPU.
+
+## Published export audit
+
+From the repository root, verify the published matrix without running a simulator.
+
+~~~bash
+python scripts/stage2_audit_export.py \
+  --index research/stage2/runs/stage2_closed_loop_index_001.json \
+  --records research/stage2/runs/stage2_closed_loop_records_001.jsonl \
+  --traces research/stage2/runs/stage2_closed_loop_traces_001.jsonl.gz \
+  --resources research/stage2/runs/stage2_closed_loop_resources_001.json \
+  --output outputs/stage2_export_audit_new.json
+~~~
+
+The published [audit](runs/stage2_closed_loop_audit_001.json) distinguishes direct rollouts, physical choice rollouts, reused assignment scores and duplicate source records. These categories are not independent samples. The gzip trace file can be decompressed to a new file and checked against the index before rerunning trace analysis.
+
+The spatial displacement analysis uses matched physical targets and the exported scene-level predictions. See [spatial grounding](SPATIAL_GROUNDING.md) for its scope and the command in that document.
