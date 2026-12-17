@@ -35,3 +35,11 @@ The guarded Task 1 position oracle produced 10/40 successful episodes and 0/20 s
 The frozen Stage 1 latent policy produced 20/40 nearest-target first waypoints in both tool and history conditions. Mean target XY errors were 0.2985 m and 0.2964 m respectively. Under no guard, each family had 20/40 without target approach and 15/40 with a wrong first lift. The tool family had 4/40 transport without release and 1/40 success. The history family had 5/40 transport without release and no successes.
 
 These categories describe observed stages. A missing approach can reflect an incorrect target, visual binding or execution. The true-position and scripted-waypoint interventions provide additional evidence. The [trace summary](runs/stage2_execution_trace_summary_001.json) contains episode-level values. The full traces are in [compressed JSONL](runs/stage2_execution_traces_001.jsonl.gz) and their uncompressed SHA-256 is in the [index](runs/stage2_execution_diagnostic_index_001.json).
+
+## 2026-12-17 · Independent task results
+
+The preregistered Task 2 and Task 8 evaluations retained 47/50 and 44/50 complete expert pairs. The audit found no exact image overlaps with diagnostic scenes or between these two holdouts. The original grounded controller and tool-span readout achieved 0 paired successes for each of the three seeds on both tasks. Task 8 nevertheless had a mean 40.9% single-episode success and 45.8% correct first lifts. This gap requires reporting both assignments.
+
+The true-position oracle also had 0 paired successes for each seed on both tasks. The Task 2 oracle had no correct first lifts across the evaluated seeds. Task 8 had a mean 46.2% correct first-lift rate. The fixed relative controller produced 1/44, 0/44 and 3/44 successful Task 8 pairs. Its true-position version produced 0/44, 0/44 and 2/44. The Task 2 paired results remained zero. These interventions implicate execution and layout sensitivity while leaving their individual causes unresolved.
+
+[Holdout index](runs/stage2_holdout_index_001.json) · [Raw outcomes](runs/stage2_holdout_records_001.jsonl) · [Paired statistics](runs/stage2_holdout_summary_001.json) · [Audit](runs/stage2_holdout_audit_001.json)

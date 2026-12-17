@@ -166,3 +166,7 @@ The fixed relative-coordinate controller completed three-seed diagnostic evaluat
 ## 2026-12-17 · Action consistency analysis
 
 We measured first-command and waypoint changes on fixed initial observations across the recorded context variants. The tool-span readout preserved target response under the archived object note in the diagnostic tasks. Clean-only and last-layer tool-span controls matched it. The offline actions matched 23,040 materialized closed-loop actions within 1e-5. [Summary](stage2/runs/stage2_action_summary_001.json) and [validation](stage2/runs/stage2_action_validation_001.json) retain the counts and scope.
+
+## 2026-12-17 · Independent scene evaluation
+
+Tasks 2 and 8 yielded 47 and 44 complete expert pairs. The original grounded and tool-span methods had zero paired successes in each seed. The fixed relative controller achieved 1/44, 0/44 and 3/44 on Task 8, with zero on Task 2. Its diagnostic Task 0 performance had already fallen. [Raw results](stage2/runs/stage2_holdout_records_001.jsonl) and [paired statistics](stage2/runs/stage2_holdout_summary_001.json) retain the results.

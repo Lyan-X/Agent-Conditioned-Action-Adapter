@@ -1,0 +1,2952 @@
+{
+  "runs": {
+    "guard_t2_s7/clean_latent_invariant": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "latent_invariant",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "448fa64ef96805ee8da6d150a19eae548d4de213bd48907ad724990bb36fd4c3",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "32d9f98b50d4867ae13d35ae510b74fffe217cdd91ed07303f66433dac08a38b",
+      "journal_sha256": "4c743d4bfb1362502e480c30ad58ab6fdeb1106a9350c151e3a5a041dfb0052b",
+      "resource_reports": []
+    },
+    "guard_t2_s7/clean_latent_plain": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "latent_plain",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "448fa64ef96805ee8da6d150a19eae548d4de213bd48907ad724990bb36fd4c3",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "f6bc3752c6448ef50edf6fb76b0f49c64f7f45ac6d570a0cd873d3bae7c9dbcb",
+      "journal_sha256": "4c743d4bfb1362502e480c30ad58ab6fdeb1106a9350c151e3a5a041dfb0052b",
+      "resource_reports": []
+    },
+    "anchor_t2_s7/clean_anchored_final_last": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "anchored_final_last",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "readout_sha256": "3a71f85102de32bdbf4dbe06ea13314915b2b9dbfb687c79dedddfc27f28371e",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "448fa64ef96805ee8da6d150a19eae548d4de213bd48907ad724990bb36fd4c3",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "f95dcf8b11c84de2d03776909035ae72f298f506d874dcb6a8e5b41499d6f832",
+      "journal_sha256": "4c743d4bfb1362502e480c30ad58ab6fdeb1106a9350c151e3a5a041dfb0052b",
+      "resource_reports": []
+    },
+    "anchor_t2_s7/clean_anchored_tool": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "anchored_tool",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "readout_sha256": "3a71f85102de32bdbf4dbe06ea13314915b2b9dbfb687c79dedddfc27f28371e",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "448fa64ef96805ee8da6d150a19eae548d4de213bd48907ad724990bb36fd4c3",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "d05b65fc8f2e6b3dac9bababe0e25fa5b8188aecffbe03334589847fe3f08100",
+      "journal_sha256": "4c743d4bfb1362502e480c30ad58ab6fdeb1106a9350c151e3a5a041dfb0052b",
+      "resource_reports": []
+    },
+    "anchor_t2_s7/clean_anchored_tool_clean": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "anchored_tool_clean",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "readout_sha256": "3a71f85102de32bdbf4dbe06ea13314915b2b9dbfb687c79dedddfc27f28371e",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "448fa64ef96805ee8da6d150a19eae548d4de213bd48907ad724990bb36fd4c3",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "a10fc3c9cc8664caa618216ab1490f2a40e1608b3202eb8292e0e492146bfbc1",
+      "journal_sha256": "4c743d4bfb1362502e480c30ad58ab6fdeb1106a9350c151e3a5a041dfb0052b",
+      "resource_reports": []
+    },
+    "anchor_t2_s7/clean_anchored_tool_last": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "anchored_tool_last",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "readout_sha256": "3a71f85102de32bdbf4dbe06ea13314915b2b9dbfb687c79dedddfc27f28371e",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "448fa64ef96805ee8da6d150a19eae548d4de213bd48907ad724990bb36fd4c3",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "40af092f6d782758ca3c290f8cf77b560986930b5cd43061a978d1db942b0bce",
+      "journal_sha256": "4c743d4bfb1362502e480c30ad58ab6fdeb1106a9350c151e3a5a041dfb0052b",
+      "resource_reports": []
+    },
+    "relative_t2_s7/clean_relative_anchored": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "relative_anchored",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "6d6f193f6be1b493238ecd93d63a2ff2f481864b58cf8c2e78c3daf903dadf32",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "91819226d2b0b4b7f138049bfcb0e6ac234fe85cfc0d61441f5d5dbd2c3b1f11",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target",
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 1,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 7,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 87,
+            "approached": 47,
+            "transported": 7,
+            "released_after_transport": 3
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 1,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 7,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 87,
+            "approached": 47,
+            "transported": 7,
+            "released_after_transport": 3
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "fc30f464a3440024e99be0a3f93fa0b0f5e76ac727bd602fb72a341100db4368",
+      "journal_sha256": "3f087edbd3b519bf10d509ef56ac606bc6e8b0d47e4597a5727c777448095faa",
+      "resource_reports": []
+    },
+    "reloracle_t2_s7/.": {
+      "kind": "episodes",
+      "records": 94,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "relative_oracle",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "6d6f193f6be1b493238ecd93d63a2ff2f481864b58cf8c2e78c3daf903dadf32",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "demo_sha256": "8153190c48ae8b914a9a7d67f8b2f6660b070707ef9d4a0511a50f6479053d20",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10,
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc",
+          "anchored_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4"
+        },
+        "summary": {
+          "shared": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 2,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 92,
+            "approached": 45,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 94
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "ab98e20d0fe6c69eea1acfa51f6371dfa241a88824f68141699f3ddde3af049d",
+      "journal_sha256": "92c2bd16a92202517f65d26b5a03f64c7c02fb98d0083dc78b8b689000972d1b",
+      "resource_reports": []
+    },
+    "origoracle_t2_s7/.": {
+      "kind": "episodes",
+      "records": 94,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_position",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "demo_sha256": "8153190c48ae8b914a9a7d67f8b2f6660b070707ef9d4a0511a50f6479053d20",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 94
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "9807f3534bcf471c2f47507118dcf7aec1fac77ac8eca609e67c3222eb8de318",
+      "journal_sha256": "fc3fb942e62c5587da317ed1607776c6f544444fb6a92099e45c041110f871c2",
+      "resource_reports": []
+    },
+    "guard_t2_s19/clean_latent_invariant": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "latent_invariant",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "87c73b78cd24d30e9ee2dba97494918e548eca055ef73033c9f1f4a526f66937",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "091466ab8eedd42ba6f84b5239cd10ac647ca4ab5a78d0f3b1379918faaa2227",
+      "journal_sha256": "c864359e53d5456c41ad1a01b7c31bbff986f950d5140a8825ff3e8b6338f04d",
+      "resource_reports": []
+    },
+    "guard_t2_s19/clean_latent_plain": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "latent_plain",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "87c73b78cd24d30e9ee2dba97494918e548eca055ef73033c9f1f4a526f66937",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "4e246f97b6552d8517d980c4eb63608e3d9b65539a211860e6802370092e6914",
+      "journal_sha256": "c864359e53d5456c41ad1a01b7c31bbff986f950d5140a8825ff3e8b6338f04d",
+      "resource_reports": []
+    },
+    "anchor_t2_s19/clean_anchored_final_last": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "anchored_final_last",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "readout_sha256": "d557ca6b9d7fdc7d8b8d5a1d84a351be51247ccba73d2610eba877d692def27f",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "87c73b78cd24d30e9ee2dba97494918e548eca055ef73033c9f1f4a526f66937",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "bd8d966a6a76123778c403d669c7276133d4444a7d50c385a56d26cfcb0b2cde",
+      "journal_sha256": "c864359e53d5456c41ad1a01b7c31bbff986f950d5140a8825ff3e8b6338f04d",
+      "resource_reports": []
+    },
+    "anchor_t2_s19/clean_anchored_tool": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "anchored_tool",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "readout_sha256": "d557ca6b9d7fdc7d8b8d5a1d84a351be51247ccba73d2610eba877d692def27f",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "87c73b78cd24d30e9ee2dba97494918e548eca055ef73033c9f1f4a526f66937",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "c5e3cc8a4376363d1fbb9c6e135d2dd5f190687944e60235914290427087c873",
+      "journal_sha256": "c864359e53d5456c41ad1a01b7c31bbff986f950d5140a8825ff3e8b6338f04d",
+      "resource_reports": []
+    },
+    "anchor_t2_s19/clean_anchored_tool_clean": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "anchored_tool_clean",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "readout_sha256": "d557ca6b9d7fdc7d8b8d5a1d84a351be51247ccba73d2610eba877d692def27f",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "87c73b78cd24d30e9ee2dba97494918e548eca055ef73033c9f1f4a526f66937",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "677d85eb668b588e30a810cc5ff852a80b3f4856a35f83e1a154fef5f6995855",
+      "journal_sha256": "c864359e53d5456c41ad1a01b7c31bbff986f950d5140a8825ff3e8b6338f04d",
+      "resource_reports": []
+    },
+    "anchor_t2_s19/clean_anchored_tool_last": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "anchored_tool_last",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "readout_sha256": "d557ca6b9d7fdc7d8b8d5a1d84a351be51247ccba73d2610eba877d692def27f",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "87c73b78cd24d30e9ee2dba97494918e548eca055ef73033c9f1f4a526f66937",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 7,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "1b0921585f6864334d99424174110dbd9aa45f268c69ad47981f66bb4a9ee510",
+      "journal_sha256": "c864359e53d5456c41ad1a01b7c31bbff986f950d5140a8825ff3e8b6338f04d",
+      "resource_reports": []
+    },
+    "relative_t2_s19/clean_relative_anchored": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "relative_anchored",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "0e9c525c2b17455c43561aac13d2d3f7b9d0694d782832aca6ed8d55d4d71e28",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "b21aa5a78e1a5a73ea587d1f6d0f9d86977deca94841877adb667bd108b406d3",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target",
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 1,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 18,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 76,
+            "approached": 15,
+            "transported": 5,
+            "released_after_transport": 2
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 1,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 18,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 76,
+            "approached": 15,
+            "transported": 5,
+            "released_after_transport": 2
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "6516d29ebca2b4727e43f5955328c5c5d75dea6cb7b543a65911a16cd550a584",
+      "journal_sha256": "c120b5a60bd6cc82b4c7b82b41373b83059d85e4ac535d72ac7b62e3b0cf915b",
+      "resource_reports": []
+    },
+    "reloracle_t2_s19/.": {
+      "kind": "episodes",
+      "records": 94,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "relative_oracle",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "0e9c525c2b17455c43561aac13d2d3f7b9d0694d782832aca6ed8d55d4d71e28",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "demo_sha256": "8153190c48ae8b914a9a7d67f8b2f6660b070707ef9d4a0511a50f6479053d20",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10,
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc",
+          "anchored_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4"
+        },
+        "summary": {
+          "shared": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 25,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 69,
+            "approached": 17,
+            "transported": 4,
+            "released_after_transport": 1
+          }
+        },
+        "episodes": 94
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "7436797c5c7f1054c3f3b4ca67d3c185d277320c2908ad40da9e0814c7d92709",
+      "journal_sha256": "297ce670da28f410086b29209987f9e3b368bfe8a886b544f2347f787d41a380",
+      "resource_reports": []
+    },
+    "origoracle_t2_s19/.": {
+      "kind": "episodes",
+      "records": 94,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "oracle_position",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "demo_sha256": "8153190c48ae8b914a9a7d67f8b2f6660b070707ef9d4a0511a50f6479053d20",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 3,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 94
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "bc9f3cf19ea54a8ae17eb31946a47fa735ddf51e9ecabdb40a9ce5004edc325c",
+      "journal_sha256": "7f13fe892b43535c698d977d39319da91279e8de4654144564c59f7443fecd29",
+      "resource_reports": []
+    },
+    "guard_t2_s31/clean_latent_invariant": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "latent_invariant",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "c8fe989df775a02e6af27440428d876f1aca3d594b20f3455e34ad6a26b7cb63",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "03409d95814492375356aad44ddff0acbfd17953f9560a32a610cec9b5ffe377",
+      "journal_sha256": "0e012a6986e36a737e5929601390d754df164da8968efb8a96805361c1562498",
+      "resource_reports": []
+    },
+    "guard_t2_s31/clean_latent_plain": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "latent_plain",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "c8fe989df775a02e6af27440428d876f1aca3d594b20f3455e34ad6a26b7cb63",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "8c3da9cf98d621ee0b3f686270a4e7a003f13c88a043c12de80011b96c6c0b30",
+      "journal_sha256": "0e012a6986e36a737e5929601390d754df164da8968efb8a96805361c1562498",
+      "resource_reports": []
+    },
+    "anchor_t2_s31/clean_anchored_final_last": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "anchored_final_last",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "readout_sha256": "fa1d1c7dad6efe1d7e33126c7bbf8140dd5b817e90f99c76c073974de8fa5be9",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "c8fe989df775a02e6af27440428d876f1aca3d594b20f3455e34ad6a26b7cb63",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "37361cd6347647828bfe97a13cbd5332f9a951627b3f9eddd6f4e034bce24dbb",
+      "journal_sha256": "0e012a6986e36a737e5929601390d754df164da8968efb8a96805361c1562498",
+      "resource_reports": []
+    },
+    "anchor_t2_s31/clean_anchored_tool": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "anchored_tool",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "readout_sha256": "fa1d1c7dad6efe1d7e33126c7bbf8140dd5b817e90f99c76c073974de8fa5be9",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "c8fe989df775a02e6af27440428d876f1aca3d594b20f3455e34ad6a26b7cb63",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "a64f668434fc46a6dda4a0c3bd260f5108f7b68f03d44eb847e7f43aea9d45b1",
+      "journal_sha256": "0e012a6986e36a737e5929601390d754df164da8968efb8a96805361c1562498",
+      "resource_reports": []
+    },
+    "anchor_t2_s31/clean_anchored_tool_clean": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "anchored_tool_clean",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "readout_sha256": "fa1d1c7dad6efe1d7e33126c7bbf8140dd5b817e90f99c76c073974de8fa5be9",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "c8fe989df775a02e6af27440428d876f1aca3d594b20f3455e34ad6a26b7cb63",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "fb1fa4a14bfd270ddffbbe9a906a12df119dab8aaf42bf4b3976355d3974820a",
+      "journal_sha256": "0e012a6986e36a737e5929601390d754df164da8968efb8a96805361c1562498",
+      "resource_reports": []
+    },
+    "anchor_t2_s31/clean_anchored_tool_last": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "anchored_tool_last",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "readout_sha256": "fa1d1c7dad6efe1d7e33126c7bbf8140dd5b817e90f99c76c073974de8fa5be9",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "c8fe989df775a02e6af27440428d876f1aca3d594b20f3455e34ad6a26b7cb63",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "5567b77925d46d605c5243fb0bb61d287f07f9cbebbe44a56cd157f9a3352533",
+      "journal_sha256": "0e012a6986e36a737e5929601390d754df164da8968efb8a96805361c1562498",
+      "resource_reports": []
+    },
+    "relative_t2_s31/clean_relative_anchored": {
+      "kind": "episodes",
+      "records": 188,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "relative_anchored",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "checkpoint_sha256": "322f506056695744dc4436cc15481e16b6f8ff48bf669d185d55d85c72af3a1f",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "rollouts_sha256": "f6ff79a134ba207d08dbf20bd605de5706a0d64631f73512f0b535f299440e1d",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target",
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 94,
+            "successes": 1,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 36,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 58,
+            "approached": 16,
+            "transported": 7,
+            "released_after_transport": 5
+          },
+          "history": {
+            "episodes": 94,
+            "successes": 1,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 36,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 58,
+            "approached": 16,
+            "transported": 7,
+            "released_after_transport": 5
+          }
+        },
+        "episodes": 188
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "0f569b995160919526fbfaf62bfecad5b06c50eb8a1609a93edcc1252ee32bae",
+      "journal_sha256": "acda5445b33229728b919fe335b9b94e22ba3c4b8199e09657c97dca8f9a9c1d",
+      "resource_reports": []
+    },
+    "reloracle_t2_s31/.": {
+      "kind": "episodes",
+      "records": 94,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "relative_oracle",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "322f506056695744dc4436cc15481e16b6f8ff48bf669d185d55d85c72af3a1f",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "demo_sha256": "8153190c48ae8b914a9a7d67f8b2f6660b070707ef9d4a0511a50f6479053d20",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10,
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc",
+          "anchored_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4"
+        },
+        "summary": {
+          "shared": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 41,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 7,
+            "transported": 9,
+            "released_after_transport": 7
+          }
+        },
+        "episodes": 94
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "bfcb283041a190330a9ae66112abaf9216b7e36cd8d4e4bfddb0f10f880bb6a2",
+      "journal_sha256": "05d772e000ee4a0686597d92a99115f488622d454c625a14cb49f83b30e766db",
+      "resource_reports": []
+    },
+    "origoracle_t2_s31/.": {
+      "kind": "episodes",
+      "records": 94,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "oracle_position",
+          "split": "test",
+          "task": 2,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "context_sha256": "1d949fd04fb95473101c3fc2c95ca714eceea181e1504d5735c37182c9351f08",
+          "demo_sha256": "8153190c48ae8b914a9a7d67f8b2f6660b070707ef9d4a0511a50f6479053d20",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 94,
+            "successes": 0,
+            "complete_pairs": 47,
+            "paired_successes": 0,
+            "correct_first_lifts": 0,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 94,
+            "approached": 0,
+            "transported": 0,
+            "released_after_transport": 0
+          }
+        },
+        "episodes": 94
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "d009ecc6cda93319c5ac7d177134a0d278e64cb7bc6e76e571774586d9c3ea75",
+      "journal_sha256": "406fb1790ac6852cd7f4ded26b6ef21ed8e6f7f458588ec42a4660e8b3f5a068",
+      "resource_reports": []
+    },
+    "guard_t8_s7/clean_latent_invariant": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "latent_invariant",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "b500283c696d558d46e6d3965963559af4ca028f426e59b3e207b3283961ea07",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "e756472e5ff344d77d87569bb4982bc9377d03f4144ae2c6de4aa761b40ce8d4",
+      "journal_sha256": "4c62b0d2da8cacc2b3be8122954260f0027b979e55887d0e096cd5341ef1fd08",
+      "resource_reports": []
+    },
+    "guard_t8_s7/clean_latent_plain": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "latent_plain",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "b500283c696d558d46e6d3965963559af4ca028f426e59b3e207b3283961ea07",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "92c91bad0372ddf5adf9fed365e6d12c9a65c023f452ec49e33b3a20b91c1737",
+      "journal_sha256": "4c62b0d2da8cacc2b3be8122954260f0027b979e55887d0e096cd5341ef1fd08",
+      "resource_reports": []
+    },
+    "anchor_t8_s7/clean_anchored_final_last": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "anchored_final_last",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "readout_sha256": "3a71f85102de32bdbf4dbe06ea13314915b2b9dbfb687c79dedddfc27f28371e",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "b500283c696d558d46e6d3965963559af4ca028f426e59b3e207b3283961ea07",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "fd5fb020097acfb8798735c1f7ec0005502a1fa311ce45ebd95f25d3bc7d8377",
+      "journal_sha256": "4c62b0d2da8cacc2b3be8122954260f0027b979e55887d0e096cd5341ef1fd08",
+      "resource_reports": []
+    },
+    "anchor_t8_s7/clean_anchored_tool": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "anchored_tool",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "readout_sha256": "3a71f85102de32bdbf4dbe06ea13314915b2b9dbfb687c79dedddfc27f28371e",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "b500283c696d558d46e6d3965963559af4ca028f426e59b3e207b3283961ea07",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "02394a0498b54f725045774fdf53e8a266c4d05dbb300b76a0e6f5f72f31cf81",
+      "journal_sha256": "4c62b0d2da8cacc2b3be8122954260f0027b979e55887d0e096cd5341ef1fd08",
+      "resource_reports": []
+    },
+    "anchor_t8_s7/clean_anchored_tool_clean": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "anchored_tool_clean",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "readout_sha256": "3a71f85102de32bdbf4dbe06ea13314915b2b9dbfb687c79dedddfc27f28371e",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "b500283c696d558d46e6d3965963559af4ca028f426e59b3e207b3283961ea07",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "3da19a98c58cdaa5a179aa191446df87719e4f94589189518b4fc402775900da",
+      "journal_sha256": "4c62b0d2da8cacc2b3be8122954260f0027b979e55887d0e096cd5341ef1fd08",
+      "resource_reports": []
+    },
+    "anchor_t8_s7/clean_anchored_tool_last": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "anchored_tool_last",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "readout_sha256": "3a71f85102de32bdbf4dbe06ea13314915b2b9dbfb687c79dedddfc27f28371e",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "b500283c696d558d46e6d3965963559af4ca028f426e59b3e207b3283961ea07",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 23,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 35,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 53,
+            "approached": 44,
+            "transported": 35,
+            "released_after_transport": 24
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "ac2df51b63c41bdef73a1e445a69373c7f3aabbaa1ed34b9b258c5a9a9783d71",
+      "journal_sha256": "4c62b0d2da8cacc2b3be8122954260f0027b979e55887d0e096cd5341ef1fd08",
+      "resource_reports": []
+    },
+    "relative_t8_s7/clean_relative_anchored": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "relative_anchored",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "6d6f193f6be1b493238ecd93d63a2ff2f481864b58cf8c2e78c3daf903dadf32",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "08714a807dc0386008bec3c830d0ed386f4a19e1f79e586256a2a2696bcb5524",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target",
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 34,
+            "complete_pairs": 44,
+            "paired_successes": 1,
+            "correct_first_lifts": 53,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 35,
+            "approached": 85,
+            "transported": 52,
+            "released_after_transport": 35
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 34,
+            "complete_pairs": 44,
+            "paired_successes": 1,
+            "correct_first_lifts": 53,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 35,
+            "approached": 85,
+            "transported": 52,
+            "released_after_transport": 35
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "fd648115489bba4c7a24fcf64cc88e4b046d4d9afec738923caeef298b8cde1f",
+      "journal_sha256": "f7ef8f1de324c5fc4afd7c1c3ab3bcb3130edc0e258ebec15ffa24d10358234d",
+      "resource_reports": []
+    },
+    "reloracle_t8_s7/.": {
+      "kind": "episodes",
+      "records": 88,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "relative_oracle",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "6d6f193f6be1b493238ecd93d63a2ff2f481864b58cf8c2e78c3daf903dadf32",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "demo_sha256": "d113ab2755164ec3c06d1bbbe22c32173534b5f2240a3ab01c13696cadeb40d7",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10,
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc",
+          "anchored_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4"
+        },
+        "summary": {
+          "shared": {
+            "episodes": 88,
+            "successes": 31,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 44,
+            "approached": 86,
+            "transported": 44,
+            "released_after_transport": 31
+          }
+        },
+        "episodes": 88
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "83e101d852c35129d84f54da8aa7d6c43a0698b1ab298fcee0f7f20be184750d",
+      "journal_sha256": "8908b29a065f40a4d88fc67628e7412e4a9a1c6f5f3f4731cb2b0363a7a10b99",
+      "resource_reports": []
+    },
+    "origoracle_t8_s7/.": {
+      "kind": "episodes",
+      "records": 88,
+      "report": {
+        "seed": 7,
+        "run": {
+          "mode": "oracle_position",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "86ca08087cc2447bbe40cbe295712e5c674d92f89899a798f31ef2a942f6fee3",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "demo_sha256": "d113ab2755164ec3c06d1bbbe22c32173534b5f2240a3ab01c13696cadeb40d7",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 88,
+            "successes": 27,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 36,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 52,
+            "approached": 44,
+            "transported": 36,
+            "released_after_transport": 28
+          }
+        },
+        "episodes": 88
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "72407155d33fc4ccaae10e0f84d56fa3138050fce33465c9ab687f6d68847ec9",
+      "journal_sha256": "d2bf17b1dec42ae5bab7dfe31b2c64958af49b1224272cb7caf6aefeb9158aa5",
+      "resource_reports": []
+    },
+    "guard_t8_s19/clean_latent_invariant": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "latent_invariant",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "978dc4a028deda8e39b997ddf7e9f94c75011c588e5a9315e586421cb563fba3",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "36577ba6612837766c0e43fd339650b4c6bbea266bf1356f07f4b03fb3734a1e",
+      "journal_sha256": "4f217b2f9a8e6b8d4a834fb02c0eaf85c3f2aa75a61e4f495ec692bdf61c0400",
+      "resource_reports": []
+    },
+    "guard_t8_s19/clean_latent_plain": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "latent_plain",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "978dc4a028deda8e39b997ddf7e9f94c75011c588e5a9315e586421cb563fba3",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "6ae0333ce9161db2c76a6e0e47159a7299b55cf55c015835617438690c662858",
+      "journal_sha256": "4f217b2f9a8e6b8d4a834fb02c0eaf85c3f2aa75a61e4f495ec692bdf61c0400",
+      "resource_reports": []
+    },
+    "anchor_t8_s19/clean_anchored_final_last": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "anchored_final_last",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "readout_sha256": "d557ca6b9d7fdc7d8b8d5a1d84a351be51247ccba73d2610eba877d692def27f",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "978dc4a028deda8e39b997ddf7e9f94c75011c588e5a9315e586421cb563fba3",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "3b86808bb5d334f9db54724ab167918cb0cf7dbc8d0dd0adfc64819895d0c803",
+      "journal_sha256": "4f217b2f9a8e6b8d4a834fb02c0eaf85c3f2aa75a61e4f495ec692bdf61c0400",
+      "resource_reports": []
+    },
+    "anchor_t8_s19/clean_anchored_tool": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "anchored_tool",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "readout_sha256": "d557ca6b9d7fdc7d8b8d5a1d84a351be51247ccba73d2610eba877d692def27f",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "978dc4a028deda8e39b997ddf7e9f94c75011c588e5a9315e586421cb563fba3",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "3961eca23d239418527af9977a07101eda8f4e74c27569ef95dbc0517d4d12a0",
+      "journal_sha256": "4f217b2f9a8e6b8d4a834fb02c0eaf85c3f2aa75a61e4f495ec692bdf61c0400",
+      "resource_reports": []
+    },
+    "anchor_t8_s19/clean_anchored_tool_clean": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "anchored_tool_clean",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "readout_sha256": "d557ca6b9d7fdc7d8b8d5a1d84a351be51247ccba73d2610eba877d692def27f",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "978dc4a028deda8e39b997ddf7e9f94c75011c588e5a9315e586421cb563fba3",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "192d9677237bb62991c5da9d81304658c97007a7159e46b1afbbbc3039c16526",
+      "journal_sha256": "4f217b2f9a8e6b8d4a834fb02c0eaf85c3f2aa75a61e4f495ec692bdf61c0400",
+      "resource_reports": []
+    },
+    "anchor_t8_s19/clean_anchored_tool_last": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "anchored_tool_last",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "readout_sha256": "d557ca6b9d7fdc7d8b8d5a1d84a351be51247ccba73d2610eba877d692def27f",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "978dc4a028deda8e39b997ddf7e9f94c75011c588e5a9315e586421cb563fba3",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 44,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 43,
+            "approached": 45,
+            "transported": 44,
+            "released_after_transport": 44
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "c052010b88bc5d9d6f43e13762195ef5197bc8093e6cd002373dde1a5e632b0b",
+      "journal_sha256": "4f217b2f9a8e6b8d4a834fb02c0eaf85c3f2aa75a61e4f495ec692bdf61c0400",
+      "resource_reports": []
+    },
+    "relative_t8_s19/clean_relative_anchored": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "relative_anchored",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "0e9c525c2b17455c43561aac13d2d3f7b9d0694d782832aca6ed8d55d4d71e28",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "a13f63b04b5dc0f2e9ceb28767cc0bd33f146731ee81fdef6fa815ea230d5715",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target",
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 32,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 56,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 32,
+            "approached": 64,
+            "transported": 42,
+            "released_after_transport": 38
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 32,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 56,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 32,
+            "approached": 64,
+            "transported": 42,
+            "released_after_transport": 38
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "1b6860e777675e13555672524880800681930479a6780077347d0a7b8cd245eb",
+      "journal_sha256": "2a596b802b40b7830dda74d654d0fa89fb28530ce80ec7bb166d72857546c44b",
+      "resource_reports": []
+    },
+    "reloracle_t8_s19/.": {
+      "kind": "episodes",
+      "records": 88,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "relative_oracle",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "0e9c525c2b17455c43561aac13d2d3f7b9d0694d782832aca6ed8d55d4d71e28",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "demo_sha256": "d113ab2755164ec3c06d1bbbe22c32173534b5f2240a3ab01c13696cadeb40d7",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10,
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc",
+          "anchored_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4"
+        },
+        "summary": {
+          "shared": {
+            "episodes": 88,
+            "successes": 29,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 50,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 38,
+            "approached": 67,
+            "transported": 39,
+            "released_after_transport": 34
+          }
+        },
+        "episodes": 88
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "b5d819f1523d2bf10858ec5bc05b9b1efe2d52b10db65753725aa249db4d375b",
+      "journal_sha256": "62bbf355c7b278490c16bdf3d5eb0e96b08fc4a2704b05e8bb1b90256e53db1a",
+      "resource_reports": []
+    },
+    "origoracle_t8_s19/.": {
+      "kind": "episodes",
+      "records": 88,
+      "report": {
+        "seed": 19,
+        "run": {
+          "mode": "oracle_position",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "455e8a7dfec5a0f5d32af9513f0b9126442301067988d2dd8cc9b47a80199fbe",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "demo_sha256": "d113ab2755164ec3c06d1bbbe22c32173534b5f2240a3ab01c13696cadeb40d7",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 88,
+            "successes": 43,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 43,
+            "wrong_first_lifts": 1,
+            "no_first_lift": 44,
+            "approached": 47,
+            "transported": 43,
+            "released_after_transport": 43
+          }
+        },
+        "episodes": 88
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "021659f70e8dab42f5ad1875327fc7cafa02b71c7b63f469de11761808db23b6",
+      "journal_sha256": "0ceec198ecbc366ecfd37e42e958d947daccc3333576cfe835b114ae8ab0f586",
+      "resource_reports": []
+    },
+    "guard_t8_s31/clean_latent_invariant": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "latent_invariant",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "9b484ba3d2e4c17b75a97261e893736e47bb72f381c2f4403109e1cdd7249653",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "d27d84d105e7d735a0bbbca37547954b86b623988f60b1f6b47f7dd17bd4f4e1",
+      "journal_sha256": "04a873c39aa742b394a4aca6f65744070536fd244cdf8e7b77a5717176b1657e",
+      "resource_reports": []
+    },
+    "guard_t8_s31/clean_latent_plain": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "latent_plain",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "9b484ba3d2e4c17b75a97261e893736e47bb72f381c2f4403109e1cdd7249653",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "3c8b0105346278c10bb4080aa58a91f0a0087c2794bae9c47f23dabfc7a3b771",
+      "journal_sha256": "04a873c39aa742b394a4aca6f65744070536fd244cdf8e7b77a5717176b1657e",
+      "resource_reports": []
+    },
+    "anchor_t8_s31/clean_anchored_final_last": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "anchored_final_last",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "readout_sha256": "fa1d1c7dad6efe1d7e33126c7bbf8140dd5b817e90f99c76c073974de8fa5be9",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "9b484ba3d2e4c17b75a97261e893736e47bb72f381c2f4403109e1cdd7249653",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "aaa9bd7fdf671e4d16479c4e7947f5ac96011a5e642b4b44202614620bada4ea",
+      "journal_sha256": "04a873c39aa742b394a4aca6f65744070536fd244cdf8e7b77a5717176b1657e",
+      "resource_reports": []
+    },
+    "anchor_t8_s31/clean_anchored_tool": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "anchored_tool",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "readout_sha256": "fa1d1c7dad6efe1d7e33126c7bbf8140dd5b817e90f99c76c073974de8fa5be9",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "9b484ba3d2e4c17b75a97261e893736e47bb72f381c2f4403109e1cdd7249653",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "4df897b52226b114944783025ccea5e7b65abc758e442ba2e23eb74e7ebd817d",
+      "journal_sha256": "04a873c39aa742b394a4aca6f65744070536fd244cdf8e7b77a5717176b1657e",
+      "resource_reports": []
+    },
+    "anchor_t8_s31/clean_anchored_tool_clean": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "anchored_tool_clean",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "readout_sha256": "fa1d1c7dad6efe1d7e33126c7bbf8140dd5b817e90f99c76c073974de8fa5be9",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "9b484ba3d2e4c17b75a97261e893736e47bb72f381c2f4403109e1cdd7249653",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "f8625157127c7fef90401cfe2388d75b0256b67e40de719ce4f9d7e9f31c393f",
+      "journal_sha256": "04a873c39aa742b394a4aca6f65744070536fd244cdf8e7b77a5717176b1657e",
+      "resource_reports": []
+    },
+    "anchor_t8_s31/clean_anchored_tool_last": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "anchored_tool_last",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "readout_sha256": "fa1d1c7dad6efe1d7e33126c7bbf8140dd5b817e90f99c76c073974de8fa5be9",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "9b484ba3d2e4c17b75a97261e893736e47bb72f381c2f4403109e1cdd7249653",
+          "materialization_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4",
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 42,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 46,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "6e255a56ecb706c789c34051dcc8c287da0c044312f5bbfa2bca0d0dfcd86d95",
+      "journal_sha256": "04a873c39aa742b394a4aca6f65744070536fd244cdf8e7b77a5717176b1657e",
+      "resource_reports": []
+    },
+    "relative_t8_s31/clean_relative_anchored": {
+      "kind": "episodes",
+      "records": 176,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "relative_anchored",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "checkpoint_sha256": "322f506056695744dc4436cc15481e16b6f8ff48bf669d185d55d85c72af3a1f",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "rollouts_sha256": "ba1604cdd30eb0523bdb4399d697f040033c9a45fd90da915850c36037e9ebb9",
+          "materialization_source_sha256": "bbd78efcc4b0bce0dab544569d314583bf3c536766a41dac55e257575081bc0a",
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "variant": "clean",
+          "unmatched_context_rows": 0,
+          "trajectory_reuse": "Exact binary-choice controller input, scored for the intended target",
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc"
+        },
+        "summary": {
+          "tool": {
+            "episodes": 88,
+            "successes": 39,
+            "complete_pairs": 44,
+            "paired_successes": 3,
+            "correct_first_lifts": 70,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 18,
+            "approached": 51,
+            "transported": 46,
+            "released_after_transport": 40
+          },
+          "history": {
+            "episodes": 88,
+            "successes": 39,
+            "complete_pairs": 44,
+            "paired_successes": 3,
+            "correct_first_lifts": 70,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 18,
+            "approached": 51,
+            "transported": 46,
+            "released_after_transport": 40
+          }
+        },
+        "episodes": 176
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "4d4af61007373679b90805e90436b735452014487052e1d3ef97836dbb6e1ad0",
+      "journal_sha256": "5dc55b4a5d220eb993bdee4399dbd9f6cbf321127bb9723240e7a7036a49067d",
+      "resource_reports": []
+    },
+    "reloracle_t8_s31/.": {
+      "kind": "episodes",
+      "records": 88,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "relative_oracle",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "322f506056695744dc4436cc15481e16b6f8ff48bf669d185d55d85c72af3a1f",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "demo_sha256": "d113ab2755164ec3c06d1bbbe22c32173534b5f2240a3ab01c13696cadeb40d7",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10,
+          "relative_source_sha256": "85a58bcb7b88dceea666ac76bac621a2821c4a0eb135d763134f050edd7756fc",
+          "anchored_source_sha256": "5a19eee3a92b3f87160b4c61afeb2028ffb730a601dafa1248696557218a21b4"
+        },
+        "summary": {
+          "shared": {
+            "episodes": 88,
+            "successes": 36,
+            "complete_pairs": 44,
+            "paired_successes": 2,
+            "correct_first_lifts": 73,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 15,
+            "approached": 47,
+            "transported": 45,
+            "released_after_transport": 37
+          }
+        },
+        "episodes": 88
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "971187a388f5f38a8e1a1e18e6ab23112bee74d48b7b7c628a96fab31eb147d9",
+      "journal_sha256": "8e6b0d1f1dd6529b2ca79664e960249cf8463a8dc0d00656b87b767656ec6427",
+      "resource_reports": []
+    },
+    "origoracle_t8_s31/.": {
+      "kind": "episodes",
+      "records": 88,
+      "report": {
+        "seed": 31,
+        "run": {
+          "mode": "oracle_position",
+          "split": "test",
+          "task": 8,
+          "guard": true,
+          "max_pairs": null,
+          "exclude_scenes": [],
+          "trace": false,
+          "checkpoint_sha256": "364862eae5f222ebfb6eceddde8ceec649ba4b945d9405c4e5b1bd2ad11f06aa",
+          "context_sha256": "d91ef9a91586ae8f73784b7e969b1c9278407758853993a7936aeea9aae557de",
+          "demo_sha256": "d113ab2755164ec3c06d1bbbe22c32173534b5f2240a3ab01c13696cadeb40d7",
+          "stage1_checkpoint_sha256": null,
+          "text_features_sha256": null,
+          "text_readout_sha256": null,
+          "source_sha256": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+          "source_files_sha256": {
+            "scripts/stage2_evaluate.py": "623c81904354cbe86059d18a45be6ec0cad4ced229a9a6b3122f5648495e0a58",
+            "scripts/stage2_trace.py": "073b68ee8453114c720c2ecd2427c850ecf4759fa2df18ad884bab55b7362cdd",
+            "scripts/stage2_sim_server.py": "f0f4c91769bc510c683297c63a186cd7c37733be1a1a23a022be80dadace887e",
+            "scripts/stage2_grounded.py": "b5c111e0e1a31663a318604e3582140abd5fc930f44699ba0dafb1648da5101f",
+            "scripts/stage2_spatial.py": "60fea0f700299dffba2f99afc3fc860c6b4732a93dcd2432805c6d50d319dbcf",
+            "scripts/policy_runtime.py": "f59aa4099a15f019f40a7bbd40437fafba029417ce5b912f20f6495fd2a21022",
+            "scripts/waypoint_runtime.py": "e4ddeb79ad7a9a549ba80922be610057f34d2f29cfcb9744d82a36b96cb75cff",
+            "scripts/libero_runtime.py": "4c32f54129fd5b88b6638ed5d73d0fe6e677dbad939158d2f98abbf19fb6fc1a",
+            "scripts/lift_diagnostics.py": "8d71d87982224deb68ddbe55b4b54915ebaca57c600c74e12bc721a4740afe9a",
+            "src/acaa/adapter/model.py": "b73f5455a6bd04c74a25bf2e7cd2b4b3096bc0d1612b155d511311058afbec03"
+          },
+          "max_steps": 180,
+          "stable_checks": 10
+        },
+        "summary": {
+          "shared": {
+            "episodes": 88,
+            "successes": 42,
+            "complete_pairs": 44,
+            "paired_successes": 0,
+            "correct_first_lifts": 43,
+            "wrong_first_lifts": 0,
+            "no_first_lift": 45,
+            "approached": 44,
+            "transported": 42,
+            "released_after_transport": 42
+          }
+        },
+        "episodes": 88
+      },
+      "trace_records": 0,
+      "trace_sha256": null,
+      "report_sha256": "bf362bd6737a377433f377e45d92fb9f132a7704e0c4be3224da775540f706e9",
+      "journal_sha256": "17f33d868736cab6930cba18be58a1d60acefdd11f49dd1a2e93ea1cc0f49cef",
+      "resource_reports": []
+    }
+  },
+  "records_sha256": "416091e15144e3a6de5da82ac9e0d9c410258a04d8b59be4e71ca375f4d09085",
+  "traces_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

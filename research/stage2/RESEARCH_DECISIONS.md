@@ -39,3 +39,7 @@ The clean and paired readouts reached the same 90% Task 0 tool paired success in
 ## 2026-12-17 · Relative-coordinate diagnostic decision
 
 The fixed relative controller reduced Task 0 tool paired success from 54/60 seed-scene outcomes to 22/60. The position oracle likewise declined from 52/60 to 25/60. The 20 scenes are shared across three seeds. Task 1 paired success remained zero for both controllers. The results do not support this change as a remedy. Preserve the trained checkpoints and evaluate the fixed candidate on the preregistered independent tasks without adjustment.
+
+## 2026-12-17 · Independent evaluation decision
+
+The frozen candidates did not establish transferable paired manipulation. Retain the tool-span result as evidence of stability under specific diagnostic text perturbations. Its explicit descriptor and shared privileged geometry limit the claim. The relative controller's small Task 8 gain does not support a general improvement and it degraded Task 0. No holdout-based tuning or method selection followed. Continue the fixed baseline, spatial and release controls before choosing the next research direction.

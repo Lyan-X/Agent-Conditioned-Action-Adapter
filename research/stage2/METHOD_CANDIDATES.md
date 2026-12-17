@@ -45,3 +45,9 @@ The relative-coordinate controller removes absolute horizontal world coordinates
 With the tool-span readout, Task 0 paired success was 7/20, 8/20 and 7/20 for seeds 7, 19 and 31. The original controller achieved 16/20, 20/20 and 18/20. The mean paired difference was -53.3 percentage points, with a crossed 95% bootstrap interval of -71.7 to -33.3 points. The position-oracle comparison was 8/20, 9/20 and 8/20 against 15/20, 20/20 and 17/20. Both controllers had 0/20 on Task 1 for every seed.
 
 The candidate's translation-invariant input did not improve the diagnostic tasks. Keep the preregistered comparison on Tasks 2 and 8 without tuning or selecting a method from those results. The task is a controlled near/far assignment and the controller has privileged position supervision. [Raw records](runs/stage2_relative_diag_records_001.jsonl) and [paired statistics](runs/stage2_relative_diag_summary_001.json) identify all conditions.
+
+## 2026-12-17 · Fixed holdout evaluation
+
+The relative controller was evaluated on Tasks 2 and 8 after recording its diagnostic failure. The original tool-span candidate achieved 0/47 and 0/44 pairs per seed. The relative candidate achieved 0/47 on Task 2 and 1/44, 0/44 and 3/44 on Task 8. Its Task 8 mean difference was +3.0 percentage points, with a crossed bootstrap interval of 0.0 to 9.1 points. Its Task 0 performance fell substantially.
+
+These results do not establish a general improvement. The relative parameterization is retained as a tested candidate. No model or checkpoint was selected using the holdout outcomes. The candidate remains dependent on privileged geometric supervision and the release guard.
