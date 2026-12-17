@@ -127,3 +127,7 @@ After the fixed grounded and tool-span training and materialization, run the rel
 python scripts/stage2_auxiliary.py --phase relative_diagnostic --config "$CONFIG" --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
 python scripts/stage2_auxiliary.py --phase relative_holdout --config "$CONFIG" --audit "$HOLDOUT_AUDIT" --model "$MODEL_DIR" --sim-python "$SIM_PY" --gpu "$GPU_INDEX"
 ```
+
+## 2026-12-17 · Initial action and waypoint analysis
+
+Run `scripts/stage2_action_consistency.py` with the recorded Task 0 and Task 1 demos, clean contexts, variant roots and scene-label reports. Supply the grounded, anchored, relative and frozen Stage 1 checkpoints. The script uses one CPU thread and records wall and process CPU time. Its output is checked against materialized closed-loop first actions by `scripts/stage2_verify_action_consistency.py`. The output is a fixed-observation analysis and adds no independent simulation trials.

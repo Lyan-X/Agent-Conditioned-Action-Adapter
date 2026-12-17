@@ -1,0 +1,36 @@
+{
+  "analysis_sha256": "7e99069625b328cdd02aeefd4c9038ea6fef098d141220f8c04c00e16bda7a5e",
+  "tolerance": 1e-05,
+  "groups": {
+    "anchored_tool": {
+      "matched": 3840,
+      "max_abs_error": 0.0,
+      "exceeding_tolerance": 0
+    },
+    "anchored_tool_clean": {
+      "matched": 3840,
+      "max_abs_error": 0.0,
+      "exceeding_tolerance": 0
+    },
+    "anchored_tool_last": {
+      "matched": 3840,
+      "max_abs_error": 0.0,
+      "exceeding_tolerance": 0
+    },
+    "latent_invariant": {
+      "matched": 3840,
+      "max_abs_error": 0.0,
+      "exceeding_tolerance": 0
+    },
+    "latent_plain": {
+      "matched": 3840,
+      "max_abs_error": 0.0,
+      "exceeding_tolerance": 0
+    },
+    "relative_anchored": {
+      "matched": 3840,
+      "max_abs_error": 1.7881393432617188e-07,
+      "exceeding_tolerance": 0
+    }
+  }
+}

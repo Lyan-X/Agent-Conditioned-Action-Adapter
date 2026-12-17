@@ -24,3 +24,13 @@ On Task 1 tool contexts the grounded clean nearest-target counts were 38/40, 36/
 The three-seed Task 0 tool paired success was 90.0% for both the clean and consistency readouts under clean context. Under the position perturbation, the consistency readout fell to 26.7%, while the clean readout remained at 90.0%. Both reached 0% paired success with an archived object note. Task 1 paired success remained zero in all tested variants. The training perturbations did not establish broad invariance.
 
 The tested variants are controlled replays of recorded tool turns. The archived note is synthetic and leaves the intended task unchanged. These results reuse the same physical trajectory for an identical binary choice and controller. The number of independent scenes is 20 per diagnostic task, with three training seeds. [Raw records](runs/stage2_diagnostic_guard_records_001.jsonl) and [paired statistics](runs/stage2_diagnostic_guard_summary_001.json) preserve the individual conditions.
+
+## 2026-12-17 · Initial action and waypoint consistency
+
+The fixed-observation analysis compares the same scene and intended target across context variants, and compares opposite target assignments within each variant. It records normalized seven-dimensional commands, predicted waypoints, expert approach waypoints and target-correctness proxies. Relevant changes are scored against the expert waypoint difference. Unrelated changes are scored against the clean command and waypoint.
+
+Across the three seeds on Task 0 tool contexts, the paired final-token readout had 76/120 nearest-target assignments under the position perturbation and 60/120 under the archived object note. The tool-span readout had 120/120 in both. Under the object note the final-token readout had 0/60 scene-seed pairs with both nearest targets correct, versus 60/60 for the tool-span readout. The tool-span clean-only and last-layer controls matched these counts.
+
+The 60 scene-seed pairs reuse 20 scenes. The task-tool descriptor is explicit and the selected span is known. These results establish stability for the tested perturbations. The Task 1 tool-span readout had 106/120 nearest-target assignments and 53/60 pairs with both nearest targets correct, while closed-loop paired success was zero. The target proxy does not establish successful execution.
+
+The offline first actions matched 23,040 recorded materialized actions within 1e-5. The largest difference was 1.79e-7. The [summary](runs/stage2_action_summary_001.json), [raw data](runs/stage2_action_consistency_001.json.gz) and [validation](runs/stage2_action_validation_001.json) provide the measurements and checksum.

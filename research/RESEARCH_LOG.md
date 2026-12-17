@@ -162,3 +162,7 @@ For the grounded Task 0 tool condition at seed 7, removing the guard reduced pai
 ## 2026-12-17 · Relative execution diagnostic
 
 The fixed relative-coordinate controller completed three-seed diagnostic evaluation. Task 0 tool paired success fell from 54/60 to 22/60 seed-scene outcomes. With true positions, it fell from 52/60 to 25/60. Both controllers had zero paired successes on Task 1. These outcomes share 20 scenes across seeds. The input invariance property alone did not improve execution. The independent-task evaluation will retain the registered controller unchanged. [Diagnostic record](stage2/runs/stage2_relative_diag_summary_001.json).
+
+## 2026-12-17 · Action consistency analysis
+
+We measured first-command and waypoint changes on fixed initial observations across the recorded context variants. The tool-span readout preserved target response under the archived object note in the diagnostic tasks. Clean-only and last-layer tool-span controls matched it. The offline actions matched 23,040 materialized closed-loop actions within 1e-5. [Summary](stage2/runs/stage2_action_summary_001.json) and [validation](stage2/runs/stage2_action_validation_001.json) retain the counts and scope.
