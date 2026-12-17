@@ -32,3 +32,20 @@ The following comparison uses the papers or the authors' institutional publicati
 | Difference from ACAA | Strong overlap with visual binding. ACAA measures a separate frozen agent's post-tool hidden states | Strong overlap with agentic tool handoff. ACAA compares hidden-state and text readouts under shared execution | Strong overlap with nuisance invariance. ACAA varies post-tool context while preserving the action target | Strong overlap with counterfactual consistency. ACAA also changes relevant context and measures target binding |
 
 These works further narrow the claim. The binary grounded readout and consistency loss have close precedents. An independent contribution would need evidence from matched agent-context interventions, spatial transfer and execution diagnostics. If simple structured or text interfaces explain the observed gain, the method claim should be withdrawn.
+
+## 2026-12-17 · Latent reasoning and closed-loop attribution
+
+The following primary sources further constrain the contribution. Their results are reported by their authors and were not reproduced here.
+
+| Dimension | Latent Reasoning VLA | TacitVLA | IMPACT-VLA | TRM-VLA |
+|---|---|---|---|---|
+| Source | [ICML paper](https://proceedings.mlr.press/v306/bai26h.html) | [Paper](https://arxiv.org/html/2610.17540) | [Paper](https://arxiv.org/html/2609.15005) | [CVPR supplement](https://openaccess.thecvf.com/content/CVPR2026/supplemental/Li_TRM-VLA_Temporal-Aware_Chain-of-Thought_CVPR_2026_supplemental.pdf) and [code](https://github.com/Serenos/TRM-VLA) |
+| Question | Internalize multimodal reasoning for actions | Separate reasoning supervision from inference-time reasoning latency | Attribute modalities to closed-loop success by behavioral phase | Align temporally aware reasoning and memory with actions |
+| Architecture and interface | Unified VLA, continuous latent reasoning conditions actions | Joint backbone and action expert with reasoning tokens masked from current action attention | Existing VLA re-executed after phase-modality replacements | Reasoning and memory modules with a VLA action expert |
+| Context and grounding | Text and visual reasoning supervision | Current context and optional asynchronously updated memory ledger | Visual, language and proprioceptive inputs from current environment | Temporal reasoning and stored context |
+| Robustness and intervention | Curriculum and latent-action ablations | Matched attention-mask comparison and latency accounting | Closed-loop deletion, insertion and phase interactions | Temporal and memory ablations |
+| Evidence and limits | Simulation and robot experiments, as reported | Four benchmarks, as reported, including memory and non-memory tasks | 30 LIBERO tasks with OpenVLA-OFT, as reported | Simulation and physical demonstrations, as reported in the supplement |
+| Difference from ACAA | Trains a unified latent reasoning policy | Studies when reasoning text must be generated and attended to | Studies phase-modality influence over closed-loop outcomes | Trains temporal reasoning and memory jointly |
+| Remaining ACAA question | Whether a separate frozen agent's executed-tool state adds value over matched text | Whether a real external tool return can be bound to the current scene | How paired post-tool changes propagate through a separate policy | Whether selected post-tool states transfer across fixed layout changes |
+
+IMPACT-VLA is particularly close to the proposed causal evaluation. Our probes and fixed-observation comparisons cannot establish phase-resolved closed-loop attribution. The executed-tool handoff, target-preserving nuisance variants and shared-control oracle ladder provide a narrower comparison.
