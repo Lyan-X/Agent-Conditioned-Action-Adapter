@@ -170,3 +170,7 @@ We measured first-command and waypoint changes on fixed initial observations acr
 ## 2026-12-17 · Independent scene evaluation
 
 Tasks 2 and 8 yielded 47 and 44 complete expert pairs. The original grounded and tool-span methods had zero paired successes in each seed. The fixed relative controller achieved 1/44, 0/44 and 3/44 on Task 8, with zero on Task 2. Its diagnostic Task 0 performance had already fallen. [Raw results](stage2/runs/stage2_holdout_records_001.jsonl) and [paired statistics](stage2/runs/stage2_holdout_summary_001.json) retain the results.
+
+## 2026-12-17 · Release guard replication
+
+The grounded controller's Task 0 tool paired success without the guard was 9/20, 16/20 and 18/20, compared with 16/20, 20/20 and 18/20 with the guard. First-lift counts were unchanged. The guard effect varied by seed and the Task 1 paired outcome remained zero. [Paired results](stage2/runs/stage2_noguard_summary_002.json).

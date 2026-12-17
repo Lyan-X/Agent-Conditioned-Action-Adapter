@@ -27,3 +27,7 @@ Removing absolute horizontal coordinates made the controller's input translation
 The original grounded and tool-span systems achieved no paired successes on Tasks 2 or 8 across the three seeds. The relative controller achieved only 4 successful Task 8 seed-scene pairs out of 132 and none on Task 2. The three seeds share 44 Task 8 scenes. The result is small and does not offset the diagnostic Task 0 decline. The true-position control also largely failed.
 
 Three Task 2 scenes and six Task 8 scenes lacked complete expert pairs. The holdout uses controlled near/far assignments in new scene layouts. The original LIBERO language goals remain outside the study. [Holdout results](runs/stage2_holdout_summary_001.json).
+
+## 2026-12-17 · Release guard sensitivity
+
+The grounded no-guard Task 0 tool result varied across seeds. Its mean paired success decreased by 18.3 percentage points with a crossed interval reaching zero. This differs from the much larger drop of the frozen Stage 1 latent policy. The new controller still uses the guard in the primary results and its independent-layout paired transfer remained poor. [Raw comparison](runs/stage2_noguard_records_002.jsonl).

@@ -20,3 +20,9 @@ The clean and paired-consistency readouts matched at 90.0% Task 0 tool paired su
 For the grounded Task 0 tool condition at seed 7, removing the guard changed paired success from 16/20 to 9/20 and episode success from 36/40 to 26/40. Correct first lifts remained 39/40. The paired difference was -35 percentage points with a 95% scene bootstrap interval from -55 to -15 points.
 
 For Task 1, paired success remained 0/20 and episode success changed from 11/40 to 5/40. This comparison uses the learned gripper prediction without the guard. Additional seeds are running. The [diagnostic export](runs/stage2_execution_diagnostic_summary_001.json) records stage measures and matched differences.
+
+## 2026-12-17 · Release guard across three seeds
+
+For the Task 0 tool family, the final-token paired readout achieved 16/20, 20/20 and 18/20 successful pairs with the guard. Without it, the counts were 9/20, 16/20 and 18/20. The mean difference was -18.3 percentage points with a crossed bootstrap interval of -43.3 to 0.0 points. Correct first lifts were 39/40, 40/40 and 39/40 in both conditions.
+
+The new grounded controller is less dependent on the guard in these runs than the frozen Stage 1 latent policy, which reached 1/40 Task 0 tool episodes without it. The controller and training differ, so this comparison does not isolate a single architectural cause. Both guard conditions had zero paired successes on Task 1 across the three seeds. [Three-seed results](runs/stage2_noguard_summary_002.json) and [raw records](runs/stage2_noguard_records_002.jsonl) include the stage metrics.
