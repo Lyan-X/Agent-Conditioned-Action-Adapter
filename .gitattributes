@@ -13,3 +13,6 @@
 *.pdf binary
 *.mp4 binary
 checksums.sha256 text eol=lf
+
+*.jsonl text eol=lf
+*.gz binary
