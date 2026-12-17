@@ -42,3 +42,13 @@ Fresh tool calls were captured for each transformed scene. The policy was evalua
 On these layouts, the frozen Stage 1 latent policy had larger absolute errors after translation and bowl-only shift. Nearest-target agreement remained high. Paired context swaps produced 0 correct nearest targets in each of these conditions. This supports context dependence at the initial step and leaves the cause of the closed-loop transfer failure open. The grounded readout uses privileged geometric supervision. The two bowls share appearance, so identity swaps alone cannot test semantic identity recognition.
 
 [Identity swap](runs/stage2_spatial_policy_identity_swap_001.json) · [Translation](runs/stage2_spatial_policy_translate_001.json) · [Bowl shift](runs/stage2_spatial_policy_bowl_shift_001.json) · [Visual distractor](runs/stage2_spatial_policy_visual_001.json) · [Physical identity audit](runs/stage2_spatial_identity_v5_001.json) · [Visual layout](runs/stage2_visual_layout_001.json)
+
+## 2026-12-17 · Response to physical displacement
+
+A matched reanalysis compares initial predicted target displacement with the actual displacement of the same physical bowl. It retains only assignments whose target identity remains unchanged after the intervention. The original waypoint offset is removed before comparison. A projected gain of 1 means the prediction follows the full displacement along its direction. A gain of 0 means no displacement along that direction.
+
+For Task 0 tool contexts, the frozen latent policy's mean scene gain was 0.146 with a 95% scene-bootstrap interval of [0.108, 0.184] under joint translation, and 0.069 [0.031, 0.109] under bowl-only shift. These used 20 and 12 feasible scenes respectively. The mean displacement errors were 0.037 m and 0.073 m. High nearest-target agreement can coexist with a small response to actual movement.
+
+The observations and freshly captured tool context both change across layouts. This analysis supports limited spatial responsiveness under these interventions. It does not identify a unique cause of Task 1 failure or establish a general geometric model.
+
+[Translation response](runs/stage2_spatial_response_translate_001.json) · [Bowl-shift response](runs/stage2_spatial_response_bowl_shift_001.json)

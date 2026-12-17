@@ -1,0 +1,3462 @@
+{
+  "variant": "translate",
+  "scope": "Exploratory matched first-goal response",
+  "source_sha256": {
+    "base": "1a1fe5b99f960a1c989455703465c9eadb6c28af2f28b8544004c34178a5de09",
+    "scene": "d372dcbeb91f86d122c7437c5c0683bed3c46caec757638a0ab393b44bb7f9eb",
+    "layout": "8aec63401645906f0fdc866326776e3dddb930741af3a08d282355dcffe299bb",
+    "policy": "71d549b32ee5264049af7789fd2497c307afc9b6f0cebad06f5633df2c9a9670"
+  },
+  "groups": [
+    {
+      "arm": "latent",
+      "family": "history",
+      "assignments": 40,
+      "excluded_assignments": 0,
+      "scenes": 20,
+      "mean_scene_projected_gain": 0.08681922924823934,
+      "gain_scene_bootstrap_ci95": [
+        0.05020121178390586,
+        0.12242367634334307
+      ],
+      "mean_delta_error_m": 0.04027555756953064,
+      "rows": [
+        {
+          "initial": 30,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.019240722060203552,
+            0.011180147528648376
+          ],
+          "projected_gain": 0.2730129658112389,
+          "delta_error_m": 0.03745863345826003
+        },
+        {
+          "initial": 30,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.003016054630279541,
+            0.0023672282695770264
+          ],
+          "projected_gain": 0.036648809887226824,
+          "delta_error_m": 0.04322158158766675
+        },
+        {
+          "initial": 31,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03000000012808301,
+            -0.03999999985411859
+          ],
+          "predicted_delta_xy_m": [
+            0.007012523710727692,
+            -0.023205220699310303
+          ],
+          "projected_gain": 0.2871332454046259,
+          "delta_error_m": 0.040644698642963425
+        },
+        {
+          "initial": 31,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            0.0005590617656707764,
+            -0.002250075340270996
+          ],
+          "projected_gain": 0.029292464270223844,
+          "delta_error_m": 0.04856864284422817
+        },
+        {
+          "initial": 32,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498156,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            0.009287599474191666,
+            -0.014406755566596985
+          ],
+          "projected_gain": 0.11905689549949264,
+          "delta_error_m": 0.04688848080755378
+        },
+        {
+          "initial": 32,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            0.0003921985626220703,
+            -0.0021294057369232178
+          ],
+          "projected_gain": 0.02936410905165703,
+          "delta_error_m": 0.04855787931153157
+        },
+        {
+          "initial": 33,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498165,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.008209273219108582,
+            -0.012443497776985168
+          ],
+          "projected_gain": 0.2886204422725038,
+          "delta_error_m": 0.03267645994123443
+        },
+        {
+          "initial": 33,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.004943639039993286,
+            0.002452552318572998
+          ],
+          "projected_gain": 0.07434725759085721,
+          "delta_error_m": 0.04163010387692729
+        },
+        {
+          "initial": 34,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.02154819667339325,
+            0.010580897331237793
+          ],
+          "projected_gain": 0.32515496005507716,
+          "delta_error_m": 0.03571638738332285
+        },
+        {
+          "initial": 34,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.003824859857559204,
+            0.0016083717346191406
+          ],
+          "projected_gain": 0.06041347978976826,
+          "delta_error_m": 0.04213742389752748
+        },
+        {
+          "initial": 35,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449814,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0021875351667404175,
+            -0.012761026620864868
+          ],
+          "projected_gain": -0.0838595628889516,
+          "delta_error_m": 0.05003066419804048
+        },
+        {
+          "initial": 35,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0010432153940200806,
+            -0.0004831552505493164
+          ],
+          "projected_gain": 0.01603275538320057,
+          "delta_error_m": 0.04401352876307509
+        },
+        {
+          "initial": 36,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.00044354796409606934,
+            -0.002364054322242737
+          ],
+          "projected_gain": -0.032511502514982416,
+          "delta_error_m": 0.046215057025675285
+        },
+        {
+          "initial": 36,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0012731105089187622,
+            0.0012043416500091553
+          ],
+          "projected_gain": 0.03750562669354881,
+          "delta_error_m": 0.04304705263816539
+        },
+        {
+          "initial": 37,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.011329036206007004,
+            0.002360522747039795
+          ],
+          "projected_gain": 0.250185951701632,
+          "delta_error_m": 0.03366266955161727
+        },
+        {
+          "initial": 37,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0035636872053146362,
+            0.001981288194656372
+          ],
+          "projected_gain": 0.09108662609122917,
+          "delta_error_m": 0.040648233216881276
+        },
+        {
+          "initial": 38,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.01083143800497055,
+            -0.006475090980529785
+          ],
+          "projected_gain": 0.2813796699678704,
+          "delta_error_m": 0.03215164338331953
+        },
+        {
+          "initial": 38,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.004150271415710449,
+            0.0025742650032043457
+          ],
+          "projected_gain": 0.057262778257657763,
+          "delta_error_m": 0.04236508561784726
+        },
+        {
+          "initial": 39,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501937,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.0056668296456336975,
+            -0.0021349191665649414
+          ],
+          "projected_gain": 0.08829776209918001,
+          "delta_error_m": 0.026370332171878962
+        },
+        {
+          "initial": 39,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.001689717173576355,
+            0.0010385513305664062
+          ],
+          "projected_gain": -0.016279146119553046,
+          "delta_error_m": 0.028809379843231713
+        },
+        {
+          "initial": 40,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0005297437310218811,
+            -0.0074118971824646
+          ],
+          "projected_gain": 0.08471384651653584,
+          "delta_error_m": 0.04142899300668726
+        },
+        {
+          "initial": 40,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.00018543004989624023,
+            -0.001688838005065918
+          ],
+          "projected_gain": 0.020596981064869384,
+          "delta_error_m": 0.04382349407682249
+        },
+        {
+          "initial": 41,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.040000000025956745,
+            -0.020000000072562862
+          ],
+          "predicted_delta_xy_m": [
+            -0.009165093302726746,
+            0.006389155983924866
+          ],
+          "projected_gain": 0.11941030580515134,
+          "delta_error_m": 0.040585453428586424
+        },
+        {
+          "initial": 41,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            0.0001970529556274414,
+            -0.0012645125389099121
+          ],
+          "projected_gain": 0.00870406628872001,
+          "delta_error_m": 0.04434886194599485
+        },
+        {
+          "initial": 42,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.04000000373364822,
+            -0.019999999577600236
+          ],
+          "predicted_delta_xy_m": [
+            -0.02005661651492119,
+            -0.00023023784160614014
+          ],
+          "projected_gain": 0.4034346892649173,
+          "delta_error_m": 0.028081705305306175
+        },
+        {
+          "initial": 42,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0026111751794815063,
+            0.0017727911472320557
+          ],
+          "projected_gain": 0.03449559210041448,
+          "delta_error_m": 0.04326636863823614
+        },
+        {
+          "initial": 43,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            0.011085964739322662,
+            -0.013653665781021118
+          ],
+          "projected_gain": -0.08518263684547889,
+          "delta_error_m": 0.05147865334221315
+        },
+        {
+          "initial": 43,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0017503947019577026,
+            0.0010943412780761719
+          ],
+          "projected_gain": 0.024064481247972894,
+          "delta_error_m": 0.04368069984225401
+        },
+        {
+          "initial": 44,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.003399662673473358,
+            0.013450652360916138
+          ],
+          "projected_gain": 0.20249977714721584,
+          "delta_error_m": 0.037181697723858896
+        },
+        {
+          "initial": 44,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.004129722714424133,
+            0.001678377389907837
+          ],
+          "projected_gain": 0.09937822823032023,
+          "delta_error_m": 0.04027851345418723
+        },
+        {
+          "initial": 45,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0006700195372104645,
+            -0.0020286887884140015
+          ],
+          "projected_gain": -0.006886497139358712,
+          "delta_error_m": 0.04507893622543085
+        },
+        {
+          "initial": 45,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.001452907919883728,
+            -0.00028273463249206543
+          ],
+          "projected_gain": 0.02623081208538181,
+          "delta_error_m": 0.04355763572952008
+        },
+        {
+          "initial": 46,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501944,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.008955132216215134,
+            0.0025324225425720215
+          ],
+          "projected_gain": 0.28718886904875424,
+          "delta_error_m": 0.020666527684520042
+        },
+        {
+          "initial": 46,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            0.0010876506567001343,
+            -0.0013963878154754639
+          ],
+          "projected_gain": -0.007718428926760762,
+          "delta_error_m": 0.02855665192787296
+        },
+        {
+          "initial": 47,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.019999995353936685,
+            0.020000002202154643
+          ],
+          "predicted_delta_xy_m": [
+            0.017787594348192215,
+            -0.015165463089942932
+          ],
+          "projected_gain": 0.0655531444177942,
+          "delta_error_m": 0.03523499208769513
+        },
+        {
+          "initial": 47,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0016859173774719238,
+            0.0021761655807495117
+          ],
+          "projected_gain": 0.012256205015646053,
+          "delta_error_m": 0.028070769247949625
+        },
+        {
+          "initial": 48,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.005420222878456116,
+            -0.006984412670135498
+          ],
+          "projected_gain": -0.17824858433982585,
+          "delta_error_m": 0.052831384341646505
+        },
+        {
+          "initial": 48,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.004159510135650635,
+            0.002391636371612549
+          ],
+          "projected_gain": 0.10710656647414535,
+          "delta_error_m": 0.03993238262202374
+        },
+        {
+          "initial": 49,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498142,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.0035650692880153656,
+            0.0018506646156311035
+          ],
+          "projected_gain": 0.013170197575581346,
+          "delta_error_m": 0.0495003403084877
+        },
+        {
+          "initial": 49,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            0.0018023848533630371,
+            -0.0032177865505218506
+          ],
+          "projected_gain": 0.029855966594074454,
+          "delta_error_m": 0.04862430368098427
+        }
+      ]
+    },
+    {
+      "arm": "latent",
+      "family": "tool",
+      "assignments": 40,
+      "excluded_assignments": 0,
+      "scenes": 20,
+      "mean_scene_projected_gain": 0.14595468028858422,
+      "gain_scene_bootstrap_ci95": [
+        0.1078640160115547,
+        0.18410633928739167
+      ],
+      "mean_delta_error_m": 0.03740553733423034,
+      "rows": [
+        {
+          "initial": 30,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.020989350974559784,
+            0.00799107551574707
+          ],
+          "projected_gain": 0.3398762642582284,
+          "delta_error_m": 0.03383644610398977
+        },
+        {
+          "initial": 30,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.005831107497215271,
+            0.006446897983551025
+          ],
+          "projected_gain": 0.05215317004709377,
+          "delta_error_m": 0.043208235642819295
+        },
+        {
+          "initial": 31,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03000000012808301,
+            -0.03999999985411859
+          ],
+          "predicted_delta_xy_m": [
+            -0.0003625601530075073,
+            -0.012306883931159973
+          ],
+          "projected_gain": 0.20126086435593923,
+          "delta_error_m": 0.040562131573656575
+        },
+        {
+          "initial": 31,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            0.0014362484216690063,
+            -0.006638675928115845
+          ],
+          "projected_gain": 0.08898383382963862,
+          "delta_error_m": 0.045839018951624434
+        },
+        {
+          "initial": 32,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498156,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.003460019826889038,
+            -0.010587766766548157
+          ],
+          "projected_gain": 0.21092450621567194,
+          "delta_error_m": 0.03961628467207234
+        },
+        {
+          "initial": 32,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            0.006744593381881714,
+            -0.011770427227020264
+          ],
+          "projected_gain": 0.10739171514607677,
+          "delta_error_m": 0.04633652901601423
+        },
+        {
+          "initial": 33,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498165,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.012997448444366455,
+            -0.011185944080352783
+          ],
+          "projected_gain": 0.37180840979956253,
+          "delta_error_m": 0.028404671651577715
+        },
+        {
+          "initial": 33,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.004844754934310913,
+            -0.0014641880989074707
+          ],
+          "projected_gain": 0.11153697968974573,
+          "delta_error_m": 0.03974251599730207
+        },
+        {
+          "initial": 34,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.01696014031767845,
+            0.007540181279182434
+          ],
+          "projected_gain": 0.26380099349030495,
+          "delta_error_m": 0.035906778176098324
+        },
+        {
+          "initial": 34,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.003251209855079651,
+            -0.001017928123474121
+          ],
+          "projected_gain": 0.07520347834637371,
+          "delta_error_m": 0.041361729039491
+        },
+        {
+          "initial": 35,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449814,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.016741108149290085,
+            0.00015686452388763428
+          ],
+          "projected_gain": 0.336390808379628,
+          "delta_error_m": 0.03057329021336976
+        },
+        {
+          "initial": 35,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0017740428447723389,
+            -0.0019746124744415283
+          ],
+          "projected_gain": 0.01573473216194327,
+          "delta_error_m": 0.044092033204955625
+        },
+        {
+          "initial": 36,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.007451683282852173,
+            -0.004393577575683594
+          ],
+          "projected_gain": 0.10509788995683034,
+          "delta_error_m": 0.0406748023534599
+        },
+        {
+          "initial": 36,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.007155299186706543,
+            0.009437590837478638
+          ],
+          "projected_gain": 0.23748189220106564,
+          "delta_error_m": 0.03450128776685209
+        },
+        {
+          "initial": 37,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.016514215618371964,
+            0.005878433585166931
+          ],
+          "projected_gain": 0.3890686483877921,
+          "delta_error_m": 0.02740439207458164
+        },
+        {
+          "initial": 37,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.007554903626441956,
+            0.004512399435043335
+          ],
+          "projected_gain": 0.19622206696148486,
+          "delta_error_m": 0.03595205207757407
+        },
+        {
+          "initial": 38,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.01110050082206726,
+            -0.004915028810501099
+          ],
+          "projected_gain": 0.2711603045945055,
+          "delta_error_m": 0.0325996534946729
+        },
+        {
+          "initial": 38,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.008700773119926453,
+            0.004364699125289917
+          ],
+          "projected_gain": 0.13036847110419517,
+          "delta_error_m": 0.03966459588025198
+        },
+        {
+          "initial": 39,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501937,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.003531467169523239,
+            0.0035510659217834473
+          ],
+          "projected_gain": 0.17706332726439167,
+          "delta_error_m": 0.02327616819908252
+        },
+        {
+          "initial": 39,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009138435125350952,
+            -0.0006501078605651855
+          ],
+          "projected_gain": -0.03909878432798708,
+          "delta_error_m": 0.029390743530835883
+        },
+        {
+          "initial": 40,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.006088480353355408,
+            -0.007694333791732788
+          ],
+          "projected_gain": 0.19871294505900633,
+          "delta_error_m": 0.036075207342500734
+        },
+        {
+          "initial": 40,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0015685558319091797,
+            -5.2481889724731445e-05
+          ],
+          "projected_gain": 0.03189593553604831,
+          "delta_error_m": 0.043299877353984065
+        },
+        {
+          "initial": 41,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.040000000025956745,
+            -0.020000000072562862
+          ],
+          "predicted_delta_xy_m": [
+            -0.005983419716358185,
+            0.003914475440979004
+          ],
+          "projected_gain": 0.08052363965254015,
+          "delta_error_m": 0.041581605008070115
+        },
+        {
+          "initial": 41,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0007440894842147827,
+            -0.0010855793952941895
+          ],
+          "projected_gain": 0.02573758364775026,
+          "delta_error_m": 0.04357501367126648
+        },
+        {
+          "initial": 42,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.04000000373364822,
+            -0.019999999577600236
+          ],
+          "predicted_delta_xy_m": [
+            -0.018615737557411194,
+            -0.0032224655151367188
+          ],
+          "projected_gain": 0.4045393833725484,
+          "delta_error_m": 0.027180369554391244
+        },
+        {
+          "initial": 42,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.005957171320915222,
+            0.004578709602355957
+          ],
+          "projected_gain": 0.07335633035105271,
+          "delta_error_m": 0.04198841685152921
+        },
+        {
+          "initial": 43,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            0.002895750105381012,
+            -0.01709762215614319
+          ],
+          "projected_gain": 0.11306121961834231,
+          "delta_error_m": 0.04299382714981691
+        },
+        {
+          "initial": 43,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.007629722356796265,
+            0.006681203842163086
+          ],
+          "projected_gain": 0.08578240865046359,
+          "delta_error_m": 0.04194903470608671
+        },
+        {
+          "initial": 44,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.009484786540269852,
+            0.017982780933380127
+          ],
+          "projected_gain": 0.36952354027648715,
+          "delta_error_m": 0.030581815254548908
+        },
+        {
+          "initial": 44,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.008888661861419678,
+            0.0062111616134643555
+          ],
+          "projected_gain": 0.23988485346225896,
+          "delta_error_m": 0.03403009584974468
+        },
+        {
+          "initial": 45,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0025223083794116974,
+            0.0043395161628723145
+          ],
+          "projected_gain": 0.093841329252242,
+          "delta_error_m": 0.040618076292462994
+        },
+        {
+          "initial": 45,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0011176317930221558,
+            -0.0027095675468444824
+          ],
+          "projected_gain": -0.004743039605181517,
+          "delta_error_m": 0.0450284689260277
+        },
+        {
+          "initial": 46,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501944,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.00798717513680458,
+            0.00420042872428894
+          ],
+          "projected_gain": 0.3046900965602404,
+          "delta_error_m": 0.01984778107751039
+        },
+        {
+          "initial": 46,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            0.00035241246223449707,
+            0.0009112358093261719
+          ],
+          "projected_gain": 0.03159120677640269,
+          "delta_error_m": 0.027393587106353732
+        },
+        {
+          "initial": 47,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.019999995353936685,
+            0.020000002202154643
+          ],
+          "predicted_delta_xy_m": [
+            0.01519419252872467,
+            -0.018238723278045654
+          ],
+          "projected_gain": -0.07611341648082111,
+          "delta_error_m": 0.038539536415802086
+        },
+        {
+          "initial": 47,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            0.003362134099006653,
+            -0.002504676580429077
+          ],
+          "projected_gain": 0.021436438061085635,
+          "delta_error_m": 0.027987122926976728
+        },
+        {
+          "initial": 48,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0005040243268013,
+            -0.005924850702285767
+          ],
+          "projected_gain": -0.04916802049856991,
+          "delta_error_m": 0.04724436449456821
+        },
+        {
+          "initial": 48,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.007824823260307312,
+            0.004269927740097046
+          ],
+          "projected_gain": 0.19919574269114967,
+          "delta_error_m": 0.03581448268751804
+        },
+        {
+          "initial": 49,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498142,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.0001579970121383667,
+            -0.003185838460922241
+          ],
+          "projected_gain": 0.052869379534326987,
+          "delta_error_m": 0.04739016387469591
+        },
+        {
+          "initial": 49,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0027050822973251343,
+            0.0020825564861297607
+          ],
+          "projected_gain": -0.0008599162364893977,
+          "delta_error_m": 0.05015928720507694
+        }
+      ]
+    },
+    {
+      "arm": "structured",
+      "family": "history",
+      "assignments": 40,
+      "excluded_assignments": 0,
+      "scenes": 20,
+      "mean_scene_projected_gain": 0.09426582824919218,
+      "gain_scene_bootstrap_ci95": [
+        0.04969144101624571,
+        0.14139456043286583
+      ],
+      "mean_delta_error_m": 0.03915003830226039,
+      "rows": [
+        {
+          "initial": 30,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.004816722124814987,
+            -0.000705033540725708
+          ],
+          "projected_gain": 0.10338477791069378,
+          "delta_error_m": 0.040126783724315176
+        },
+        {
+          "initial": 30,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0027650296688079834,
+            -0.0024437308311462402
+          ],
+          "projected_gain": 0.07973790171136473,
+          "delta_error_m": 0.0411663163513759
+        },
+        {
+          "initial": 31,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03000000012808301,
+            -0.03999999985411859
+          ],
+          "predicted_delta_xy_m": [
+            -0.0013910531997680664,
+            0.0015525668859481812
+          ],
+          "projected_gain": -0.008148431629080069,
+          "delta_error_m": 0.050448861702072564
+        },
+        {
+          "initial": 31,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009088516235351562,
+            0.002871602773666382
+          ],
+          "projected_gain": -0.035039424915225284,
+          "delta_error_m": 0.05180993378034958
+        },
+        {
+          "initial": 32,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498156,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.0006487108767032623,
+            -0.00104522705078125
+          ],
+          "projected_gain": 0.024508163333842887,
+          "delta_error_m": 0.048774711774714236
+        },
+        {
+          "initial": 32,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0004991590976715088,
+            -0.0010865330696105957
+          ],
+          "projected_gain": 0.023374438287841266,
+          "delta_error_m": 0.04883193138166209
+        },
+        {
+          "initial": 33,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498165,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            9.770691394805908e-05,
+            -0.001623004674911499
+          ],
+          "projected_gain": 0.014275908485784661,
+          "delta_error_m": 0.0441082765035405
+        },
+        {
+          "initial": 33,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.00033217668533325195,
+            -0.0010754168033599854
+          ],
+          "projected_gain": 0.017397701750650345,
+          "delta_error_m": 0.043950836794009226
+        },
+        {
+          "initial": 34,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0014476552605628967,
+            -0.0014390945434570312
+          ],
+          "projected_gain": 0.04334405065979743,
+          "delta_error_m": 0.04278773767687224
+        },
+        {
+          "initial": 34,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0062115490436553955,
+            0.00528562068939209
+          ],
+          "projected_gain": 0.0713747739287018,
+          "delta_error_m": 0.04220215671276185
+        },
+        {
+          "initial": 35,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449814,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.010267313569784164,
+            0.005923092365264893
+          ],
+          "projected_gain": 0.26457719515948225,
+          "delta_error_m": 0.032896686302274845
+        },
+        {
+          "initial": 35,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0020662397146224976,
+            0.0058509111404418945
+          ],
+          "projected_gain": 0.09983390573212482,
+          "delta_error_m": 0.04048662598246632
+        },
+        {
+          "initial": 36,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.007342323660850525,
+            0.004266262054443359
+          ],
+          "projected_gain": 0.1895090938410138,
+          "delta_error_m": 0.036250163202933935
+        },
+        {
+          "initial": 36,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0015343129634857178,
+            0.0037036538124084473
+          ],
+          "projected_gain": 0.06772279741820536,
+          "delta_error_m": 0.04177535130541931
+        },
+        {
+          "initial": 37,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0166928730905056,
+            0.010723009705543518
+          ],
+          "projected_gain": 0.4410875590492816,
+          "delta_error_m": 0.025085547886456575
+        },
+        {
+          "initial": 37,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.003750711679458618,
+            0.0053314268589019775
+          ],
+          "projected_gain": 0.12832850222755832,
+          "delta_error_m": 0.03910470483563036
+        },
+        {
+          "initial": 38,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.00010881572961807251,
+            -0.0018505454063415527
+          ],
+          "projected_gain": 0.02068176867361496,
+          "delta_error_m": 0.04382589740917588
+        },
+        {
+          "initial": 38,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.00402793288230896,
+            0.003830045461654663
+          ],
+          "projected_gain": 0.04225820299301646,
+          "delta_error_m": 0.04314928364242635
+        },
+        {
+          "initial": 39,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501937,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.008841276168823242,
+            0.00442136824131012
+          ],
+          "projected_gain": -0.11049769840002074,
+          "delta_error_m": 0.03277976478037476
+        },
+        {
+          "initial": 39,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.00759558379650116,
+            0.006867647171020508
+          ],
+          "projected_gain": -0.018198415878785887,
+          "delta_error_m": 0.03056100352490732
+        },
+        {
+          "initial": 40,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            0.000791691243648529,
+            -0.002783268690109253
+          ],
+          "projected_gain": 0.011998862054882523,
+          "delta_error_m": 0.04427615510230788
+        },
+        {
+          "initial": 40,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.003911003470420837,
+            0.002635776996612549
+          ],
+          "projected_gain": 0.05186229941717377,
+          "delta_error_m": 0.04260039988253334
+        },
+        {
+          "initial": 41,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.040000000025956745,
+            -0.020000000072562862
+          ],
+          "predicted_delta_xy_m": [
+            -0.004320822656154633,
+            0.001490175724029541
+          ],
+          "projected_gain": 0.071514695706771,
+          "delta_error_m": 0.0416513067448579
+        },
+        {
+          "initial": 41,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.004624843597412109,
+            0.0008116364479064941
+          ],
+          "projected_gain": 0.08438050746168645,
+          "delta_error_m": 0.04104297627520628
+        },
+        {
+          "initial": 42,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.04000000373364822,
+            -0.019999999577600236
+          ],
+          "predicted_delta_xy_m": [
+            -0.010913360863924026,
+            0.0035515427589416504
+          ],
+          "projected_gain": 0.18275178506312448,
+          "delta_error_m": 0.03742603291641798
+        },
+        {
+          "initial": 42,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.002618253231048584,
+            -0.0013839304447174072
+          ],
+          "projected_gain": 0.06620436908166662,
+          "delta_error_m": 0.041760663745352616
+        },
+        {
+          "initial": 43,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.004322275519371033,
+            0.0014868676662445068
+          ],
+          "projected_gain": 0.07157683371095798,
+          "delta_error_m": 0.04164835537699172
+        },
+        {
+          "initial": 43,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0016600191593170166,
+            0.0006461739540100098
+          ],
+          "projected_gain": 0.02673864364013251,
+          "delta_error_m": 0.043545592533426755
+        },
+        {
+          "initial": 44,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.015737853944301605,
+            0.011758074164390564
+          ],
+          "projected_gain": 0.4323378207077209,
+          "delta_error_m": 0.025623837959345693
+        },
+        {
+          "initial": 44,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.006814748048782349,
+            0.009013384580612183
+          ],
+          "projected_gain": 0.2264288068696005,
+          "delta_error_m": 0.03495663977213651
+        },
+        {
+          "initial": 45,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.013923253864049911,
+            0.009370416402816772
+          ],
+          "projected_gain": 0.37216924146359587,
+          "delta_error_m": 0.028159984649080424
+        },
+        {
+          "initial": 45,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.006877005100250244,
+            0.005923330783843994
+          ],
+          "projected_gain": 0.1967734099233034,
+          "delta_error_m": 0.035990073714854943
+        },
+        {
+          "initial": 46,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501944,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.004434064030647278,
+            5.003809928894043e-05
+          ],
+          "projected_gain": 0.11210255331088696,
+          "delta_error_m": 0.025304136864703456
+        },
+        {
+          "initial": 46,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009691417217254639,
+            0.001818835735321045
+          ],
+          "projected_gain": 0.02124235029077711,
+          "delta_error_m": 0.027753551823124903
+        },
+        {
+          "initial": 47,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.019999995353936685,
+            0.020000002202154643
+          ],
+          "predicted_delta_xy_m": [
+            0.006888628005981445,
+            -0.0013806819915771484
+          ],
+          "projected_gain": 0.13769862337939948,
+          "delta_error_m": 0.0250807019504064
+        },
+        {
+          "initial": 47,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            0.003344401717185974,
+            0.00190773606300354
+          ],
+          "projected_gain": 0.13130344451563045,
+          "delta_error_m": 0.02459144096279342
+        },
+        {
+          "initial": 48,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0025941766798496246,
+            -0.0021497607231140137
+          ],
+          "projected_gain": 0.030385926383848898,
+          "delta_error_m": 0.04347191641373375
+        },
+        {
+          "initial": 48,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009963959455490112,
+            0.0035167336463928223
+          ],
+          "projected_gain": 0.055095255393833066,
+          "delta_error_m": 0.04234358507889587
+        },
+        {
+          "initial": 49,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498142,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.0018373839557170868,
+            0.0003962516784667969
+          ],
+          "projected_gain": 0.015708580600018347,
+          "delta_error_m": 0.049244188410202214
+        },
+        {
+          "initial": 49,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.002158433198928833,
+            0.0008159279823303223
+          ],
+          "projected_gain": 0.01284635065281395,
+          "delta_error_m": 0.04940741664030446
+        }
+      ]
+    },
+    {
+      "arm": "structured",
+      "family": "tool",
+      "assignments": 40,
+      "excluded_assignments": 0,
+      "scenes": 20,
+      "mean_scene_projected_gain": 0.09426582824919218,
+      "gain_scene_bootstrap_ci95": [
+        0.04969144101624571,
+        0.14139456043286583
+      ],
+      "mean_delta_error_m": 0.03915003830226039,
+      "rows": [
+        {
+          "initial": 30,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.004816722124814987,
+            -0.000705033540725708
+          ],
+          "projected_gain": 0.10338477791069378,
+          "delta_error_m": 0.040126783724315176
+        },
+        {
+          "initial": 30,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0027650296688079834,
+            -0.0024437308311462402
+          ],
+          "projected_gain": 0.07973790171136473,
+          "delta_error_m": 0.0411663163513759
+        },
+        {
+          "initial": 31,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03000000012808301,
+            -0.03999999985411859
+          ],
+          "predicted_delta_xy_m": [
+            -0.0013910531997680664,
+            0.0015525668859481812
+          ],
+          "projected_gain": -0.008148431629080069,
+          "delta_error_m": 0.050448861702072564
+        },
+        {
+          "initial": 31,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009088516235351562,
+            0.002871602773666382
+          ],
+          "projected_gain": -0.035039424915225284,
+          "delta_error_m": 0.05180993378034958
+        },
+        {
+          "initial": 32,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498156,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.0006487108767032623,
+            -0.00104522705078125
+          ],
+          "projected_gain": 0.024508163333842887,
+          "delta_error_m": 0.048774711774714236
+        },
+        {
+          "initial": 32,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0004991590976715088,
+            -0.0010865330696105957
+          ],
+          "projected_gain": 0.023374438287841266,
+          "delta_error_m": 0.04883193138166209
+        },
+        {
+          "initial": 33,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498165,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            9.770691394805908e-05,
+            -0.001623004674911499
+          ],
+          "projected_gain": 0.014275908485784661,
+          "delta_error_m": 0.0441082765035405
+        },
+        {
+          "initial": 33,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.00033217668533325195,
+            -0.0010754168033599854
+          ],
+          "projected_gain": 0.017397701750650345,
+          "delta_error_m": 0.043950836794009226
+        },
+        {
+          "initial": 34,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0014476552605628967,
+            -0.0014390945434570312
+          ],
+          "projected_gain": 0.04334405065979743,
+          "delta_error_m": 0.04278773767687224
+        },
+        {
+          "initial": 34,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0062115490436553955,
+            0.00528562068939209
+          ],
+          "projected_gain": 0.0713747739287018,
+          "delta_error_m": 0.04220215671276185
+        },
+        {
+          "initial": 35,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449814,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.010267313569784164,
+            0.005923092365264893
+          ],
+          "projected_gain": 0.26457719515948225,
+          "delta_error_m": 0.032896686302274845
+        },
+        {
+          "initial": 35,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0020662397146224976,
+            0.0058509111404418945
+          ],
+          "projected_gain": 0.09983390573212482,
+          "delta_error_m": 0.04048662598246632
+        },
+        {
+          "initial": 36,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.007342323660850525,
+            0.004266262054443359
+          ],
+          "projected_gain": 0.1895090938410138,
+          "delta_error_m": 0.036250163202933935
+        },
+        {
+          "initial": 36,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0015343129634857178,
+            0.0037036538124084473
+          ],
+          "projected_gain": 0.06772279741820536,
+          "delta_error_m": 0.04177535130541931
+        },
+        {
+          "initial": 37,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0166928730905056,
+            0.010723009705543518
+          ],
+          "projected_gain": 0.4410875590492816,
+          "delta_error_m": 0.025085547886456575
+        },
+        {
+          "initial": 37,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.003750711679458618,
+            0.0053314268589019775
+          ],
+          "projected_gain": 0.12832850222755832,
+          "delta_error_m": 0.03910470483563036
+        },
+        {
+          "initial": 38,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.00010881572961807251,
+            -0.0018505454063415527
+          ],
+          "projected_gain": 0.02068176867361496,
+          "delta_error_m": 0.04382589740917588
+        },
+        {
+          "initial": 38,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.00402793288230896,
+            0.003830045461654663
+          ],
+          "projected_gain": 0.04225820299301646,
+          "delta_error_m": 0.04314928364242635
+        },
+        {
+          "initial": 39,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501937,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.008841276168823242,
+            0.00442136824131012
+          ],
+          "projected_gain": -0.11049769840002074,
+          "delta_error_m": 0.03277976478037476
+        },
+        {
+          "initial": 39,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.00759558379650116,
+            0.006867647171020508
+          ],
+          "projected_gain": -0.018198415878785887,
+          "delta_error_m": 0.03056100352490732
+        },
+        {
+          "initial": 40,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            0.000791691243648529,
+            -0.002783268690109253
+          ],
+          "projected_gain": 0.011998862054882523,
+          "delta_error_m": 0.04427615510230788
+        },
+        {
+          "initial": 40,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.003911003470420837,
+            0.002635776996612549
+          ],
+          "projected_gain": 0.05186229941717377,
+          "delta_error_m": 0.04260039988253334
+        },
+        {
+          "initial": 41,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.040000000025956745,
+            -0.020000000072562862
+          ],
+          "predicted_delta_xy_m": [
+            -0.004320822656154633,
+            0.001490175724029541
+          ],
+          "projected_gain": 0.071514695706771,
+          "delta_error_m": 0.0416513067448579
+        },
+        {
+          "initial": 41,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.004624843597412109,
+            0.0008116364479064941
+          ],
+          "projected_gain": 0.08438050746168645,
+          "delta_error_m": 0.04104297627520628
+        },
+        {
+          "initial": 42,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.04000000373364822,
+            -0.019999999577600236
+          ],
+          "predicted_delta_xy_m": [
+            -0.010913360863924026,
+            0.0035515427589416504
+          ],
+          "projected_gain": 0.18275178506312448,
+          "delta_error_m": 0.03742603291641798
+        },
+        {
+          "initial": 42,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.002618253231048584,
+            -0.0013839304447174072
+          ],
+          "projected_gain": 0.06620436908166662,
+          "delta_error_m": 0.041760663745352616
+        },
+        {
+          "initial": 43,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.004322275519371033,
+            0.0014868676662445068
+          ],
+          "projected_gain": 0.07157683371095798,
+          "delta_error_m": 0.04164835537699172
+        },
+        {
+          "initial": 43,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0016600191593170166,
+            0.0006461739540100098
+          ],
+          "projected_gain": 0.02673864364013251,
+          "delta_error_m": 0.043545592533426755
+        },
+        {
+          "initial": 44,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.015737853944301605,
+            0.011758074164390564
+          ],
+          "projected_gain": 0.4323378207077209,
+          "delta_error_m": 0.025623837959345693
+        },
+        {
+          "initial": 44,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.006814748048782349,
+            0.009013384580612183
+          ],
+          "projected_gain": 0.2264288068696005,
+          "delta_error_m": 0.03495663977213651
+        },
+        {
+          "initial": 45,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.013923253864049911,
+            0.009370416402816772
+          ],
+          "projected_gain": 0.37216924146359587,
+          "delta_error_m": 0.028159984649080424
+        },
+        {
+          "initial": 45,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.006877005100250244,
+            0.005923330783843994
+          ],
+          "projected_gain": 0.1967734099233034,
+          "delta_error_m": 0.035990073714854943
+        },
+        {
+          "initial": 46,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501944,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.004434064030647278,
+            5.003809928894043e-05
+          ],
+          "projected_gain": 0.11210255331088696,
+          "delta_error_m": 0.025304136864703456
+        },
+        {
+          "initial": 46,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009691417217254639,
+            0.001818835735321045
+          ],
+          "projected_gain": 0.02124235029077711,
+          "delta_error_m": 0.027753551823124903
+        },
+        {
+          "initial": 47,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.019999995353936685,
+            0.020000002202154643
+          ],
+          "predicted_delta_xy_m": [
+            0.006888628005981445,
+            -0.0013806819915771484
+          ],
+          "projected_gain": 0.13769862337939948,
+          "delta_error_m": 0.0250807019504064
+        },
+        {
+          "initial": 47,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            0.003344401717185974,
+            0.00190773606300354
+          ],
+          "projected_gain": 0.13130344451563045,
+          "delta_error_m": 0.02459144096279342
+        },
+        {
+          "initial": 48,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0025941766798496246,
+            -0.0021497607231140137
+          ],
+          "projected_gain": 0.030385926383848898,
+          "delta_error_m": 0.04347191641373375
+        },
+        {
+          "initial": 48,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009963959455490112,
+            0.0035167336463928223
+          ],
+          "projected_gain": 0.055095255393833066,
+          "delta_error_m": 0.04234358507889587
+        },
+        {
+          "initial": 49,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498142,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.0018373839557170868,
+            0.0003962516784667969
+          ],
+          "projected_gain": 0.015708580600018347,
+          "delta_error_m": 0.049244188410202214
+        },
+        {
+          "initial": 49,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.002158433198928833,
+            0.0008159279823303223
+          ],
+          "projected_gain": 0.01284635065281395,
+          "delta_error_m": 0.04940741664030446
+        }
+      ]
+    },
+    {
+      "arm": "text",
+      "family": "history",
+      "assignments": 40,
+      "excluded_assignments": 0,
+      "scenes": 20,
+      "mean_scene_projected_gain": 0.02293391768882744,
+      "gain_scene_bootstrap_ci95": [
+        0.013155704818670844,
+        0.033961266325183204
+      ],
+      "mean_delta_error_m": 0.042059273460791385,
+      "rows": [
+        {
+          "initial": 30,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0025804713368415833,
+            0.0027617067098617554
+          ],
+          "projected_gain": 0.023992359611788968,
+          "delta_error_m": 0.04379858921334914
+        },
+        {
+          "initial": 30,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0010363757610321045,
+            0.00120466947555542
+          ],
+          "projected_gain": 0.008680820453554554,
+          "delta_error_m": 0.0443599145702575
+        },
+        {
+          "initial": 31,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03000000012808301,
+            -0.03999999985411859
+          ],
+          "predicted_delta_xy_m": [
+            -0.0007037967443466187,
+            -0.0006479173898696899
+          ],
+          "projected_gain": 0.018812239198315296,
+          "delta_error_m": 0.04905969758339622
+        },
+        {
+          "initial": 31,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0005205124616622925,
+            -8.639693260192871e-05
+          ],
+          "projected_gain": 0.007628500458789952,
+          "delta_error_m": 0.04961991430206955
+        },
+        {
+          "initial": 32,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498156,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.00017362087965011597,
+            -0.001690492033958435
+          ],
+          "projected_gain": 0.02913132310596718,
+          "delta_error_m": 0.048551326366881545
+        },
+        {
+          "initial": 32,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0004076361656188965,
+            4.374980926513672e-05
+          ],
+          "projected_gain": 0.004191637036480498,
+          "delta_error_m": 0.04979166492589696
+        },
+        {
+          "initial": 33,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498165,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0023517869412899017,
+            0.002904742956161499
+          ],
+          "projected_gain": 0.017988309236363416,
+          "delta_error_m": 0.044068301484843385
+        },
+        {
+          "initial": 33,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009309649467468262,
+            0.0010444223880767822
+          ],
+          "projected_gain": 0.008175075044171861,
+          "delta_error_m": 0.044376313647155066
+        },
+        {
+          "initial": 34,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.002525757998228073,
+            0.0013700872659683228
+          ],
+          "projected_gain": 0.03681428729185759,
+          "delta_error_m": 0.043139302760822576
+        },
+        {
+          "initial": 34,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0010727643966674805,
+            0.0008392333984375
+          ],
+          "projected_gain": 0.013062953940964893,
+          "delta_error_m": 0.04415431258237612
+        },
+        {
+          "initial": 35,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449814,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0030704960227012634,
+            0.003937080502510071
+          ],
+          "projected_gain": 0.10078072551835723,
+          "delta_error_m": 0.04027164815697811
+        },
+        {
+          "initial": 35,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -1.3500452041625977e-05,
+            0.0009744763374328613
+          ],
+          "projected_gain": 0.010014772417981368,
+          "delta_error_m": 0.0442819454750855
+        },
+        {
+          "initial": 36,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0004350990056991577,
+            0.0002715885639190674
+          ],
+          "projected_gain": 0.011417865757940989,
+          "delta_error_m": 0.04421076347227854
+        },
+        {
+          "initial": 36,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -8.790194988250732e-05,
+            0.0003033280372619629
+          ],
+          "projected_gain": 0.004791319371920167,
+          "delta_error_m": 0.044507689846604165
+        },
+        {
+          "initial": 37,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0032965056598186493,
+            0.004842504858970642
+          ],
+          "projected_gain": 0.11435516182990137,
+          "delta_error_m": 0.039710151778167065
+        },
+        {
+          "initial": 37,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0007675439119338989,
+            0.0012038052082061768
+          ],
+          "projected_gain": 0.027388930331154013,
+          "delta_error_m": 0.04350267288002415
+        },
+        {
+          "initial": 38,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0018829815089702606,
+            0.0006485283374786377
+          ],
+          "projected_gain": 0.031174346798504612,
+          "delta_error_m": 0.04335053425783999
+        },
+        {
+          "initial": 38,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.000645563006401062,
+            0.00042760372161865234
+          ],
+          "projected_gain": 0.00863522290776068,
+          "delta_error_m": 0.04434026053304416
+        },
+        {
+          "initial": 39,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501937,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0030101053416728973,
+            0.0016809403896331787
+          ],
+          "projected_gain": -0.03322912387663962,
+          "delta_error_m": 0.02941178153626584
+        },
+        {
+          "initial": 39,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0005140900611877441,
+            0.000529170036315918
+          ],
+          "projected_gain": 0.00037699936059382107,
+          "delta_error_m": 0.028283230202779452
+        },
+        {
+          "initial": 40,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.001706533133983612,
+            0.00074748694896698
+          ],
+          "projected_gain": 0.026655793182922136,
+          "delta_error_m": 0.04355281642562331
+        },
+        {
+          "initial": 40,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009264945983886719,
+            0.0006751716136932373
+          ],
+          "projected_gain": 0.01177817582440169,
+          "delta_error_m": 0.04420635186132635
+        },
+        {
+          "initial": 41,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.040000000025956745,
+            -0.020000000072562862
+          ],
+          "predicted_delta_xy_m": [
+            -0.001325812190771103,
+            0.0017718076705932617
+          ],
+          "projected_gain": 0.008798167040509331,
+          "delta_error_m": 0.04438135213258125
+        },
+        {
+          "initial": 41,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.000555768609046936,
+            0.0005047917366027832
+          ],
+          "projected_gain": 0.006067454810086739,
+          "delta_error_m": 0.04445552691658351
+        },
+        {
+          "initial": 42,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.04000000373364822,
+            -0.019999999577600236
+          ],
+          "predicted_delta_xy_m": [
+            -0.0006328821182250977,
+            0.0008763372898101807
+          ],
+          "projected_gain": 0.0038942702842674113,
+          "delta_error_m": 0.04455997873972915
+        },
+        {
+          "initial": 42,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0006867498159408569,
+            0.0006744563579559326
+          ],
+          "projected_gain": 0.006990432732808251,
+          "delta_error_m": 0.04441806822663471
+        },
+        {
+          "initial": 43,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0020540207624435425,
+            0.001537710428237915
+          ],
+          "projected_gain": 0.025703310951822312,
+          "delta_error_m": 0.04363221642438479
+        },
+        {
+          "initial": 43,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0008329451084136963,
+            0.0006595253944396973
+          ],
+          "projected_gain": 0.010063648217581668,
+          "delta_error_m": 0.04428175897209538
+        },
+        {
+          "initial": 44,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.004087042063474655,
+            0.004375964403152466
+          ],
+          "projected_gain": 0.12550048535084554,
+          "delta_error_m": 0.03916441030592746
+        },
+        {
+          "initial": 44,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0008115172386169434,
+            0.001490265130996704
+          ],
+          "projected_gain": 0.03113299609391845,
+          "delta_error_m": 0.0433399061422753
+        },
+        {
+          "initial": 45,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0021312274038791656,
+            0.003365561366081238
+          ],
+          "projected_gain": 0.07628016176737672,
+          "delta_error_m": 0.04136119540157645
+        },
+        {
+          "initial": 45,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.00033843517303466797,
+            0.0009998083114624023
+          ],
+          "projected_gain": 0.016766786581206766,
+          "delta_error_m": 0.043977801298610515
+        },
+        {
+          "initial": 46,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501944,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.0010696202516555786,
+            -0.0005895793437957764
+          ],
+          "projected_gain": 0.012001022723225768,
+          "delta_error_m": 0.02796944860175991
+        },
+        {
+          "initial": 46,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.00023427605628967285,
+            0.00025331974029541016
+          ],
+          "projected_gain": 0.00047609209188228743,
+          "delta_error_m": 0.02827290768520899
+        },
+        {
+          "initial": 47,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.019999995353936685,
+            0.020000002202154643
+          ],
+          "predicted_delta_xy_m": [
+            -0.0002940520644187927,
+            0.0017230063676834106
+          ],
+          "projected_gain": 0.035723868397546585,
+          "delta_error_m": 0.027311113806502644
+        },
+        {
+          "initial": 47,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            0.0003596097230911255,
+            0.0003847479820251465
+          ],
+          "projected_gain": 0.018608942625597574,
+          "delta_error_m": 0.027757936560878677
+        },
+        {
+          "initial": 48,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0018683411180973053,
+            0.0015558898448944092
+          ],
+          "projected_gain": 0.05292572083243863,
+          "delta_error_m": 0.04235809966104408
+        },
+        {
+          "initial": 48,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -8.472800254821777e-05,
+            0.000394970178604126
+          ],
+          "projected_gain": 0.0056442618388802155,
+          "delta_error_m": 0.04447005881761332
+        },
+        {
+          "initial": 49,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498142,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.00043628737330436707,
+            0.00034455955028533936
+          ],
+          "projected_gain": -0.00027750432919771377,
+          "delta_error_m": 0.05001696301843507
+        },
+        {
+          "initial": 49,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0009323805570602417,
+            0.0007968544960021973
+          ],
+          "projected_gain": -0.001561105260751559,
+          "delta_error_m": 0.0500930118567495
+        }
+      ]
+    },
+    {
+      "arm": "text",
+      "family": "tool",
+      "assignments": 40,
+      "excluded_assignments": 0,
+      "scenes": 20,
+      "mean_scene_projected_gain": 0.024795453739848074,
+      "gain_scene_bootstrap_ci95": [
+        0.014254810480949707,
+        0.03668359373711682
+      ],
+      "mean_delta_error_m": 0.041978626651712245,
+      "rows": [
+        {
+          "initial": 30,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0027342848479747772,
+            0.002886265516281128
+          ],
+          "projected_gain": 0.02582304176906996,
+          "delta_error_m": 0.04373230698742322
+        },
+        {
+          "initial": 30,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0011065751314163208,
+            0.0012503266334533691
+          ],
+          "projected_gain": 0.009628236281824479,
+          "delta_error_m": 0.04432014078629882
+        },
+        {
+          "initial": 31,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03000000012808301,
+            -0.03999999985411859
+          ],
+          "predicted_delta_xy_m": [
+            -0.0007428079843521118,
+            -0.0007324367761611938
+          ],
+          "projected_gain": 0.020632684259014208,
+          "delta_error_m": 0.04896861037661322
+        },
+        {
+          "initial": 31,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0005491375923156738,
+            -8.478760719299316e-05
+          ],
+          "projected_gain": 0.007946252819904506,
+          "delta_error_m": 0.04960420825817182
+        },
+        {
+          "initial": 32,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498156,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -9.545683860778809e-05,
+            -0.0018941015005111694
+          ],
+          "projected_gain": 0.03145110607973328,
+          "delta_error_m": 0.048439046254960795
+        },
+        {
+          "initial": 32,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.0004300624132156372,
+            2.8312206268310547e-05
+          ],
+          "projected_gain": 0.004707753655525182,
+          "delta_error_m": 0.049765921944323936
+        },
+        {
+          "initial": 33,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498165,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.002624116837978363,
+            0.003131568431854248
+          ],
+          "projected_gain": 0.0211666524110391,
+          "delta_error_m": 0.043954818844234536
+        },
+        {
+          "initial": 33,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.000992119312286377,
+            0.0011017024517059326
+          ],
+          "projected_gain": 0.008825361718123828,
+          "delta_error_m": 0.04434970801911789
+        },
+        {
+          "initial": 34,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0026639848947525024,
+            0.0013267099857330322
+          ],
+          "projected_gain": 0.0400125980251269,
+          "delta_error_m": 0.04299775089566398
+        },
+        {
+          "initial": 34,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0011875629425048828,
+            0.0008892714977264404
+          ],
+          "projected_gain": 0.01485854386434959,
+          "delta_error_m": 0.04407682989193662
+        },
+        {
+          "initial": 35,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449814,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0033189095556735992,
+            0.004198849201202393
+          ],
+          "projected_gain": 0.10836668316774412,
+          "delta_error_m": 0.03993968904801544
+        },
+        {
+          "initial": 35,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -4.728138446807861e-05,
+            0.0010310113430023193
+          ],
+          "projected_gain": 0.01125574112267318,
+          "delta_error_m": 0.044227166467773936
+        },
+        {
+          "initial": 36,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0004839673638343811,
+            0.00019359588623046875
+          ],
+          "projected_gain": 0.011615306143994756,
+          "delta_error_m": 0.044201928436911266
+        },
+        {
+          "initial": 36,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0001582801342010498,
+            0.0003268718719482422
+          ],
+          "projected_gain": 0.006434321405868512,
+          "delta_error_m": 0.04443416040077576
+        },
+        {
+          "initial": 37,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0036016255617141724,
+            0.005182787775993347
+          ],
+          "projected_gain": 0.12386038904179639,
+          "delta_error_m": 0.03929874601527603
+        },
+        {
+          "initial": 37,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0008435100317001343,
+            0.0012676119804382324
+          ],
+          "projected_gain": 0.029546320449676932,
+          "delta_error_m": 0.043406601639728745
+        },
+        {
+          "initial": 38,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.00201425701379776,
+            0.0006395131349563599
+          ],
+          "projected_gain": 0.03389000892037362,
+          "delta_error_m": 0.04323084745822952
+        },
+        {
+          "initial": 38,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0006965547800064087,
+            0.0004420280456542969
+          ],
+          "projected_gain": 0.00951081513937582,
+          "delta_error_m": 0.04430166267793864
+        },
+        {
+          "initial": 39,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501937,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0032491534948349,
+            0.001837804913520813
+          ],
+          "projected_gain": -0.03528371461495923,
+          "delta_error_m": 0.0295023468370009
+        },
+        {
+          "initial": 39,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0004999637603759766,
+            0.000546574592590332
+          ],
+          "projected_gain": 0.0011652707876132619,
+          "delta_error_m": 0.028261002714846075
+        },
+        {
+          "initial": 40,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0018010735511779785,
+            0.0006944239139556885
+          ],
+          "projected_gain": 0.029077231877440393,
+          "delta_error_m": 0.04344441462676791
+        },
+        {
+          "initial": 40,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0010071545839309692,
+            0.0007070600986480713
+          ],
+          "projected_gain": 0.013072490685397791,
+          "delta_error_m": 0.044150020734261095
+        },
+        {
+          "initial": 41,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.040000000025956745,
+            -0.020000000072562862
+          ],
+          "predicted_delta_xy_m": [
+            -0.0014139562845230103,
+            0.0017942488193511963
+          ],
+          "projected_gain": 0.010336637424467837,
+          "delta_error_m": 0.04431559608510907
+        },
+        {
+          "initial": 41,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.000637441873550415,
+            0.0005282759666442871
+          ],
+          "projected_gain": 0.007466077799520824,
+          "delta_error_m": 0.04439393084274559
+        },
+        {
+          "initial": 42,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.04000000373364822,
+            -0.019999999577600236
+          ],
+          "predicted_delta_xy_m": [
+            -0.000617101788520813,
+            0.0009111166000366211
+          ],
+          "projected_gain": 0.003230870659275242,
+          "delta_error_m": 0.04459022028891701
+        },
+        {
+          "initial": 42,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0007017254829406738,
+            0.0006904900074005127
+          ],
+          "projected_gain": 0.0071296095782053676,
+          "delta_error_m": 0.04441228158989191
+        },
+        {
+          "initial": 43,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449817,
+            -0.020000000011447916
+          ],
+          "predicted_delta_xy_m": [
+            -0.0021973401308059692,
+            0.0016707777976989746
+          ],
+          "projected_gain": 0.027239024623188363,
+          "delta_error_m": 0.0435736583599239
+        },
+        {
+          "initial": 43,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            -0.020000000011448194
+          ],
+          "predicted_delta_xy_m": [
+            -0.0008409768342971802,
+            0.0006807446479797363
+          ],
+          "projected_gain": 0.010012090199647074,
+          "delta_error_m": 0.04428456044431788
+        },
+        {
+          "initial": 44,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449815,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.004478856921195984,
+            0.004672780632972717
+          ],
+          "projected_gain": 0.13630494480791205,
+          "delta_error_m": 0.03868688741288999
+        },
+        {
+          "initial": 44,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.0008831918239593506,
+            0.001558840274810791
+          ],
+          "projected_gain": 0.0332522392397587,
+          "delta_error_m": 0.04324582121148947
+        },
+        {
+          "initial": 45,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.039999999984498144,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0023078173398971558,
+            0.003500834107398987
+          ],
+          "projected_gain": 0.0811646879029181,
+          "delta_error_m": 0.04114514682544912
+        },
+        {
+          "initial": 45,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.00045402348041534424,
+            0.0010654926300048828
+          ],
+          "projected_gain": 0.019735395915493652,
+          "delta_error_m": 0.04384518019774066
+        },
+        {
+          "initial": 46,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.020000000015501944,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            0.0012827366590499878,
+            -0.0008674263954162598
+          ],
+          "projected_gain": 0.010382756626007555,
+          "delta_error_m": 0.028031864573108876
+        },
+        {
+          "initial": 46,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -0.00035440921783447266,
+            0.0002804100513458252
+          ],
+          "projected_gain": -0.001849979172721393,
+          "delta_error_m": 0.0283401517732294
+        },
+        {
+          "initial": 47,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            0.019999995353936685,
+            0.020000002202154643
+          ],
+          "predicted_delta_xy_m": [
+            -0.0002804771065711975,
+            0.0018106400966644287
+          ],
+          "projected_gain": 0.03825408603983402,
+          "delta_error_m": 0.027242438529361902
+        },
+        {
+          "initial": 47,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            0.0200000000155017,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            0.00038239359855651855,
+            0.00040474534034729004
+          ],
+          "projected_gain": 0.019678473470224545,
+          "delta_error_m": 0.027727684473431078
+        },
+        {
+          "initial": 48,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.03999999998449816,
+            0.019999999988552064
+          ],
+          "predicted_delta_xy_m": [
+            -0.0020283088088035583,
+            0.0016756951808929443
+          ],
+          "projected_gain": 0.05732312800835692,
+          "delta_error_m": 0.04216194347306967
+        },
+        {
+          "initial": 48,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.0399999999844983,
+            0.019999999988551842
+          ],
+          "predicted_delta_xy_m": [
+            -5.638599395751953e-05,
+            0.00042051076889038086
+          ],
+          "projected_gain": 0.005332827569737861,
+          "delta_error_m": 0.04448425223298875
+        },
+        {
+          "initial": 49,
+          "descriptor": "closer to the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498142,
+            -0.040000000011447934
+          ],
+          "predicted_delta_xy_m": [
+            -0.00035121291875839233,
+            0.00023245811462402344
+          ],
+          "projected_gain": 0.0004952251878769136,
+          "delta_error_m": 0.04997700732672686
+        },
+        {
+          "initial": 49,
+          "descriptor": "farther from the plate",
+          "target_delta_xy_m": [
+            -0.029999999984498288,
+            -0.040000000011448156
+          ],
+          "predicted_delta_xy_m": [
+            -0.001002475619316101,
+            0.0008289217948913574
+          ],
+          "projected_gain": -0.001233041296487421,
+          "delta_error_m": 0.05007851111182841
+        }
+      ]
+    }
+  ]
+}
