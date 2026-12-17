@@ -1,0 +1,1136 @@
+{
+  "scope": "Observed stages and waypoint proximity, not causal attribution",
+  "runs": {
+    "noguard/t1_stage1_latent": {
+      "summary": {
+        "history": {
+          "episodes": 40,
+          "successes": 0,
+          "nearest_target": 20,
+          "mean_first_waypoint_target_xy_error_m": 0.29640812679120954,
+          "median_first_waypoint_target_xy_error_m": 0.25316208991561584,
+          "observed_categories": {
+            "no_target_approach": 20,
+            "transport_without_release": 5,
+            "wrong_first_lift": 15
+          }
+        },
+        "tool": {
+          "episodes": 40,
+          "successes": 1,
+          "nearest_target": 20,
+          "mean_first_waypoint_target_xy_error_m": 0.2985224364529735,
+          "median_first_waypoint_target_xy_error_m": 0.2539965755694764,
+          "observed_categories": {
+            "no_target_approach": 20,
+            "transport_without_release": 4,
+            "wrong_first_lift": 15,
+            "success": 1
+          }
+        }
+      },
+      "episodes": [
+        {
+          "initial": 0,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.34831168044889205,
+          "first_waypoint_other_xy_error_m": 0.17452605527977377,
+          "nearest_target": false,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 0,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "transport_without_release",
+          "first_waypoint_target_xy_error_m": 0.01944801776404379,
+          "first_waypoint_other_xy_error_m": 0.521591698863537,
+          "nearest_target": true,
+          "events": {
+            "approach": 35,
+            "close": 41,
+            "first_lift": 59,
+            "target_lift": 59
+          }
+        },
+        {
+          "initial": 0,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.36047846701210184,
+          "first_waypoint_other_xy_error_m": 0.16106807303053824,
+          "nearest_target": false,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 0,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "transport_without_release",
+          "first_waypoint_target_xy_error_m": 0.023687202220678057,
+          "first_waypoint_other_xy_error_m": 0.5340515158559435,
+          "nearest_target": true,
+          "events": {
+            "approach": 35,
+            "close": 42,
+            "first_lift": 61,
+            "target_lift": 61
+          }
+        },
+        {
+          "initial": 1,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.14471153130776504,
+          "first_waypoint_other_xy_error_m": 0.3255840614738213,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 1,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.4924950448028852,
+          "first_waypoint_other_xy_error_m": 0.022420960846209453,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 1,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.14003248986865208,
+          "first_waypoint_other_xy_error_m": 0.3302013961937591,
+          "nearest_target": true,
+          "events": {
+            "close": 27
+          }
+        },
+        {
+          "initial": 1,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.49437152981347293,
+          "first_waypoint_other_xy_error_m": 0.0243702849076306,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 2,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.1514784301403621,
+          "first_waypoint_other_xy_error_m": 0.34249224765274455,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 2,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.505972181468493,
+          "first_waypoint_other_xy_error_m": 0.016434851916112967,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 58
+          }
+        },
+        {
+          "initial": 2,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.1428386672447827,
+          "first_waypoint_other_xy_error_m": 0.3506754127458164,
+          "nearest_target": true,
+          "events": {
+            "close": 28
+          }
+        },
+        {
+          "initial": 2,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5180152674704234,
+          "first_waypoint_other_xy_error_m": 0.027259699325667415,
+          "nearest_target": false,
+          "events": {
+            "close": 42,
+            "first_lift": 59
+          }
+        },
+        {
+          "initial": 3,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.1784429231450379,
+          "first_waypoint_other_xy_error_m": 0.3465496708991436,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 3,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5231018219617543,
+          "first_waypoint_other_xy_error_m": 0.00246640395627249,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 58
+          }
+        },
+        {
+          "initial": 3,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.16743968282333896,
+          "first_waypoint_other_xy_error_m": 0.35742947362942845,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 3,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5291986872315763,
+          "first_waypoint_other_xy_error_m": 0.0045605013433911434,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 58
+          }
+        },
+        {
+          "initial": 4,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.16596652825955852,
+          "first_waypoint_other_xy_error_m": 0.34720786279681365,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 4,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5197929311716178,
+          "first_waypoint_other_xy_error_m": 0.0132880028795795,
+          "nearest_target": false,
+          "events": {
+            "close": 43,
+            "first_lift": 61
+          }
+        },
+        {
+          "initial": 4,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.16380957003876956,
+          "first_waypoint_other_xy_error_m": 0.349562763488059,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 4,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5275834076705198,
+          "first_waypoint_other_xy_error_m": 0.018768951496101607,
+          "nearest_target": false,
+          "events": {
+            "close": 43,
+            "first_lift": 62
+          }
+        },
+        {
+          "initial": 5,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.1702783793505486,
+          "first_waypoint_other_xy_error_m": 0.34012995792090717,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 5,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5150129446538702,
+          "first_waypoint_other_xy_error_m": 0.013107762291649644,
+          "nearest_target": false,
+          "events": {
+            "close": 40,
+            "first_lift": 57
+          }
+        },
+        {
+          "initial": 5,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.15385210917373232,
+          "first_waypoint_other_xy_error_m": 0.3551247334098649,
+          "nearest_target": true,
+          "events": {
+            "close": 28
+          }
+        },
+        {
+          "initial": 5,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5272197987686454,
+          "first_waypoint_other_xy_error_m": 0.02163624097978617,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 6,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.1568346635325009,
+          "first_waypoint_other_xy_error_m": 0.3220300967604843,
+          "nearest_target": true,
+          "events": {
+            "close": 31
+          }
+        },
+        {
+          "initial": 6,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.502882130623572,
+          "first_waypoint_other_xy_error_m": 0.02465882954026425,
+          "nearest_target": false,
+          "events": {
+            "close": 42,
+            "first_lift": 61
+          }
+        },
+        {
+          "initial": 6,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.14046831724617667,
+          "first_waypoint_other_xy_error_m": 0.3378264731056035,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 6,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5145220567196864,
+          "first_waypoint_other_xy_error_m": 0.03627728066282544,
+          "nearest_target": false,
+          "events": {
+            "close": 43,
+            "first_lift": 62
+          }
+        },
+        {
+          "initial": 7,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.3310496993428283,
+          "first_waypoint_other_xy_error_m": 0.18371010767593113,
+          "nearest_target": false,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 7,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "transport_without_release",
+          "first_waypoint_target_xy_error_m": 0.0037417534519322373,
+          "first_waypoint_other_xy_error_m": 0.5105142103337196,
+          "nearest_target": true,
+          "events": {
+            "approach": 36,
+            "close": 42,
+            "first_lift": 61,
+            "target_lift": 61
+          }
+        },
+        {
+          "initial": 7,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.3457810382454988,
+          "first_waypoint_other_xy_error_m": 0.1684307487442031,
+          "nearest_target": false,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 7,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "transport_without_release",
+          "first_waypoint_target_xy_error_m": 0.006580000115055006,
+          "first_waypoint_other_xy_error_m": 0.5207677116955828,
+          "nearest_target": true,
+          "events": {
+            "approach": 35,
+            "close": 42,
+            "first_lift": 59,
+            "target_lift": 59
+          }
+        },
+        {
+          "initial": 8,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.33890054405507236,
+          "first_waypoint_other_xy_error_m": 0.16994592856751847,
+          "nearest_target": false,
+          "events": {
+            "close": 30
+          }
+        },
+        {
+          "initial": 8,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "transport_without_release",
+          "first_waypoint_target_xy_error_m": 0.007823350657822229,
+          "first_waypoint_other_xy_error_m": 0.5080408631573098,
+          "nearest_target": true,
+          "events": {
+            "approach": 35,
+            "close": 41,
+            "first_lift": 58,
+            "target_lift": 58
+          }
+        },
+        {
+          "initial": 8,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.3488234265878935,
+          "first_waypoint_other_xy_error_m": 0.1594574102743327,
+          "nearest_target": false,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 8,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": true,
+          "observed_failure_category": "success",
+          "first_waypoint_target_xy_error_m": 0.010147617150831137,
+          "first_waypoint_other_xy_error_m": 0.5149046992826443,
+          "nearest_target": true,
+          "events": {
+            "approach": 35,
+            "close": 42,
+            "first_lift": 61,
+            "target_lift": 61
+          }
+        },
+        {
+          "initial": 11,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.15373108358108709,
+          "first_waypoint_other_xy_error_m": 0.3364455711078537,
+          "nearest_target": true,
+          "events": {
+            "close": 30
+          }
+        },
+        {
+          "initial": 11,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5069819542936926,
+          "first_waypoint_other_xy_error_m": 0.01755110226701042,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 11,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.13596210951703758,
+          "first_waypoint_other_xy_error_m": 0.3535950249880643,
+          "nearest_target": true,
+          "events": {
+            "close": 30
+          }
+        },
+        {
+          "initial": 11,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5204996853956035,
+          "first_waypoint_other_xy_error_m": 0.031031035471876644,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 12,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.17324348456516825,
+          "first_waypoint_other_xy_error_m": 0.3218899182937243,
+          "nearest_target": true,
+          "events": {
+            "close": 31
+          }
+        },
+        {
+          "initial": 12,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.49745484422937236,
+          "first_waypoint_other_xy_error_m": 0.014472522780797501,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 12,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.15728973578311733,
+          "first_waypoint_other_xy_error_m": 0.3381579730101426,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 12,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5128189224449952,
+          "first_waypoint_other_xy_error_m": 0.022550128021103785,
+          "nearest_target": false,
+          "events": {
+            "close": 42,
+            "first_lift": 61
+          }
+        },
+        {
+          "initial": 13,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.17384773490364874,
+          "first_waypoint_other_xy_error_m": 0.33994556291310496,
+          "nearest_target": true,
+          "events": {
+            "close": 30
+          }
+        },
+        {
+          "initial": 13,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5150966642274023,
+          "first_waypoint_other_xy_error_m": 0.008801682663872672,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 13,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.16158021558978602,
+          "first_waypoint_other_xy_error_m": 0.3521966353579608,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 13,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5289362037583395,
+          "first_waypoint_other_xy_error_m": 0.017791413516572843,
+          "nearest_target": false,
+          "events": {
+            "close": 42,
+            "first_lift": 59
+          }
+        },
+        {
+          "initial": 14,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.16433938444659973,
+          "first_waypoint_other_xy_error_m": 0.34290202847814205,
+          "nearest_target": true,
+          "events": {
+            "close": 30
+          }
+        },
+        {
+          "initial": 14,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5133943114538569,
+          "first_waypoint_other_xy_error_m": 0.014538399961014765,
+          "nearest_target": false,
+          "events": {
+            "close": 42,
+            "first_lift": 59
+          }
+        },
+        {
+          "initial": 14,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.15830777417975878,
+          "first_waypoint_other_xy_error_m": 0.3492421898349361,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 14,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5257453921942566,
+          "first_waypoint_other_xy_error_m": 0.022811719183215996,
+          "nearest_target": false,
+          "events": {
+            "close": 43,
+            "first_lift": 62
+          }
+        },
+        {
+          "initial": 15,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.16997996082718977,
+          "first_waypoint_other_xy_error_m": 0.3294986027702749,
+          "nearest_target": true,
+          "events": {
+            "close": 31
+          }
+        },
+        {
+          "initial": 15,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5085679456214203,
+          "first_waypoint_other_xy_error_m": 0.012504937488939894,
+          "nearest_target": false,
+          "events": {
+            "close": 40,
+            "first_lift": 59
+          }
+        },
+        {
+          "initial": 15,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.15259714852894443,
+          "first_waypoint_other_xy_error_m": 0.34562982031778733,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 15,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.519660684434345,
+          "first_waypoint_other_xy_error_m": 0.022854743173131485,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 17,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.15828811970570214,
+          "first_waypoint_other_xy_error_m": 0.3377267688475499,
+          "nearest_target": true,
+          "events": {
+            "close": 30
+          }
+        },
+        {
+          "initial": 17,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5036426237264965,
+          "first_waypoint_other_xy_error_m": 0.011200853893370933,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 59
+          }
+        },
+        {
+          "initial": 17,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.14650219369070497,
+          "first_waypoint_other_xy_error_m": 0.3487353768007326,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 17,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5193233228924488,
+          "first_waypoint_other_xy_error_m": 0.025415795288634514,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 18,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.3289193842974495,
+          "first_waypoint_other_xy_error_m": 0.16255060547320496,
+          "nearest_target": false,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 18,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "transport_without_release",
+          "first_waypoint_target_xy_error_m": 0.016510883470719676,
+          "first_waypoint_other_xy_error_m": 0.49652471998544634,
+          "nearest_target": true,
+          "events": {
+            "approach": 36,
+            "close": 41,
+            "first_lift": 58,
+            "target_lift": 58
+          }
+        },
+        {
+          "initial": 18,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.3422954607466134,
+          "first_waypoint_other_xy_error_m": 0.14880321020393514,
+          "nearest_target": false,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 18,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "transport_without_release",
+          "first_waypoint_target_xy_error_m": 0.028094179071777935,
+          "first_waypoint_other_xy_error_m": 0.5134080944695174,
+          "nearest_target": true,
+          "events": {
+            "approach": 36,
+            "close": 42,
+            "first_lift": 59,
+            "target_lift": 59
+          }
+        },
+        {
+          "initial": 19,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.17518738607139883,
+          "first_waypoint_other_xy_error_m": 0.3387151013767318,
+          "nearest_target": true,
+          "events": {
+            "close": 30
+          }
+        },
+        {
+          "initial": 19,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5140967239994789,
+          "first_waypoint_other_xy_error_m": 0.007257420902238145,
+          "nearest_target": false,
+          "events": {
+            "close": 42,
+            "first_lift": 59
+          }
+        },
+        {
+          "initial": 19,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.15794296560015983,
+          "first_waypoint_other_xy_error_m": 0.35516391549139337,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 19,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.531920752575989,
+          "first_waypoint_other_xy_error_m": 0.02055317610757657,
+          "nearest_target": false,
+          "events": {
+            "close": 43,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 21,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.16046021295369886,
+          "first_waypoint_other_xy_error_m": 0.3390396586579136,
+          "nearest_target": true,
+          "events": {
+            "close": 30
+          }
+        },
+        {
+          "initial": 21,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5089657350112078,
+          "first_waypoint_other_xy_error_m": 0.012759134320536882,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 59
+          }
+        },
+        {
+          "initial": 21,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.149885825648623,
+          "first_waypoint_other_xy_error_m": 0.3486699987457198,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 21,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5224250454591884,
+          "first_waypoint_other_xy_error_m": 0.025198901052941942,
+          "nearest_target": false,
+          "events": {
+            "close": 41,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 22,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.32438334793069673,
+          "first_waypoint_other_xy_error_m": 0.18643543579392366,
+          "nearest_target": false,
+          "events": {
+            "close": 31
+          }
+        },
+        {
+          "initial": 22,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "transport_without_release",
+          "first_waypoint_target_xy_error_m": 0.006657063324163605,
+          "first_waypoint_other_xy_error_m": 0.5042430581443594,
+          "nearest_target": true,
+          "events": {
+            "approach": 36,
+            "close": 42,
+            "first_lift": 59,
+            "target_lift": 59
+          }
+        },
+        {
+          "initial": 22,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.3388850483194819,
+          "first_waypoint_other_xy_error_m": 0.1716508835502609,
+          "nearest_target": false,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 22,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "transport_without_release",
+          "first_waypoint_target_xy_error_m": 0.01105210810496502,
+          "first_waypoint_other_xy_error_m": 0.5214536139460259,
+          "nearest_target": true,
+          "events": {
+            "approach": 36,
+            "close": 43,
+            "first_lift": 60,
+            "target_lift": 60
+          }
+        },
+        {
+          "initial": 23,
+          "family": "history",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.1819408319005349,
+          "first_waypoint_other_xy_error_m": 0.34921190528889484,
+          "nearest_target": true,
+          "events": {
+            "close": 30
+          }
+        },
+        {
+          "initial": 23,
+          "family": "history",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5243908349688398,
+          "first_waypoint_other_xy_error_m": 0.009335313759570052,
+          "nearest_target": false,
+          "events": {
+            "close": 42,
+            "first_lift": 60
+          }
+        },
+        {
+          "initial": 23,
+          "family": "tool",
+          "descriptor": "closer to the plate",
+          "success": false,
+          "observed_failure_category": "no_target_approach",
+          "first_waypoint_target_xy_error_m": 0.16910810281947097,
+          "first_waypoint_other_xy_error_m": 0.36129649273113057,
+          "nearest_target": true,
+          "events": {
+            "close": 29
+          }
+        },
+        {
+          "initial": 23,
+          "family": "tool",
+          "descriptor": "farther from the plate",
+          "success": false,
+          "observed_failure_category": "wrong_first_lift",
+          "first_waypoint_target_xy_error_m": 0.5352152459614973,
+          "first_waypoint_other_xy_error_m": 0.007759227045604426,
+          "nearest_target": false,
+          "events": {
+            "close": 43,
+            "first_lift": 62
+          }
+        }
+      ]
+    }
+  }
+}

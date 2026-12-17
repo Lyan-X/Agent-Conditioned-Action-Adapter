@@ -8,3 +8,12 @@ Record failed runs, exclusion reasons, unsupported hypotheses and remaining conf
 The broad spatial translation pilot failed to yield a reliable expert upper bound at 180 steps. The smaller-offset pilot also used a longer budget, so the separate contribution of each change remains unresolved.
 
 Paired nuisance training on metadata and formatting did not generalize to all held-out perturbations. Moving irrelevant text to the end reduced target selection, and an archived object note disrupted both clean and invariant readouts. The offline evaluation does not establish closed-loop performance. A one-scene candidate pilot succeeded in all four assignments, while an oracle-position pilot succeeded in one of two. These small pilots cannot establish a method advantage.
+
+
+## 2026-12-17 · Execution and nuisance failures
+
+The learned position controller failed to complete Task 1 pairs even with true positions. Scripted waypoints succeeded on all 20 pairs. The position intervention leaves the learned execution schedule in place. Its failure does not establish that the visual detector or Agent was solely responsible.
+
+The clean and consistency readouts both failed the archived object-note perturbation on Task 0. The consistency readout also degraded under the position perturbation. The tool-span readout matches a simpler clean-only readout in the diagnostic decoding test. Its explicit descriptor is available in the selected tool response.
+
+The no-guard frozen Stage 1 latent policy reached only 1/40 tool episodes on Task 0 despite 39/40 correct first lifts. Task 1 no-guard traces show frequent missing approaches and wrong first lifts. Guarded and no-guard conditions for the grounded controller are reported separately. [Execution statistics](runs/stage2_execution_diagnostic_summary_001.json)

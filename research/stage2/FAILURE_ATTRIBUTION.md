@@ -28,3 +28,10 @@ For Task 1 the frozen latent policy is evaluated with and without the guard usin
 ## 2026-12-17 · Oracle evidence
 
 The guarded Task 1 position oracle produced 10/40 successful episodes and 0/20 successful pairs, even with the true initial target and plate positions. The scripted waypoint oracle produced 40/40 episodes and 20/20 pairs. The learned controller and its state distribution therefore require investigation alongside visual binding. This comparison changes the execution schedule and does not uniquely identify the cause. See [the full ladder](ORACLE_EXPERIMENTS.md).
+
+
+## 2026-12-17 · Task 1 no-guard traces
+
+The frozen Stage 1 latent policy produced 20/40 nearest-target first waypoints in both tool and history conditions. Mean target XY errors were 0.2985 m and 0.2964 m respectively. Under no guard, each family had 20/40 without target approach and 15/40 with a wrong first lift. The tool family had 4/40 transport without release and 1/40 success. The history family had 5/40 transport without release and no successes.
+
+These categories describe observed stages. A missing approach can reflect an incorrect target, visual binding or execution. The true-position and scripted-waypoint interventions provide additional evidence. The [trace summary](runs/stage2_execution_trace_summary_001.json) contains episode-level values. The full traces are in [compressed JSONL](runs/stage2_execution_traces_001.jsonl.gz) and their uncompressed SHA-256 is in the [index](runs/stage2_execution_diagnostic_index_001.json).

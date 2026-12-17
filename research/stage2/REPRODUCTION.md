@@ -111,3 +111,10 @@ python scripts/stage2_auxiliary.py --phase relative_holdout --config research/st
 ```
 
 The diagnostic phase compares the relative controller and the original controller using true positions, alongside the fixed anchored readout. The holdout phase uses the preregistered scene exclusions. The relative context evaluation reuses physical binary-choice trajectories, with the same scoring rule as the grounded experiment.
+
+
+## Trace archive
+
+The diagnostic trace archive is gzip-compressed JSONL. Its decompressed SHA-256 matches `traces_sha256` in the [diagnostic index](runs/stage2_execution_diagnostic_index_001.json). Each line identifies the run and contains measured simulation states, actions and predicted waypoints. The [trace summary](runs/stage2_execution_trace_summary_001.json) is produced by `stage2_analyze_traces.py` from the uncompressed export. These categories describe observed stages and do not by themselves identify a cause.
+
+For a conditional interval at a single trained seed, the final summary reports a Wilson interval over scene pairs. Crossed bootstrap intervals resample training seeds and scenes. An empirical bootstrap can give a degenerate interval when every observed pair has the same outcome. Three seeds and the fixed scene selection limit inference.

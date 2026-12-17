@@ -83,6 +83,8 @@ def figures(summary, training, folder):
     folder.mkdir(parents=True, exist_ok=True)
     def save(fig, name):
         fig.savefig(folder / name, bbox_inches="tight", metadata={"Date": None, "Creator": "ACAA"})
+        svg = folder / name
+        svg.write_bytes(("\n".join(line.rstrip() for line in svg.read_text(encoding="utf-8").splitlines()) + "\n").encode("utf-8"))
         fig.savefig(folder / name.replace(".svg", ".pdf"), bbox_inches="tight",
                     metadata={"CreationDate": None, "ModDate": None, "Creator": "ACAA"})
         plt.close(fig)

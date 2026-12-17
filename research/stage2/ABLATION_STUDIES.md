@@ -13,3 +13,10 @@ Evaluate the same checkpoints with and without the Release Guard. Compare the le
 ## 2026-12-17 · Context ablation
 
 The clean and paired-consistency readouts matched at 90.0% Task 0 tool paired success under clean inputs. The paired objective performed worse under the unseen position perturbation, 26.7% versus 90.0%. Both failed the archived object note. Task 1 paired success was zero for both. These are crossed seed and scene means. The full [diagnostic statistics](runs/stage2_diagnostic_guard_summary_001.json) include per-seed counts and intervals.
+
+
+## 2026-12-17 · Release control, initial seed
+
+For the grounded Task 0 tool condition at seed 7, removing the guard changed paired success from 16/20 to 9/20 and episode success from 36/40 to 26/40. Correct first lifts remained 39/40. The paired difference was -35 percentage points with a 95% scene bootstrap interval from -55 to -15 points.
+
+For Task 1, paired success remained 0/20 and episode success changed from 11/40 to 5/40. This comparison uses the learned gripper prediction without the guard. Additional seeds are running. The [diagnostic export](runs/stage2_execution_diagnostic_summary_001.json) records stage measures and matched differences.
