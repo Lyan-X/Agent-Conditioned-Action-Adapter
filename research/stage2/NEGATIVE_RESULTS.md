@@ -17,3 +17,7 @@ The learned position controller failed to complete Task 1 pairs even with true p
 The clean and consistency readouts both failed the archived object-note perturbation on Task 0. The consistency readout also degraded under the position perturbation. The tool-span readout matches a simpler clean-only readout in the diagnostic decoding test. Its explicit descriptor is available in the selected tool response.
 
 The no-guard frozen Stage 1 latent policy reached only 1/40 tool episodes on Task 0 despite 39/40 correct first lifts. Task 1 no-guard traces show frequent missing approaches and wrong first lifts. Guarded and no-guard conditions for the grounded controller are reported separately. [Execution statistics](runs/stage2_execution_diagnostic_summary_001.json)
+
+## 2026-12-17 · Relative controller
+
+Removing absolute horizontal coordinates made the controller's input translation invariant and worsened Task 0 tool paired success by 53.3 percentage points. The position oracle also worsened by 45.0 points. Task 1 paired success stayed at zero across all three seeds. This experiment changes the controller parameterization and does not isolate the physical cause of the failure. [Diagnostic statistics](runs/stage2_relative_diag_summary_001.json).

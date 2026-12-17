@@ -35,3 +35,7 @@ Register the tool-return-span readout as an exploratory candidate. Diagnostic de
 ## 2026-12-17 · Guarded context results
 
 The clean and paired readouts reached the same 90% Task 0 tool paired success in clean context. Under the position perturbation the paired readout reached 26.7% and the clean readout 90%. Both failed the object-note condition. The paired loss did not generalize to the tested nuisance shifts. The tool-span alternative is a focused control, with an explicit descriptor and a known response boundary. The relative controller remains fixed for its diagnostic comparison.
+
+## 2026-12-17 · Relative-coordinate diagnostic decision
+
+The fixed relative controller reduced Task 0 tool paired success from 54/60 seed-scene outcomes to 22/60. The position oracle likewise declined from 52/60 to 25/60. The 20 scenes are shared across three seeds. Task 1 paired success remained zero for both controllers. The results do not support this change as a remedy. Preserve the trained checkpoints and evaluate the fixed candidate on the preregistered independent tasks without adjustment.

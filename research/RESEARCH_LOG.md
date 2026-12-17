@@ -158,3 +158,7 @@ Completed the three-seed grounded physical rollouts and materialized the preregi
 ## 2026-12-17 · Execution and trace diagnostics
 
 For the grounded Task 0 tool condition at seed 7, removing the guard reduced paired success from 16/20 to 9/20 while correct first lifts remained 39/40. Task 1 remained at 0/20 pairs. Frozen Stage 1 Task 1 traces show 20/40 without target approach and 15/40 wrong first lifts in each family. These are observed stages. The relative controller and additional no-guard seeds remain under evaluation. [Ablation](stage2/ABLATION_STUDIES.md) · [Trace analysis](stage2/FAILURE_ATTRIBUTION.md)
+
+## 2026-12-17 · Relative execution diagnostic
+
+The fixed relative-coordinate controller completed three-seed diagnostic evaluation. Task 0 tool paired success fell from 54/60 to 22/60 seed-scene outcomes. With true positions, it fell from 52/60 to 25/60. Both controllers had zero paired successes on Task 1. These outcomes share 20 scenes across seeds. The input invariance property alone did not improve execution. The independent-task evaluation will retain the registered controller unchanged. [Diagnostic record](stage2/runs/stage2_relative_diag_summary_001.json).
