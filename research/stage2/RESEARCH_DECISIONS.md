@@ -43,3 +43,9 @@ The fixed relative controller reduced Task 0 tool paired success from 54/60 seed
 ## 2026-12-17 · Independent evaluation decision
 
 The frozen candidates did not establish transferable paired manipulation. Retain the tool-span result as evidence of stability under specific diagnostic text perturbations. Its explicit descriptor and shared privileged geometry limit the claim. The relative controller's small Task 8 gain does not support a general improvement and it degraded Task 0. No holdout-based tuning or method selection followed. Continue the fixed baseline, spatial and release controls before choosing the next research direction.
+
+## 2026-12-17 · Additional baseline seed replication
+
+The frozen Stage 1 latent, full-text and structured policies have only one training seed. Replicate these three architectures with seeds 19 and 31 using the original Task 0 demonstrations, splits, 60 epochs, batch size 64, stride 4, learning rate 0.0003 and validation-loss checkpoint selection. Retain the original seed 7 and its existing measured runs.
+
+This replication was decided after observing the Stage 2 holdout results. The additional baselines are therefore a post hoc fairness check. No training, checkpoint choice, scene selection or method tuning may use the holdout outcomes. Evaluate the fixed recipes on Tasks 0, 1, 2 and 8 with the existing exclusion lists and report all seeds.

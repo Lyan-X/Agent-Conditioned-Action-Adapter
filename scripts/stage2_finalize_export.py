@@ -29,6 +29,7 @@ def sources(root):
         ("grounded", "stage2_matrix_grounded_001", "t0_grounded_s7/report.json"),
         ("noguard", "stage2_matrix_noguard_001", "t0_stage1_latent/report.json"),
         ("baselines", "stage2_matrix_baselines_001", "t0_stage1_generated/report.json"),
+        ("replicas", "stage2_replicated_eval_001", "t0_s7_latent/report.json"),
     ):
         add(label, folder, marker)
     for task in TASKS:

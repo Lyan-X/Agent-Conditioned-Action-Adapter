@@ -15,6 +15,9 @@ METHODS = (
     ("stage1_latent_last", "Stage 1 latent, last layer"),
     ("stage1_text", "Stage 1 full text"),
     ("stage1_structured", "Stage 1 structured"),
+    ("replica_latent", "Stage 1 latent, 3 seeds"),
+    ("replica_text", "Stage 1 text, 3 seeds"),
+    ("replica_structured", "Stage 1 structured, 3 seeds"),
     ("pretrained_text", "Pretrained text"),
     ("latent_plain", "Final tokens, clean"),
     ("latent_invariant", "Final tokens, paired"),
@@ -100,7 +103,7 @@ def figures(summary, training, folder):
     fig.tight_layout()
     save(fig, "training.svg")
 
-    chosen = ("stage1_latent", "stage1_text", "pretrained_text", "latent_invariant",
+    chosen = ("replica_latent", "replica_text", "replica_structured", "pretrained_text", "latent_invariant",
               "anchored_tool", "relative_anchored", "oracle_position", "relative_oracle", "oracle_waypoint")
     labels = dict(METHODS)
     fig, axes = plt.subplots(2, 2, figsize=(11, 7), sharex=True)

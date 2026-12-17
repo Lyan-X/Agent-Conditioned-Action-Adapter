@@ -86,6 +86,9 @@ def differences(groups):
         ("oracle_pixel", "oracle_position"), ("oracle_position", "oracle_waypoint"),
         ("anchored_tool", "latent_invariant"), ("anchored_tool", "latent_plain"),
         ("anchored_tool", "pretrained_text"), ("anchored_tool", "stage1_structured"),
+        ("anchored_tool", "replica_latent"), ("anchored_tool", "replica_text"),
+        ("anchored_tool", "replica_structured"), ("latent_invariant", "replica_latent"),
+        ("latent_invariant", "replica_text"), ("latent_invariant", "replica_structured"),
         ("anchored_tool", "anchored_tool_clean"), ("anchored_tool", "anchored_tool_last"),
         ("anchored_tool_last", "anchored_final_last"), ("relative_anchored", "anchored_tool"),
         ("relative_oracle", "oracle_position"))

@@ -43,3 +43,9 @@ The configuration is in `run_matrix.json`. The matrix runner checks idle GPU ava
 After observing final-token sensitivity on diagnostic tasks, fix a tool-return-span readout and three ablations before examining independent-task outcomes. The selected span is the first recorded task-tool response, excluding later archive calls. Train with Task 0 scenes 0–23 and seeds 7, 19 and 31. Compare all-layer paired training, all-layer clean-only training, last-layer tool-span paired training and last-layer final-token paired training. Each uses the existing per-seed visual detector and controller.
 
 Measure descriptor decoding and closed-loop paired success for relevant changes and nuisance variants. The selector requires reliable tool-span provenance and does not resolve which response is relevant in an arbitrary multi-tool interaction. Compare with the pretrained text and structured controls. The descriptor is explicit in the tool response.
+
+## 2026-12-17 · Replicated Stage 1 baselines
+
+Train the latent, full-text and structured Stage 1 waypoint policies with seeds 19 and 31 using the original Task 0 training and validation data. The original seed 7 checkpoint and its measured runs remain unchanged. Use the original training recipe, selecting checkpoints by validation loss alone. Evaluate all three arms on Tasks 0, 1, 2 and 8 with the fixed exclusions and shared Release Guard. This extension follows exposure to the earlier holdout results and is a fairness check. It does not make those tasks new holdouts.
+
+The evaluation source uses an unrelated grounded checkpoint for its seed field. The export script verifies the actual Stage 1 checkpoint seed and hash and records both the original field and the corrected seed provenance. Original reports and trajectories are retained. Compare the replicated baselines using scene and training-seed resampling.
