@@ -1,0 +1,41 @@
+{
+  "arms": [
+    "G",
+    "G+"
+  ],
+  "capture_sha256": "abe1be1efcc579eb4164fc25c9d2fca197971e3563eab210c89808a6a38b49ad",
+  "created_utc": "2026-12-18T23:00:27.880628+00:00",
+  "families": [
+    "C1",
+    "C3",
+    "C5"
+  ],
+  "generations": 72,
+  "original_s2_sha256": "c159a82cd269037d90ef1e795718bc15ff495a90994381213b1311fa1fe7657b",
+  "rule": "Replace the short user instruction with the complete reference. Preserve image, tools, history, prompts, model, decoding and trace rules. Record all outputs. No S1 or formal holdout.",
+  "schema": 1,
+  "scope": "Exploratory matched complete-instruction S2 control. Subset chosen by fixed seed order after observing earlier results.",
+  "seeds": [
+    3300461,
+    3300462
+  ],
+  "sha256_lf": {
+    "scripts/bundle_goal03_sufficient.py": "039b8bb491249925de7952274bd11079272b416ffc3959981c2ba46cdc5ca94a",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_context_common.py": "ae06edb25a956408692782813c18738773b1351c2458bcc32c57cf064629df26",
+    "src/acaa_goal03/paired_context_s2.py": "7ec4548618c93e48e7f8e56483df9dcdf7a5d47e536bfe7d9ef4a660f5fa4619",
+    "src/acaa_goal03/paired_context_s2_sufficient.py": "58845d01bf2a74e33cc15c3b8a07cfa7ff3581d49a3d84864f1feb4bb1a728b0",
+    "src/acaa_goal03/skill_contexts.py": "a39611d244e70673de2d090128e52ce5418c1dbf61efd69ca83c3c3300dce683"
+  },
+  "skills": [
+    "pick",
+    "drawer",
+    "push"
+  ],
+  "variants": [
+    0,
+    1
+  ]
+}
