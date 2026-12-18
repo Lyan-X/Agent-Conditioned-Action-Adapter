@@ -30,3 +30,9 @@ GPU availability had changed again. No Goal 03 processes were found after the jo
 两项目仍分别为 18,303,338,418 和 1,964,042,888 字节。沿用 1,190,000,000 字节预留时，余量为 17,455,174 字节。文件系统剩余 547,135,488 字节。以上均为瞬时观察，未获得新增额度。
 
 本地 D 盘当时约剩 2.9 GB。本地设备为 6 GiB RTX 3060 Laptop，不能替代已授权的服务器 4090 方案。未尝试在该设备上运行 7B 模型。
+
+## 2026-12-18 additional read-only snapshot
+
+The two project sizes remained 18,303,338,418 and 1,964,042,888 bytes. The server filesystem had 517,148,672 bytes free at this observation. The prior reservation of 1,190,000,000 bytes leaves 17,455,174 bytes under the project ceiling. The full locked checkpoint requires 15,454,700,101 bytes, so the minimum additional project quota is 15,437,244,927 bytes, approximately 14.38 GiB. Environment, output, and concurrent growth are additional. This is a requested lower bound and no new capacity was allocated.
+
+Two official component files totaling 369,517,930 bytes were downloaded and verified on local D: only. They do not include the backbone. A later local snapshot reported 291,319,808 bytes free. No full checkpoint staging or server write was performed. Disk space and GPU availability must be checked again before deployment. The earlier GPU-hour figures remain unmeasured planning scenarios.

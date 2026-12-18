@@ -26,3 +26,5 @@ Status remains partial. The official OpenVLA rollouts have not run. The local CP
 - [First supplied-transcript failure](S2_SUPPLIED_001_REVIEW.md)
 - [Retry failure](S2_SUPPLIED_RETRY_REVIEW.md)
 - [Recorded telemetry videos](videos/manifest.json)
+
+- [Official OFT CPU component and integration audit](OFT_CPU_AUDIT.md)

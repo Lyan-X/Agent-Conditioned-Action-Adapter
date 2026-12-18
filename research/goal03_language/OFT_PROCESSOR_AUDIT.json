@@ -1,0 +1,117 @@
+{
+  "asset_sha256": {
+    "added_tokens.json": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1",
+    "config.json": "edd5c5cf6d7927e07465cf086ebe41f7b3ec8f3b128a51f71d6db14dad7ad8b1",
+    "configuration_prismatic.py": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+    "dataset_statistics.json": "6ec6ef68d0d5bae4cb5f9fc9acb715a22b9f4545e9e9b300d0d88695cd7afec3",
+    "generation_config.json": "67fbe17b12e8beb5be98eb911483971cc78589e51a37ac0cce9cd499d06a8bf1",
+    "preprocessor_config.json": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+    "processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+    "processor_config.json": "167e026d8121f6cb0bf5c18310b97ba8139152f970822bb3824213bd37dc7a76",
+    "special_tokens_map.json": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61",
+    "tokenizer.json": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527",
+    "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+    "tokenizer_config.json": "f5f1d3ed015ebb71cf11686ff00bc8e0c25957bbf3952f95312cecc9b168fbea"
+  },
+  "counts": {
+    "historical_G": {
+      "attempted": 24,
+      "no_text": 3,
+      "over_model_max": 0,
+      "processed": 21
+    },
+    "historical_G+": {
+      "attempted": 24,
+      "no_text": 1,
+      "over_model_max": 0,
+      "processed": 23
+    },
+    "official_prompt_B0_B1": {
+      "attempted": 40,
+      "over_model_max": 0,
+      "processed": 40
+    },
+    "symbolic_C": {
+      "attempted": 24,
+      "over_model_max": 0,
+      "processed": 24
+    },
+    "symbolic_F": {
+      "attempted": 24,
+      "over_model_max": 0,
+      "processed": 24
+    },
+    "symbolic_T": {
+      "attempted": 24,
+      "over_model_max": 0,
+      "processed": 24
+    },
+    "symbolic_U": {
+      "attempted": 24,
+      "over_model_max": 0,
+      "processed": 24
+    }
+  },
+  "image_sha256": {
+    "drawer": "bf1676f69c69b34aaa65741f6cc5988086d99de3809f8b31aae097bff468b63d",
+    "pick": "8491f891da17a764f9380b502e46db3549f74621eca92f263095c508857ba856",
+    "push": "90b5620d34e8608296a40c992846947ade5050759512885b38fbc889c196f606"
+  },
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "limits": [
+    "No official image states",
+    "No upstream TensorFlow crop or resize",
+    "No real wrist view",
+    "No model forward, actions or closed-loop evaluation"
+  ],
+  "model_revision": "638918f3d1c2e43a39a8a20772bdb8b91835e4b7",
+  "processor": "PrismaticProcessor",
+  "s2_source_sha256": "b31d901e60d10f91025223940709d88cc9055cf304c89d4f4dfc5d87e8b4162a",
+  "scope": "Real official CPU processor only. Image fixtures are unrelated to task prompts. No VLA model or simulator rollout.",
+  "seconds": 4.6092928,
+  "token_lengths": {
+    "historical_G": {
+      "max": 28,
+      "min": 24
+    },
+    "historical_G+": {
+      "max": 28,
+      "min": 24
+    },
+    "official_prompt_B0_B1": {
+      "max": 37,
+      "min": 19
+    },
+    "symbolic_C": {
+      "max": 136,
+      "min": 70
+    },
+    "symbolic_F": {
+      "max": 27,
+      "min": 27
+    },
+    "symbolic_T": {
+      "max": 27,
+      "min": 27
+    },
+    "symbolic_U": {
+      "max": 24,
+      "min": 17
+    }
+  },
+  "tokenizer": "LlamaTokenizerFast",
+  "tokenizer_max_length": 2048,
+  "upstream_commit": "e4287e94541f459edc4feabc4e181f537cd569a8",
+  "versions": {
+    "huggingface-hub": "0.23.4",
+    "numpy": "1.26.4",
+    "pillow": "11.3.0",
+    "sentencepiece": "0.1.99",
+    "timm": "0.9.10",
+    "tokenizers": "0.19.1",
+    "torch": "2.2.0+cpu",
+    "torchvision": "0.17.0+cpu",
+    "transformers": "4.40.1"
+  },
+  "wrapped_raw_equal_pairs": 40
+}

@@ -1,0 +1,111 @@
+{
+  "backbone_forward": false,
+  "closed_loop_episodes": 0,
+  "component_sha256": {
+    "action_head--300000_checkpoint.pt": "f9647226ca9a1ee64ff8ed1ec380c89110afc6fc2bf6d0ae463cc4023165b4dc",
+    "proprio_projector--300000_checkpoint.pt": "1792c6e19381d3c7c814e2d49836a855d3a38b0693919416f52b3c5af39505c8"
+  },
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "elapsed_seconds": 5.64,
+  "finite": true,
+  "head_input_shape": [
+    1,
+    56,
+    4096
+  ],
+  "head_output_sha256": "d795085591f450f2600d8795d602bfb5ead621427a8ec15362c58d3ab2b7322f",
+  "head_output_shape": [
+    1,
+    8,
+    7
+  ],
+  "head_parameters": 151117831,
+  "llm_dim": 4096,
+  "platform": "LIBERO",
+  "projector_output_sha256": "26009936255fdc6027d82fbc011825a97c297b8973c60aad920cc204c342c9ce",
+  "projector_output_shape": [
+    1,
+    4096
+  ],
+  "projector_parameters": 16818176,
+  "repeat_equal": true,
+  "repository": "moojink/openvla-7b-oft-finetuned-libero-spatial-object-goal-10",
+  "revision": "638918f3d1c2e43a39a8a20772bdb8b91835e4b7",
+  "scope": "Real official component weights and upstream modules on CPU; synthetic input only. No VLM backbone, robot action, or simulation.",
+  "source_sha256": {
+    "experiments/robot/openvla_utils.py": "eed754d7c5f9821aae2fe0531dbe01df8c11df0d5c79b4aeeb9bb4452124bdf5",
+    "prismatic/extern/hf/modeling_prismatic.py": "b5431a074c0025a12e46dc954a5e18d1d73477babb5ae42e3a12ab4b907f33a6",
+    "prismatic/models/action_heads.py": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+    "prismatic/models/projectors.py": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+    "prismatic/vla/constants.py": "5b53c3a07cf1ed27bf94a88da9929e82818792d6fdc32343d133afea1a0acf3d"
+  },
+  "strict_load": true,
+  "suite_statistics": {
+    "libero_10_no_noops": {
+      "action_dim": 7,
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "normalization_formula_verified": true,
+      "proprio_dim": 8
+    },
+    "libero_goal_no_noops": {
+      "action_dim": 7,
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "normalization_formula_verified": true,
+      "proprio_dim": 8
+    },
+    "libero_object_no_noops": {
+      "action_dim": 7,
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "normalization_formula_verified": true,
+      "proprio_dim": 8
+    },
+    "libero_spatial_no_noops": {
+      "action_dim": 7,
+      "action_mask": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "normalization_formula_verified": true,
+      "proprio_dim": 8
+    }
+  },
+  "synthetic_head_input_change_max_output_delta": 0.193359375,
+  "synthetic_proprio_input_change_max_output_delta": 52.541015625,
+  "upstream_commit": "e4287e94541f459edc4feabc4e181f537cd569a8",
+  "versions": {
+    "diffusers": "0.30.3",
+    "numpy": "1.26.4",
+    "torch": "2.2.0+cpu",
+    "transformers": "4.40.1"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "action_sha256": "2fdf3b9becde4cf81962c5535e6bf8a725287d9389ab92506c5bd495db5087bd",
+  "action_shape": [
+    8,
+    7
+  ],
+  "asset_sha256": {
+    "added_tokens.json": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1",
+    "config.json": "edd5c5cf6d7927e07465cf086ebe41f7b3ec8f3b128a51f71d6db14dad7ad8b1",
+    "configuration_prismatic.py": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+    "dataset_statistics.json": "6ec6ef68d0d5bae4cb5f9fc9acb715a22b9f4545e9e9b300d0d88695cd7afec3",
+    "generation_config.json": "67fbe17b12e8beb5be98eb911483971cc78589e51a37ac0cce9cd499d06a8bf1",
+    "preprocessor_config.json": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+    "processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+    "processor_config.json": "167e026d8121f6cb0bf5c18310b97ba8139152f970822bb3824213bd37dc7a76",
+    "special_tokens_map.json": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61",
+    "tokenizer.json": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527",
+    "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+    "tokenizer_config.json": "f5f1d3ed015ebb71cf11686ff00bc8e0c25957bbf3952f95312cecc9b168fbea"
+  },
+  "backbone_pretrained": false,
+  "closed_loop_episodes": 0,
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "elapsed_seconds": 36.199,
+  "finite": true,
+  "patches_per_view": 196,
+  "raw_wrapper_equal": true,
+  "scope": "Tiny random, untrained OFT integration test only. Synthetic images and state. No pretrained VLM, crop, simulator, or closed-loop results.",
+  "seed": 314159,
+  "source_sha256": {
+    "experiments/robot/openvla_utils.py": "eed754d7c5f9821aae2fe0531dbe01df8c11df0d5c79b4aeeb9bb4452124bdf5",
+    "prismatic/extern/hf/configuration_prismatic.py": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+    "prismatic/extern/hf/modeling_prismatic.py": "b5431a074c0025a12e46dc954a5e18d1d73477babb5ae42e3a12ab4b907f33a6",
+    "prismatic/models/action_heads.py": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+    "prismatic/models/projectors.py": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+    "prismatic/training/train_utils.py": "6ecc95436fde63ce023e2ba7151826d96a915b5d5c2ec5698750022580b0e7b3",
+    "prismatic/vla/constants.py": "5b53c3a07cf1ed27bf94a88da9929e82818792d6fdc32343d133afea1a0acf3d"
+  },
+  "synthetic_max_action_delta": {
+    "primary_image": 0.6025390625,
+    "proprio": 0.009861171219185616,
+    "text": 0.010954938654708313
+  },
+  "tiny_llm_hidden_dim": 64,
+  "tiny_llm_layers": 2,
+  "tokens_per_view": [
+    22,
+    22
+  ],
+  "views": 2,
+  "vision_backbones": [
+    "vit_tiny_patch16_224",
+    "vit_tiny_patch16_224"
+  ]
+}

@@ -107,3 +107,7 @@ The camera capture requires an isolated local OpenGL configuration. It creates t
 The bundles contain source and, for the visual run, the fixed procedural frames. Use the authorized server interpreter with Python bytecode disabled. Stream the one-line bundle to the interpreter over SSH, decode it in memory and pass the required model, project roots, reservation and verified physical GPU and EGL indices. Use a fresh local output name. The scripts check storage, model identity and GPU mapping before loading. No server deployment is required. Keep any private preflight logs outside the public artifact set.
 
 The manual reviews are tied to exact recorded source bytes. Their labels are post hoc and should not be interpreted as closed-loop success. See [the S2 diagnostic report](CROSS_SKILL_S2_REPORT.md).
+
+## OpenVLA-OFT CPU audit
+
+See [the CPU audit](OFT_CPU_AUDIT.md) for the isolated environment, locked downloads and commands. These checks do not run the full 7B backbone or a robot rollout.
