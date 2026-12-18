@@ -51,7 +51,7 @@ def parse_reply(reply):
     return calls
 
 
-def initial_messages(case, image, strong, guided=False):
+def initial_messages(case, image, strong, guided=False, submit_tool=False):
     prompt = ("You are a robot-use agent. Use registered tools when needed. "
               "Return one complete natural-language instruction for the robot. "
               "Do not output coordinates or motor commands.")
@@ -60,6 +60,9 @@ def initial_messages(case, image, strong, guided=False):
         if case.family == "C3":
             prompt += (" Use lookup_product for the returned product_id and lookup_destination "
                        "for the returned destination_id before writing the instruction.")
+    if submit_tool:
+        prompt += (" When the instruction is ready, call submit_instruction with the complete "
+                   "natural-language instruction in its text argument. This tool only returns text.")
     if strong:
         prompt += (" Preserve the target, destination, order, all process constraints, "
                    "and the latest valid user corrections. Check that nothing is omitted.")
@@ -73,9 +76,14 @@ def initial_messages(case, image, strong, guided=False):
     return messages
 
 
-def run_case(case, strong, image, processor, model, torch, guided=False):
-    messages = initial_messages(case, image, strong, guided)
+def run_case(case, strong, image, processor, model, torch, guided=False, submit_tool=False):
+    messages = initial_messages(case, image, strong, guided, submit_tool)
     schemas = [tool_schema(name) for name in case.tools()]
+    if submit_tool:
+        schemas.append({"type": "function", "function": {
+            "name": "submit_instruction", "description": "Return the final robot instruction as text only.",
+            "parameters": {"type": "object", "properties": {"text": {"type": "string"}},
+                           "required": ["text"], "additionalProperties": False}}})
     trace, generated = [], []
     model_seconds = tool_seconds = 0.0
     status, final = "turn_limit", ""
@@ -103,6 +111,14 @@ def run_case(case, strong, image, processor, model, torch, guided=False):
             final = re.sub(r"<\|(?:im_end|endoftext|eot_id)\|>", "", reply).strip()
             status = "truncated" if ids.shape[0] >= 192 else "completed"
             break
+        if submit_tool and len(calls) == 1 and calls[0][0] == "submit_instruction":
+            args = calls[0][1]
+            if set(args) == {"text"} and isinstance(args["text"], str) and args["text"].strip():
+                final = args["text"]
+                status = "completed"
+                trace.append({"name": "submit_instruction", "arguments": args,
+                              "result": {"accepted": True}, "error": None, "kind": "submission"})
+                break
         messages.append({"role": "assistant", "content": "", "tool_calls": [
             {"type": "function", "function": {"name": n, "arguments": a}} for n, a in calls]})
         for name, args in calls:
@@ -125,13 +141,25 @@ def run_case(case, strong, image, processor, model, torch, guided=False):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--model", required=True)
-    p.add_argument("--image", required=True)
+    p.add_argument("--image", required=True, help="Historical image or directory of numbered PNGs")
+    p.add_argument("--first-image-index", type=int, default=30)
     p.add_argument("--layouts", type=int, default=1, choices=(1, 4))
     p.add_argument("--guided", action="store_true", help="Prompt-guided tool selection diagnostic")
+    p.add_argument("--submit-tool", action="store_true", help="Register a text-only final output tool")
     args = p.parse_args()
     import os
     from pathlib import Path
     model_dir = Path(args.model)
+    image_path = Path(args.image)
+    if image_path.is_dir():
+        image_paths = [image_path / f"{args.first_image_index + i:03}.png" for i in range(args.layouts)]
+    elif args.layouts == 1:
+        image_paths = [image_path]
+    else:
+        raise ValueError("Multiple layouts require distinct numbered images")
+    image_hashes = [sha256_file(path) for path in image_paths]
+    if len(set(image_hashes)) != len(image_hashes):
+        raise ValueError("Duplicate historical images")
     if sha256_file(model_dir / "model.safetensors") != MODEL_SHA256:
         raise RuntimeError("Fast-RUA checkpoint hash mismatch")
     with contextlib.redirect_stdout(sys.stderr):
@@ -146,24 +174,28 @@ def main():
             model_dir, dtype=torch.bfloat16, local_files_only=True,
             attn_implementation="sdpa", device_map={"": 0}).eval()
         torch.cuda.synchronize()
-        with Image.open(args.image) as im:
-            image = im.convert("RGB")
         load_seconds = time.perf_counter() - start
     print(json.dumps({"record_type": "session", "model_revision": MODEL_REVISION,
                       "model_sha256": MODEL_SHA256, "dtype": "bfloat16", "decoding": "greedy",
                       "load_seconds": load_seconds, "gpu": torch.cuda.get_device_name(0),
-                      "image_sha256": sha256_file(args.image),
+                      "image_sha256": image_hashes[0] if len(image_hashes) == 1 else None,
+                      "image_sha256_list": image_hashes,
                       "tool_scaffold": "prompt_guided" if args.guided else "plain",
+                      "submission_tool": args.submit_tool,
                       "image_scope": "previously exposed historical scene; language pilot only"},
                      ensure_ascii=True), flush=True)
     for index in range(args.layouts):
+        with Image.open(image_paths[index]) as im:
+            image = im.convert("RGB")
         for family in ("C1", "C3", "C5"):
             for variant in (0, 1):
                 case = make_case(family, index, variant)
                 for strong in (False, True):
                     with contextlib.redirect_stdout(sys.stderr):
-                        result = run_case(case, strong, image, processor, model, torch, guided=args.guided)
+                        result = run_case(case, strong, image, processor, model, torch, guided=args.guided,
+                                          submit_tool=args.submit_tool)
                     result["record_type"] = "generation"
+                    result["image_sha256"] = image_hashes[index]
                     print(json.dumps(result, ensure_ascii=True), flush=True)
 
 

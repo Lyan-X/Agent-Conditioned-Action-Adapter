@@ -5,7 +5,10 @@ param(
     [Parameter(Mandatory=$true)][string]$ImagePath,
     [Parameter(Mandatory=$true)][ValidateRange(0,15)][int]$GpuIndex,
     [Parameter(Mandatory=$true)][string]$RunName,
-    [switch]$Guided
+    [switch]$Guided,
+    [switch]$SubmitTool,
+    [ValidateSet(1,4)][int]$Layouts = 1,
+    [ValidateRange(0,999)][int]$FirstImageIndex = 30
 )
 $ErrorActionPreference = 'Stop'
 foreach ($value in @($Server, $PythonPath, $ModelPath, $ImagePath, $RunName)) {
@@ -38,11 +41,13 @@ test "$used" -le 256 && test "$util" -le 5 || { echo "GPU busy: $line" >&2; exit
 apps=$(nvidia-smi --query-compute-apps=gpu_uuid,pid --format=csv,noheader,nounits)
 if printf '%s\n' "$apps" | grep -Fq "$uuid"; then echo "GPU has a process: $line" >&2; exit 34; fi
 printf 'Preflight %s\n' "$line" >&2
-exec env CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES="$uuid" CUDA_CACHE_DISABLE=1 PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false OPENBLAS_NUM_THREADS=1 PYTHON_PATH -B - --model MODEL_PATH --image IMAGE_PATH --layouts 1 GUIDANCE_OPTION
+exec env CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES="$uuid" CUDA_CACHE_DISABLE=1 PYTHONDONTWRITEBYTECODE=1 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 TOKENIZERS_PARALLELISM=false OPENBLAS_NUM_THREADS=1 PYTHON_PATH -B - --model MODEL_PATH --image IMAGE_PATH --layouts LAYOUT_COUNT --first-image-index FIRST_IMAGE_INDEX GUIDANCE_OPTION SUBMIT_OPTION
 '@
 $remote = $remote.Replace('GPU_INDEX', [string]$GpuIndex).Replace('PYTHON_PATH', $PythonPath).Replace('MODEL_PATH', $ModelPath).Replace('IMAGE_PATH', $ImagePath)
 $remote = $remote.Replace('GUIDANCE_OPTION', $(if ($Guided) { '--guided' } else { '' }))
 $remote = $remote.Replace([string][char]13, '')
+$remote = $remote.Replace('SUBMIT_OPTION', $(if ($SubmitTool) { '--submit-tool' } else { '' }))
+$remote = $remote.Replace('LAYOUT_COUNT', [string]$Layouts).Replace('FIRST_IMAGE_INDEX', [string]$FirstImageIndex)
 $OutputEncoding = New-Object System.Text.UTF8Encoding($false)
 $source | & ssh -o BatchMode=yes -o ConnectTimeout=10 $Server $remote 2> $log | Out-File -LiteralPath $out -Encoding utf8 -NoClobber
 if ($LASTEXITCODE -ne 0) { throw "Remote pilot failed with exit code $LASTEXITCODE. Preserve the run and inspect the local log." }
