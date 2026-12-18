@@ -41,3 +41,7 @@ The [C1–C8 candidates](CONTEXT_SUITE_REPORT.md) are development-only symbolic 
 ## 2026-12-19 symbolic S2 diagnostic
 
 [The fixed protocol](CONTEXT_S2_PROTOCOL.json) used one shared development seed, all eight families, both variants and both prompts. Tool results are executed by the local in-memory registry. Manual text review was post-hoc. Exact canonical ordering and dependency-valid ordering are reported separately. No image or formal holdout was provided.
+
+## Physical process probe
+
+The [CPU protocol](PROCESS_CPU_PROTOCOL.json) fixed the initial development seeds, constraints and scoring. The [diagnostic](PROCESS_CPU_DIAG_PROTOCOL.json) repeated observed failures with additional target logging. The [intervention](PROCESS_CPU_V3_PROTOCOL.json) widened the via tolerance and added two development seeds. All 18 attempts remain recorded. No official initial states or learned policies were used.

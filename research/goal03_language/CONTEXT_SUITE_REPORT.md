@@ -22,3 +22,7 @@ The first C8 draft omitted the target and destination from its visible history w
 ## Language baselines
 
 The [deterministic T output](CONTEXT_T_BASELINE.json) round-trips all 64 symbolic cases through a complete text renderer. The [real S2 diagnostic](CONTEXT_S2_REPORT.md) covers one shared seed and both prompts. It exposes omissions of numeric process constraints. These results contain no visual grounding or robot execution evidence.
+
+## Physical process feasibility
+
+A separate [privileged CPU probe](PROCESS_CPU_REPORT.md) measured height and route constraints at each control step on derived pick-and-place scenes. The original height cases passed 4/4 and route cases 2/4. A waypoint tolerance intervention passed 4/4 on the observed seeds and 2/4 on new development seeds. The symbolic suite and the physical probe use different object names and height definitions. A mapping and independent validation are still needed.

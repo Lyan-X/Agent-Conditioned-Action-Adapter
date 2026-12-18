@@ -61,3 +61,7 @@ The [public template audit](SCENE_TEMPLATE_AUDIT.json) found shared objects and 
 ## 2026-12-19 symbolic S2 diagnostic
 
 The [eight-family diagnostic](CONTEXT_S2_REPORT.md) ran 32 actual Fast-RUA generations with tool calls. G and G+ produced 12/16 and 10/16 complete instructions under the post-hoc rubric. The sample shares one symbolic scene. No S1 rollout was run. Overall status remains **PARTIAL / BLOCKED**.
+
+## 2026-12-19 process feasibility
+
+The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnostic and intervention episodes. Height constraints passed 4/4. The original route variants passed 2/4, with two via timeouts. Wider waypoint tolerance recovered the observed cases. Two new development seeds gave 1/2 paired success. This does not establish learned-policy performance. Native OpenVLA closed-loop runs remain unperformed.

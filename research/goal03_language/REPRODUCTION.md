@@ -155,3 +155,14 @@ The full S1 replay requires authorized checkpoint deployment, available disk and
 ~~~
 
 The S2 launcher uses the same authorized single-GPU preflight as the standard language launcher. The [protocol](CONTEXT_S2_PROTOCOL.json) fixes source hashes, seed, model and stopping rules. The [report](CONTEXT_S2_REPORT.md) defines the review criteria and limits.
+
+## Privileged process feasibility
+
+Use the isolated CPU simulator and fresh output and configuration paths. The three probe modules verify their source and registry hashes before execution.
+
+~~~powershell
+& $Cpu -B -m acaa_goal03.physics_context_probe --libero-source .tmp/libero-upstream --candidate-dir .tmp/goal03_candidate_bddl --config-dir .tmp/process-new-config --registry research/goal03_language/candidate_registry.json --output .tmp/process-new.jsonl --execute
+& $Cpu -B -m acaa_goal03.physics_context_probe_v2 --libero-source .tmp/libero-upstream --candidate-dir .tmp/goal03_candidate_bddl --config-dir .tmp/process-diag-new-config --registry research/goal03_language/candidate_registry.json --output .tmp/process-diag-new.jsonl --execute
+& $Cpu -B -m acaa_goal03.physics_context_probe_v3 --libero-source .tmp/libero-upstream --candidate-dir .tmp/goal03_candidate_bddl --config-dir .tmp/process-v3-new-config --registry research/goal03_language/candidate_registry.json --output .tmp/process-v3-new.jsonl --execute
+& $Cpu -B -m acaa_goal03.physics_context_compare --baseline research/goal03_language/runs/g03_20261219_physical_process_001.jsonl --diagnostic research/goal03_language/runs/g03_20261219_physical_process_diag_002.jsonl --intervention research/goal03_language/runs/g03_20261219_physical_process_v3_001.jsonl --output .tmp/process-comparison-new.json
+~~~

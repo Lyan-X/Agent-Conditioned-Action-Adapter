@@ -1,0 +1,28 @@
+{
+  "groups": {
+    "C7": {
+      "attempts": 4,
+      "errors": 0,
+      "native_success": 4,
+      "paired_success": 2,
+      "pairs": 2,
+      "seconds": 82.72571740000001,
+      "success": 4
+    },
+    "C8": {
+      "attempts": 4,
+      "errors": 0,
+      "native_success": 2,
+      "paired_success": 0,
+      "pairs": 2,
+      "seconds": 76.49623100000005,
+      "success": 2
+    }
+  },
+  "initial_state_hashes": {
+    "3300451": "60ad4d0e467a9774b4daab2644960428c9d7f074f97393c5acec9ab5290cb210",
+    "3300452": "a24308072733bf67d009bb33ab27169d9d44298e1eda4a1dd033ecbf292695dd"
+  },
+  "scope": "Privileged procedural CPU feasibility. No learned policy or formal holdout.",
+  "source_sha256": "b3de4dead91753861e6fc48e34bf2e6a8f930eb4c983ab87183cf11706e98cba"
+}

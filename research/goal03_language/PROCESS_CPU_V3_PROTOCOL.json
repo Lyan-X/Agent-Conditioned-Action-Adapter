@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-12-18T22:02:57.725405+00:00",
+  "height_definition": "End-effector z during grasped transport must be within 0.025 m of the target computed from object height and grasp offset.",
+  "height_offsets": [
+    0.14,
+    0.22
+  ],
+  "intervention": "Increase via transition tolerance from 0.012 to 0.030 m, matching transfer tolerance. All route scoring is unchanged.",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "parent_diagnostic_sha256": "a07560639cf20460618efe2481b8a2495b9cdef7a3163784d2c69a6e0da49e70",
+  "parent_raw_sha256": "b3de4dead91753861e6fc48e34bf2e6a8f930eb4c983ab87183cf11706e98cba",
+  "registry_sha256_lf": "c73aef715086ad963d3a3e1360c8439de107263520eb326963c9f71bc341b929",
+  "route_definition": "Avoid a 0.05 m by 0.05 m end-effector XY box while grasping. Paired variants use opposite detours.",
+  "schema": "goal03-physical-process-v1",
+  "scope": "Exploratory C8 waypoint tolerance intervention. Two observed seeds and two new development seeds.",
+  "seeds": [
+    3300451,
+    3300452,
+    3300453,
+    3300454
+  ],
+  "source_sha256_lf": {
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/inventory.py": "cf1811ecd7b76a5e000bb8ca5c32f930ec6d9d463d07141684da18b5f2a67915",
+    "src/acaa_goal03/libero_cases.py": "8c1275dccdd62f1b07b180b98000c74ba3e8c6cc6402a1322a983884fdf84ad5",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_sim.py": "570fa2619475fcae2fd74fb582e389edfa139d1af2bd73ba0415085462f5cc4f",
+    "src/acaa_goal03/physics_context_probe.py": "37758e829d85518f1e798e31693d2a501a21bcf644be42d640200a5946ad5602",
+    "src/acaa_goal03/physics_context_probe_v2.py": "d2a8ccb86c9c9e910809fc1a85f36d34b53c75b1de7b866dbfc90046dc58108c",
+    "src/acaa_goal03/physics_context_probe_v3.py": "3f539701b894b66806316edcfc25396d0be399ba4aa6ea85903769840c7f9b5f",
+    "src/acaa_goal03/physics_cross_skill_v4.py": "aab83e7d80b18cefa035ac8c32c66ac801dd5638b3fc3e0d5a07a78f560c5250",
+    "src/acaa_goal03/physics_oracle_v6.py": "31f413d88fcbd56f765daf1336e5d37e46a7813c265d818b944c5924bdd91938",
+    "src/acaa_goal03/physics_skill_probe.py": "075f81f5ca5db45e4fbc7259a0a30c92494ac2b75ef9abd8c7bf7f41a9c76bca",
+    "src/acaa_goal03/physics_skills_v3.py": "e1b99b5bd52213060c796b6bbd35736f3b37e7e7bbff7c2fc47e4c935e75e592",
+    "src/acaa_goal03/telemetry.py": "c32bfcb349c7c34293396201f1fa7cef3cb2c9efb412200debe2867ca0a0dd6b"
+  },
+  "stopping": "Retain all 8 attempts. Report the two previously observed seeds separately from the two new development seeds."
+}

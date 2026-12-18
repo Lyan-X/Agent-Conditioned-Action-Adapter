@@ -1,0 +1,53 @@
+{
+  "baseline_sha256": "b3de4dead91753861e6fc48e34bf2e6a8f930eb4c983ab87183cf11706e98cba",
+  "cohorts": {
+    "new_development": {
+      "attempts": 4,
+      "paired_success": 1,
+      "pairs": 2,
+      "route_evaluable": 2,
+      "route_pass": 2,
+      "seconds": 72.10536350000001,
+      "success": 2,
+      "termination": {
+        "completed_phases": 2,
+        "no_grasp_at_close": 2
+      }
+    },
+    "observed": {
+      "attempts": 4,
+      "paired_success": 2,
+      "pairs": 2,
+      "route_evaluable": 4,
+      "route_pass": 4,
+      "seconds": 83.5878829,
+      "success": 4,
+      "termination": {
+        "completed_phases": 4
+      }
+    }
+  },
+  "diagnostic": [
+    {
+      "last_10_distance_change": 0.004538407612491951,
+      "last_distance_before_step": 0.016743423413380542,
+      "last_grasp": true,
+      "last_phase": "via",
+      "max_eef_difference": 0.0,
+      "seed": 3300451,
+      "steps": 144
+    },
+    {
+      "last_10_distance_change": -0.0016881101143676053,
+      "last_distance_before_step": 0.025981159160172917,
+      "last_grasp": true,
+      "last_phase": "via",
+      "max_eef_difference": 0.0,
+      "seed": 3300452,
+      "steps": 145
+    }
+  ],
+  "diagnostic_sha256": "a07560639cf20460618efe2481b8a2495b9cdef7a3163784d2c69a6e0da49e70",
+  "intervention_sha256": "ccee83faec092ddc0220c3a8fead12222b926ef95cdf07f9b422d59149218be3",
+  "scope": "Privileged development control. No learned policy or formal holdout."
+}
