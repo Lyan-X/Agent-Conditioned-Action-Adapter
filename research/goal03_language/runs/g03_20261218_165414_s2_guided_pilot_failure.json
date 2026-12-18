@@ -1,0 +1,9 @@
+{
+  "run": "g03_20261218_165414_s2_guided_pilot",
+  "status": "launch_failed",
+  "exit_code": 2,
+  "stage": "remote_shell_preflight",
+  "reason": "CRLF line endings caused bash parsing failure before GPU execution",
+  "local_stderr_sha256": "f1f43948a33a04047137448400ef66f6b5a9268e0b7a0c3152432c7556e360e0",
+  "output_bytes": 0
+}

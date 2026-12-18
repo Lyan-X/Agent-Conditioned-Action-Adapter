@@ -51,10 +51,15 @@ def parse_reply(reply):
     return calls
 
 
-def initial_messages(case, image, strong):
+def initial_messages(case, image, strong, guided=False):
     prompt = ("You are a robot-use agent. Use registered tools when needed. "
               "Return one complete natural-language instruction for the robot. "
               "Do not output coordinates or motor commands.")
+    if guided and case.tools():
+        prompt += (" For the active order, call lookup_order with order_id current.")
+        if case.family == "C3":
+            prompt += (" Use lookup_product for the returned product_id and lookup_destination "
+                       "for the returned destination_id before writing the instruction.")
     if strong:
         prompt += (" Preserve the target, destination, order, all process constraints, "
                    "and the latest valid user corrections. Check that nothing is omitted.")
@@ -68,8 +73,8 @@ def initial_messages(case, image, strong):
     return messages
 
 
-def run_case(case, strong, image, processor, model, torch):
-    messages = initial_messages(case, image, strong)
+def run_case(case, strong, image, processor, model, torch, guided=False):
+    messages = initial_messages(case, image, strong, guided)
     schemas = [tool_schema(name) for name in case.tools()]
     trace, generated = [], []
     model_seconds = tool_seconds = 0.0
@@ -122,6 +127,7 @@ def main():
     p.add_argument("--model", required=True)
     p.add_argument("--image", required=True)
     p.add_argument("--layouts", type=int, default=1, choices=(1, 4))
+    p.add_argument("--guided", action="store_true", help="Prompt-guided tool selection diagnostic")
     args = p.parse_args()
     import os
     from pathlib import Path
@@ -147,6 +153,7 @@ def main():
                       "model_sha256": MODEL_SHA256, "dtype": "bfloat16", "decoding": "greedy",
                       "load_seconds": load_seconds, "gpu": torch.cuda.get_device_name(0),
                       "image_sha256": sha256_file(args.image),
+                      "tool_scaffold": "prompt_guided" if args.guided else "plain",
                       "image_scope": "previously exposed historical scene; language pilot only"},
                      ensure_ascii=True), flush=True)
     for index in range(args.layouts):
@@ -155,7 +162,7 @@ def main():
                 case = make_case(family, index, variant)
                 for strong in (False, True):
                     with contextlib.redirect_stdout(sys.stderr):
-                        result = run_case(case, strong, image, processor, model, torch)
+                        result = run_case(case, strong, image, processor, model, torch, guided=args.guided)
                     result["record_type"] = "generation"
                     print(json.dumps(result, ensure_ascii=True), flush=True)
 
