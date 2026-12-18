@@ -194,3 +194,11 @@ The S2 bundlers verify the recorded capture and source hashes. Replay S2 using t
 ~~~
 
 The manual labels are bound to the exact recorded S2 bytes. New generations require new review. None of these commands runs the 7B policy.
+
+## OpenPI fallback metadata audit
+
+With the project Python path configured, compare the public object metadata or inspect an authorized local root using the [read-only audit](OPENPI_FALLBACK_AUDIT.md). No model data is downloaded by this command.
+
+~~~text
+python -B -m acaa_goal03.openpi_checkpoint_audit --lock research/goal03_language/openpi_pi05_libero_lock.json --check-upstream
+~~~

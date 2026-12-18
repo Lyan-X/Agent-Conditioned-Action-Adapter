@@ -79,3 +79,7 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 最终工程复核
 
 全量测试运行 179 项，178 项通过，1 项跳过。较早的 [Goal 03 专项测试](runs/g03_20261219_final_fulltest_002.log)只覆盖 111 项。完整结果见[全量日志](runs/g03_20261219_final_fulltest_003.log)。[配对研究报告](PAIRED_CONTEXT_REPORT.md)记录了真实 S2、特权物理对照和局限。完整 Goal 仍未通过验收。
+
+## 2026-12-19 备用模型资源复核
+
+[官方 OpenPI 清单与现有缓存审计](OPENPI_FALLBACK_AUDIT.md)确认 π0.5-LIBERO 需 12,439,085,481 字节。授权项目内未找到匹配的检查点对象。按上一轮预留后余量计算，至少还需约 11.57 GiB，未计环境和输出。主模型锁保持不变。原生 S1 闭环仍未运行，整体状态仍为 **PARTIAL / BLOCKED**。

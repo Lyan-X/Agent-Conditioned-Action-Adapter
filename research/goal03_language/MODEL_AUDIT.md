@@ -21,3 +21,7 @@ The [official source](https://github.com/roboterax/Fast-RUA/tree/51f1db0f397e14f
 ## Native Fast-RUA execution boundary
 
 The pinned [native episode runner](https://github.com/roboterax/Fast-RUA/blob/51f1db0f397e14f58b8ea71bb647a7cfe8ed28bd/harness/src/rua_harness/runtime/episode.py) and [LIBERO proxy](https://github.com/roboterax/Fast-RUA/blob/51f1db0f397e14f58b8ea71bb647a7cfe8ed28bd/harness/src/rua_harness/benches/libero/proxy.py) execute code-as-action through a robot proxy with a finish mechanism. The Goal 03 language scaffold instead dispatches bounded lookup functions and a text-only submission function. It does not run the official robot proxy or allow generated motor commands. This is a constructed S2-to-S1 interface. Its prompted tool names are part of the measured condition. The distinction limits claims about native Fast-RUA performance.
+
+## OpenPI checkpoint availability
+
+The [fallback metadata and inventory audit](OPENPI_FALLBACK_AUDIT.md) identifies 12,439,085,481 bytes across 16 objects. No matching large object was found in the authorized project scope. No alternative model was deployed.

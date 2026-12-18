@@ -1,0 +1,17 @@
+{
+  "observed_utc": "2026-12-18T23:46:25.145266+00:00",
+  "project_bytes": 18303338418,
+  "filesystem_free_bytes": 33681408,
+  "large_size_candidates": 0,
+  "inventory": {
+    "regular_files_seen": 36197,
+    "size_candidates": 38,
+    "files_hashed": 38,
+    "errors": 0,
+    "symlinks_skipped": 4,
+    "other_filesystems_skipped": 0,
+    "matches": []
+  },
+  "scope": "Authorized original project only, regular files and Git LFS objects on same filesystem, no symlinks",
+  "lock_sha256": "326b3b399012dc448e06ed896e8c956e3faef8fb9bd6f2b9acf3910ab8adb564"
+}
