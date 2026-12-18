@@ -36,3 +36,7 @@ GPU availability had changed again. No Goal 03 processes were found after the jo
 The two project sizes remained 18,303,338,418 and 1,964,042,888 bytes. The server filesystem had 517,148,672 bytes free at this observation. The prior reservation of 1,190,000,000 bytes leaves 17,455,174 bytes under the project ceiling. The full locked checkpoint requires 15,454,700,101 bytes, so the minimum additional project quota is 15,437,244,927 bytes, approximately 14.38 GiB. Environment, output, and concurrent growth are additional. This is a requested lower bound and no new capacity was allocated.
 
 Two official component files totaling 369,517,930 bytes were downloaded and verified on local D: only. They do not include the backbone. A later local snapshot reported 291,319,808 bytes free. No full checkpoint staging or server write was performed. Disk space and GPU availability must be checked again before deployment. The earlier GPU-hour figures remain unmeasured planning scenarios.
+
+## 2026-12-18 after the S2 ID pilot
+
+The read-only post-run snapshot showed unchanged project sizes of 18,303,338,418 and 1,964,042,888 bytes. The server filesystem had 500,723,712 bytes free. The used GPU was back to 18 MiB and 0% utilization. The pilot recorded 300.99 seconds of model generation and 5.556 seconds of loading. These exclude other overhead. No storage allocation changed. The minimum additional quota for the full checkpoint remains 15,437,244,927 bytes before environment and outputs. See [the S2 pilot](S2_ID_GRID_REPORT.md).

@@ -28,3 +28,5 @@ Status remains partial. The official OpenVLA rollouts have not run. The local CP
 - [Recorded telemetry videos](videos/manifest.json)
 
 - [Official OFT CPU component and integration audit](OFT_CPU_AUDIT.md)
+
+- [Fixed-scene S2 tool-ID pilot](S2_ID_GRID_REPORT.md)

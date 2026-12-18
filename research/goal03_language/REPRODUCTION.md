@@ -111,3 +111,7 @@ The manual reviews are tied to exact recorded source bytes. Their labels are pos
 ## OpenVLA-OFT CPU audit
 
 See [the CPU audit](OFT_CPU_AUDIT.md) for the isolated environment, locked downloads and commands. These checks do not run the full 7B backbone or a robot rollout.
+
+## S2 tool-ID remapping
+
+See [the fixed-scene pilot](S2_ID_GRID_REPORT.md) for source verification, the SSH launcher and offline review commands.

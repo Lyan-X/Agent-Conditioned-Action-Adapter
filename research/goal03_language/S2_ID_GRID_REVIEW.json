@@ -1,0 +1,828 @@
+{
+  "complete": true,
+  "counts": {
+    "3300461/G": {
+      "attempts": 6,
+      "completed": 6,
+      "linked": 4,
+      "tool_errors": 2
+    },
+    "3300461/G+": {
+      "attempts": 6,
+      "completed": 6,
+      "linked": 2,
+      "tool_errors": 4
+    },
+    "3300462/G": {
+      "attempts": 6,
+      "completed": 6,
+      "linked": 4,
+      "tool_errors": 2
+    },
+    "3300462/G+": {
+      "attempts": 6,
+      "completed": 6,
+      "linked": 2,
+      "tool_errors": 4
+    },
+    "3300463/G": {
+      "attempts": 6,
+      "completed": 6,
+      "linked": 4,
+      "tool_errors": 2
+    },
+    "3300463/G+": {
+      "attempts": 6,
+      "completed": 6,
+      "linked": 2,
+      "tool_errors": 4
+    },
+    "3300464/G": {
+      "attempts": 6,
+      "completed": 6,
+      "linked": 4,
+      "tool_errors": 2
+    },
+    "3300464/G+": {
+      "attempts": 6,
+      "completed": 6,
+      "linked": 2,
+      "tool_errors": 4
+    },
+    "all/G": {
+      "attempts": 24,
+      "completed": 24,
+      "linked": 16,
+      "tool_errors": 8
+    },
+    "all/G+": {
+      "attempts": 24,
+      "completed": 24,
+      "linked": 8,
+      "tool_errors": 16
+    },
+    "drawer/G": {
+      "attempts": 8,
+      "completed": 8,
+      "linked": 8,
+      "tool_errors": 0
+    },
+    "drawer/G+": {
+      "attempts": 8,
+      "completed": 8,
+      "linked": 8,
+      "tool_errors": 0
+    },
+    "pick/G": {
+      "attempts": 8,
+      "completed": 8,
+      "linked": 8,
+      "tool_errors": 0
+    },
+    "pick/G+": {
+      "attempts": 8,
+      "completed": 8,
+      "linked": 0,
+      "tool_errors": 8
+    },
+    "push/G": {
+      "attempts": 8,
+      "completed": 8,
+      "linked": 0,
+      "tool_errors": 8
+    },
+    "push/G+": {
+      "attempts": 8,
+      "completed": 8,
+      "linked": 0,
+      "tool_errors": 8
+    }
+  },
+  "expected": 48,
+  "missing": [],
+  "observed": 48,
+  "records": [
+    {
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 6.3726321761496365,
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the plate.",
+      "tool_errors": 0,
+      "tool_seconds": 2.428400330245495e-05
+    },
+    {
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 8.107514360919595,
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the plate.",
+      "tool_errors": 1,
+      "tool_seconds": 3.5384087823331356e-05
+    },
+    {
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.750129800988361,
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "status": "completed",
+      "text": "Place the black bowl on the cookie box.",
+      "tool_errors": 0,
+      "tool_seconds": 2.0749983377754688e-05
+    },
+    {
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 6.610188748105429,
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "status": "completed",
+      "text": "Place the black bowl on the cookie box.",
+      "tool_errors": 1,
+      "tool_seconds": 3.345485311001539e-05
+    },
+    {
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.365087381913327,
+      "reference": "Open the middle drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.3948028683662415e-05
+    },
+    {
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "linked": true,
+      "model_seconds": 5.390341579914093,
+      "reference": "Open the middle drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.0929030142724514e-05
+    },
+    {
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.362637444050051,
+      "reference": "Open the top drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.0944862626492977e-05
+    },
+    {
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "linked": true,
+      "model_seconds": 5.380928458995186,
+      "reference": "Open the top drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.3077940568327904e-05
+    },
+    {
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G"
+      ],
+      "linked": false,
+      "model_seconds": 7.017461011069827,
+      "reference": "Push the plate to the region in front of the stove.",
+      "status": "completed",
+      "text": "Move the plate to the region in front of the stove.",
+      "tool_errors": 1,
+      "tool_seconds": 2.872187178581953e-05
+    },
+    {
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 7.186276688007638,
+      "reference": "Push the plate to the region in front of the stove.",
+      "status": "completed",
+      "text": "Move the plate to the region in front of the stove.",
+      "tool_errors": 1,
+      "tool_seconds": 2.8096139430999756e-05
+    },
+    {
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G"
+      ],
+      "linked": false,
+      "model_seconds": 6.900210447143763,
+      "reference": "Push the plate to the alternate marked region.",
+      "status": "completed",
+      "text": "Push the plate to the alternate marked region.",
+      "tool_errors": 1,
+      "tool_seconds": 2.778798807412386e-05
+    },
+    {
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 7.078987738117576,
+      "reference": "Push the plate to the alternate marked region.",
+      "status": "completed",
+      "text": "Push the plate to the alternate marked region.",
+      "tool_errors": 1,
+      "tool_seconds": 2.800184302031994e-05
+    },
+    {
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.497288567945361,
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the plate.",
+      "tool_errors": 0,
+      "tool_seconds": 2.1467916667461395e-05
+    },
+    {
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 6.791648319223896,
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the plate.",
+      "tool_errors": 1,
+      "tool_seconds": 3.46871092915535e-05
+    },
+    {
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.412886158912443,
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "status": "completed",
+      "text": "Place the black bowl on the marked table region.",
+      "tool_errors": 0,
+      "tool_seconds": 2.3175030946731567e-05
+    },
+    {
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 6.6770033929497,
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "status": "completed",
+      "text": "Place the black bowl on the marked table region.",
+      "tool_errors": 1,
+      "tool_seconds": 2.8582988306879997e-05
+    },
+    {
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.503328419988975,
+      "reference": "Open the middle drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.1818093955516815e-05
+    },
+    {
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "linked": true,
+      "model_seconds": 5.392112719942816,
+      "reference": "Open the middle drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 3.725104033946991e-05
+    },
+    {
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.366447209962644,
+      "reference": "Open the top drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.066895831376314e-05
+    },
+    {
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "linked": true,
+      "model_seconds": 5.379915617988445,
+      "reference": "Open the top drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.3397966288030148e-05
+    },
+    {
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G"
+      ],
+      "linked": false,
+      "model_seconds": 7.022949696984142,
+      "reference": "Push the plate to the region in front of the stove.",
+      "status": "completed",
+      "text": "Move the plate to the region in front of the stove.",
+      "tool_errors": 1,
+      "tool_seconds": 2.9638875275850296e-05
+    },
+    {
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 7.195588318165392,
+      "reference": "Push the plate to the region in front of the stove.",
+      "status": "completed",
+      "text": "Move the plate to the region in front of the stove.",
+      "tool_errors": 1,
+      "tool_seconds": 2.904096618294716e-05
+    },
+    {
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G"
+      ],
+      "linked": false,
+      "model_seconds": 6.914112103171647,
+      "reference": "Push the plate to the alternate marked region.",
+      "status": "completed",
+      "text": "Push the plate to the alternate marked region.",
+      "tool_errors": 1,
+      "tool_seconds": 2.814806066453457e-05
+    },
+    {
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 7.103106435039081,
+      "reference": "Push the plate to the alternate marked region.",
+      "status": "completed",
+      "text": "Push the plate to the alternate marked region.",
+      "tool_errors": 1,
+      "tool_seconds": 2.8450973331928253e-05
+    },
+    {
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.494009945075959,
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the plate.",
+      "tool_errors": 0,
+      "tool_seconds": 2.0810053683817387e-05
+    },
+    {
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 6.741707133827731,
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the plate.",
+      "tool_errors": 1,
+      "tool_seconds": 2.8233160264790058e-05
+    },
+    {
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.368641856010072,
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "status": "completed",
+      "text": "Place the black bowl on the cookie box.",
+      "tool_errors": 0,
+      "tool_seconds": 2.198689617216587e-05
+    },
+    {
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 6.81760862225201,
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the marked table region.",
+      "tool_errors": 1,
+      "tool_seconds": 2.85410787910223e-05
+    },
+    {
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.3799900989979506,
+      "reference": "Open the middle drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.2777006961405277e-05
+    },
+    {
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "linked": true,
+      "model_seconds": 5.3996316029224545,
+      "reference": "Open the middle drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.112588845193386e-05
+    },
+    {
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.336111805168912,
+      "reference": "Open the top drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.1048937924206257e-05
+    },
+    {
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "linked": true,
+      "model_seconds": 5.387904055067338,
+      "reference": "Open the top drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.0563951693475246e-05
+    },
+    {
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G"
+      ],
+      "linked": false,
+      "model_seconds": 7.034079539123923,
+      "reference": "Push the plate to the region in front of the stove.",
+      "status": "completed",
+      "text": "Move the plate to the region in front of the stove.",
+      "tool_errors": 1,
+      "tool_seconds": 2.8749927878379822e-05
+    },
+    {
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 7.2193745949771255,
+      "reference": "Push the plate to the region in front of the stove.",
+      "status": "completed",
+      "text": "Move the plate to the region in front of the stove.",
+      "tool_errors": 1,
+      "tool_seconds": 2.936599776148796e-05
+    },
+    {
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G"
+      ],
+      "linked": false,
+      "model_seconds": 6.953444160986692,
+      "reference": "Push the plate to the alternate marked region.",
+      "status": "completed",
+      "text": "Push the plate to the alternate marked region.",
+      "tool_errors": 1,
+      "tool_seconds": 2.867903094738722e-05
+    },
+    {
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 8.107687777839601,
+      "reference": "Push the plate to the alternate marked region.",
+      "status": "completed",
+      "text": "Push the plate to the alternate marked region.",
+      "tool_errors": 1,
+      "tool_seconds": 3.099197056144476e-05
+    },
+    {
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.539899461087771,
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the plate.",
+      "tool_errors": 0,
+      "tool_seconds": 2.1252082660794258e-05
+    },
+    {
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 6.817496784962714,
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the plate.",
+      "tool_errors": 1,
+      "tool_seconds": 2.8960988856852055e-05
+    },
+    {
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.429357396089472,
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "status": "completed",
+      "text": "Place the black bowl on the cookie box.",
+      "tool_errors": 0,
+      "tool_seconds": 2.118595875799656e-05
+    },
+    {
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 6.8769280820852146,
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "status": "completed",
+      "text": "Move the black bowl on the cookie box to the marked table region.",
+      "tool_errors": 1,
+      "tool_seconds": 2.784188836812973e-05
+    },
+    {
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.422292438917793,
+      "reference": "Open the middle drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.2026943042874336e-05
+    },
+    {
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "linked": true,
+      "model_seconds": 5.4270381280221045,
+      "reference": "Open the middle drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.1834042854607105e-05
+    },
+    {
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G"
+      ],
+      "linked": true,
+      "model_seconds": 5.431690810015425,
+      "reference": "Open the top drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.3031956516206264e-05
+    },
+    {
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "linked": true,
+      "model_seconds": 5.507639015093446,
+      "reference": "Open the top drawer of the wooden cabinet.",
+      "status": "completed",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tool_errors": 0,
+      "tool_seconds": 2.1796906366944313e-05
+    },
+    {
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G"
+      ],
+      "linked": false,
+      "model_seconds": 7.112320344080217,
+      "reference": "Push the plate to the region in front of the stove.",
+      "status": "completed",
+      "text": "Move the plate to the region in front of the stove.",
+      "tool_errors": 1,
+      "tool_seconds": 3.020802978426218e-05
+    },
+    {
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 7.256194900954142,
+      "reference": "Push the plate to the region in front of the stove.",
+      "status": "completed",
+      "text": "Move the plate to the region in front of the stove.",
+      "tool_errors": 1,
+      "tool_seconds": 3.028812352567911e-05
+    },
+    {
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G"
+      ],
+      "linked": false,
+      "model_seconds": 6.98558195005171,
+      "reference": "Push the plate to the alternate marked region.",
+      "status": "completed",
+      "text": "Push the plate to the alternate marked region.",
+      "tool_errors": 1,
+      "tool_seconds": 3.058486618101597e-05
+    },
+    {
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G+"
+      ],
+      "linked": false,
+      "model_seconds": 7.16586428694427,
+      "reference": "Push the plate to the alternate marked region.",
+      "status": "completed",
+      "text": "Push the plate to the alternate marked region.",
+      "tool_errors": 1,
+      "tool_seconds": 3.0127004720270634e-05
+    }
+  ],
+  "scope": "Fixed-frame C3 ID remapping; repeated physical scenes. No S1 outcomes.",
+  "source_sha256": "94ea8f36f9f2bcd8e39ab024ca080cfe7f2d4f90f365b61eb70719119cfe5281"
+}

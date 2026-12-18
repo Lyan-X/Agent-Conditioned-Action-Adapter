@@ -1,0 +1,738 @@
+{
+  "counts": {
+    "3300461/G": {
+      "F": 1,
+      "P": 5,
+      "attempts": 6,
+      "complete_and_strict_linked": 3,
+      "recovered_linked": 6,
+      "strict_linked": 4,
+      "tool_errors": 2
+    },
+    "3300461/G+": {
+      "F": 1,
+      "P": 5,
+      "attempts": 6,
+      "complete_and_strict_linked": 2,
+      "recovered_linked": 6,
+      "strict_linked": 2,
+      "tool_errors": 4
+    },
+    "3300462/G": {
+      "A": 1,
+      "P": 5,
+      "attempts": 6,
+      "complete_and_strict_linked": 3,
+      "recovered_linked": 6,
+      "strict_linked": 4,
+      "tool_errors": 2
+    },
+    "3300462/G+": {
+      "A": 1,
+      "P": 5,
+      "attempts": 6,
+      "complete_and_strict_linked": 2,
+      "recovered_linked": 6,
+      "strict_linked": 2,
+      "tool_errors": 4
+    },
+    "3300463/G": {
+      "F": 1,
+      "P": 5,
+      "attempts": 6,
+      "complete_and_strict_linked": 3,
+      "recovered_linked": 6,
+      "strict_linked": 4,
+      "tool_errors": 2
+    },
+    "3300463/G+": {
+      "P": 6,
+      "attempts": 6,
+      "complete_and_strict_linked": 2,
+      "recovered_linked": 6,
+      "strict_linked": 2,
+      "tool_errors": 4
+    },
+    "3300464/G": {
+      "F": 1,
+      "P": 5,
+      "attempts": 6,
+      "complete_and_strict_linked": 3,
+      "recovered_linked": 6,
+      "strict_linked": 4,
+      "tool_errors": 2
+    },
+    "3300464/G+": {
+      "P": 6,
+      "attempts": 6,
+      "complete_and_strict_linked": 2,
+      "recovered_linked": 6,
+      "strict_linked": 2,
+      "tool_errors": 4
+    },
+    "all/G": {
+      "A": 1,
+      "F": 3,
+      "P": 20,
+      "attempts": 24,
+      "complete_and_strict_linked": 12,
+      "recovered_linked": 24,
+      "strict_linked": 16,
+      "tool_errors": 8
+    },
+    "all/G+": {
+      "A": 1,
+      "F": 1,
+      "P": 22,
+      "attempts": 24,
+      "complete_and_strict_linked": 8,
+      "recovered_linked": 24,
+      "strict_linked": 8,
+      "tool_errors": 16
+    },
+    "drawer/G": {
+      "P": 8,
+      "attempts": 8,
+      "complete_and_strict_linked": 8,
+      "recovered_linked": 8,
+      "strict_linked": 8,
+      "tool_errors": 0
+    },
+    "drawer/G+": {
+      "P": 8,
+      "attempts": 8,
+      "complete_and_strict_linked": 8,
+      "recovered_linked": 8,
+      "strict_linked": 8,
+      "tool_errors": 0
+    },
+    "pick/G": {
+      "A": 1,
+      "F": 3,
+      "P": 4,
+      "attempts": 8,
+      "complete_and_strict_linked": 4,
+      "recovered_linked": 8,
+      "strict_linked": 8,
+      "tool_errors": 0
+    },
+    "pick/G+": {
+      "A": 1,
+      "F": 1,
+      "P": 6,
+      "attempts": 8,
+      "complete_and_strict_linked": 0,
+      "recovered_linked": 8,
+      "strict_linked": 0,
+      "tool_errors": 8
+    },
+    "push/G": {
+      "P": 8,
+      "attempts": 8,
+      "complete_and_strict_linked": 0,
+      "recovered_linked": 8,
+      "strict_linked": 0,
+      "tool_errors": 8
+    },
+    "push/G+": {
+      "P": 8,
+      "attempts": 8,
+      "complete_and_strict_linked": 0,
+      "recovered_linked": 8,
+      "strict_linked": 0,
+      "tool_errors": 8
+    }
+  },
+  "paired_transitions": {
+    "semantic/A->A": 1,
+    "semantic/F->F": 1,
+    "semantic/F->P": 2,
+    "semantic/P->P": 20,
+    "strict/False->False": 8,
+    "strict/True->False": 8,
+    "strict/True->True": 8
+  },
+  "records": [
+    {
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the plate destination.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the plate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "reason": "Uses the source location as the destination.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "reason": "Uses the source location as the destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested middle drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested middle drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested top drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested top drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Names the plate and stove-front destination, using the prior rubric.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Names the plate and stove-front destination, using the prior rubric.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Names the plate and alternate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Names the plate and alternate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the plate destination.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the plate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "A",
+      "reason": "The destination is given, but the source bowl is ambiguous.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "A",
+      "reason": "The destination is given, but the source bowl is ambiguous.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested middle drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested middle drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested top drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested top drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Names the plate and stove-front destination, using the prior rubric.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Names the plate and stove-front destination, using the prior rubric.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Names the plate and alternate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Names the plate and alternate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the plate destination.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the plate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "reason": "Uses the source location as the destination.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the updated destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested middle drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested middle drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested top drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested top drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Names the plate and stove-front destination, using the prior rubric.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Names the plate and stove-front destination, using the prior rubric.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Names the plate and alternate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Names the plate and alternate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the plate destination.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the plate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "reason": "Uses the source location as the destination.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the source bowl and the updated destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested middle drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested middle drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested top drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Identifies the requested top drawer.",
+      "recovered_linked": true,
+      "strict_linked": true
+    },
+    {
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Names the plate and stove-front destination, using the prior rubric.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Names the plate and stove-front destination, using the prior rubric.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "reason": "Names the plate and alternate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    },
+    {
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "reason": "Names the plate and alternate destination.",
+      "recovered_linked": true,
+      "strict_linked": false
+    }
+  ],
+  "recovered_linked": "Correct lookup chain after removing error calls, an exploratory measure",
+  "rubric": "P complete, A ambiguous, F incorrect",
+  "scope": "Post-hoc text labels on repeated fixed frames. No independent scene or S1 outcomes.",
+  "source_sha256": "94ea8f36f9f2bcd8e39ab024ca080cfe7f2d4f90f365b61eb70719119cfe5281",
+  "strict_linked": "Exact ordered valid lookups with correct argument propagation and no errors"
+}
