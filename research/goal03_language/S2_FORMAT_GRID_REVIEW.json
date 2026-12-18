@@ -1,0 +1,869 @@
+{
+  "baseline_sha256": "94ea8f36f9f2bcd8e39ab024ca080cfe7f2d4f90f365b61eb70719119cfe5281",
+  "counts": {
+    "all/G": {
+      "attempts": 24,
+      "baseline_linked": 16,
+      "baseline_tool_errors": 8,
+      "format_completed": 24,
+      "format_linked": 24,
+      "format_tool_errors": 0
+    },
+    "all/G+": {
+      "attempts": 24,
+      "baseline_linked": 8,
+      "baseline_tool_errors": 16,
+      "format_completed": 24,
+      "format_linked": 24,
+      "format_tool_errors": 0
+    },
+    "drawer/G": {
+      "attempts": 8,
+      "baseline_linked": 8,
+      "baseline_tool_errors": 0,
+      "format_completed": 8,
+      "format_linked": 8,
+      "format_tool_errors": 0
+    },
+    "drawer/G+": {
+      "attempts": 8,
+      "baseline_linked": 8,
+      "baseline_tool_errors": 0,
+      "format_completed": 8,
+      "format_linked": 8,
+      "format_tool_errors": 0
+    },
+    "pick/G": {
+      "attempts": 8,
+      "baseline_linked": 8,
+      "baseline_tool_errors": 0,
+      "format_completed": 8,
+      "format_linked": 8,
+      "format_tool_errors": 0
+    },
+    "pick/G+": {
+      "attempts": 8,
+      "baseline_linked": 0,
+      "baseline_tool_errors": 8,
+      "format_completed": 8,
+      "format_linked": 8,
+      "format_tool_errors": 0
+    },
+    "push/G": {
+      "attempts": 8,
+      "baseline_linked": 0,
+      "baseline_tool_errors": 8,
+      "format_completed": 8,
+      "format_linked": 8,
+      "format_tool_errors": 0
+    },
+    "push/G+": {
+      "attempts": 8,
+      "baseline_linked": 0,
+      "baseline_tool_errors": 8,
+      "format_completed": 8,
+      "format_linked": 8,
+      "format_tool_errors": 0
+    }
+  },
+  "format_sha256": "0518b49a94eb0230bdd1ca72ba79fccb111c14f7adfb9730f0279fd555585866",
+  "pairs": [
+    {
+      "baseline_linked": true,
+      "baseline_text": "Move the black bowl on the cookie box to the plate.",
+      "format_linked": true,
+      "format_model_seconds": 6.939741609967314,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the plate.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the black bowl on the cookie box to the plate.",
+      "format_linked": true,
+      "format_model_seconds": 5.025040235952474,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the plate.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G+"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Place the black bowl on the cookie box.",
+      "format_linked": true,
+      "format_model_seconds": 5.062491080025211,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the cookie box.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Place the black bowl on the cookie box.",
+      "format_linked": true,
+      "format_model_seconds": 5.043296001851559,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the cookie box.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G+"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the middle drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.037836639909074,
+      "format_status": "completed",
+      "format_text": "Open the middle drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G"
+      ],
+      "reference": "Open the middle drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the middle drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.053556840168312,
+      "format_status": "completed",
+      "format_text": "Open the middle drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "reference": "Open the middle drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the top drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.099032890866511,
+      "format_status": "completed",
+      "format_text": "Open the top drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G"
+      ],
+      "reference": "Open the top drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the top drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.0810696630505845,
+      "format_status": "completed",
+      "format_text": "Open the top drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "reference": "Open the top drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the plate to the region in front of the stove.",
+      "format_linked": true,
+      "format_model_seconds": 5.165580743923783,
+      "format_status": "completed",
+      "format_text": "Push the plate toward the region in front of the stove.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G"
+      ],
+      "reference": "Push the plate to the region in front of the stove."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the plate to the region in front of the stove.",
+      "format_linked": true,
+      "format_model_seconds": 5.13475319405552,
+      "format_status": "completed",
+      "format_text": "Push the plate toward the region in front of the stove.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G+"
+      ],
+      "reference": "Push the plate to the region in front of the stove."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Push the plate to the alternate marked region.",
+      "format_linked": true,
+      "format_model_seconds": 5.012412901967764,
+      "format_status": "completed",
+      "format_text": "Push the plate to the alternate marked region.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G"
+      ],
+      "reference": "Push the plate to the alternate marked region."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Push the plate to the alternate marked region.",
+      "format_linked": true,
+      "format_model_seconds": 5.031243636040017,
+      "format_status": "completed",
+      "format_text": "Push the plate to the alternate marked region.",
+      "format_tool_errors": 0,
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G+"
+      ],
+      "reference": "Push the plate to the alternate marked region."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Move the black bowl on the cookie box to the plate.",
+      "format_linked": true,
+      "format_model_seconds": 4.959300018963404,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the plate.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the black bowl on the cookie box to the plate.",
+      "format_linked": true,
+      "format_model_seconds": 4.956107049132697,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the plate.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G+"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Place the black bowl on the marked table region.",
+      "format_linked": true,
+      "format_model_seconds": 5.041810203110799,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the cookie box.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Place the black bowl on the marked table region.",
+      "format_linked": true,
+      "format_model_seconds": 5.133508953964338,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the cookie box.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G+"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the middle drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.004068549955264,
+      "format_status": "completed",
+      "format_text": "Open the middle drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G"
+      ],
+      "reference": "Open the middle drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the middle drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.022535808966495,
+      "format_status": "completed",
+      "format_text": "Open the middle drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "reference": "Open the middle drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the top drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.094211220159195,
+      "format_status": "completed",
+      "format_text": "Open the top drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G"
+      ],
+      "reference": "Open the top drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the top drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.0375130319735035,
+      "format_status": "completed",
+      "format_text": "Open the top drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "reference": "Open the top drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the plate to the region in front of the stove.",
+      "format_linked": true,
+      "format_model_seconds": 5.174508354044519,
+      "format_status": "completed",
+      "format_text": "Push the plate toward the region in front of the stove.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G"
+      ],
+      "reference": "Push the plate to the region in front of the stove."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the plate to the region in front of the stove.",
+      "format_linked": true,
+      "format_model_seconds": 5.1592891870532185,
+      "format_status": "completed",
+      "format_text": "Push the plate toward the region in front of the stove.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G+"
+      ],
+      "reference": "Push the plate to the region in front of the stove."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Push the plate to the alternate marked region.",
+      "format_linked": true,
+      "format_model_seconds": 5.067098433151841,
+      "format_status": "completed",
+      "format_text": "Push the plate to the alternate marked region.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G"
+      ],
+      "reference": "Push the plate to the alternate marked region."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Push the plate to the alternate marked region.",
+      "format_linked": true,
+      "format_model_seconds": 5.0812011290108785,
+      "format_status": "completed",
+      "format_text": "Push the plate to the alternate marked region.",
+      "format_tool_errors": 0,
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G+"
+      ],
+      "reference": "Push the plate to the alternate marked region."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Move the black bowl on the cookie box to the plate.",
+      "format_linked": true,
+      "format_model_seconds": 5.16774305398576,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the plate.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the black bowl on the cookie box to the plate.",
+      "format_linked": true,
+      "format_model_seconds": 5.031748441979289,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the plate.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G+"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Place the black bowl on the cookie box.",
+      "format_linked": true,
+      "format_model_seconds": 5.053275963058695,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the cookie box.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the black bowl on the cookie box to the marked table region.",
+      "format_linked": true,
+      "format_model_seconds": 5.051163276191801,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the cookie box.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G+"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the middle drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.050084921880625,
+      "format_status": "completed",
+      "format_text": "Open the middle drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G"
+      ],
+      "reference": "Open the middle drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the middle drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.066505274968222,
+      "format_status": "completed",
+      "format_text": "Open the middle drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "reference": "Open the middle drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the top drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.043974380125292,
+      "format_status": "completed",
+      "format_text": "Open the top drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G"
+      ],
+      "reference": "Open the top drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the top drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.020890470943414,
+      "format_status": "completed",
+      "format_text": "Open the top drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "reference": "Open the top drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the plate to the region in front of the stove.",
+      "format_linked": true,
+      "format_model_seconds": 5.140577245154418,
+      "format_status": "completed",
+      "format_text": "Push the plate toward the region in front of the stove.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G"
+      ],
+      "reference": "Push the plate to the region in front of the stove."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the plate to the region in front of the stove.",
+      "format_linked": true,
+      "format_model_seconds": 5.1210518080042675,
+      "format_status": "completed",
+      "format_text": "Push the plate toward the region in front of the stove.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G+"
+      ],
+      "reference": "Push the plate to the region in front of the stove."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Push the plate to the alternate marked region.",
+      "format_linked": true,
+      "format_model_seconds": 4.958241757005453,
+      "format_status": "completed",
+      "format_text": "Push the plate to the alternate marked region.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G"
+      ],
+      "reference": "Push the plate to the alternate marked region."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Push the plate to the alternate marked region.",
+      "format_linked": true,
+      "format_model_seconds": 5.015632658964023,
+      "format_status": "completed",
+      "format_text": "Push the plate to the alternate marked region.",
+      "format_tool_errors": 0,
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G+"
+      ],
+      "reference": "Push the plate to the alternate marked region."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Move the black bowl on the cookie box to the plate.",
+      "format_linked": true,
+      "format_model_seconds": 4.990226806025021,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the plate.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the black bowl on the cookie box to the plate.",
+      "format_linked": true,
+      "format_model_seconds": 5.011651986045763,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the plate.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G+"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Place the black bowl on the cookie box.",
+      "format_linked": true,
+      "format_model_seconds": 4.98113683599513,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the cookie box.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the black bowl on the cookie box to the marked table region.",
+      "format_linked": true,
+      "format_model_seconds": 5.053070171969011,
+      "format_status": "completed",
+      "format_text": "Place the black bowl on the cookie box.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G+"
+      ],
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the middle drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.036112530040555,
+      "format_status": "completed",
+      "format_text": "Open the middle drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G"
+      ],
+      "reference": "Open the middle drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the middle drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.024469004943967,
+      "format_status": "completed",
+      "format_text": "Open the middle drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "reference": "Open the middle drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the top drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 5.0355965598719195,
+      "format_status": "completed",
+      "format_text": "Open the top drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G"
+      ],
+      "reference": "Open the top drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": true,
+      "baseline_text": "Open the top drawer of the wooden cabinet.",
+      "format_linked": true,
+      "format_model_seconds": 4.971547054126859,
+      "format_status": "completed",
+      "format_text": "Open the top drawer of the wooden cabinet.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "reference": "Open the top drawer of the wooden cabinet."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the plate to the region in front of the stove.",
+      "format_linked": true,
+      "format_model_seconds": 5.106967827887274,
+      "format_status": "completed",
+      "format_text": "Push the plate toward the region in front of the stove.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G"
+      ],
+      "reference": "Push the plate to the region in front of the stove."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Move the plate to the region in front of the stove.",
+      "format_linked": true,
+      "format_model_seconds": 5.152840203838423,
+      "format_status": "completed",
+      "format_text": "Push the plate toward the region in front of the stove.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G+"
+      ],
+      "reference": "Push the plate to the region in front of the stove."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Push the plate to the alternate marked region.",
+      "format_linked": true,
+      "format_model_seconds": 5.04013545892667,
+      "format_status": "completed",
+      "format_text": "Push the plate to the alternate marked region.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G"
+      ],
+      "reference": "Push the plate to the alternate marked region."
+    },
+    {
+      "baseline_linked": false,
+      "baseline_text": "Push the plate to the alternate marked region.",
+      "format_linked": true,
+      "format_model_seconds": 5.0436881189234555,
+      "format_status": "completed",
+      "format_text": "Push the plate to the alternate marked region.",
+      "format_tool_errors": 0,
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G+"
+      ],
+      "reference": "Push the plate to the alternate marked region."
+    }
+  ],
+  "scope": "Paired, exploratory format hint on previously exposed frames and IDs. No S1 outcomes.",
+  "strict_transitions": {
+    "all/G": {
+      "False->True": 8,
+      "True->True": 16
+    },
+    "all/G+": {
+      "False->True": 16,
+      "True->True": 8
+    },
+    "drawer/G": {
+      "True->True": 8
+    },
+    "drawer/G+": {
+      "True->True": 8
+    },
+    "pick/G": {
+      "True->True": 8
+    },
+    "pick/G+": {
+      "False->True": 8
+    },
+    "push/G": {
+      "False->True": 8
+    },
+    "push/G+": {
+      "False->True": 8
+    }
+  }
+}

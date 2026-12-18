@@ -1,0 +1,325 @@
+{
+  "comparisons": [
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 3,
+      "stage2_task": 0
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 5,
+      "stage2_task": 0
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 6,
+      "stage2_task": 0
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 7,
+      "stage2_task": 0
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 9,
+      "stage2_task": 0
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 3,
+      "stage2_task": 1
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 5,
+      "stage2_task": 1
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 6,
+      "stage2_task": 1
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 7,
+      "stage2_task": 1
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 9,
+      "stage2_task": 1
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 3,
+      "stage2_task": 2
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 5,
+      "stage2_task": 2
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 6,
+      "stage2_task": 2
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 7,
+      "stage2_task": 2
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 9,
+      "stage2_task": 2
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 3,
+      "stage2_task": 8
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 5,
+      "stage2_task": 8
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 6,
+      "stage2_task": 8
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 7,
+      "stage2_task": 8
+    },
+    {
+      "equal_sections": [
+        "domain",
+        "regions",
+        "fixtures",
+        "objects"
+      ],
+      "goal03_task": 9,
+      "stage2_task": 8
+    }
+  ],
+  "goal03_tasks": [
+    3,
+    5,
+    6,
+    7,
+    9
+  ],
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "limitations": [
+    "Stage 2 public handoff lists these task indices. Its installed LIBERO revision is not independently verified here.",
+    "Shared templates or different init relations do not establish equality or independence of realized poses and images.",
+    "Goal 03 procedural diagnostics did not load official initial states. Full Stage 1, Stage 2, Residual and sealed exclusions remain unverified."
+  ],
+  "records": {
+    "0": {
+      "name": "pick_up_the_black_bowl_between_the_plate_and_the_ramekin_and_place_it_on_the_plate",
+      "physical_sha256": "457a17e49be94cb813a7b5101c80091b5f36b4de7101922f9e420957569f69ee",
+      "section_sha256": {
+        "domain": "f316cce87fc6a9cf543ea946116517a68d1d350f46badb8aaf165a4f84c8b35a",
+        "fixtures": "d5ebe156e6f1ff212d9ce20cb4d22ea17436a352c4075c64b92ec9178b2d2b05",
+        "init": "910cf0382fad11085046f02659010f707c75a6deaac36bc18192468104ea8043",
+        "objects": "d18e445e820a98c857a1f364fededcd813cdd1c4c63fae4b0b3419f500236e2a",
+        "regions": "b68e684f851fb644feda3aa6b6f94cccb27ed38d5262220e1fd8dd25a9498962"
+      }
+    },
+    "1": {
+      "name": "pick_up_the_black_bowl_next_to_the_ramekin_and_place_it_on_the_plate",
+      "physical_sha256": "c0aa663a908a48ee8049e341785f96448d6eebbf2eed98879098a8b6de87df19",
+      "section_sha256": {
+        "domain": "f316cce87fc6a9cf543ea946116517a68d1d350f46badb8aaf165a4f84c8b35a",
+        "fixtures": "d5ebe156e6f1ff212d9ce20cb4d22ea17436a352c4075c64b92ec9178b2d2b05",
+        "init": "d6c48f3fda23e2f8644c14957e1fe3a10963bf5dc069dabd535b09378dfa9647",
+        "objects": "d18e445e820a98c857a1f364fededcd813cdd1c4c63fae4b0b3419f500236e2a",
+        "regions": "b68e684f851fb644feda3aa6b6f94cccb27ed38d5262220e1fd8dd25a9498962"
+      }
+    },
+    "2": {
+      "name": "pick_up_the_black_bowl_from_table_center_and_place_it_on_the_plate",
+      "physical_sha256": "160020dbce8305e7e64f4a7d918983bdd3f32f83c7eae261f6ac4a906c69b92b",
+      "section_sha256": {
+        "domain": "f316cce87fc6a9cf543ea946116517a68d1d350f46badb8aaf165a4f84c8b35a",
+        "fixtures": "d5ebe156e6f1ff212d9ce20cb4d22ea17436a352c4075c64b92ec9178b2d2b05",
+        "init": "01864065865739814d3d3ff7b3d2057a46976218dcace5abccc09b6d16eed5d2",
+        "objects": "d18e445e820a98c857a1f364fededcd813cdd1c4c63fae4b0b3419f500236e2a",
+        "regions": "b68e684f851fb644feda3aa6b6f94cccb27ed38d5262220e1fd8dd25a9498962"
+      }
+    },
+    "3": {
+      "name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "physical_sha256": "f1c51236e6086c0c6fbe7dbf484f8575ce2146a003b0dc3144bc40031ce0d2b6",
+      "section_sha256": {
+        "domain": "f316cce87fc6a9cf543ea946116517a68d1d350f46badb8aaf165a4f84c8b35a",
+        "fixtures": "d5ebe156e6f1ff212d9ce20cb4d22ea17436a352c4075c64b92ec9178b2d2b05",
+        "init": "23b341fc7808aa992b69e259e1b25d6a7d22733bdee0ad961e77be5f923609da",
+        "objects": "d18e445e820a98c857a1f364fededcd813cdd1c4c63fae4b0b3419f500236e2a",
+        "regions": "b68e684f851fb644feda3aa6b6f94cccb27ed38d5262220e1fd8dd25a9498962"
+      }
+    },
+    "5": {
+      "name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "physical_sha256": "799ce3c45f928f3e4db7f8910b5f3e46d430c6523f627a43953d4eae252d10ad",
+      "section_sha256": {
+        "domain": "f316cce87fc6a9cf543ea946116517a68d1d350f46badb8aaf165a4f84c8b35a",
+        "fixtures": "d5ebe156e6f1ff212d9ce20cb4d22ea17436a352c4075c64b92ec9178b2d2b05",
+        "init": "62de76c89a0740658bcd16cacc3ef1c10c4025153abd5556a6e3a8c785f283d5",
+        "objects": "d18e445e820a98c857a1f364fededcd813cdd1c4c63fae4b0b3419f500236e2a",
+        "regions": "b68e684f851fb644feda3aa6b6f94cccb27ed38d5262220e1fd8dd25a9498962"
+      }
+    },
+    "6": {
+      "name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "physical_sha256": "a743034a89ab7b401ba42113f41255c9f6565cd2142c4403eed636720140a65e",
+      "section_sha256": {
+        "domain": "f316cce87fc6a9cf543ea946116517a68d1d350f46badb8aaf165a4f84c8b35a",
+        "fixtures": "d5ebe156e6f1ff212d9ce20cb4d22ea17436a352c4075c64b92ec9178b2d2b05",
+        "init": "7b81c1aae9b87e974836ee5e1c42cce3e3e52141cc9bfcb16fa8d2286d194f37",
+        "objects": "d18e445e820a98c857a1f364fededcd813cdd1c4c63fae4b0b3419f500236e2a",
+        "regions": "b68e684f851fb644feda3aa6b6f94cccb27ed38d5262220e1fd8dd25a9498962"
+      }
+    },
+    "7": {
+      "name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "physical_sha256": "131be669b67275774f84106aac9c8f78b392d78707a93bc81b12633b627881bd",
+      "section_sha256": {
+        "domain": "f316cce87fc6a9cf543ea946116517a68d1d350f46badb8aaf165a4f84c8b35a",
+        "fixtures": "d5ebe156e6f1ff212d9ce20cb4d22ea17436a352c4075c64b92ec9178b2d2b05",
+        "init": "3a73c046e9cf96ddb544093727fec90bfd22a35cd0fc2ff6a2767aef5d1bd0a7",
+        "objects": "d18e445e820a98c857a1f364fededcd813cdd1c4c63fae4b0b3419f500236e2a",
+        "regions": "b68e684f851fb644feda3aa6b6f94cccb27ed38d5262220e1fd8dd25a9498962"
+      }
+    },
+    "8": {
+      "name": "pick_up_the_black_bowl_next_to_the_plate_and_place_it_on_the_plate",
+      "physical_sha256": "d4e76482ca77398a47cbc33f82c9e956875824de7cc0b7f42e134fc44c62160d",
+      "section_sha256": {
+        "domain": "f316cce87fc6a9cf543ea946116517a68d1d350f46badb8aaf165a4f84c8b35a",
+        "fixtures": "d5ebe156e6f1ff212d9ce20cb4d22ea17436a352c4075c64b92ec9178b2d2b05",
+        "init": "93dbd4504414d34203dfe6648cbcc22316cc473e85586e2619310117c17b4560",
+        "objects": "d18e445e820a98c857a1f364fededcd813cdd1c4c63fae4b0b3419f500236e2a",
+        "regions": "b68e684f851fb644feda3aa6b6f94cccb27ed38d5262220e1fd8dd25a9498962"
+      }
+    },
+    "9": {
+      "name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "physical_sha256": "56d369b789a2c074e250422c7a891bb9c5184ca364402d0f908e1479f484df1b",
+      "section_sha256": {
+        "domain": "f316cce87fc6a9cf543ea946116517a68d1d350f46badb8aaf165a4f84c8b35a",
+        "fixtures": "d5ebe156e6f1ff212d9ce20cb4d22ea17436a352c4075c64b92ec9178b2d2b05",
+        "init": "248db384a572e8304a278c8614fb93d74c2bdc8b88291233a1a1a01cf2258935",
+        "objects": "d18e445e820a98c857a1f364fededcd813cdd1c4c63fae4b0b3419f500236e2a",
+        "regions": "b68e684f851fb644feda3aa6b6f94cccb27ed38d5262220e1fd8dd25a9498962"
+      }
+    }
+  },
+  "scope": "Public BDDL templates only; no official initial states or private inventories opened.",
+  "stage2_tasks": [
+    0,
+    1,
+    2,
+    8
+  ]
+}

@@ -139,3 +139,7 @@ No project-wide license has been selected pending confirmation of licensing auth
 ## Acknowledgments
 
 The experiments use Fast-RUA and LIBERO. Related methods are credited in the [literature review](research/RELATED_WORK.md) and [paper bibliography](paper/references.bib).
+
+## Goal 03 · Independent language baseline
+
+The [local Goal 03 study](research/goal03_language/README.md) uses OpenVLA-OFT and Fast-RUA. Its [acceptance report](research/goal03_language/ACCEPTANCE.md) records partial evidence and the storage blocker. No pretrained OpenVLA closed-loop results are available.

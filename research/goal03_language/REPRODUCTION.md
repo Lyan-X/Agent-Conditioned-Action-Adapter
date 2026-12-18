@@ -115,3 +115,15 @@ See [the CPU audit](OFT_CPU_AUDIT.md) for the isolated environment, locked downl
 ## S2 tool-ID remapping
 
 See [the fixed-scene pilot](S2_ID_GRID_REPORT.md) for source verification, the SSH launcher and offline review commands.
+
+## Format guidance, scene templates and procedural loop
+
+Use fresh D: paths and the isolated environments described above. The format launcher performs a storage and GPU preflight and refuses to proceed if the budget guard fails.
+
+~~~powershell
+& $Python -B scripts/run_goal03_s2_format_grid.py --check-only
+& $Python -B -m acaa_goal03.skill_s2_format_review --baseline research/goal03_language/runs/g03_20261218_230200_s2_id_grid_001.jsonl --format research/goal03_language/runs/g03_20261218_232408_s2_format_grid_repeat.jsonl --protocol research/goal03_language/S2_FORMAT_GRID_PROTOCOL.json --output .tmp/goal03-format-review-new.json
+& $Python -B -m acaa_goal03.skill_s2_format_semantics --baseline research/goal03_language/runs/g03_20261218_230200_s2_id_grid_001.jsonl --format research/goal03_language/runs/g03_20261218_232408_s2_format_grid_repeat.jsonl --protocol research/goal03_language/S2_FORMAT_GRID_PROTOCOL.json --output .tmp/goal03-format-semantics-new.json
+~~~
+
+The [integration and scene audit](INTEGRATION_AND_SCENE_AUDIT.md) gives commands for the public BDDL comparison and procedural loop check. No official held-out states are required.

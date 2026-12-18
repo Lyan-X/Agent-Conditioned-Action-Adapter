@@ -40,3 +40,11 @@ Two official component files totaling 369,517,930 bytes were downloaded and veri
 ## 2026-12-18 after the S2 ID pilot
 
 The read-only post-run snapshot showed unchanged project sizes of 18,303,338,418 and 1,964,042,888 bytes. The server filesystem had 500,723,712 bytes free. The used GPU was back to 18 MiB and 0% utilization. The pilot recorded 300.99 seconds of model generation and 5.556 seconds of loading. These exclude other overhead. No storage allocation changed. The minimum additional quota for the full checkpoint remains 15,437,244,927 bytes before environment and outputs. See [the S2 pilot](S2_ID_GRID_REPORT.md).
+
+## 2026-12-18 latest read-only snapshot
+
+The budget guard uses apparent size as reported by `du -sb`. The two authorized projects remained 18,303,338,418 and 1,964,042,888 bytes. Their combined size was 20,267,381,306 bytes. With the prior 1,190,000,000-byte reservation, the 20 GiB ceiling leaves 17,455,174 bytes. Allocated filesystem blocks can differ and must not be substituted for the guard's accounting.
+
+The project filesystem had 52,961,280 bytes free at this observation. Free space is shared and can change. The locked inference files require 15,454,700,101 bytes. The minimum added project quota remains 15,437,244,927 bytes, about 14.38 GiB, with the prior reservation preserved. Physical capacity, environment, outputs and concurrent growth require separate headroom. No extra quota was allocated.
+
+The [format intervention](S2_FORMAT_GRID_REPORT.md) finished on the preflighted single GPU. Its later observed utilization was 0% with 18 MiB in use. No S1 peak VRAM, inference time or rollout success has been measured.

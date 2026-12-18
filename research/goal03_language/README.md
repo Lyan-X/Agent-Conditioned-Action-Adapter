@@ -30,3 +30,9 @@ Status remains partial. The official OpenVLA rollouts have not run. The local CP
 - [Official OFT CPU component and integration audit](OFT_CPU_AUDIT.md)
 
 - [Fixed-scene S2 tool-ID pilot](S2_ID_GRID_REPORT.md)
+
+## Latest verification
+
+[Stage report](REPORT.zh-CN.md) and [acceptance](ACCEPTANCE.md) remain **PARTIAL / BLOCKED**. The official 7B closed-loop evaluation has not run.
+
+[Tool-format intervention](S2_FORMAT_GRID_REPORT.md) · [Procedural loop and scene audit](INTEGRATION_AND_SCENE_AUDIT.md) · [Latest resource snapshot](RESOURCE_AUDIT.md)

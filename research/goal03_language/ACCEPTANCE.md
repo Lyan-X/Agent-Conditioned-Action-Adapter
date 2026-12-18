@@ -43,3 +43,11 @@
 ## 2026-12-18 多工具编号复测
 
 [预登记复测](S2_ID_GRID_REPORT.md)完成 48/48 条 Fast-RUA 输出。G 与 G+ 的语义完整率分别为 20/24、22/24，严格无错误工具链分别为 16/24、8/24。两组在排除错误调用后均恢复正确工具链 24/24。全部复用三张场景图，结果依赖同一场景，语义标签为事后审查。未进行 S1 闭环。
+
+## 2026-12-18 loop and context follow-up
+
+[Procedural loop integration](INTEGRATION_AND_SCENE_AUDIT.md) matched B0/B1 traces for a deterministic untrained policy in a real simulator. The resize was an OpenCV substitute. The official 7B policy and official initial states were not loaded. This is an engineering check only.
+
+[Format intervention](S2_FORMAT_GRID_REPORT.md) improved strict lookup chains from 24/48 to 48/48 while post-hoc complete text fell from 42/48 to 32/48. The same three images were reused. There are still zero OpenVLA closed-loop episodes and no measured G−T or G−C success differences.
+
+The [public template audit](SCENE_TEMPLATE_AUDIT.json) found shared objects and regions across all 20 compared task pairs. Independent realized scenes and full exclusions remain unverified. The overall conclusion remains **PARTIAL / BLOCKED**.

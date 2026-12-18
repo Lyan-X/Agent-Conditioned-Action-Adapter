@@ -1,0 +1,10 @@
+{
+  "run": "goal03_oft_loop_integration_001",
+  "scope": "Procedural synthetic-policy loop integration",
+  "status": "failed",
+  "observed_error": "Episode error: 'types.SimpleNamespace' object has no attribute 'use_film'",
+  "cause": "The synthetic audit configuration omitted use_film. The upstream episode wrapper raised before a completed trace was written.",
+  "follow_up": "Added use_film=false and reran with fresh paths as 002.",
+  "pretrained_model_loaded": false,
+  "official_initial_states_opened": false
+}
