@@ -122,7 +122,7 @@ def baseline_text(case, arm):
         target, dest, _ = structured_trace(case)
         return complete_text(target, dest)
     if arm == "C":
-        parts = [case.instruction] + [f"{role}: {text}" for role, text in case.history]
+        parts = [f"{role}: {text}" for role, text in case.history] + ["user: " + case.instruction]
         _, _, trace = structured_trace(case)
         parts.extend(json.dumps(row, sort_keys=True) for row in trace)
         return "\n".join(parts)
@@ -134,6 +134,9 @@ def semantic_check(text, case):
     t = text.lower()
     if re.search(r"\b(not|never|don't|do not|instead of|rather than|except)\b", t):
         return {"status": "review", "target": None, "destination": None}
+    if case.expected_target not in ("the black bowl closer to the plate", "the black bowl farther from the plate"):
+        return {"status": "review", "contains_expected_target": case.expected_target.lower() in t,
+                "explicit_destination": bool(re.search(r"\b(onto|on|in|into)\s+(?:the\s+)?plate\b", t))}
     near = bool(re.search(r"\b(closer|closest|nearer|nearest)\b", t))
     far = bool(re.search(r"\b(farther|further|farthest|furthest)\b", t))
     if near == far:

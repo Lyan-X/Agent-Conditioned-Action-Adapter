@@ -1,0 +1,234 @@
+{
+  "matrix": {
+    "episodes": 16,
+    "invalid_initial_relations": [
+      {
+        "objects": [
+          "akita_black_bowl_1"
+        ],
+        "seed": 3300331,
+        "task": 6
+      }
+    ],
+    "pairs": 8,
+    "status": {
+      "completed": 16
+    },
+    "successes": 14,
+    "successful_pairs": 6,
+    "tasks": {
+      "3": {
+        "episodes": 4,
+        "pairs": 2,
+        "status": {
+          "completed": 4
+        },
+        "successes": 3,
+        "successful_pairs": 1,
+        "terminations": {
+          "correct": 3,
+          "no_grasp_at_close": 1
+        }
+      },
+      "5": {
+        "episodes": 4,
+        "pairs": 2,
+        "status": {
+          "completed": 4
+        },
+        "successes": 4,
+        "successful_pairs": 2,
+        "terminations": {
+          "correct": 4
+        }
+      },
+      "6": {
+        "episodes": 4,
+        "pairs": 2,
+        "status": {
+          "completed": 4
+        },
+        "successes": 3,
+        "successful_pairs": 1,
+        "terminations": {
+          "correct": 3,
+          "phase_timeout": 1
+        }
+      },
+      "7": {
+        "episodes": 4,
+        "pairs": 2,
+        "status": {
+          "completed": 4
+        },
+        "successes": 4,
+        "successful_pairs": 2,
+        "terminations": {
+          "correct": 4
+        }
+      }
+    },
+    "terminations": {
+      "correct": 14,
+      "no_grasp_at_close": 1,
+      "phase_timeout": 1
+    }
+  },
+  "oracle_v4_by_seed_role": {
+    "new_procedural": {
+      "episodes": 6,
+      "pairs": 3,
+      "status": {
+        "completed": 6
+      },
+      "successes": 6,
+      "successful_pairs": 3,
+      "terminations": {
+        "correct": 6
+      }
+    },
+    "reused": {
+      "episodes": 6,
+      "pairs": 3,
+      "status": {
+        "completed": 6
+      },
+      "successes": 5,
+      "successful_pairs": 2,
+      "terminations": {
+        "correct": 5,
+        "no_grasp_at_close": 1
+      }
+    }
+  },
+  "oracle_versions": {
+    "1": {
+      "episodes": 6,
+      "pairs": 3,
+      "status": {
+        "completed": 6
+      },
+      "successes": 0,
+      "successful_pairs": 0,
+      "terminations": {
+        "phase_timeout": 6
+      }
+    },
+    "2": {
+      "episodes": 6,
+      "pairs": 3,
+      "status": {
+        "completed": 6
+      },
+      "successes": 0,
+      "successful_pairs": 0,
+      "terminations": {
+        "no_grasp_at_close": 6
+      }
+    },
+    "3": {
+      "episodes": 6,
+      "pairs": 3,
+      "status": {
+        "completed": 6
+      },
+      "successes": 3,
+      "successful_pairs": 0,
+      "terminations": {
+        "correct": 3,
+        "no_grasp_at_close": 1,
+        "phase_timeout": 2
+      }
+    },
+    "4": {
+      "episodes": 12,
+      "pairs": 6,
+      "status": {
+        "completed": 12
+      },
+      "successes": 11,
+      "successful_pairs": 5,
+      "terminations": {
+        "correct": 11,
+        "no_grasp_at_close": 1
+      }
+    }
+  },
+  "relation_audit": {
+    "native_on": false,
+    "region_under": false,
+    "state_hash_matches_matrix": true
+  },
+  "s2": {
+    "arms": {
+      "G": {
+        "categories": {
+          "ambiguous": 12,
+          "no_output": 3,
+          "strict_complete": 6,
+          "wrong_target": 3
+        },
+        "model_seconds": 107.10073241393548,
+        "n": 24,
+        "placement": {
+          "ambiguous": 8,
+          "explicit": 9,
+          "missing": 7
+        },
+        "target": {
+          "ambiguous": 4,
+          "far": 12,
+          "missing": 3,
+          "near": 5
+        }
+      },
+      "G+": {
+        "categories": {
+          "ambiguous": 11,
+          "no_output": 1,
+          "strict_complete": 9,
+          "wrong_target": 3
+        },
+        "model_seconds": 96.88648663205095,
+        "n": 24,
+        "placement": {
+          "ambiguous": 7,
+          "explicit": 12,
+          "missing": 5
+        },
+        "target": {
+          "ambiguous": 4,
+          "far": 14,
+          "missing": 1,
+          "near": 5
+        }
+      }
+    },
+    "distinct_historical_images": 4,
+    "generations": 48,
+    "input_tokens": 94696,
+    "invalid_calls": 14,
+    "median_model_seconds": 4.104850497969892,
+    "output_tokens": 4396,
+    "scope": "Post hoc text review of repeated historical images, not physical success.",
+    "submissions": 44,
+    "tool_attempts": 142,
+    "valid_lookups": 84
+  },
+  "scope": "CPU procedural privileged diagnostics and post hoc S2 language audit only.",
+  "sha256": {
+    "g03_20261218_172225_s2_extended_pilot.jsonl": "b31d901e60d10f91025223940709d88cc9055cf304c89d4f4dfc5d87e8b4162a",
+    "g03_20261218_cpu_oracle_001.jsonl": "31c5f6b20f33f14210572b0d518d0049caf9aa914cdffac9269e746189702d67",
+    "g03_20261218_cpu_oracle_002.jsonl": "668a672ed21669cb4730d0e74a8b64f90f3469d310d99cdf12a9a61ac99fb6a8",
+    "g03_20261218_cpu_oracle_003.jsonl": "fe806da7e0822e3cef77b9cbc0ac9dcf965180bf416cdef268827d593484e91c",
+    "g03_20261218_cpu_oracle_004.jsonl": "00fed02cabe2acd1d91d131f7fc19750e43d79489334eb32c887aabb15cc0b80",
+    "g03_20261218_cpu_oracle_matrix_001.jsonl": "7011ec8e39685d6ce3c9177f6e219929a667467a69c917dcbe76c68f7651f0da",
+    "g03_20261218_cpu_physics_smoke_004.jsonl": "ba7f6f1b8c22edcc9d0a7a8f4bc2bed3a034a2b07d01cda0643cd3da4181467b",
+    "g03_20261218_cpu_relation_audit_002.json": "fd6fda28720a16785c6404243e062770a873c551a06be34b9ddf12e6b7f7bafd"
+  },
+  "smoke": {
+    "both_goals_initially_false": 3,
+    "episodes": 3,
+    "positions_and_eef_match": 3
+  }
+}

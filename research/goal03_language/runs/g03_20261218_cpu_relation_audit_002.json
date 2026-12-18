@@ -1,0 +1,25 @@
+{
+  "task": 6,
+  "seed": 3300331,
+  "scope": "procedural region diagnostic",
+  "initial_state_sha256": "15b882e26816a7bc61a6156421b6932ab7a5228a9e9c1defbbe0cd3ddece9d4b",
+  "object_position": [
+    0.12348570745645471,
+    -0.0598115195363176,
+    0.8984038715812133
+  ],
+  "region_position": [
+    0.13,
+    -0.07,
+    0.895
+  ],
+  "cookie_position": [
+    0.0788831291213602,
+    0.017252894014128696,
+    0.9093707146248644
+  ],
+  "region_under": false,
+  "parent_contact": null,
+  "native_on": false,
+  "xy_distance_to_cookie": 0.08904107945219697
+}

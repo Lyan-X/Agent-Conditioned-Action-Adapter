@@ -1,0 +1,56 @@
+# Goal 03 reproduction
+
+All outputs use new names and refuse to overwrite existing evidence. Run from the independent repository root. The examples use PowerShell on Windows. Keep project, temporary, cache and output paths on D:. Set `$Python` to an existing Python 3.9 interpreter and use a fresh directory for every run.
+
+## Pure checks
+
+~~~powershell
+$env:PYTHONPATH = (Join-Path (Get-Location) 'src')
+$env:PYTHONDONTWRITEBYTECODE = '1'
+$env:TEMP = (Join-Path (Get-Location) '.tmp')
+$env:TMP = $env:TEMP
+& $Python -B -m unittest discover -s tests -p 'test_goal03_*.py' -v
+& $Python -B -m acaa_goal03.plan --split validation --audit .tmp/goal03-audit-new.json
+& $Python -B -m acaa_goal03.plan --split evaluation_candidate --plan .tmp/goal03-plan-new.jsonl --audit .tmp/goal03-eval-audit-new.json
+& $Python -B -m acaa_goal03.summarize_diagnostics --runs research/goal03_language/runs --output .tmp/goal03-diagnostics-new.json
+& $Python -B -m acaa_goal03.s2_review research/goal03_language/runs/g03_20261218_172225_s2_extended_pilot.jsonl --output .tmp/goal03-s2-review-new.json
+~~~
+
+The plan is symbolic and its candidate IDs are not a sealed split. The review is a post hoc exact-text annotation of the fixed pilot and rejects unseen strings. The summary verifies the scope of the recorded diagnostics.
+
+## CPU physical diagnostics
+
+Use the pinned LIBERO checkout and the separate Python 3.9 environment listed in [cpu_sim_requirements.txt](cpu_sim_requirements.txt). The recorded run used Windows CPU physics without camera rendering. Set pip cache and temporary directories to D: before installing. The requirements include platform-specific packages and are not a Linux OpenVLA environment. On Windows the isolated robosuite installation needed its packaged MuJoCo DLL copied from `mujoco/mujoco.dll` to `robosuite/utils/mujoco.dll`. The DLL SHA-256 was `E7ED69ACCD4D8F51304CA83C70E774A827265F679E878A9B6CA7B5B20E74A023`. In the isolated package only, set `MUJOCO_GPU_RENDERING = False` and `CACHE_NUMBA = False` in `robosuite/macros_private.py`. The scripts disable CUDA and rendering.
+
+Clone the public LIBERO source only into the D: workspace and check out the commit in the model audit. Then generate the candidate files in a new directory. A new registry must match the checked-out source.
+
+~~~powershell
+& $Python -B -m venv .tmp/goal03-cpu-new
+$Cpu = (Join-Path (Get-Location) '.tmp/goal03-cpu-new/Scripts/python.exe')
+$env:PIP_CACHE_DIR = (Join-Path (Get-Location) '.tmp/pip-cache')
+& $Cpu -B -m pip install -r research/goal03_language/cpu_sim_requirements.txt
+# Apply the isolated DLL and macro setup described above.
+& $Cpu -B -m acaa_goal03.libero_cases --source .tmp/libero-upstream --output .tmp/goal03-bddl-new --registry .tmp/goal03-registry-new.json
+& $Cpu -B -m acaa_goal03.physics_smoke --libero-source .tmp/libero-upstream --registry .tmp/goal03-registry-new.json --candidate-dir .tmp/goal03-bddl-new --output .tmp/goal03-smoke-new.jsonl --config-dir .tmp/goal03-smoke-config-new
+& $Cpu -B -m acaa_goal03.physics_oracle_matrix --libero-source .tmp/libero-upstream --registry .tmp/goal03-registry-new.json --candidate-dir .tmp/goal03-bddl-new --output .tmp/goal03-matrix-new.jsonl --config-dir .tmp/goal03-matrix-config-new
+~~~
+
+Use a fresh config directory for each script. The v1–v4 scripts accept the same arguments as the matrix. The matrix uses procedural seeds, privileged object coordinates and a scripted controller. It does not read official initial-state files. The original matrix contains one invalid initial relation, so retain failures and do not treat it as a validated benchmark. The saved relation audit can be repeated with `physics_relation_audit` and the same arguments. The audit fixes task 6 and seed 3300331.
+
+## Official model path
+
+The official OpenVLA model path has not been executed. The bridge requires Linux, the pinned upstream source, the pinned Transformers fork and LIBERO checkout, an isolated compatible environment, the complete locked checkpoint and an authorized project with sufficient space. See [MODEL_AUDIT.md](MODEL_AUDIT.md) and [RESOURCE_AUDIT.md](RESOURCE_AUDIT.md). Do not run until the resource audit passes. The bridge requires the two project roots, current reserved bytes, physical GPU and EGL indices and any reserved GPU UUIDs. It checks the shared 20 GiB limit and fails on unverified GPU mapping. A unique overlay and output must reside inside the authorized project. The overlay links immutable checkpoint files and copies mutable loader files.
+
+The `B0` and `B1` arms use the same checkpoint and official initial states. Run the 10 Spatial tasks with states 0 and 1, then inspect first action chunks and traces. The official source and checkpoint need their own verified dependencies. `--execute` is required. Do not infer runtime parity from unit tests.
+
+For context evaluation, `CAPTURE` requires a registry, generated BDDL directory and a scoped exclusion audit covering stage1, stage2, residual and sealed fingerprints. It opens only the registered development validation layouts. `context_s2` generates G/G+ from the captured images and saves real unedited language and tool traces. Run the S1 replay separately with that manifest and S2 record file. U/F/T/C use the same manifest. A locked evaluation manifest additionally requires matching paired scripted-expert evidence and a complete exclusion audit. No such locked manifest or official physical replay exists yet.
+
+The bridge records action chunks, trace events, token counts, timing and failures. Use `acaa_goal03.statistics --episodes <new-episode-jsonl> --plan <plan-jsonl> --output <new-summary-json>` for paired analysis. Keep online S2 timing separate from replay timing. Treat all planned but unrun cells as missing and retain failed episodes in the appropriate denominators.
+
+To regenerate the separate text-only repair inputs, run
+
+~~~powershell
+& $Python -B -m acaa_goal03.language_diagnostics research/goal03_language/runs/g03_20261218_172225_s2_extended_pilot.jsonl --output .tmp/goal03-language-diagnostics-new.json
+~~~
+
+These are candidate inputs for a future paired S1 diagnostic. The code only appends a placement sentence when the reviewed target is already correct. It retains the original and never changes the G record.

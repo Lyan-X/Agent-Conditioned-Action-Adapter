@@ -161,6 +161,39 @@ def action_values(action):
     return values
 
 
+class TokenAuditProcessor:
+    """Transparent processor proxy recording actual token IDs and possible truncation."""
+    def __init__(self, processor):
+        self.processor = processor
+        self.records = []
+        self.expected = {}
+
+    def __getattr__(self, name):
+        return getattr(self.processor, name)
+
+    def __call__(self, *args, **kwargs):
+        output = self.processor(*args, **kwargs)
+        prompt = args[0] if args else kwargs.get("text")
+        if not isinstance(prompt, str):
+            raise ValueError("Expected a single text prompt")
+        if prompt not in self.expected:
+            ids = self.processor.tokenizer(prompt, add_special_tokens=True, truncation=False)["input_ids"]
+            self.expected[prompt] = list(ids)
+        ids = output["input_ids"]
+        if hasattr(ids, "tolist"):
+            ids = ids.tolist()
+        if ids and isinstance(ids[0], list):
+            ids = ids[0]
+        expected = self.expected[prompt]
+        self.records.append({"actual_tokens": len(ids), "untruncated_text_tokens": len(expected),
+                             "matches_untruncated_text": list(ids) == expected})
+        return output
+
+    def take(self):
+        result, self.records = self.records, []
+        return result
+
+
 class TraceEnv:
     """Transparent environment proxy that records executed actions and state."""
     def __init__(self, env):
@@ -272,9 +305,11 @@ def compare_traces(left, right, tolerance=1e-6):
 
 def main():
     p = argparse.ArgumentParser()
-    for name in ("upstream", "transformers-source", "libero-source", "checkpoint", "lock",
-                 "overlay", "output"):
+    for name in ("upstream", "transformers-source", "libero-source", "overlay", "output"):
         p.add_argument("--" + name, required=True)
+    for name in ("checkpoint", "lock", "context-manifest", "candidate-dir", "registry",
+                 "exclusions", "feasibility-evidence", "s2-records", "capture-dir"):
+        p.add_argument("--" + name)
     p.add_argument("--project-root", required=True)
     p.add_argument("--peer-project-root", required=True)
     p.add_argument("--reserved-bytes", type=int, required=True)
@@ -284,24 +319,64 @@ def main():
     p.add_argument("--suite", choices=tuple(MAX_STEPS), default="libero_spatial")
     p.add_argument("--task-ids", default="0,1,2,3,4,5,6,7,8,9")
     p.add_argument("--states", default="0,1")
-    p.add_argument("--arm", choices=("B0", "B1"), required=True)
+    p.add_argument("--arm", choices=("B0", "B1", "CAPTURE", "U", "F", "T", "G", "G+", "C"), required=True)
     p.add_argument("--execute", action="store_true", help="Require explicit resource allocation before use")
     a = p.parse_args()
     if not a.execute:
         p.error("Execution requires an authorized deployment and --execute")
     for name in ("upstream", "transformers_source", "libero_source", "checkpoint", "lock",
-                 "overlay", "output", "project_root", "peer_project_root"):
-        setattr(a, name, str(Path(getattr(a, name)).resolve()))
+                 "overlay", "output", "project_root", "peer_project_root", "context_manifest",
+                 "candidate_dir", "registry", "exclusions", "feasibility_evidence", "s2_records",
+                 "capture_dir"):
+        value = getattr(a, name)
+        if value is not None:
+            setattr(a, name, str(Path(value).resolve()))
+    is_context = a.arm not in ("B0", "B1")
+    if a.arm != "CAPTURE" and not (a.checkpoint and a.lock):
+        p.error("Model runs require --checkpoint and --lock")
+    if is_context and not (a.registry and a.candidate_dir and a.exclusions):
+        p.error("Context runs require --registry, --candidate-dir and --exclusions")
+    if is_context and a.suite != "libero_spatial":
+        p.error("Context candidates use libero_spatial")
+    if is_context and a.arm != "CAPTURE" and not a.context_manifest:
+        p.error("Context replay requires --context-manifest")
+    if a.arm == "CAPTURE" and not a.capture_dir:
+        p.error("CAPTURE requires --capture-dir")
+    if a.arm in ("G", "G+") and not a.s2_records:
+        p.error("Generated language arms require --s2-records")
+    def read_json(path):
+        return json.loads(Path(path).read_text(encoding="utf-8-sig"))
+    if is_context:
+        from acaa_goal03 import context_runtime as context
+        registry, exclusions = read_json(a.registry), read_json(a.exclusions)
+        evidence = read_json(a.feasibility_evidence) if a.feasibility_evidence else None
+        manifest = read_json(a.context_manifest) if a.context_manifest else None
+        records = []
+        if a.s2_records:
+            records = [json.loads(line) for line in Path(a.s2_records).read_text(
+                encoding="utf-8-sig").splitlines() if line.strip()]
+        if a.arm != "CAPTURE":
+            layouts = context.validate_manifest(manifest, registry, evidence, exclusions)
+            if a.arm in ("G", "G+"):
+                for row in layouts:
+                    layout = "libero_spatial_t%d_s%d" % (row["task_id"], row["state_id"])
+                    for family in ("C1", "C3", "C5"):
+                        for variant in (0, 1):
+                            context.generation_index(records, row, family, layout, variant, a.arm)
     own = Path(a.project_root)
-    if any(own not in Path(path).parents for path in (a.overlay, a.output)):
-        raise ValueError("Overlay and output must be inside the authorized project")
+    owned_outputs = [a.overlay, a.output] + ([a.capture_dir] if a.arm == "CAPTURE" else [])
+    if any(own not in Path(path).parents for path in owned_outputs):
+        raise ValueError("Outputs must be inside the authorized project")
+    if any(Path(path).exists() for path in owned_outputs):
+        raise FileExistsError("An output already exists")
     task_ids = list(map(int, a.task_ids.split(",")))
     states = list(map(int, a.states.split(",")))
     if not task_ids or not states or len(set(task_ids)) != len(task_ids) or len(set(states)) != len(states):
         raise ValueError("Duplicate or empty task and state list")
     if min(task_ids) < 0 or max(task_ids) > 9 or min(states) < 0:
         raise ValueError("Invalid task or state index")
-    estimate = 8 * 1024 ** 2 + len(task_ids) * len(states) * (MAX_STEPS[a.suite] + 10) * 2048
+    episodes = (0 if a.arm == "CAPTURE" else len(layouts) * 6) if is_context else len(task_ids) * len(states)
+    estimate = 12 * 1024 ** 2 + episodes * (MAX_STEPS[a.suite] + 10) * 4096
     storage = check_storage(a.project_root, a.peer_project_root, a.reserved_bytes, estimate)
     for path, commit in ((a.upstream, OFT_COMMIT), (a.transformers_source, TRANSFORMERS_COMMIT),
                          (a.libero_source, LIBERO_COMMIT)):
@@ -309,7 +384,11 @@ def main():
             raise ValueError("Unpinned upstream source")
     if Path(a.output).exists() or Path(a.overlay).exists():
         raise ValueError("Output or overlay already exists")
-    revision = prepare_overlay(a.checkpoint, a.overlay, a.lock)
+    if a.arm == "CAPTURE":
+        Path(a.overlay).mkdir(parents=True, exist_ok=False)
+        revision = "not_loaded"
+    else:
+        revision = prepare_overlay(a.checkpoint, a.overlay, a.lock)
     gpu = preflight_gpu(a.gpu_index, a.egl_index, a.reserved_uuid)
     cache = Path(a.overlay) / "_runtime"
     cache.mkdir(exist_ok=False)
@@ -329,12 +408,15 @@ def main():
                        "XDG_CACHE_HOME": str(cache / "xdg"), "MPLCONFIGDIR": str(cache / "matplotlib"),
                        "WANDB_DISABLED": "true", "TF_FORCE_GPU_ALLOW_GROWTH": "true"})
     # The upstream constants inspect argv for the substring "bridge". Pin LIBERO explicitly.
+    sys.dont_write_bytecode = True
     sys.argv = ["libero_goal03"]
     upstream = Path(a.upstream).resolve()
     os.chdir(upstream)
     sys.path[:0] = [str(Path(a.transformers_source).resolve() / "src"),
                     str(upstream), str(Path(a.libero_source).resolve())]
     with contextlib.redirect_stdout(sys.stderr):
+        import tensorflow as tf
+        tf.config.set_visible_devices([], "GPU")
         constants = importlib.import_module("prismatic.vla.constants")
         if (constants.ROBOT_PLATFORM, constants.NUM_ACTIONS_CHUNK, constants.ACTION_DIM,
                 constants.PROPRIO_DIM) != ("LIBERO", 8, 7, 8):
@@ -347,10 +429,13 @@ def main():
                                     task_suite_name=a.suite)
         module.validate_config(cfg)
         robot.set_seed_everywhere(cfg.seed)
-        components = module.initialize_model(cfg)
+        components = module.initialize_model(cfg) if a.arm != "CAPTURE" else None
         suite = benchmark.get_benchmark_dict()[a.suite]()
         resize = robot.get_image_resize_size(cfg)
-    model, head, proprio, noisy, processor = components
+    if components is not None:
+        model, head, proprio, noisy, original_processor = components
+        processor = TokenAuditProcessor(original_processor)
+        components = (model, head, proprio, noisy, processor)
 
     def infer(obs, text):
         return robot.get_action(cfg, model, obs, text, processor=processor, action_head=head,
@@ -359,12 +444,34 @@ def main():
 
     with open(a.output, "x", encoding="utf-8") as out:
         def write(row):
+            if row.get("type") in ("episode", "context_episode"):
+                row["processor_calls"] = processor.take()
             out.write(json.dumps(row, ensure_ascii=True) + "\n")
             out.flush()
         write({"type": "session", "arm": a.arm, "model_revision": revision, "source": OFT_COMMIT,
                "transformers_source": TRANSFORMERS_COMMIT, "libero_source": LIBERO_COMMIT,
                "gpu": gpu, "storage_preflight": storage, "suite": a.suite,
-               "unnorm_key": str(cfg.unnorm_key)})
+               "unnorm_key": str(cfg.unnorm_key) if components is not None else None})
+        if is_context:
+            from libero.libero.envs import OffScreenRenderEnv
+            def get_state(task, state_id):
+                return suite.get_task_init_states(task)[state_id]
+            def open_env(path):
+                return OffScreenRenderEnv(bddl_file_name=str(path), camera_heights=cfg.env_img_res,
+                                          camera_widths=cfg.env_img_res)
+            def prepare(obs):
+                return module.prepare_observation(obs, resize)
+            if a.arm == "CAPTURE":
+                with contextlib.redirect_stdout(sys.stderr):
+                    captured = context.capture_development(registry, a.candidate_dir, exclusions,
+                        a.capture_dir, get_state, open_env, cfg, prepare, utils.get_libero_dummy_action)
+                write({"type": "capture", "manifest_sha256": context.canonical_json_hash(captured)})
+            else:
+                with contextlib.redirect_stdout(sys.stderr):
+                    context.replay(a.arm, manifest, registry, a.candidate_dir, evidence, exclusions,
+                        records, get_state, open_env, cfg, prepare, infer, module.process_action,
+                        utils.get_libero_dummy_action, MAX_STEPS[a.suite], write)
+            return
         for task_id in map(int, a.task_ids.split(",")):
             task = suite.get_task(task_id)
             states = suite.get_task_init_states(task_id)

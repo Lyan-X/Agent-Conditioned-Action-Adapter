@@ -25,3 +25,9 @@ The pinned official task inventory identifies grasp/place, drawer articulation, 
 ## Lock and deviations
 
 The official checkpoint, source revisions, proposed sample budget, split rules, primary endpoint and retry policy are recorded here. The first S2 visual pilot was exploratory and used a previously exposed Stage 1 image. It preceded this protocol record and cannot count as an independent test. Physical scene IDs, image hashes and feasibility checks remain to be locked before official context evaluation. No sealed test has been opened. Failures are preserved and changes receive a new run name and rationale.
+
+## Diagnostic deviations and current evidence
+
+A later fixed S2 pilot repeated four already exposed historical images with prompted lookup names and a text-only submission tool. Its review was defined after observing the outputs. The pilot is not a new independent physical evaluation. The original unguided, guided and transport-failure records remain available.
+
+A separate privileged CPU diagnostic generated procedural simulator states without opening official initial-state files. The controller was revised after observed failures. The fixed matrix retained all 16 attempts. One task 6 initial state failed a native region relation, so the reported 6/8 paired count includes an invalid initial pair. The new seeds were not checked against the separate project's exclusion inventory. These runs cannot establish VLA performance or qualify a locked evaluation set. See the CPU protocol files, raw runs and diagnostic summary.

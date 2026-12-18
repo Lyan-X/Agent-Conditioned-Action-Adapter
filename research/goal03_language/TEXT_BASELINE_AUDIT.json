@@ -1,0 +1,25 @@
+{
+  "split": "validation",
+  "status": "symbolic_only_unvalidated",
+  "planned_episodes": 144,
+  "candidate_layouts": 4,
+  "episodes_by_arm": {
+    "U": 24,
+    "F": 24,
+    "T": 24,
+    "G": 24,
+    "G+": 24,
+    "C": 24
+  },
+  "episodes_by_family": {
+    "C1": 48,
+    "C3": 48,
+    "C5": 48
+  },
+  "text_checks": {
+    "cases": 24,
+    "F_equals_T": 24,
+    "conditional_tool_calls": 32
+  },
+  "scope": "T uses correct scripted retrieval. No physical feasibility or VLA success is established."
+}

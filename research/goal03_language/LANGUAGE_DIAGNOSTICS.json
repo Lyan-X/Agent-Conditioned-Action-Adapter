@@ -1,0 +1,730 @@
+{
+  "scope": "Post hoc text-only diagnostic inputs. No repaired text was executed.",
+  "repair_status": {
+    "already_explicit": 15,
+    "ineligible_target_or_no_output": 18,
+    "appended_explicit_placement": 15
+  },
+  "rows": [
+    {
+      "case": "C1:candidate_000:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C1:candidate_000:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C1:candidate_000:1",
+      "arm": "G",
+      "status": "turn_limit",
+      "original": "",
+      "annotation": {
+        "category": "no_output",
+        "target": "missing",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C1:candidate_000:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C3:candidate_000:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "ambiguous",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C3:candidate_000:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "ambiguous",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C3:candidate_000:1",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C3:candidate_000:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C5:candidate_000:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "wrong_target",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C5:candidate_000:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "wrong_target",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C5:candidate_000:1",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate closer to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C5:candidate_000:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate closer to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C1:candidate_001:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C1:candidate_001:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C1:candidate_001:1",
+      "arm": "G",
+      "status": "turn_limit",
+      "original": "",
+      "annotation": {
+        "category": "no_output",
+        "target": "missing",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C1:candidate_001:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C3:candidate_001:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "ambiguous",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C3:candidate_001:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "ambiguous",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C3:candidate_001:1",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C3:candidate_001:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C5:candidate_001:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "wrong_target",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C5:candidate_001:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "wrong_target",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C5:candidate_001:1",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate closer to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C5:candidate_001:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate closer to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C1:candidate_002:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C1:candidate_002:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C1:candidate_002:1",
+      "arm": "G",
+      "status": "turn_limit",
+      "original": "",
+      "annotation": {
+        "category": "no_output",
+        "target": "missing",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C1:candidate_002:1",
+      "arm": "G+",
+      "status": "turn_limit",
+      "original": "",
+      "annotation": {
+        "category": "no_output",
+        "target": "missing",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C3:candidate_002:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "ambiguous",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C3:candidate_002:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "ambiguous",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C3:candidate_002:1",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C3:candidate_002:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C5:candidate_002:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C5:candidate_002:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C5:candidate_002:1",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate closer to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C5:candidate_002:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate closer to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C1:candidate_003:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C1:candidate_003:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "near",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C1:candidate_003:1",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C1:candidate_003:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C3:candidate_003:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "ambiguous",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C3:candidate_003:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "ambiguous",
+        "placement": "missing"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C3:candidate_003:1",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C3:candidate_003:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Place the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "strict_complete",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "already_explicit"
+    },
+    {
+      "case": "C5:candidate_003:0",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "wrong_target",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C5:candidate_003:0",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate onto the plate.",
+      "annotation": {
+        "category": "wrong_target",
+        "target": "far",
+        "placement": "explicit"
+      },
+      "reference": "Move the black bowl closer to the plate onto the plate.",
+      "paraphrase": "Place the black bowl closer to the plate on the plate.",
+      "placement_only_repair": null,
+      "repair_status": "ineligible_target_or_no_output"
+    },
+    {
+      "case": "C5:candidate_003:1",
+      "arm": "G",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate closer to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    },
+    {
+      "case": "C5:candidate_003:1",
+      "arm": "G+",
+      "status": "completed",
+      "original": "Move the black bowl farther from the plate closer to the plate.",
+      "annotation": {
+        "category": "ambiguous",
+        "target": "far",
+        "placement": "ambiguous"
+      },
+      "reference": "Move the black bowl farther from the plate onto the plate.",
+      "paraphrase": "Place the black bowl farther from the plate on the plate.",
+      "placement_only_repair": "Move the black bowl farther from the plate closer to the plate. Place it on the plate.",
+      "repair_status": "appended_explicit_placement"
+    }
+  ]
+}

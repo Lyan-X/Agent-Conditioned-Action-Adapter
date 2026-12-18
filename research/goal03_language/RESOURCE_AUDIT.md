@@ -11,3 +11,9 @@ At the observed allocation, a full checkpoint needs at least 13.27 GiB additiona
 At most one idle 24 GiB RTX 4090 may be used. No OpenVLA peak VRAM or speed was measured. Official source uses bfloat16 inference and 8-action chunks. For 348 episodes, 220–520 action-step limits imply up to 9,744–22,620 policy queries if all episodes reach their respective limits. At an illustrative unmeasured one second per query this is 2.7–6.3 GPU hours, excluding simulation and S2. A real pilot must measure query time, peak VRAM, EGL mapping and storage before scheduling the matrix. No paid resources were used.
 
 The S2 pilot used only the existing frozen Fast-RUA model, read a historical scene, and streamed output back to D:. Its log records the physical GPU preflight. It did not write a model or simulator artifact to the server.
+
+## Later read-only snapshot
+
+A later filesystem check found 8,242,671,616 bytes free on the server filesystem. GPU inspection found all four devices busy at that instant. Neither figure is a reservation or permission to allocate. Local D: free space after the isolated CPU environment was approximately 5.81 GB. The earlier 20,106,694,656-byte filesystem snapshot was not a stable capacity guarantee.
+
+The 9,744-query estimate applies to the initial 348 Spatial episodes at a 220-step ceiling and eight-action chunks. Early stopping can reduce it. A one-second query time is hypothetical. No S1 GPU hours or peak memory were measured. Longer cross-skill runs can require more queries. No 7B deployment was attempted.

@@ -1,0 +1,88 @@
+{
+  "generations": 48,
+  "distinct_historical_images": 4,
+  "groups": {
+    "C1/G": {
+      "n": 8,
+      "categories": {
+        "strict_complete": 5,
+        "no_output": 3
+      },
+      "status": {
+        "completed": 5,
+        "turn_limit": 3
+      },
+      "required_lookup_set_observed": 8,
+      "median_model_seconds": 4.494258958555292
+    },
+    "C1/G+": {
+      "n": 8,
+      "categories": {
+        "strict_complete": 7,
+        "no_output": 1
+      },
+      "status": {
+        "completed": 7,
+        "turn_limit": 1
+      },
+      "required_lookup_set_observed": 8,
+      "median_model_seconds": 3.686096601537429
+    },
+    "C3/G": {
+      "n": 8,
+      "categories": {
+        "ambiguous": 8
+      },
+      "status": {
+        "completed": 8
+      },
+      "required_lookup_set_observed": 8,
+      "median_model_seconds": 6.879745552432723
+    },
+    "C3/G+": {
+      "n": 8,
+      "categories": {
+        "ambiguous": 7,
+        "strict_complete": 1
+      },
+      "status": {
+        "completed": 8
+      },
+      "required_lookup_set_observed": 8,
+      "median_model_seconds": 6.7995928539312445
+    },
+    "C5/G": {
+      "n": 8,
+      "categories": {
+        "wrong_target": 3,
+        "ambiguous": 4,
+        "strict_complete": 1
+      },
+      "status": {
+        "completed": 8
+      },
+      "required_lookup_set_observed": 8,
+      "median_model_seconds": 1.6454605199978687
+    },
+    "C5/G+": {
+      "n": 8,
+      "categories": {
+        "wrong_target": 3,
+        "ambiguous": 4,
+        "strict_complete": 1
+      },
+      "status": {
+        "completed": 8
+      },
+      "required_lookup_set_observed": 8,
+      "median_model_seconds": 1.6212406264967285
+    }
+  },
+  "paired_Gplus_vs_G": {
+    "matched": 24,
+    "identical_text_and_status": 21,
+    "strict_tie": 21,
+    "strict_win_Gplus": 3
+  },
+  "scope": "Post hoc conservative text review, not closed-loop success or independent test scenes."
+}

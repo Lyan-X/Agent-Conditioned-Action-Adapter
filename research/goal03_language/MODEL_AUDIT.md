@@ -17,3 +17,7 @@ The [pinned OpenPI LIBERO guide](https://github.com/Physical-Intelligence/openpi
 ## Fast-RUA
 
 The [official source](https://github.com/roboterax/Fast-RUA/tree/51f1db0f397e14f58b8ea71bb647a7cfe8ed28bd) and the frozen 4B model remain the primary S2 reference. The 9B and 27B variants require separate resource and training-overlap audits. The 27B RL model's LIBERO exposure and distinct post-training prevent attributing differences solely to size. No stronger model was downloaded.
+
+## Native Fast-RUA execution boundary
+
+The pinned [native episode runner](https://github.com/roboterax/Fast-RUA/blob/51f1db0f397e14f58b8ea71bb647a7cfe8ed28bd/harness/src/rua_harness/runtime/episode.py) and [LIBERO proxy](https://github.com/roboterax/Fast-RUA/blob/51f1db0f397e14f58b8ea71bb647a7cfe8ed28bd/harness/src/rua_harness/benches/libero/proxy.py) execute code-as-action through a robot proxy with a finish mechanism. The Goal 03 language scaffold instead dispatches bounded lookup functions and a text-only submission function. It does not run the official robot proxy or allow generated motor commands. This is a constructed S2-to-S1 interface. Its prompted tool names are part of the measured condition. The distinction limits claims about native Fast-RUA performance.

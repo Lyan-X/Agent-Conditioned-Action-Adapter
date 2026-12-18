@@ -1,0 +1,213 @@
+{
+  "status": "candidate_unvalidated",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "validation_candidates": [
+    [
+      3,
+      0
+    ],
+    [
+      5,
+      0
+    ],
+    [
+      6,
+      0
+    ],
+    [
+      7,
+      0
+    ]
+  ],
+  "evaluation_candidates": [
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      5,
+      4
+    ],
+    [
+      5,
+      5
+    ],
+    [
+      6,
+      4
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      7,
+      4
+    ],
+    [
+      9,
+      4
+    ]
+  ],
+  "tasks": {
+    "3": {
+      "source_name": "pick_up_the_black_bowl_on_the_cookie_box_and_place_it_on_the_plate",
+      "source_sha256_lf": "3d4ccf070c3d9883ae0676f2d888588f98c696ddad71b7694f47c379fc99ef36",
+      "physical_sha256_lf": "f1c51236e6086c0c6fbe7dbf484f8575ce2146a003b0dc3144bc40031ce0d2b6",
+      "variants": [
+        {
+          "object": "akita_black_bowl_1",
+          "description": "the black bowl on the cookie box",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "plate_1"
+          ],
+          "file": "task_3_v0.bddl",
+          "sha256_lf": "116811e58358844a732befb61f49eb440832452055bdba029a2c630a656395a7"
+        },
+        {
+          "object": "akita_black_bowl_2",
+          "description": "the black bowl on the wooden cabinet",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "plate_1"
+          ],
+          "file": "task_3_v1.bddl",
+          "sha256_lf": "8971682464719c9c03c1161959edf4e5b492004b2e0c6686b60a8db7438f87c6"
+        }
+      ]
+    },
+    "5": {
+      "source_name": "pick_up_the_black_bowl_on_the_ramekin_and_place_it_on_the_plate",
+      "source_sha256_lf": "10239815a9d18ad53e09365d453a362ee54d29ca276e04eef411cf1db8d72940",
+      "physical_sha256_lf": "799ce3c45f928f3e4db7f8910b5f3e46d430c6523f627a43953d4eae252d10ad",
+      "variants": [
+        {
+          "object": "akita_black_bowl_1",
+          "description": "the black bowl on the ramekin",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "plate_1"
+          ],
+          "file": "task_5_v0.bddl",
+          "sha256_lf": "e7d9def31d1b4747c9949cddae6a067470a39a1fdc2ef61de7ab8a6289b436d0"
+        },
+        {
+          "object": "akita_black_bowl_2",
+          "description": "the black bowl on the cookie box",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "plate_1"
+          ],
+          "file": "task_5_v1.bddl",
+          "sha256_lf": "8775daca5077bcfeed80bf297bb2b1729057d2f3eadb5bb6e152d4e44a7b5287"
+        }
+      ]
+    },
+    "6": {
+      "source_name": "pick_up_the_black_bowl_next_to_the_cookie_box_and_place_it_on_the_plate",
+      "source_sha256_lf": "566c65596f3472e752e6522817bff51bbf3ce5159d7bec1d3554e5ead46b1e55",
+      "physical_sha256_lf": "a743034a89ab7b401ba42113f41255c9f6565cd2142c4403eed636720140a65e",
+      "variants": [
+        {
+          "object": "akita_black_bowl_1",
+          "description": "the black bowl next to the cookie box",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "plate_1"
+          ],
+          "file": "task_6_v0.bddl",
+          "sha256_lf": "3ba90ec2f8484552e63841aa88c736a5ea0284c9f0da875ac527d288bf11d7f6"
+        },
+        {
+          "object": "akita_black_bowl_2",
+          "description": "the black bowl on the stove",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "plate_1"
+          ],
+          "file": "task_6_v1.bddl",
+          "sha256_lf": "39c0160d1774330b16b5efd19f7671302061a6c693af25d1eb2060d6fbd549b1"
+        }
+      ]
+    },
+    "7": {
+      "source_name": "pick_up_the_black_bowl_on_the_stove_and_place_it_on_the_plate",
+      "source_sha256_lf": "dd11837141a30d874ebbbfaae20e91ecc67ec85ab3872ceb4cff3abfcbef7cb0",
+      "physical_sha256_lf": "131be669b67275774f84106aac9c8f78b392d78707a93bc81b12633b627881bd",
+      "variants": [
+        {
+          "object": "akita_black_bowl_1",
+          "description": "the black bowl on the stove",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "plate_1"
+          ],
+          "file": "task_7_v0.bddl",
+          "sha256_lf": "d0d927032b193aaa29b948a7d47fa161ccb52f9a8263c93b923ba1cd276df6df"
+        },
+        {
+          "object": "akita_black_bowl_2",
+          "description": "the black bowl on the wooden cabinet",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "plate_1"
+          ],
+          "file": "task_7_v1.bddl",
+          "sha256_lf": "03baa5ff0f31b044e8d38dc277e02320321e4da852e1d038cb44c3fe5239f05c"
+        }
+      ]
+    },
+    "9": {
+      "source_name": "pick_up_the_black_bowl_on_the_wooden_cabinet_and_place_it_on_the_plate",
+      "source_sha256_lf": "5293e759381b477e126beaf83d738542bbd4d93f522a3eead1066e612bad4a8c",
+      "physical_sha256_lf": "56d369b789a2c074e250422c7a891bb9c5184ca364402d0f908e1479f484df1b",
+      "variants": [
+        {
+          "object": "akita_black_bowl_1",
+          "description": "the black bowl on the wooden cabinet",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "plate_1"
+          ],
+          "file": "task_9_v0.bddl",
+          "sha256_lf": "83e1065414ee3d5a641d2a1f0b08d8dd044ce1c3256e51f90d8958124ee12dcc"
+        },
+        {
+          "object": "akita_black_bowl_2",
+          "description": "the black bowl on the stove",
+          "destination": "plate_1",
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "plate_1"
+          ],
+          "file": "task_9_v1.bddl",
+          "sha256_lf": "6bbd39552f59e0ffa45406d610f247cbda7f710039cb935a7d9b1bf7bcc0c0e5"
+        }
+      ]
+    }
+  }
+}
