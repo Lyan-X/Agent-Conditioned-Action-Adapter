@@ -1,0 +1,28 @@
+{
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "orientation": "vertical flip",
+  "records": [
+    {
+      "file": "pick.png",
+      "image_sha256": "8491f891da17a764f9380b502e46db3549f74621eca92f263095c508857ba856",
+      "seed": 3300451,
+      "skill": "pick",
+      "state_sha256": "edd3eb0aa3592d4ef26b2496e2a35aa6a95c4f8c9f2d6abb3010870f5e44cbec"
+    },
+    {
+      "file": "drawer.png",
+      "image_sha256": "bf1676f69c69b34aaa65741f6cc5988086d99de3809f8b31aae097bff468b63d",
+      "seed": 3300451,
+      "skill": "drawer",
+      "state_sha256": "b88e8f5f3d1a132eb45f89f6e145b5721f6d23440e0f672ae5432283ef04f6d1"
+    },
+    {
+      "file": "push.png",
+      "image_sha256": "90b5620d34e8608296a40c992846947ade5050759512885b38fbc889c196f606",
+      "seed": 3300451,
+      "skill": "push",
+      "state_sha256": "c5b7cf6f3eacc5e33de3447ce54775d109040e9c0a6dd7c5302be302cab859aa"
+    }
+  ],
+  "scope": "procedural development; no official initial states"
+}

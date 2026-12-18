@@ -1,0 +1,88 @@
+{
+  "attempts": 18,
+  "cpu_seconds_sum": 64.40625,
+  "input_sha256": "8fafb36379a448b72fddf113d64e277939497f5ec1ac9080e7c1a18f9a352546",
+  "integrity_issues": [],
+  "limitations": [
+    "Three procedural seeds per skill",
+    "Privileged scripted control; no learned policy or Agent",
+    "First-hit native predicates are followed by release or retreat and hold",
+    "Wilson intervals are descriptive and do not account for task dependence"
+  ],
+  "scope": "privileged procedural CPU validation; no official initial states or learned policy",
+  "seconds_sum": 342.6102247000001,
+  "skills": {
+    "drawer": {
+      "both_correct": 3,
+      "failures": {},
+      "pairs": 3,
+      "variants": {
+        "0": {
+          "attempts": 3,
+          "successes": 3,
+          "wilson_95": [
+            0.4385029682449546,
+            1.0
+          ]
+        },
+        "1": {
+          "attempts": 3,
+          "successes": 3,
+          "wilson_95": [
+            0.4385029682449546,
+            1.0
+          ]
+        }
+      }
+    },
+    "pick": {
+      "both_correct": 3,
+      "failures": {},
+      "pairs": 3,
+      "variants": {
+        "0": {
+          "attempts": 3,
+          "successes": 3,
+          "wilson_95": [
+            0.4385029682449546,
+            1.0
+          ]
+        },
+        "1": {
+          "attempts": 3,
+          "successes": 3,
+          "wilson_95": [
+            0.4385029682449546,
+            1.0
+          ]
+        }
+      }
+    },
+    "push": {
+      "both_correct": 0,
+      "failures": {
+        "phase_timeout:hover": 2,
+        "phase_timeout:push": 4
+      },
+      "pairs": 3,
+      "variants": {
+        "0": {
+          "attempts": 3,
+          "successes": 0,
+          "wilson_95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        },
+        "1": {
+          "attempts": 3,
+          "successes": 0,
+          "wilson_95": [
+            5.551115123125783e-17,
+            0.5614970317550454
+          ]
+        }
+      }
+    }
+  }
+}

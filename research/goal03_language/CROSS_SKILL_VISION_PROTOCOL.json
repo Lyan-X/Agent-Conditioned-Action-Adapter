@@ -1,0 +1,55 @@
+{
+  "arms": [
+    "G",
+    "G+"
+  ],
+  "capture_seed": 3300451,
+  "created_utc": "2026-12-18T13:33:04.987830+00:00",
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "families": [
+    "C1",
+    "C3",
+    "C5"
+  ],
+  "fixture_seed": 3300441,
+  "generations": 36,
+  "image_sha256": {
+    "drawer": "bf1676f69c69b34aaa65741f6cc5988086d99de3809f8b31aae097bff468b63d",
+    "pick": "8491f891da17a764f9380b502e46db3549f74621eca92f263095c508857ba856",
+    "push": "90b5620d34e8608296a40c992846947ade5050759512885b38fbc889c196f606"
+  },
+  "limitations": [
+    "One procedural image per skill",
+    "No visible marker for alternate region",
+    "No S1 or physical execution",
+    "No official test states",
+    "Different skills have different scenes; all paired variants within a skill share the same frame"
+  ],
+  "max_new_tokens_per_turn": 192,
+  "max_turns": 5,
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "scope": "Exploratory visual S2 text generation on procedural scenes; no S1 or physical outcomes",
+  "scoring": "Post-hoc manual review using P complete, A ambiguous, F incorrect; keep every output and tool error.",
+  "sha256_lf": {
+    "scripts/bundle_goal03_skill_image.py": "11d4245211a1b1e79a1b61d7d7536515ad5f359209380f5843e85f78fce62976",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/skill_capture.py": "3f99bd01ac0ad04b85dd92d40ea697072645cb89ffc28073900927a78e82d77c",
+    "src/acaa_goal03/skill_contexts.py": "a39611d244e70673de2d090128e52ce5418c1dbf61efd69ca83c3c3300dce683",
+    "src/acaa_goal03/skill_s2_image.py": "e242142e31410a552e616bd17a5576e0e0354cc017c1e6ca4bd0855060764113"
+  },
+  "skills": [
+    "pick",
+    "drawer",
+    "push"
+  ],
+  "submission_tool": true,
+  "tool_guidance": true,
+  "variants": [
+    0,
+    1
+  ]
+}
