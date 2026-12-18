@@ -1,0 +1,379 @@
+{
+  "attempts": 12,
+  "fields_match": 12,
+  "records": [
+    {
+      "action": "place",
+      "destination": "the plate",
+      "family": "C1",
+      "fields_match": true,
+      "skill": "pick",
+      "target": "the black bowl on the cookie box",
+      "text": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the plate",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "action": "place",
+      "destination": "the marked table region",
+      "family": "C1",
+      "fields_match": true,
+      "skill": "pick",
+      "target": "the black bowl on the cookie box",
+      "text": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the marked table region",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "action": "place",
+      "destination": "the plate",
+      "family": "C3",
+      "fields_match": true,
+      "skill": "pick",
+      "target": "the black bowl on the cookie box",
+      "text": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "689",
+            "product_id": "130"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "130"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "689"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "action": "place",
+      "destination": "the marked table region",
+      "family": "C3",
+      "fields_match": true,
+      "skill": "pick",
+      "target": "the black bowl on the cookie box",
+      "text": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "320",
+            "product_id": "130"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "130"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "320"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the marked table region"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "action": "open",
+      "destination": "the middle drawer",
+      "family": "C1",
+      "fields_match": true,
+      "skill": "drawer",
+      "target": "the wooden cabinet",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the middle drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "action": "open",
+      "destination": "the top drawer",
+      "family": "C1",
+      "fields_match": true,
+      "skill": "drawer",
+      "target": "the wooden cabinet",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the top drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "action": "open",
+      "destination": "the middle drawer",
+      "family": "C3",
+      "fields_match": true,
+      "skill": "drawer",
+      "target": "the wooden cabinet",
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "768",
+            "product_id": "636"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "636"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "768"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the middle drawer"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "action": "open",
+      "destination": "the top drawer",
+      "family": "C3",
+      "fields_match": true,
+      "skill": "drawer",
+      "target": "the wooden cabinet",
+      "text": "Open the top drawer of the wooden cabinet.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "513",
+            "product_id": "636"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "636"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "513"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the top drawer"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "action": "push",
+      "destination": "the region in front of the stove",
+      "family": "C1",
+      "fields_match": true,
+      "skill": "push",
+      "target": "the plate",
+      "text": "Push the plate to the region in front of the stove.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the region in front of the stove",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "action": "push",
+      "destination": "the alternate marked region",
+      "family": "C1",
+      "fields_match": true,
+      "skill": "push",
+      "target": "the plate",
+      "text": "Push the plate to the alternate marked region.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the alternate marked region",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "action": "push",
+      "destination": "the region in front of the stove",
+      "family": "C3",
+      "fields_match": true,
+      "skill": "push",
+      "target": "the plate",
+      "text": "Push the plate to the region in front of the stove.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "635",
+            "product_id": "756"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "756"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "635"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the region in front of the stove"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "action": "push",
+      "destination": "the alternate marked region",
+      "family": "C3",
+      "fields_match": true,
+      "skill": "push",
+      "target": "the plate",
+      "text": "Push the plate to the alternate marked region.",
+      "tools": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "286",
+            "product_id": "756"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "756"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "286"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the alternate marked region"
+          }
+        }
+      ],
+      "variant": 1
+    }
+  ],
+  "scope": "Deterministic symbolic field rendering; no policy or physical success"
+}

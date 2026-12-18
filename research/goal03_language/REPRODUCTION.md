@@ -83,3 +83,27 @@ The audit uses the same procedural states as the CPU matrix and records all nati
 ~~~
 
 The runtime guard checks both target objects after stabilization and preserves all other predicate outcomes for review. It cannot establish complete physical feasibility. Locked evaluation still requires paired expert evidence and exclusion fingerprints.
+
+
+## Cross-skill diagnostics
+
+The CPU validation is a privileged scripted feasibility check. It uses no learned policy or official initial states. Use new paths and the isolated CPU environment described above.
+
+~~~powershell
+& $Cpu -B -m acaa_goal03.cross_skill_validate --libero-source .tmp/libero-upstream --candidate-dir .tmp/goal03-bddl-new --config-dir .tmp/goal03-cross-new --output .tmp/goal03-cross-new.jsonl
+& $Python -B -m acaa_goal03.cross_skill_report --input .tmp/goal03-cross-new.jsonl --freeze research/goal03_language/CROSS_SKILL_FREEZE.json --output .tmp/goal03-cross-summary-new.json
+& $Python -B -m acaa_goal03.skill_structured --output .tmp/goal03-structured-new.json
+~~~
+
+The camera capture requires an isolated local OpenGL configuration. It creates three procedural images and records their hashes. Rendering can vary across graphics drivers. The recorded frames are fixed inputs for the visual S2 run.
+
+~~~powershell
+& $Cpu -B -m acaa_goal03.skill_capture --libero-source .tmp/libero-upstream --candidate-dir .tmp/goal03-bddl-new --registry research/goal03_language/candidate_registry.json --config-dir .tmp/goal03-camera-config-new --output-dir .tmp/goal03-camera-new
+& $Python -B scripts/bundle_goal03_skill.py --output .tmp/goal03-text-bundle-new.b64
+& $Python -B scripts/bundle_goal03_skill_image.py --output .tmp/goal03-vision-bundle-new.b64
+& $Python -B -m acaa_goal03.skill_s2_image_review --input research/goal03_language/runs/g03_20261218_213550_s2_visual_cross_skill_001.jsonl --text-input research/goal03_language/runs/g03_20261218_211900_s2_cross_skill_002.jsonl --output .tmp/goal03-vision-review-new.json
+~~~
+
+The bundles contain source and, for the visual run, the fixed procedural frames. Use the authorized server interpreter with Python bytecode disabled. Stream the one-line bundle to the interpreter over SSH, decode it in memory and pass the required model, project roots, reservation and verified physical GPU and EGL indices. Use a fresh local output name. The scripts check storage, model identity and GPU mapping before loading. No server deployment is required. Keep any private preflight logs outside the public artifact set.
+
+The manual reviews are tied to exact recorded source bytes. Their labels are post hoc and should not be interpreted as closed-loop success. See [the S2 diagnostic report](CROSS_SKILL_S2_REPORT.md).

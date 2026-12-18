@@ -1,0 +1,9 @@
+{
+  "cause": "The remote interpreter treated the base64 bundle as Python source.",
+  "error_type": "NameError",
+  "private_stderr_sha256": "6d8f0796350bf336a50916c52d92600154cede4dddc6b4ffed350dc08f8dd073",
+  "recovery": "Decode the bundle from stdin in the remote Python command. The subsequent run is g03_20261218_211900_s2_cross_skill_002.",
+  "run": "g03_20261218_211700_s2_cross_skill_001",
+  "status": "failed_before_model_load",
+  "stdout_bytes": 0
+}

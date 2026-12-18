@@ -21,3 +21,12 @@ Pick uses a derived two-destination task, drawer compares middle and top, and pu
 Run the frozen validator with the pinned LIBERO checkout and previously generated candidate BDDL directory from REPRODUCTION.md. Use a new config directory and a new output file:
 `python -B -m acaa_goal03.cross_skill_validate --libero-source <pinned-checkout> --candidate-dir <candidate-bddl> --config-dir <new-config> --output <new-jsonl>`.
 The validator checks normalized source hashes before invoking the fixed seeds. The source checkout is also checked against the pinned commit.
+
+
+## Frozen validation result
+
+The 18 episodes in [the frozen validation](runs/g03_20261218_cpu_cross_skill_validation_001.jsonl) produced 3/3 paired successes for pick, 3/3 for drawer and 0/3 for push. All initial-state restoration hashes matched. The six push failures were two hover timeouts and four push timeouts. The descriptive Wilson intervals for the paired proportions are wide, with 0.439–1.000 for 3/3 and 0.000–0.561 for 0/3. The seeds are procedural and shared across skills.
+
+Later push development runs used new seeds and changed the controller or alternate region. The v5 development run achieved 3/4 individual episodes and v6 achieved 1/4. These exploratory outcomes do not replace the frozen result. Earlier failures and all development versions remain in the run directory.
+
+Three actual camera frames were also captured separately for a text-generation diagnostic. They are initial views, not VLA rollouts. See [the S2 review](CROSS_SKILL_S2_REPORT.md).

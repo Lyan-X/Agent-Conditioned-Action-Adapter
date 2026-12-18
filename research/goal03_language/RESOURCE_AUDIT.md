@@ -23,3 +23,10 @@ The 9,744-query estimate applies to the initial 348 Spatial episodes at a 220-st
 After the S2 diagnostics, project sizes remained 18,303,338,418 and 1,964,042,888 bytes. Filesystem free space was 605,356,032 bytes. No candidate directory or exact checkpoint-configuration match was found in the authorized original project. This name and configuration search cannot exclude an arbitrarily renamed artifact.
 
 GPU availability had changed again. No Goal 03 processes were found after the jobs completed. The storage ceiling remains the binding constraint for the official checkpoint. The minimum quota increase remains 14,247,244,927 bytes if reservations are ignored, or approximately 14.38 GiB if the prior reservation estimate is retained. Filesystem free space must separately cover the checkpoint and environment. These are not allocations.
+
+
+## 2026-12-18 最后只读快照
+
+两项目仍分别为 18,303,338,418 和 1,964,042,888 字节。沿用 1,190,000,000 字节预留时，余量为 17,455,174 字节。文件系统剩余 547,135,488 字节。以上均为瞬时观察，未获得新增额度。
+
+本地 D 盘当时约剩 2.9 GB。本地设备为 6 GiB RTX 3060 Laptop，不能替代已授权的服务器 4090 方案。未尝试在该设备上运行 7B 模型。

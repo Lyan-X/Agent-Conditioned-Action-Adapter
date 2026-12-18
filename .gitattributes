@@ -25,3 +25,5 @@ research/goal03_language/runs/g03_20261218_172225_s2_extended_pilot.jsonl -text 
 research/goal03_language/runs/g03_20261218_s2_supplied_*.jsonl -text whitespace=cr-at-eol
 
 research/goal03_language/runs/g03_20261218_*_s2_cross_skill_*.jsonl -text whitespace=cr-at-eol
+
+research/goal03_language/runs/g03_20261218_*_s2_visual_cross_skill_*.jsonl -text whitespace=cr-at-eol
