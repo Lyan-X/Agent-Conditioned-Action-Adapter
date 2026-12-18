@@ -1,0 +1,53 @@
+{
+  "arms": [
+    "G",
+    "G+"
+  ],
+  "decoding": "greedy bfloat16, up to five turns and 192 tokens per turn",
+  "failure_policy": "Retain every attempted cell, including empty text and errors. Do not replace seeds or alter prompts after observing results.",
+  "family": "C3",
+  "frozen_at_utc": "2026-12-18T14:58:15.099534+00:00",
+  "guided": true,
+  "image_sha256": {
+    "drawer": "bf1676f69c69b34aaa65741f6cc5988086d99de3809f8b31aae097bff468b63d",
+    "pick": "8491f891da17a764f9380b502e46db3549f74621eca92f263095c508857ba856",
+    "push": "90b5620d34e8608296a40c992846947ade5050759512885b38fbc889c196f606"
+  },
+  "limits": "Only tool IDs change. One previously exposed frame per skill; no independent physical layouts or VLA execution.",
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "pairing": "Same frame and semantic goal across remappings; repeated scenes and variants are dependent. The existing C3 outputs are descriptive references only.",
+  "planned_generations": 48,
+  "primary_metric": "Exact ordered lookup chain with correct argument propagation and no tool errors, over all attempts.",
+  "scope": "Exploratory S2 C3 tool-ID remapping on three previously exposed procedural camera frames. No S1, independent scene or closed-loop claims.",
+  "secondary_metrics": [
+    "completed responses",
+    "tool errors",
+    "semantic P/A/F reviewed after generation",
+    "model and tool seconds"
+  ],
+  "seeds": [
+    3300461,
+    3300462,
+    3300463,
+    3300464
+  ],
+  "skills": [
+    "pick",
+    "drawer",
+    "push"
+  ],
+  "source_sha256_lf": {
+    "scripts/bundle_goal03_skill_id_grid.py": "adc451e95df698434293e7f08902d7f018e816689f7e8f5cd165c52ea488e7b9",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/skill_contexts.py": "a39611d244e70673de2d090128e52ce5418c1dbf61efd69ca83c3c3300dce683",
+    "src/acaa_goal03/skill_s2_id_grid.py": "b12d6728e8097c49bd29c93b9cdd6cf11a25f422de14c632a3a02560de684569"
+  },
+  "submission_tool": true,
+  "variants": [
+    0,
+    1
+  ]
+}
