@@ -4,8 +4,8 @@ import base64
 from pathlib import Path
 
 
-def bundle(root):
-    names = ("benchmark", "fast_rua", "supplied_s2")
+def bundle(root, version=1):
+    names = ("benchmark", "fast_rua", "supplied_s2") + (("supplied_s2_v2",) if version == 2 else ())
     lines = ["import sys, types", "sys.dont_write_bytecode = True",
              "package = types.ModuleType('acaa_goal03')", "package.__path__ = []",
              "sys.modules['acaa_goal03'] = package"]
@@ -16,7 +16,8 @@ def bundle(root):
         lines.extend(["module = types.ModuleType(" + repr(full) + ")",
                       "module.__package__ = 'acaa_goal03'",
                       "sys.modules[" + repr(full) + "] = module",
-                      "exec(__import__('base64').b64decode(" + repr(encoded) + "), module.__dict__)"])
+                      "exec(__import__('base64').b64decode(" + repr(encoded) + "), module.__dict__)",
+                      "setattr(package, " + repr(name) + ", module)"])
     lines.append("module.main()")
     return base64.b64encode(("\n".join(lines) + "\n").encode())
 
@@ -24,10 +25,11 @@ def bundle(root):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", required=True)
+    parser.add_argument("--version", type=int, choices=(1, 2), default=1)
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     with Path(args.output).open("xb") as out:
-        out.write(bundle(root) + b"\n")
+        out.write(bundle(root, args.version) + b"\n")
 
 
 if __name__ == "__main__":

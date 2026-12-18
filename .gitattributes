@@ -21,3 +21,5 @@ checksums.sha256 text eol=lf
 research/goal03_language/runs/g03_20261218_cpu_*.jsonl -text whitespace=cr-at-eol
 research/goal03_language/runs/g03_20261218_cpu_*.json -text whitespace=cr-at-eol
 research/goal03_language/runs/g03_20261218_172225_s2_extended_pilot.jsonl -text whitespace=cr-at-eol
+
+research/goal03_language/runs/g03_20261218_s2_supplied_*.jsonl -text whitespace=cr-at-eol

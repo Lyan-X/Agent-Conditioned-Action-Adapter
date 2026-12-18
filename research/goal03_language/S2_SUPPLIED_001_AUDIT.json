@@ -1,0 +1,38 @@
+{
+  "groups": {
+    "C1/S": {
+      "call_robot": 8,
+      "first_turn_unregistered": 8,
+      "generations": 8,
+      "status_parse_error": 8,
+      "turns": 8,
+      "unregistered_calls": 8
+    },
+    "C1/S+": {
+      "call_robot": 8,
+      "first_turn_unregistered": 8,
+      "generations": 8,
+      "status_parse_error": 8,
+      "turns": 8,
+      "unregistered_calls": 8
+    },
+    "C3/S": {
+      "call_robot": 8,
+      "first_turn_unregistered": 8,
+      "generations": 8,
+      "status_parse_error": 8,
+      "turns": 8,
+      "unregistered_calls": 8
+    },
+    "C3/S+": {
+      "call_robot": 8,
+      "first_turn_unregistered": 8,
+      "generations": 8,
+      "status_parse_error": 8,
+      "turns": 8,
+      "unregistered_calls": 8
+    }
+  },
+  "input_sha256": "55dcd47dde608c72d95ef44052b24d0adfb1d44a42f623229e1b3240a5e9c218",
+  "scope": "Tool syntax and status audit. Text requires separate semantic review."
+}
