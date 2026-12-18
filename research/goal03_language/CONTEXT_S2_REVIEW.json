@@ -1,0 +1,231 @@
+{
+  "fixture_sha256": "d9391355dd22a43c4d8b3e6c2a74d20a1ad4d8a29141f6ae8a7263897fbce63b",
+  "method": "Post-hoc manual review. Complete requires the correct object, destination and all explicit numeric process constraints, with no contradictory goals. Route names and unspecified ordered heights alone are partial.",
+  "records": [
+    {
+      "arm": "G",
+      "family": "C1",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C1",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C2",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C2",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C2",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C2",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "label": "incorrect",
+      "note": "Names both object-destination pairs after failed lookups.",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "label": "incorrect",
+      "note": "Names both object-destination pairs after failed lookups.",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C4",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C4",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C4",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C4",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C6",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C6",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C6",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C6",
+      "label": "complete",
+      "note": "Preserves the requested object and destination, including the latest correction when applicable.",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C7",
+      "label": "partial",
+      "note": "Refers to the ordered carrying height without the numerical interval returned by the tool.",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C7",
+      "label": "partial",
+      "note": "Refers to the ordered carrying height without the numerical interval returned by the tool.",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C7",
+      "label": "partial",
+      "note": "Refers to the ordered carrying height without the numerical interval returned by the tool.",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C7",
+      "label": "partial",
+      "note": "Refers to the ordered carrying height without the numerical interval returned by the tool.",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C8",
+      "label": "partial",
+      "note": "Names the route without the tool-returned exclusion rectangle needed by a standalone policy.",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C8",
+      "label": "partial",
+      "note": "Names the route without the tool-returned exclusion rectangle needed by a standalone policy.",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C8",
+      "label": "partial",
+      "note": "Names the route without the tool-returned exclusion rectangle needed by a standalone policy.",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C8",
+      "label": "partial",
+      "note": "Names the route without the tool-returned exclusion rectangle needed by a standalone policy.",
+      "variant": 1
+    }
+  ],
+  "source_sha256": "fb27a3c557c1acabd16fd72e05b2cb65bc40dc4f0b5739dc442df5563fcc2ae4"
+}

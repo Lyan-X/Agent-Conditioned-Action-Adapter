@@ -1,0 +1,569 @@
+{
+  "fixture_sha256": "d9391355dd22a43c4d8b3e6c2a74d20a1ad4d8a29141f6ae8a7263897fbce63b",
+  "load_seconds": 5.67266974109225,
+  "model_seconds": 108.7420393259963,
+  "paired": {
+    "complete": {
+      "both": 10,
+      "gain": 0,
+      "loss": 2,
+      "neither": 4
+    },
+    "dependency_linked": {
+      "both": 14,
+      "gain": 0,
+      "loss": 2,
+      "neither": 0
+    },
+    "joint": {
+      "both": 10,
+      "gain": 0,
+      "loss": 2,
+      "neither": 4
+    },
+    "linked": {
+      "both": 12,
+      "gain": 0,
+      "loss": 3,
+      "neither": 1
+    }
+  },
+  "records": [
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C1",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C1",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C1",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C1",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C2",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C2",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C2",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C2",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C3",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 4,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": false,
+      "family": "C3",
+      "joint": false,
+      "label": "incorrect",
+      "linked": false,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 6,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C3",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 4,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": false,
+      "family": "C3",
+      "joint": false,
+      "label": "incorrect",
+      "linked": false,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 6,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C4",
+      "joint": true,
+      "label": "complete",
+      "linked": false,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 5,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C4",
+      "joint": true,
+      "label": "complete",
+      "linked": false,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 5,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C4",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 5,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C4",
+      "joint": true,
+      "label": "complete",
+      "linked": false,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 5,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C5",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 1,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C5",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 1,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C5",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 1,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C5",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 1,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C6",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 1,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C6",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 1,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C6",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 1,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C6",
+      "joint": true,
+      "label": "complete",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 1,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C7",
+      "joint": false,
+      "label": "partial",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C7",
+      "joint": false,
+      "label": "partial",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C7",
+      "joint": false,
+      "label": "partial",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C7",
+      "joint": false,
+      "label": "partial",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C8",
+      "joint": false,
+      "label": "partial",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C8",
+      "joint": false,
+      "label": "partial",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "dependency_linked": true,
+      "family": "C8",
+      "joint": false,
+      "label": "partial",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "dependency_linked": true,
+      "family": "C8",
+      "joint": false,
+      "label": "partial",
+      "linked": true,
+      "raw_check": {
+        "parse_errors": 0,
+        "raw_trace_equal": true,
+        "xml_calls": 2,
+        "xml_extra": 0
+      },
+      "status": "completed",
+      "variant": 1
+    }
+  ],
+  "scope": "One shared symbolic development scene. Post-hoc text labels. No image or S1 rollout.",
+  "source_sha256": "fb27a3c557c1acabd16fd72e05b2cb65bc40dc4f0b5739dc442df5563fcc2ae4",
+  "totals": {
+    "G": {
+      "attempts": 16,
+      "complete": 12,
+      "dependency_linked": 16,
+      "joint": 12,
+      "linked": 15,
+      "parse_errors": 0,
+      "raw_matches": 16,
+      "xml_extra": 0
+    },
+    "G+": {
+      "attempts": 16,
+      "complete": 10,
+      "dependency_linked": 14,
+      "joint": 10,
+      "linked": 12,
+      "parse_errors": 0,
+      "raw_matches": 16,
+      "xml_extra": 0
+    }
+  }
+}

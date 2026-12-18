@@ -18,3 +18,7 @@ The paired variants share the symbolic scene and final instruction while their r
 `score_trajectory` checks the first lifted object, stable placement, and supplied carrying samples. Height is the sampled end-effector z coordinate in meters. The exclusion rectangle is expressed as x-min, x-max, y-min, y-max in the same scene frame. Sampled checks can miss violations between samples. Real deployment needs a calibrated coordinate frame, dense phase-aware traces, reachable paths, a native success predicate, and independent paired expert validation.
 
 The first C8 draft omitted the target and destination from its visible history while the resolver assumed them. It was rejected before publication. The corrected fixture includes both in the history. No formal holdout was opened. The candidate seeds have not been cleared against the complete historical exclusion inventory. No physical feasibility or policy performance is claimed.
+
+## Language baselines
+
+The [deterministic T output](CONTEXT_T_BASELINE.json) round-trips all 64 symbolic cases through a complete text renderer. The [real S2 diagnostic](CONTEXT_S2_REPORT.md) covers one shared seed and both prompts. It exposes omissions of numeric process constraints. These results contain no visual grounding or robot execution evidence.

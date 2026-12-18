@@ -1,0 +1,46 @@
+{
+  "arms": [
+    "G",
+    "G+"
+  ],
+  "created_utc": "2026-12-18T21:38:44.282891+00:00",
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "families": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8"
+  ],
+  "fixture_sha256": "d9391355dd22a43c4d8b3e6c2a74d20a1ad4d8a29141f6ae8a7263897fbce63b",
+  "max_new_tokens": 192,
+  "max_turns": 5,
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "schema": "goal03-context-s2-v1",
+  "scope": "Symbolic text only. Eight families, one shared development seed, two variants, G and G+.",
+  "seed": 2026121901,
+  "source_sha256_lf": {
+    "scripts/run_goal03_context_suite_s2.py": "08309769c544dc1b1fe00654ff7558d935463106b2ddcb2a26520ba9e29fc27e",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/context_suite.py": "7c8398f4a17113bac61439b871b5a5ef24294ec966c33986b5e168e2adaf8589",
+    "src/acaa_goal03/context_suite_s2.py": "2bcb819211e4cba7ea254c3522a4d373aac88ef402d3c80847f8797a687e55f9",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/initial_relations.py": "b9455cb857998b99a601a7691cdeff0f0a01a7bb7603eefbc047c13ca116d18c",
+    "src/acaa_goal03/inventory.py": "cf1811ecd7b76a5e000bb8ca5c32f930ec6d9d463d07141684da18b5f2a67915",
+    "src/acaa_goal03/libero_cases.py": "8c1275dccdd62f1b07b180b98000c74ba3e8c6cc6402a1322a983884fdf84ad5",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_sim.py": "570fa2619475fcae2fd74fb582e389edfa139d1af2bd73ba0415085462f5cc4f",
+    "src/acaa_goal03/telemetry.py": "c32bfcb349c7c34293396201f1fa7cef3cb2c9efb412200debe2867ca0a0dd6b"
+  },
+  "stopping": "Keep all outputs and tool errors. No replacement or repair. Manual semantic review after generation.",
+  "variants": [
+    0,
+    1
+  ]
+}

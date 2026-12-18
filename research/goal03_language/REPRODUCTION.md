@@ -145,3 +145,13 @@ Use the D: isolated environment and fresh output paths. The S2 launchers check p
 The CPU capture and replay require the pinned LIBERO checkout and isolated simulator site. Their entry points are `acaa_goal03.standard_capture` and `acaa_goal03.standard_capture_check`. Both require `--execute` and fresh configuration paths. The replay also requires the capture manifest and a fresh JSONL output.
 
 The full S1 replay requires authorized checkpoint deployment, available disk and a verified idle GPU. Its entry point is `acaa_goal03.standard_replay`. It fails on a mismatched stabilized RGB frame. Rendering differences across hosts may require a separately recorded same-host capture and new S2 generation. No real S1 run has been performed.
+
+## Symbolic S2 and deterministic text
+
+~~~powershell
+& $Python -B scripts/run_goal03_context_suite_s2.py --check-only
+& $Python -B -m acaa_goal03.context_suite_text --output .tmp/context-t-new.json
+& $Python -B -m acaa_goal03.context_suite_s2_review --raw research/goal03_language/runs/g03_20261219_context_suite_s2_001.jsonl --review research/goal03_language/CONTEXT_S2_REVIEW.json --output .tmp/context-s2-review-new.json
+~~~
+
+The S2 launcher uses the same authorized single-GPU preflight as the standard language launcher. The [protocol](CONTEXT_S2_PROTOCOL.json) fixes source hashes, seed, model and stopping rules. The [report](CONTEXT_S2_REPORT.md) defines the review criteria and limits.

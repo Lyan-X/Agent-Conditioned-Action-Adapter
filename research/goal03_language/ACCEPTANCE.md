@@ -57,3 +57,7 @@ The [public template audit](SCENE_TEMPLATE_AUDIT.json) found shared objects and 
 总体仍为 **PARTIAL / BLOCKED**。标准任务 20 个初态的 RGB 同机重放全部匹配。G 与 G+ 各完成 20 条真实语言输出，各有 15 条忠实转述和 5 条增加细节，原始工具记录均匹配。参见[配对结果](STANDARD_S2_PAIRED_RESULTS.json)与[报告](STANDARD_S2_REPORT.md)。
 
 [八类任务候选](CONTEXT_SUITE_REPORT.md)仅完成符号配对和过程评分测试，正式保留集继续封存。原生 OpenVLA B0/B1、语言基线与 F/T/G/G+/C 的真实闭环仍为 0 局。没有可用于比较接口机器人成功率的证据。
+
+## 2026-12-19 symbolic S2 diagnostic
+
+The [eight-family diagnostic](CONTEXT_S2_REPORT.md) ran 32 actual Fast-RUA generations with tool calls. G and G+ produced 12/16 and 10/16 complete instructions under the post-hoc rubric. The sample shares one symbolic scene. No S1 rollout was run. Overall status remains **PARTIAL / BLOCKED**.

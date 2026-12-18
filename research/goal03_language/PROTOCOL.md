@@ -37,3 +37,7 @@ A separate privileged CPU diagnostic generated procedural simulator states witho
 [Standard capture](STANDARD_LANGUAGE_PROTOCOL.json) used only official Spatial task IDs 0–9 and states 0 and 1. [G](STANDARD_S2_PROTOCOL.json) was fixed before generation. [G+](STANDARD_S2_PLUS_PROTOCOL.json) was fixed after G was observed and before G+ generation. The same captured frames and model were used. Both are language-only runs. Manual semantic review is post-hoc. No S1 rollout was executed.
 
 The [C1–C8 candidates](CONTEXT_SUITE_REPORT.md) are development-only symbolic fixtures. The same four layout seeds are shared across families. Physical feasibility, exclusions, split independence, rendered inputs and policy evaluation remain unverified. Formal holdout states stay sealed. The guarded [standard replay](../../src/acaa_goal03/standard_replay.py) checks initial-state and RGB identity and has not run with the real S1 checkpoint.
+
+## 2026-12-19 symbolic S2 diagnostic
+
+[The fixed protocol](CONTEXT_S2_PROTOCOL.json) used one shared development seed, all eight families, both variants and both prompts. Tool results are executed by the local in-memory registry. Manual text review was post-hoc. Exact canonical ordering and dependency-valid ordering are reported separately. No image or formal holdout was provided.

@@ -1,0 +1,1470 @@
+{
+  "fixture_sha256": "d9391355dd22a43c4d8b3e6c2a74d20a1ad4d8a29141f6ae8a7263897fbce63b",
+  "records": [
+    {
+      "family": "C1",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C1",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move blue cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C1",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C1",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move blue cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C1",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C1",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move blue cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C1",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C1",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move blue cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C2",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C2",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C2",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C2",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C2",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C2",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C2",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C2",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C3",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "495",
+            "product_id": "625"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "625"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "495"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C3",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "438",
+            "product_id": "369"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "369"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "438"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C3",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "161",
+            "product_id": "327"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "327"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "161"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C3",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "274",
+            "product_id": "269"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "269"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "274"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C3",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "796",
+            "product_id": "330"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "330"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "796"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C3",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "758",
+            "product_id": "315"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "315"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "758"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C3",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "498",
+            "product_id": "239"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "239"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "498"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C3",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "231",
+            "product_id": "109"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "109"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "231"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C4",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "751"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "751"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "495",
+            "product_id": "625"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "625"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "495"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C4",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "355"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "355"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "438",
+            "product_id": "369"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "369"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "438"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C4",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "874"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "874"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "161",
+            "product_id": "327"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "327"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "161"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C4",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "916"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "916"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "274",
+            "product_id": "269"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "269"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "274"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C4",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "540"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "540"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "796",
+            "product_id": "330"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "330"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "796"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C4",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "815"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "815"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "758",
+            "product_id": "315"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "315"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "758"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C4",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "387"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "387"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "498",
+            "product_id": "239"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "239"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "498"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C4",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "130"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "130"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "231",
+            "product_id": "109"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "109"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "231"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C5",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "family": "C5",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move blue cup to left tray.",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "family": "C5",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "family": "C5",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move blue cup to left tray.",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "family": "C5",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "family": "C5",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move blue cup to left tray.",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "family": "C5",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to left tray.",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "family": "C5",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move blue cup to left tray.",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "family": "C6",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to right tray.",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "family": "C6",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "family": "C6",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to right tray.",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "family": "C6",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "family": "C6",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to right tray.",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "family": "C6",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "family": "C6",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to right tray.",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "family": "C6",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move blue cup to right tray.",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "family": "C7",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to left tray. While carrying, keep end-effector height between 0.12 and 0.16 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C7",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to left tray. While carrying, keep end-effector height between 0.22 and 0.26 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C7",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to left tray. While carrying, keep end-effector height between 0.12 and 0.16 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C7",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to left tray. While carrying, keep end-effector height between 0.22 and 0.26 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C7",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to left tray. While carrying, keep end-effector height between 0.12 and 0.16 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C7",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to left tray. While carrying, keep end-effector height between 0.22 and 0.26 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C7",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to left tray. While carrying, keep end-effector height between 0.12 and 0.16 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C7",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to left tray. While carrying, keep end-effector height between 0.22 and 0.26 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C8",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to left tray. While carrying, avoid the table-frame rectangle x=-0.18 to -0.06 and y=-0.10 to 0.10 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "route_id": "A"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C8",
+      "roundtrip": true,
+      "seed": 2026121901,
+      "text": "Move red cup to left tray. While carrying, avoid the table-frame rectangle x=0.06 to 0.18 and y=-0.10 to 0.10 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "route_id": "B"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C8",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to left tray. While carrying, avoid the table-frame rectangle x=-0.18 to -0.06 and y=-0.10 to 0.10 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "route_id": "A"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C8",
+      "roundtrip": true,
+      "seed": 2026121902,
+      "text": "Move red cup to left tray. While carrying, avoid the table-frame rectangle x=0.06 to 0.18 and y=-0.10 to 0.10 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "route_id": "B"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C8",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to left tray. While carrying, avoid the table-frame rectangle x=-0.18 to -0.06 and y=-0.10 to 0.10 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "route_id": "A"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C8",
+      "roundtrip": true,
+      "seed": 2026121903,
+      "text": "Move red cup to left tray. While carrying, avoid the table-frame rectangle x=0.06 to 0.18 and y=-0.10 to 0.10 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "route_id": "B"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "family": "C8",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to left tray. While carrying, avoid the table-frame rectangle x=-0.18 to -0.06 and y=-0.10 to 0.10 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "route_id": "A"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "family": "C8",
+      "roundtrip": true,
+      "seed": 2026121904,
+      "text": "Move red cup to left tray. While carrying, avoid the table-frame rectangle x=0.06 to 0.18 and y=-0.10 to 0.10 meters.",
+      "tool_trace": [
+        {
+          "arguments": {
+            "route_id": "B"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "variant": 1
+    }
+  ],
+  "scope": "Symbolic deterministic baseline. Constructed from the same task schema. No policy rollout."
+}
