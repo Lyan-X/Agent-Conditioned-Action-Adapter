@@ -72,3 +72,14 @@ To recreate the labeled telemetry videos in a new directory, use the isolated CP
 ~~~
 
 The renderer uses recorded samples, not camera frames. It selects the first completed success and first completed failure in source order. It decodes each output to check the frame count and records source and video hashes. Codec versions can change encoded bytes.
+
+## Native initial relations
+
+The audit uses the same procedural states as the CPU matrix and records all native predicate outcomes before and after stabilization. Use a fresh config and output name.
+
+~~~powershell
+& $Cpu -B -m acaa_goal03.physics_initial_audit --libero-source .tmp/libero-upstream --registry research/goal03_language/candidate_registry.json --candidate-dir .tmp/goal03_candidate_bddl --reference research/goal03_language/runs/g03_20261218_cpu_oracle_matrix_001.jsonl --output .tmp/goal03-initial-new.jsonl --config-dir .tmp/goal03-initial-config-new
+& $Python -B -m acaa_goal03.initial_summary --input .tmp/goal03-initial-new.jsonl --registry research/goal03_language/candidate_registry.json --output .tmp/goal03-initial-summary-new.json
+~~~
+
+The runtime guard checks both target objects after stabilization and preserves all other predicate outcomes for review. It cannot establish complete physical feasibility. Locked evaluation still requires paired expert evidence and exclusion fingerprints.

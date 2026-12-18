@@ -1,6 +1,6 @@
 import unittest
 from types import SimpleNamespace
-from acaa_goal03.initial_relations import audit_initial, require_valid_initial
+from acaa_goal03.initial_relations import audit_initial, require_target_initial
 
 
 class InitialRelationsTest(unittest.TestCase):
@@ -16,8 +16,15 @@ class InitialRelationsTest(unittest.TestCase):
         self.assertEqual([r["value"] for r in results], [True, False, False])
         self.assertEqual(results[-1]["error"], "KeyError")
         with self.assertRaises(ValueError):
-            require_valid_initial(core)
+            require_target_initial(core, [["on", "valid", "plate"], ["on", "false", "plate"]])
 
     def test_missing_initial_state_fails(self):
         with self.assertRaises(ValueError):
             audit_initial(SimpleNamespace(parsed_problem={}))
+
+    def test_unrelated_false_predicates_are_reported_not_gated(self):
+        core = SimpleNamespace(parsed_problem={"initial_state": [
+            ["on", "a", "support"], ["on", "b", "support"], ["on", "plate", "region"]]},
+            _eval_predicate=lambda p: p[1] != "plate")
+        audit = require_target_initial(core, [["on", "a", "plate"], ["on", "b", "plate"]])
+        self.assertFalse(audit[-1]["value"])

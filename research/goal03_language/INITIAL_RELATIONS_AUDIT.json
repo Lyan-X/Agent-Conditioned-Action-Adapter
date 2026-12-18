@@ -1,0 +1,21 @@
+{
+  "after_false": 26,
+  "after_other_false_by_subject": {
+    "cookies_1": 8,
+    "glazed_rim_porcelain_ramekin_1": 8,
+    "plate_1": 8
+  },
+  "before_false": 54,
+  "input_sha256": "a6e2b5086f5224acff91d573d28c8659c28d8002d4d3b5b507008b64df551858",
+  "invalid_target_states": [
+    {
+      "seed": 3300331,
+      "task": 6
+    }
+  ],
+  "physical_states": 8,
+  "reference_hash_matches": 16,
+  "scope": "Repeated procedural states, no official initial-state files.",
+  "states_with_valid_target_relations": 7,
+  "variants": 16
+}

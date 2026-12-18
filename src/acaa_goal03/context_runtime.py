@@ -13,6 +13,7 @@ from acaa_goal03.libero_cases import (CANDIDATES, EVALUATION, VALIDATION, make_c
                                       physical_hash)
 from acaa_goal03.openvla_bridge import TraceEnv, observation_hash
 from acaa_goal03.paired_sim import ExclusiveGoal, run_exclusive
+from acaa_goal03.initial_relations import require_target_initial
 from acaa_goal03.telemetry import ContextTraceEnv, summarize_events
 
 ARMS = ("U", "F", "T", "G", "G+", "C")
@@ -48,7 +49,7 @@ def bddl_paths(registry, directory, task):
 
 def snapshot_pair(open_env, paths, predicates, state, cfg, prepare, dummy):
     """Check identical stabilized observations and initially unsatisfied goals."""
-    hashes, first_image = [], None
+    hashes, relation_hashes, relation_audits, first_image = [], [], [], None
     for path in paths:
         env = open_env(path)
         try:
@@ -62,6 +63,9 @@ def snapshot_pair(open_env, paths, predicates, state, cfg, prepare, dummy):
                 obs, _, done, _ = env.step(dummy(cfg.model_family))
                 if done or monitor.check() is not None:
                     raise ValueError("A goal holds during stabilization")
+            relations = require_target_initial(env.env, predicates)
+            relation_audits.append(relations)
+            relation_hashes.append(canonical_json_hash(relations))
             prepared, _ = prepare(obs)
             hashes.append(observation_hash(prepared))
             if first_image is None:
@@ -70,8 +74,12 @@ def snapshot_pair(open_env, paths, predicates, state, cfg, prepare, dummy):
             env.close()
     if len(hashes) != 2 or hashes[0] != hashes[1]:
         raise ValueError("Paired initial policy observations differ")
+    if relation_hashes[0] != relation_hashes[1]:
+        raise ValueError("Paired initial relation audits differ")
     return {"initial_state_sha256": state_hash(state),
-            "initial_observation_sha256": hashes[0]}, first_image
+            "initial_observation_sha256": hashes[0],
+            "initial_relations_sha256": relation_hashes[0],
+            "initial_relation_audit": relation_audits[0]}, first_image
 
 
 def validate_exclusions(exclusions, layouts):
@@ -158,7 +166,10 @@ def validate_manifest(manifest, registry, evidence=None, exclusions=None):
     if len(keys) != len(set(keys)) or set(keys) != expected:
         raise ValueError("Manifest must contain exactly the registered split")
     for row in rows:
-        for field in ("initial_state_sha256", "initial_observation_sha256", "s2_image_sha256"):
+        audit = row.get("initial_relation_audit")
+        if not isinstance(audit, list) or not audit or canonical_json_hash(audit) != row.get("initial_relations_sha256"):
+            raise ValueError("Missing or changed initial relation audit")
+        for field in ("initial_state_sha256", "initial_observation_sha256", "s2_image_sha256", "initial_relations_sha256"):
             value = row.get(field, "")
             if len(value) != 64 or any(c not in "0123456789abcdef" for c in value):
                 raise ValueError("Invalid manifest fingerprint: " + field)

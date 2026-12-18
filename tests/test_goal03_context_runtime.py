@@ -20,6 +20,7 @@ class Array:
 class Env:
     def __init__(self, value=b"x"):
         self.env, self.value = self, value
+        self.parsed_problem = {"initial_state": [["on", "bowl1", "support"], ["on", "bowl2", "support"]]}
 
     def seed(self, seed):
         pass
@@ -34,7 +35,7 @@ class Env:
         return {}, 0, False, {}
 
     def _eval_predicate(self, predicate):
-        return False
+        return isinstance(predicate, list) and predicate[-1] == "support"
 
     def close(self):
         pass
@@ -43,8 +44,10 @@ class Env:
 def manifest(split="validation"):
     registry = {"test": True}
     pairs = VALIDATION if split == "validation" else EVALUATION
+    audit = [{"predicate": ["on", "bowl1", "support"], "value": True}]
     rows = [{"task_id": t, "state_id": s, "initial_state_sha256": "a"*64,
-             "initial_observation_sha256": "b"*64, "s2_image_sha256": "c"*64} for t,s in pairs]
+             "initial_observation_sha256": "b"*64, "s2_image_sha256": "c"*64,
+             "initial_relation_audit": audit, "initial_relations_sha256": canonical_json_hash(audit)} for t,s in pairs]
     return registry, {"schema": 1, "registry_sha256": canonical_json_hash(registry),
         "exclusions_sha256": canonical_json_hash(EXCLUSIONS),
         "status": "development" if split == "validation" else "locked_evaluation",
@@ -58,7 +61,7 @@ class ContextRuntimeTests(unittest.TestCase):
     def test_snapshot_requires_identical_observations(self):
         cfg = SimpleNamespace(num_steps_wait=1, model_family="openvla")
         prepare = lambda obs: ({k: Array() for k in ("full_image","wrist_image","state")}, None)
-        snap, _ = snapshot_pair(lambda path: Env(), ["a","b"], ["p","q"], Array(),
+        snap, _ = snapshot_pair(lambda path: Env(), ["a","b"], [["on","bowl1","plate"],["on","bowl2","plate"]], Array(),
                                 cfg, prepare, lambda _: [0]*7)
         self.assertEqual(snap["initial_state_sha256"], hashlib.sha256(b"x").hexdigest())
         counter = iter((b"x", b"y"))
@@ -69,7 +72,7 @@ class ContextRuntimeTests(unittest.TestCase):
             env.step = lambda action: ({"value": path.encode()}, 0, False, {})
             return env
         with self.assertRaises(ValueError):
-            snapshot_pair(factory, ["a","b"], ["p","q"], Array(), cfg, prepare, lambda _: [0]*7)
+            snapshot_pair(factory, ["a","b"], [["on","bowl1","plate"],["on","bowl2","plate"]], Array(), cfg, prepare, lambda _: [0]*7)
 
     def test_manifest_and_evidence(self):
         registry, m = manifest()

@@ -19,9 +19,15 @@ def audit_initial(core):
     return results
 
 
-def require_valid_initial(core):
+def require_target_initial(core, goal_predicates):
+    """Require the two target objects' declared relations after stabilization."""
+    targets = [p[1] for p in goal_predicates]
+    if len(targets) != 2 or len(set(targets)) != 2:
+        raise ValueError("Two distinct target objects are required")
     result = audit_initial(core)
-    failed = [r for r in result if not r["value"] or "error" in r]
-    if failed:
-        raise ValueError("Invalid native initial predicates: " + repr(failed))
+    for target in targets:
+        matches = [r for r in result if isinstance(r["predicate"], list)
+                   and len(r["predicate"]) >= 2 and r["predicate"][1] == target]
+        if len(matches) != 1 or not matches[0]["value"] or "error" in matches[0]:
+            raise ValueError("Invalid native initial target relation: " + repr(target))
     return result
