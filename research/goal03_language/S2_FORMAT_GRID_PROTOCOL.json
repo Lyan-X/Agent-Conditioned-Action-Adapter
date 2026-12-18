@@ -1,0 +1,43 @@
+{
+  "arms": [
+    "G",
+    "G+"
+  ],
+  "comparison": "Paired to the existing ID pilot by seed, skill, variant and arm. Only the tool-format hint changes. No parser repair or changes to original outputs.",
+  "condition": "format_hint",
+  "frozen_at_utc": "2026-12-18T15:23:24.535407+00:00",
+  "image_sha256": {
+    "drawer": "bf1676f69c69b34aaa65741f6cc5988086d99de3809f8b31aae097bff468b63d",
+    "pick": "8491f891da17a764f9380b502e46db3549f74621eca92f263095c508857ba856",
+    "push": "90b5620d34e8608296a40c992846947ade5050759512885b38fbc889c196f606"
+  },
+  "limits": "The intervention was designed after seeing the prior pilot. Reused frames and contexts are dependent. No independent-scene or S1 claims.",
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "planned_generations": 48,
+  "primary_metric": "Strict ordered lookup chain with correct argument propagation and no errors.",
+  "scope": "Exploratory prompt intervention on the same fixed C3 scenes and ID mappings as the prior pilot.",
+  "secondary_metrics": [
+    "completed responses",
+    "tool errors",
+    "post-hoc semantic P/A/F",
+    "model seconds"
+  ],
+  "seeds": [
+    3300461,
+    3300462,
+    3300463,
+    3300464
+  ],
+  "source_sha256_lf": {
+    "scripts/bundle_goal03_skill_format_grid.py": "1d4356945b01770d1f177590aac7c5bdb617cf84d6020db76dd7f14db7c2e159",
+    "scripts/run_goal03_s2_format_grid.py": "9327c84ea19ecd7d98af75a6912844f629927fc3c4c40d6b09f1aeb073fd70e9",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/skill_contexts.py": "a39611d244e70673de2d090128e52ce5418c1dbf61efd69ca83c3c3300dce683",
+    "src/acaa_goal03/skill_s2_format_grid.py": "c809370565b8efc910569be43daa4851dc11f3182e403f9e9568c81f3aaddde7",
+    "src/acaa_goal03/skill_s2_id_grid.py": "b12d6728e8097c49bd29c93b9cdd6cf11a25f422de14c632a3a02560de684569"
+  },
+  "tool_format_hint": "Use the following tool-call format. For example, the first lookup is\n<tool_call><function=lookup_order><parameter=order_id>current</parameter></function></tool_call>\nWrite the actual registered tool name after function=. Do not use the literal\nname function. Use lookup_product and lookup_destination with the identifiers\nreturned by lookup_order. Submit the final instruction with submit_instruction."
+}
