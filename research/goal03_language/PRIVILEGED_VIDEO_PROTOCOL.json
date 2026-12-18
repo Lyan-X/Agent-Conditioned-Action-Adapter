@@ -1,0 +1,18 @@
+{
+  "capture_sha256": "abe1be1efcc579eb4164fc25c9d2fca197971e3563eab210c89808a6a38b49ad",
+  "created_utc": "2026-12-18T23:07:00.320868+00:00",
+  "fps": 2,
+  "frame_stride": 10,
+  "physical_reference_sha256": "ffd84f15bd650d0120c8dd9963f20a58d266f734cf01cff94e9852647484f2d6",
+  "schema": 1,
+  "scope": "CPU state-derived schematic replay of the first fixed development seed, all skills and goals. No camera rendering or learned policy. All failures retained.",
+  "seed": 3300461,
+  "sha256_lf": {
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_context_common.py": "ae06edb25a956408692782813c18738773b1351c2458bcc32c57cf064629df26",
+    "src/acaa_goal03/physics_cross_skill_v4.py": "aab83e7d80b18cefa035ac8c32c66ac801dd5638b3fc3e0d5a07a78f560c5250",
+    "src/acaa_goal03/physics_oracle_v6.py": "31f413d88fcbd56f765daf1336e5d37e46a7813c265d818b944c5924bdd91938",
+    "src/acaa_goal03/physics_skill_probe.py": "075f81f5ca5db45e4fbc7259a0a30c92494ac2b75ef9abd8c7bf7f41a9c76bca",
+    "src/acaa_goal03/privileged_video_replay.py": "8cf536bfe1cf26a62d0d53d9d4333dd1ca1bfb3310e2d1f6473b03a60fccda1e"
+  }
+}
