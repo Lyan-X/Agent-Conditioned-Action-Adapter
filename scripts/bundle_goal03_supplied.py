@@ -5,7 +5,7 @@ from pathlib import Path
 
 
 def bundle(root, version=1):
-    names = ("benchmark", "fast_rua", "supplied_s2") + (("supplied_s2_v2",) if version == 2 else ())
+    names = ("benchmark", "fast_rua", "supplied_s2") + {1: (), 2: ("supplied_s2_v2",), 3: ("plain_s2",)}[version]
     lines = ["import sys, types", "sys.dont_write_bytecode = True",
              "package = types.ModuleType('acaa_goal03')", "package.__path__ = []",
              "sys.modules['acaa_goal03'] = package"]
@@ -25,7 +25,7 @@ def bundle(root, version=1):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", required=True)
-    parser.add_argument("--version", type=int, choices=(1, 2), default=1)
+    parser.add_argument("--version", type=int, choices=(1, 2, 3), default=1)
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     with Path(args.output).open("xb") as out:
