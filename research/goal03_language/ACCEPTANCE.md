@@ -51,3 +51,9 @@
 [Format intervention](S2_FORMAT_GRID_REPORT.md) improved strict lookup chains from 24/48 to 48/48 while post-hoc complete text fell from 42/48 to 32/48. The same three images were reused. There are still zero OpenVLA closed-loop episodes and no measured G−T or G−C success differences.
 
 The [public template audit](SCENE_TEMPLATE_AUDIT.json) found shared objects and regions across all 20 compared task pairs. Independent realized scenes and full exclusions remain unverified. The overall conclusion remains **PARTIAL / BLOCKED**.
+
+## 2026-12-19 标准语言与候选任务补充
+
+总体仍为 **PARTIAL / BLOCKED**。标准任务 20 个初态的 RGB 同机重放全部匹配。G 与 G+ 各完成 20 条真实语言输出，各有 15 条忠实转述和 5 条增加细节，原始工具记录均匹配。参见[配对结果](STANDARD_S2_PAIRED_RESULTS.json)与[报告](STANDARD_S2_REPORT.md)。
+
+[八类任务候选](CONTEXT_SUITE_REPORT.md)仅完成符号配对和过程评分测试，正式保留集继续封存。原生 OpenVLA B0/B1、语言基线与 F/T/G/G+/C 的真实闭环仍为 0 局。没有可用于比较接口机器人成功率的证据。

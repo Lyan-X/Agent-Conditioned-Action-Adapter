@@ -1,0 +1,17 @@
+{
+  "attempts": 20,
+  "capture_sha256": "9a9a709c2b1540d00864f3fc5e8b099ed7a87fea1f15f206005078f17ca0bef1",
+  "model_seconds": 37.009903528145514,
+  "parse_errors": 0,
+  "raw_trace_matches": 20,
+  "review_labels": {
+    "added_detail": 5,
+    "faithful": 15
+  },
+  "scope": "Post-hoc text review of standard frames. No S1 rollout or context benefit measured.",
+  "source_sha256": "eaf7832583c761ec2b7418f7b50129fd14288e41d07b36bba3d334969e640b3c",
+  "status": {
+    "completed": 20
+  },
+  "xml_extra": 0
+}

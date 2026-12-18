@@ -1,0 +1,49 @@
+{
+  "scope": "Illustrative planning assumptions, not measured effects",
+  "test": "two-sided exact McNemar, alpha 0.05, target power 0.8",
+  "independent_scene_pairs": true,
+  "records": [
+    {
+      "delta": 0.1,
+      "discordance": 0.2,
+      "power_8": 0.00021559632812500045,
+      "power_30": 0.09925164751329439,
+      "first_n_power_80": 168
+    },
+    {
+      "delta": 0.1,
+      "discordance": 0.4,
+      "power_8": 0.002892440078125003,
+      "power_30": 0.08117939325754475,
+      "first_n_power_80": 329
+    },
+    {
+      "delta": 0.1,
+      "discordance": 0.6,
+      "power_8": 0.011823796328125006,
+      "power_30": 0.07221827081342409,
+      "first_n_power_80": 487
+    },
+    {
+      "delta": 0.2,
+      "discordance": 0.2,
+      "power_8": 0.0012313600000000014,
+      "power_30": 0.5724875624096795,
+      "first_n_power_80": 39
+    },
+    {
+      "delta": 0.2,
+      "discordance": 0.4,
+      "power_8": 0.008474260000000015,
+      "power_30": 0.3070957810935151,
+      "first_n_power_80": 84
+    },
+    {
+      "delta": 0.2,
+      "discordance": 0.6,
+      "power_8": 0.024578560000000013,
+      "power_30": 0.22365093404048533,
+      "first_n_power_80": 124
+    }
+  ]
+}

@@ -48,3 +48,11 @@ The budget guard uses apparent size as reported by `du -sb`. The two authorized 
 The project filesystem had 52,961,280 bytes free at this observation. Free space is shared and can change. The locked inference files require 15,454,700,101 bytes. The minimum added project quota remains 15,437,244,927 bytes, about 14.38 GiB, with the prior reservation preserved. Physical capacity, environment, outputs and concurrent growth require separate headroom. No extra quota was allocated.
 
 The [format intervention](S2_FORMAT_GRID_REPORT.md) finished on the preflighted single GPU. Its later observed utilization was 0% with 18 MiB in use. No S1 peak VRAM, inference time or rollout success has been measured.
+
+## 2026-12-19 standard S2 postflight
+
+The two project sizes remained 18,303,338,418 and 1,964,042,888 bytes. The shared filesystem had 34,086,912 bytes available at the final observation. The existing 1,190,000,000-byte reservation leaves 17,455,174 bytes under the 20 GiB ceiling. The official locked inference files require 15,454,700,101 bytes. At least 15,437,244,927 additional quota bytes are needed before environment, outputs and concurrent growth. Physical free space must be confirmed separately.
+
+The two standard S2 runs each used one preflighted idle RTX 4090 with verified EGL mapping. The postflight showed all four GPUs at 0% utilization and the used device at 18 MiB. The model was loaded from the existing authorized cache. No full S1 checkpoint was deployed and no server files were written.
+
+Local cleanup removed only recreatable installation and Python bytecode caches after verifying their paths and inactivity. Source files and historical research artifacts were preserved.

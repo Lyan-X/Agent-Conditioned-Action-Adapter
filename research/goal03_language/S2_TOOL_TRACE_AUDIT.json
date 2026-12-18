@@ -1,0 +1,3205 @@
+{
+  "records": [
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C1",
+        0,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C1",
+        0,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C1",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C1",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C3",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C3",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C3",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C3",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C5",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C5",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C5",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "pick",
+        "C5",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C1",
+        0,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C1",
+        0,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C1",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C1",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C3",
+        0,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C3",
+        0,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C3",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C3",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C5",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C5",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C5",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "drawer",
+        "C5",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C1",
+        0,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C1",
+        0,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C1",
+        1,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C1",
+        1,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C3",
+        0,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C3",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C3",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C3",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C5",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C5",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C5",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "text",
+      "key": [
+        "push",
+        "C5",
+        1,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C1",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C1",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C1",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C1",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 2,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C3",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C3",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C3",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C3",
+        1,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C5",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C5",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C5",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "pick",
+        "C5",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C1",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 3,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C1",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 3,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C1",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 3,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C1",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 3,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C3",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C3",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C3",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C3",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C5",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C5",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C5",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "drawer",
+        "C5",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C1",
+        0,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "order_or_names",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C1",
+        0,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "order_or_names",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C1",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "order_or_names",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C1",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "order_or_names",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C3",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C3",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C3",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C3",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C5",
+        0,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C5",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C5",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "camera",
+      "key": [
+        "push",
+        "C5",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 1,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "id",
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "tool_error",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 5,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300461,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300462,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300463,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "pick",
+        0,
+        "G+"
+      ],
+      "label": "A",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "pick",
+        1,
+        "G+"
+      ],
+      "label": "F",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "drawer",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "drawer",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "push",
+        0,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    },
+    {
+      "group": "format",
+      "key": [
+        3300464,
+        "push",
+        1,
+        "G+"
+      ],
+      "label": "P",
+      "link_reason": "linked",
+      "parse_errors": 0,
+      "raw_trace_equal": true,
+      "xml_calls": 4,
+      "xml_extra": 0
+    }
+  ],
+  "runs": {
+    "camera": {
+      "counts": {
+        "G": {
+          "A": 1,
+          "F": 5,
+          "P": 12,
+          "attempts": 18,
+          "complete_and_linked": 8,
+          "legacy_clean": 12,
+          "linked": 12,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 12,
+          "reason/order_or_names": 2,
+          "reason/tool_error": 4,
+          "xml_calls": 44,
+          "xml_extra": 0
+        },
+        "G+": {
+          "A": 1,
+          "F": 5,
+          "P": 12,
+          "attempts": 18,
+          "complete_and_linked": 7,
+          "legacy_clean": 10,
+          "linked": 10,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 10,
+          "reason/order_or_names": 2,
+          "reason/tool_error": 6,
+          "xml_calls": 46,
+          "xml_extra": 0
+        },
+        "G+/C1": {
+          "F": 3,
+          "P": 3,
+          "attempts": 6,
+          "complete_and_linked": 1,
+          "legacy_clean": 2,
+          "linked": 2,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 2,
+          "reason/order_or_names": 2,
+          "reason/tool_error": 2,
+          "xml_calls": 12,
+          "xml_extra": 0
+        },
+        "G+/C3": {
+          "A": 1,
+          "P": 5,
+          "attempts": 6,
+          "complete_and_linked": 2,
+          "legacy_clean": 2,
+          "linked": 2,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 2,
+          "reason/tool_error": 4,
+          "xml_calls": 28,
+          "xml_extra": 0
+        },
+        "G+/C5": {
+          "F": 2,
+          "P": 4,
+          "attempts": 6,
+          "complete_and_linked": 4,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 6,
+          "xml_extra": 0
+        },
+        "G+/drawer": {
+          "P": 6,
+          "attempts": 6,
+          "complete_and_linked": 4,
+          "legacy_clean": 4,
+          "linked": 4,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 4,
+          "reason/tool_error": 2,
+          "xml_calls": 16,
+          "xml_extra": 0
+        },
+        "G+/pick": {
+          "A": 1,
+          "F": 2,
+          "P": 3,
+          "attempts": 6,
+          "complete_and_linked": 2,
+          "legacy_clean": 4,
+          "linked": 4,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 4,
+          "reason/tool_error": 2,
+          "xml_calls": 16,
+          "xml_extra": 0
+        },
+        "G+/push": {
+          "F": 3,
+          "P": 3,
+          "attempts": 6,
+          "complete_and_linked": 1,
+          "legacy_clean": 2,
+          "linked": 2,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 2,
+          "reason/order_or_names": 2,
+          "reason/tool_error": 2,
+          "xml_calls": 14,
+          "xml_extra": 0
+        },
+        "G/C1": {
+          "F": 2,
+          "P": 4,
+          "attempts": 6,
+          "complete_and_linked": 2,
+          "legacy_clean": 2,
+          "linked": 2,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 2,
+          "reason/order_or_names": 2,
+          "reason/tool_error": 2,
+          "xml_calls": 12,
+          "xml_extra": 0
+        },
+        "G/C3": {
+          "F": 1,
+          "P": 5,
+          "attempts": 6,
+          "complete_and_linked": 3,
+          "legacy_clean": 4,
+          "linked": 4,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 4,
+          "reason/tool_error": 2,
+          "xml_calls": 26,
+          "xml_extra": 0
+        },
+        "G/C5": {
+          "A": 1,
+          "F": 2,
+          "P": 3,
+          "attempts": 6,
+          "complete_and_linked": 3,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 6,
+          "xml_extra": 0
+        },
+        "G/drawer": {
+          "P": 6,
+          "attempts": 6,
+          "complete_and_linked": 4,
+          "legacy_clean": 4,
+          "linked": 4,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 4,
+          "reason/tool_error": 2,
+          "xml_calls": 16,
+          "xml_extra": 0
+        },
+        "G/pick": {
+          "F": 2,
+          "P": 4,
+          "attempts": 6,
+          "complete_and_linked": 4,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 14,
+          "xml_extra": 0
+        },
+        "G/push": {
+          "A": 1,
+          "F": 3,
+          "P": 2,
+          "attempts": 6,
+          "complete_and_linked": 0,
+          "legacy_clean": 2,
+          "linked": 2,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 2,
+          "reason/order_or_names": 2,
+          "reason/tool_error": 2,
+          "xml_calls": 14,
+          "xml_extra": 0
+        }
+      },
+      "source_sha256": "cbbdb512eb644d86f9dd15d8bf63cf63a48e4d7b146728e14c57f3d65f39825c"
+    },
+    "format": {
+      "counts": {
+        "G": {
+          "A": 4,
+          "F": 4,
+          "P": 16,
+          "attempts": 24,
+          "complete_and_linked": 16,
+          "legacy_clean": 24,
+          "linked": 24,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 24,
+          "xml_calls": 96,
+          "xml_extra": 0
+        },
+        "G+": {
+          "A": 4,
+          "F": 4,
+          "P": 16,
+          "attempts": 24,
+          "complete_and_linked": 16,
+          "legacy_clean": 24,
+          "linked": 24,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 24,
+          "xml_calls": 96,
+          "xml_extra": 0
+        },
+        "G+/C3": {
+          "A": 4,
+          "F": 4,
+          "P": 16,
+          "attempts": 24,
+          "complete_and_linked": 16,
+          "legacy_clean": 24,
+          "linked": 24,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 24,
+          "xml_calls": 96,
+          "xml_extra": 0
+        },
+        "G+/drawer": {
+          "P": 8,
+          "attempts": 8,
+          "complete_and_linked": 8,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "xml_calls": 32,
+          "xml_extra": 0
+        },
+        "G+/pick": {
+          "A": 4,
+          "F": 4,
+          "attempts": 8,
+          "complete_and_linked": 0,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "xml_calls": 32,
+          "xml_extra": 0
+        },
+        "G+/push": {
+          "P": 8,
+          "attempts": 8,
+          "complete_and_linked": 8,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "xml_calls": 32,
+          "xml_extra": 0
+        },
+        "G/C3": {
+          "A": 4,
+          "F": 4,
+          "P": 16,
+          "attempts": 24,
+          "complete_and_linked": 16,
+          "legacy_clean": 24,
+          "linked": 24,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 24,
+          "xml_calls": 96,
+          "xml_extra": 0
+        },
+        "G/drawer": {
+          "P": 8,
+          "attempts": 8,
+          "complete_and_linked": 8,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "xml_calls": 32,
+          "xml_extra": 0
+        },
+        "G/pick": {
+          "A": 4,
+          "F": 4,
+          "attempts": 8,
+          "complete_and_linked": 0,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "xml_calls": 32,
+          "xml_extra": 0
+        },
+        "G/push": {
+          "P": 8,
+          "attempts": 8,
+          "complete_and_linked": 8,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "xml_calls": 32,
+          "xml_extra": 0
+        }
+      },
+      "source_sha256": "0518b49a94eb0230bdd1ca72ba79fccb111c14f7adfb9730f0279fd555585866"
+    },
+    "id": {
+      "counts": {
+        "G": {
+          "A": 1,
+          "F": 3,
+          "P": 20,
+          "attempts": 24,
+          "complete_and_linked": 12,
+          "legacy_clean": 16,
+          "linked": 16,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 16,
+          "reason/tool_error": 8,
+          "xml_calls": 104,
+          "xml_extra": 0
+        },
+        "G+": {
+          "A": 1,
+          "F": 1,
+          "P": 22,
+          "attempts": 24,
+          "complete_and_linked": 8,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "reason/tool_error": 16,
+          "xml_calls": 112,
+          "xml_extra": 0
+        },
+        "G+/C3": {
+          "A": 1,
+          "F": 1,
+          "P": 22,
+          "attempts": 24,
+          "complete_and_linked": 8,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "reason/tool_error": 16,
+          "xml_calls": 112,
+          "xml_extra": 0
+        },
+        "G+/drawer": {
+          "P": 8,
+          "attempts": 8,
+          "complete_and_linked": 8,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "xml_calls": 32,
+          "xml_extra": 0
+        },
+        "G+/pick": {
+          "A": 1,
+          "F": 1,
+          "P": 6,
+          "attempts": 8,
+          "complete_and_linked": 0,
+          "legacy_clean": 0,
+          "linked": 0,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/tool_error": 8,
+          "xml_calls": 40,
+          "xml_extra": 0
+        },
+        "G+/push": {
+          "P": 8,
+          "attempts": 8,
+          "complete_and_linked": 0,
+          "legacy_clean": 0,
+          "linked": 0,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/tool_error": 8,
+          "xml_calls": 40,
+          "xml_extra": 0
+        },
+        "G/C3": {
+          "A": 1,
+          "F": 3,
+          "P": 20,
+          "attempts": 24,
+          "complete_and_linked": 12,
+          "legacy_clean": 16,
+          "linked": 16,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 16,
+          "reason/tool_error": 8,
+          "xml_calls": 104,
+          "xml_extra": 0
+        },
+        "G/drawer": {
+          "P": 8,
+          "attempts": 8,
+          "complete_and_linked": 8,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "xml_calls": 32,
+          "xml_extra": 0
+        },
+        "G/pick": {
+          "A": 1,
+          "F": 3,
+          "P": 4,
+          "attempts": 8,
+          "complete_and_linked": 4,
+          "legacy_clean": 8,
+          "linked": 8,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 8,
+          "xml_calls": 32,
+          "xml_extra": 0
+        },
+        "G/push": {
+          "P": 8,
+          "attempts": 8,
+          "complete_and_linked": 0,
+          "legacy_clean": 0,
+          "linked": 0,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/tool_error": 8,
+          "xml_calls": 40,
+          "xml_extra": 0
+        }
+      },
+      "source_sha256": "94ea8f36f9f2bcd8e39ab024ca080cfe7f2d4f90f365b61eb70719119cfe5281"
+    },
+    "text": {
+      "counts": {
+        "G": {
+          "A": 5,
+          "F": 3,
+          "P": 10,
+          "attempts": 18,
+          "complete_and_linked": 10,
+          "legacy_clean": 18,
+          "linked": 18,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 18,
+          "xml_calls": 42,
+          "xml_extra": 0
+        },
+        "G+": {
+          "A": 5,
+          "F": 3,
+          "P": 10,
+          "attempts": 18,
+          "complete_and_linked": 10,
+          "legacy_clean": 18,
+          "linked": 18,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 18,
+          "xml_calls": 42,
+          "xml_extra": 0
+        },
+        "G+/C1": {
+          "A": 4,
+          "F": 1,
+          "P": 1,
+          "attempts": 6,
+          "complete_and_linked": 1,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 12,
+          "xml_extra": 0
+        },
+        "G+/C3": {
+          "F": 2,
+          "P": 4,
+          "attempts": 6,
+          "complete_and_linked": 4,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 24,
+          "xml_extra": 0
+        },
+        "G+/C5": {
+          "A": 1,
+          "P": 5,
+          "attempts": 6,
+          "complete_and_linked": 5,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 6,
+          "xml_extra": 0
+        },
+        "G+/drawer": {
+          "A": 1,
+          "F": 2,
+          "P": 3,
+          "attempts": 6,
+          "complete_and_linked": 3,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 14,
+          "xml_extra": 0
+        },
+        "G+/pick": {
+          "A": 1,
+          "F": 1,
+          "P": 4,
+          "attempts": 6,
+          "complete_and_linked": 4,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 14,
+          "xml_extra": 0
+        },
+        "G+/push": {
+          "A": 3,
+          "P": 3,
+          "attempts": 6,
+          "complete_and_linked": 3,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 14,
+          "xml_extra": 0
+        },
+        "G/C1": {
+          "A": 4,
+          "F": 1,
+          "P": 1,
+          "attempts": 6,
+          "complete_and_linked": 1,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 12,
+          "xml_extra": 0
+        },
+        "G/C3": {
+          "A": 1,
+          "F": 2,
+          "P": 3,
+          "attempts": 6,
+          "complete_and_linked": 3,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 24,
+          "xml_extra": 0
+        },
+        "G/C5": {
+          "P": 6,
+          "attempts": 6,
+          "complete_and_linked": 6,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 6,
+          "xml_extra": 0
+        },
+        "G/drawer": {
+          "A": 1,
+          "F": 2,
+          "P": 3,
+          "attempts": 6,
+          "complete_and_linked": 3,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 14,
+          "xml_extra": 0
+        },
+        "G/pick": {
+          "A": 1,
+          "F": 1,
+          "P": 4,
+          "attempts": 6,
+          "complete_and_linked": 4,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 14,
+          "xml_extra": 0
+        },
+        "G/push": {
+          "A": 3,
+          "P": 3,
+          "attempts": 6,
+          "complete_and_linked": 3,
+          "legacy_clean": 6,
+          "linked": 6,
+          "parse_errors": 0,
+          "raw_trace_mismatches": 0,
+          "reason/linked": 6,
+          "xml_calls": 14,
+          "xml_extra": 0
+        }
+      },
+      "source_sha256": "21fd126fb04db2c08f4d8189b50c5f508bac2e38eee8c89de5db1b1d79142736"
+    }
+  },
+  "scope": "Post-hoc audit of fixed S2 outputs. Prompt-guided tools, no S1 outcomes."
+}

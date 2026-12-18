@@ -1,0 +1,69 @@
+{
+  "counts": {
+    "G": {
+      "complete": {
+        "after": 16,
+        "before": 20,
+        "gain": 0,
+        "loss": 4
+      },
+      "joint": {
+        "after": 16,
+        "before": 12,
+        "gain": 8,
+        "loss": 4
+      },
+      "n": 24,
+      "strict": {
+        "after": 24,
+        "before": 16,
+        "gain": 8,
+        "loss": 0
+      }
+    },
+    "G+": {
+      "complete": {
+        "after": 16,
+        "before": 22,
+        "gain": 0,
+        "loss": 6
+      },
+      "joint": {
+        "after": 16,
+        "before": 8,
+        "gain": 8,
+        "loss": 0
+      },
+      "n": 24,
+      "strict": {
+        "after": 24,
+        "before": 8,
+        "gain": 16,
+        "loss": 0
+      }
+    },
+    "all": {
+      "complete": {
+        "after": 32,
+        "before": 42,
+        "gain": 0,
+        "loss": 10
+      },
+      "joint": {
+        "after": 32,
+        "before": 20,
+        "gain": 16,
+        "loss": 4
+      },
+      "n": 48,
+      "strict": {
+        "after": 48,
+        "before": 24,
+        "gain": 24,
+        "loss": 0
+      }
+    }
+  },
+  "input_sha256": "dfe7841542f79825a13abddba91043e303645aa46b375f4ccdb8baccdc465e27",
+  "scope": "Post-hoc paired S2 audit; shared images, no S1 rollouts"
+}

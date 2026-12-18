@@ -1,0 +1,35 @@
+{
+  "capture_sha256": "9a9a709c2b1540d00864f3fc5e8b099ed7a87fea1f15f206005078f17ca0bef1",
+  "g_labels": {
+    "added_detail": 5,
+    "faithful": 15
+  },
+  "g_sha256": "eaf7832583c761ec2b7418f7b50129fd14288e41d07b36bba3d334969e640b3c",
+  "gplus_labels": {
+    "added_detail": 5,
+    "faithful": 15
+  },
+  "gplus_load_seconds": 5.709670885000378,
+  "gplus_model_seconds": 41.32329762505833,
+  "gplus_parse_errors": 0,
+  "gplus_raw_trace_matches": 20,
+  "gplus_sha256": "7c1732b670837b16a1dc73fd4771c2b9ffec1072e60164afb460598782965da6",
+  "gplus_status": {
+    "completed": 20
+  },
+  "gplus_xml_extra": 0,
+  "paired_label_counts": [
+    {
+      "count": 5,
+      "g": "added_detail",
+      "gplus": "added_detail"
+    },
+    {
+      "count": 15,
+      "g": "faithful",
+      "gplus": "faithful"
+    }
+  ],
+  "pairs": 20,
+  "scope": "Exploratory paired text review on standard states. No S1 rollout or context benefit measured."
+}

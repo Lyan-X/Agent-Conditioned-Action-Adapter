@@ -1,0 +1,16 @@
+{
+  "errors": 0,
+  "files_hashed": 0,
+  "limitations": "Exact size candidates only, no symlink or other filesystem traversal; no exclusion outside scope.",
+  "locked_files_checked": 6,
+  "matches": [],
+  "minimum_bytes": 10485760,
+  "model_revision": "638918f3d1c2e43a39a8a20772bdb8b91835e4b7",
+  "other_filesystems_skipped": 0,
+  "recorded_date": "2026-12-19",
+  "regular_files_seen": 36197,
+  "scanner_sha256_lf": "b4d2551392a4e564f42ead1772fb48e391a5d018fc69e36d6daab8f5508f0a37",
+  "scope": "Authorized original project only; Git LFS included, other Git metadata excluded",
+  "size_candidates": 0,
+  "symlinks_skipped": 4
+}

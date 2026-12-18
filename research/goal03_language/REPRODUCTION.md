@@ -127,3 +127,21 @@ Use fresh D: paths and the isolated environments described above. The format lau
 ~~~
 
 The [integration and scene audit](INTEGRATION_AND_SCENE_AUDIT.md) gives commands for the public BDDL comparison and procedural loop check. No official held-out states are required.
+
+## Standard S2 and symbolic context audit
+
+Use the D: isolated environment and fresh output paths. The S2 launchers check pinned sources, capture hashes, the project budget and physical GPU/EGL mapping. Execution requires the authorized server arguments and an idle GPU. Do not reuse a run name. Private preflight logs stay outside the public artifact set.
+
+~~~powershell
+& $Python -B scripts/run_goal03_standard_s2.py --check-only
+& $Python -B scripts/run_goal03_standard_s2_plus.py --check-only
+& $Python -B -m acaa_goal03.context_suite --output .tmp/context-suite-new.json
+& $Python -B -m acaa_goal03.paired_power --output .tmp/paired-power-new.json
+& $Python -B -m acaa_goal03.skill_tool_audit --data-dir research/goal03_language --output .tmp/tool-audit-new.json
+& $Python -B -m acaa_goal03.skill_s2_joint --audit research/goal03_language/S2_TOOL_TRACE_AUDIT.json --output .tmp/joint-new.json
+& $Python -B -m acaa_goal03.standard_s2_pair --g research/goal03_language/runs/g03_20261219_standard_s2_g_001.jsonl --gplus research/goal03_language/runs/g03_20261219_standard_s2_gplus_001.jsonl --capture research/goal03_language/figures/standard_capture_001/capture.json --g-review research/goal03_language/STANDARD_S2_REVIEW.json --gplus-review research/goal03_language/STANDARD_S2_PLUS_REVIEW.json --output .tmp/standard-pair-new.json
+~~~
+
+The CPU capture and replay require the pinned LIBERO checkout and isolated simulator site. Their entry points are `acaa_goal03.standard_capture` and `acaa_goal03.standard_capture_check`. Both require `--execute` and fresh configuration paths. The replay also requires the capture manifest and a fresh JSONL output.
+
+The full S1 replay requires authorized checkpoint deployment, available disk and a verified idle GPU. Its entry point is `acaa_goal03.standard_replay`. It fails on a mismatched stabilized RGB frame. Rendering differences across hosts may require a separately recorded same-host capture and new S2 generation. No real S1 run has been performed.

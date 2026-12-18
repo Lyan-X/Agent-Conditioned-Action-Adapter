@@ -1,0 +1,21 @@
+{"capture_sha256": "9a9a709c2b1540d00864f3fc5e8b099ed7a87fea1f15f206005078f17ca0bef1", "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01", "scope": "CPU stabilization and RGB replay only", "type": "session"}
+{"state_id": 0, "status": "matched", "task_id": 0, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 0, "type": "check"}
+{"state_id": 0, "status": "matched", "task_id": 1, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 1, "type": "check"}
+{"state_id": 0, "status": "matched", "task_id": 2, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 2, "type": "check"}
+{"state_id": 0, "status": "matched", "task_id": 3, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 3, "type": "check"}
+{"state_id": 0, "status": "matched", "task_id": 4, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 4, "type": "check"}
+{"state_id": 0, "status": "matched", "task_id": 5, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 5, "type": "check"}
+{"state_id": 0, "status": "matched", "task_id": 6, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 6, "type": "check"}
+{"state_id": 0, "status": "matched", "task_id": 7, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 7, "type": "check"}
+{"state_id": 0, "status": "matched", "task_id": 8, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 8, "type": "check"}
+{"state_id": 0, "status": "matched", "task_id": 9, "type": "check"}
+{"state_id": 1, "status": "matched", "task_id": 9, "type": "check"}

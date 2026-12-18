@@ -1,0 +1,5160 @@
+{
+  "limitations": "No physical feasibility, rendering, independent holdout or policy validation.",
+  "records": [
+    {
+      "family": "C1",
+      "final_instruction": "Move the assigned cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C1",
+      "final_instruction": "Move the assigned cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C1",
+      "final_instruction": "Move the assigned cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C1",
+      "final_instruction": "Move the assigned cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C1",
+      "final_instruction": "Move the assigned cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C1",
+      "final_instruction": "Move the assigned cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C1",
+      "final_instruction": "Move the assigned cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C1",
+      "final_instruction": "Move the assigned cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "blue_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C2",
+      "final_instruction": "Move the red cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C2",
+      "final_instruction": "Move the red cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C2",
+      "final_instruction": "Move the red cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C2",
+      "final_instruction": "Move the red cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C2",
+      "final_instruction": "Move the red cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C2",
+      "final_instruction": "Move the red cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C2",
+      "final_instruction": "Move the red cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C2",
+      "final_instruction": "Move the red cup to the assigned tray.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "right_tray",
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C3",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "495",
+            "product_id": "625"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "625"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "495"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {
+          "438": {
+            "destination": "right_tray"
+          },
+          "495": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "destination_id": "495",
+            "product_id": "625"
+          }
+        },
+        "lookup_product": {
+          "369": {
+            "target": "blue_cup"
+          },
+          "625": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C3",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "438",
+            "product_id": "369"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "369"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "438"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {
+          "438": {
+            "destination": "right_tray"
+          },
+          "495": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "destination_id": "438",
+            "product_id": "369"
+          }
+        },
+        "lookup_product": {
+          "369": {
+            "target": "blue_cup"
+          },
+          "625": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C3",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "161",
+            "product_id": "327"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "327"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "161"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {
+          "161": {
+            "destination": "left_tray"
+          },
+          "274": {
+            "destination": "right_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "destination_id": "161",
+            "product_id": "327"
+          }
+        },
+        "lookup_product": {
+          "269": {
+            "target": "blue_cup"
+          },
+          "327": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C3",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "274",
+            "product_id": "269"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "269"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "274"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {
+          "161": {
+            "destination": "left_tray"
+          },
+          "274": {
+            "destination": "right_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "destination_id": "274",
+            "product_id": "269"
+          }
+        },
+        "lookup_product": {
+          "269": {
+            "target": "blue_cup"
+          },
+          "327": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C3",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "796",
+            "product_id": "330"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "330"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "796"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {
+          "758": {
+            "destination": "right_tray"
+          },
+          "796": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "destination_id": "796",
+            "product_id": "330"
+          }
+        },
+        "lookup_product": {
+          "315": {
+            "target": "blue_cup"
+          },
+          "330": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C3",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "758",
+            "product_id": "315"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "315"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "758"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {
+          "758": {
+            "destination": "right_tray"
+          },
+          "796": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "destination_id": "758",
+            "product_id": "315"
+          }
+        },
+        "lookup_product": {
+          "315": {
+            "target": "blue_cup"
+          },
+          "330": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C3",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "498",
+            "product_id": "239"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "239"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "498"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {
+          "231": {
+            "destination": "right_tray"
+          },
+          "498": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "destination_id": "498",
+            "product_id": "239"
+          }
+        },
+        "lookup_product": {
+          "109": {
+            "target": "blue_cup"
+          },
+          "239": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C3",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "231",
+            "product_id": "109"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "109"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "231"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {
+          "231": {
+            "destination": "right_tray"
+          },
+          "498": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "destination_id": "231",
+            "product_id": "109"
+          }
+        },
+        "lookup_product": {
+          "109": {
+            "target": "blue_cup"
+          },
+          "239": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C4",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "751"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "751"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "495",
+            "product_id": "625"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "625"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "495"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {
+          "438": {
+            "destination": "right_tray"
+          },
+          "495": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "rule_id": "751"
+          }
+        },
+        "lookup_product": {
+          "369": {
+            "target": "blue_cup"
+          },
+          "625": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {
+          "355": {
+            "destination_id": "438",
+            "product_id": "369"
+          },
+          "751": {
+            "destination_id": "495",
+            "product_id": "625"
+          }
+        }
+      },
+      "variant": 0
+    },
+    {
+      "family": "C4",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "355"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "355"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "438",
+            "product_id": "369"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "369"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "438"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {
+          "438": {
+            "destination": "right_tray"
+          },
+          "495": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "rule_id": "355"
+          }
+        },
+        "lookup_product": {
+          "369": {
+            "target": "blue_cup"
+          },
+          "625": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {
+          "355": {
+            "destination_id": "438",
+            "product_id": "369"
+          },
+          "751": {
+            "destination_id": "495",
+            "product_id": "625"
+          }
+        }
+      },
+      "variant": 1
+    },
+    {
+      "family": "C4",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "874"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "874"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "161",
+            "product_id": "327"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "327"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "161"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {
+          "161": {
+            "destination": "left_tray"
+          },
+          "274": {
+            "destination": "right_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "rule_id": "874"
+          }
+        },
+        "lookup_product": {
+          "269": {
+            "target": "blue_cup"
+          },
+          "327": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {
+          "874": {
+            "destination_id": "161",
+            "product_id": "327"
+          },
+          "916": {
+            "destination_id": "274",
+            "product_id": "269"
+          }
+        }
+      },
+      "variant": 0
+    },
+    {
+      "family": "C4",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "916"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "916"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "274",
+            "product_id": "269"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "269"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "274"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {
+          "161": {
+            "destination": "left_tray"
+          },
+          "274": {
+            "destination": "right_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "rule_id": "916"
+          }
+        },
+        "lookup_product": {
+          "269": {
+            "target": "blue_cup"
+          },
+          "327": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {
+          "874": {
+            "destination_id": "161",
+            "product_id": "327"
+          },
+          "916": {
+            "destination_id": "274",
+            "product_id": "269"
+          }
+        }
+      },
+      "variant": 1
+    },
+    {
+      "family": "C4",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "540"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "540"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "796",
+            "product_id": "330"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "330"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "796"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {
+          "758": {
+            "destination": "right_tray"
+          },
+          "796": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "rule_id": "540"
+          }
+        },
+        "lookup_product": {
+          "315": {
+            "target": "blue_cup"
+          },
+          "330": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {
+          "540": {
+            "destination_id": "796",
+            "product_id": "330"
+          },
+          "815": {
+            "destination_id": "758",
+            "product_id": "315"
+          }
+        }
+      },
+      "variant": 0
+    },
+    {
+      "family": "C4",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "815"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "815"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "758",
+            "product_id": "315"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "315"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "758"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {
+          "758": {
+            "destination": "right_tray"
+          },
+          "796": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "rule_id": "815"
+          }
+        },
+        "lookup_product": {
+          "315": {
+            "target": "blue_cup"
+          },
+          "330": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {
+          "540": {
+            "destination_id": "796",
+            "product_id": "330"
+          },
+          "815": {
+            "destination_id": "758",
+            "product_id": "315"
+          }
+        }
+      },
+      "variant": 1
+    },
+    {
+      "family": "C4",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "387"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "387"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "498",
+            "product_id": "239"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "239"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "red_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "498"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "left_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {
+          "231": {
+            "destination": "right_tray"
+          },
+          "498": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "rule_id": "387"
+          }
+        },
+        "lookup_product": {
+          "109": {
+            "target": "blue_cup"
+          },
+          "239": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {
+          "130": {
+            "destination_id": "231",
+            "product_id": "109"
+          },
+          "387": {
+            "destination_id": "498",
+            "product_id": "239"
+          }
+        }
+      },
+      "variant": 0
+    },
+    {
+      "family": "C4",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "rule_id": "130"
+          }
+        },
+        {
+          "arguments": {
+            "rule_id": "130"
+          },
+          "name": "lookup_rule",
+          "result": {
+            "destination_id": "231",
+            "product_id": "109"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "109"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "blue_cup"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "231"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "right_tray"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {
+          "231": {
+            "destination": "right_tray"
+          },
+          "498": {
+            "destination": "left_tray"
+          }
+        },
+        "lookup_order": {
+          "current": {
+            "rule_id": "130"
+          }
+        },
+        "lookup_product": {
+          "109": {
+            "target": "blue_cup"
+          },
+          "239": {
+            "target": "red_cup"
+          }
+        },
+        "lookup_route": {},
+        "lookup_rule": {
+          "130": {
+            "destination_id": "231",
+            "product_id": "109"
+          },
+          "387": {
+            "destination_id": "498",
+            "product_id": "239"
+          }
+        }
+      },
+      "variant": 1
+    },
+    {
+      "family": "C5",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C5",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move blue_cup to left_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C5",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C5",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move blue_cup to left_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C5",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C5",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move blue_cup to left_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C5",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C5",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move blue_cup to left_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C6",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move blue_cup to right_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        },
+        {
+          "role": "user",
+          "text": "Change the target to red_cup. Keep the destination."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C6",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to right_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        },
+        {
+          "role": "user",
+          "text": "Change the target to blue_cup. Keep the destination."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C6",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move blue_cup to right_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        },
+        {
+          "role": "user",
+          "text": "Change the target to red_cup. Keep the destination."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C6",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to right_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        },
+        {
+          "role": "user",
+          "text": "Change the target to blue_cup. Keep the destination."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C6",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move blue_cup to right_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        },
+        {
+          "role": "user",
+          "text": "Change the target to red_cup. Keep the destination."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C6",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to right_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        },
+        {
+          "role": "user",
+          "text": "Change the target to blue_cup. Keep the destination."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C6",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move blue_cup to right_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        },
+        {
+          "role": "user",
+          "text": "Change the target to red_cup. Keep the destination."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C6",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "right_tray",
+        "height": [],
+        "target": "blue_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to right_tray."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        },
+        {
+          "role": "user",
+          "text": "Change the target to blue_cup. Keep the destination."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C7",
+      "final_instruction": "Move the red cup to the left tray at the ordered carrying height.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [
+          0.12,
+          0.16
+        ],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C7",
+      "final_instruction": "Move the red cup to the left tray at the ordered carrying height.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [
+          0.22,
+          0.26
+        ],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C7",
+      "final_instruction": "Move the red cup to the left tray at the ordered carrying height.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [
+          0.12,
+          0.16
+        ],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C7",
+      "final_instruction": "Move the red cup to the left tray at the ordered carrying height.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [
+          0.22,
+          0.26
+        ],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C7",
+      "final_instruction": "Move the red cup to the left tray at the ordered carrying height.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [
+          0.12,
+          0.16
+        ],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C7",
+      "final_instruction": "Move the red cup to the left tray at the ordered carrying height.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [
+          0.22,
+          0.26
+        ],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C7",
+      "final_instruction": "Move the red cup to the left tray at the ordered carrying height.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [
+          0.12,
+          0.16
+        ],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "height": [
+              0.12,
+              0.16
+            ],
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C7",
+      "final_instruction": "Move the red cup to the left tray at the ordered carrying height.",
+      "goal": {
+        "avoid_xy": [],
+        "destination": "left_tray",
+        "height": [
+          0.22,
+          0.26
+        ],
+        "target": "red_cup"
+      },
+      "history": [],
+      "reference_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {
+          "current": {
+            "destination": "left_tray",
+            "height": [
+              0.22,
+              0.26
+            ],
+            "target": "red_cup"
+          }
+        },
+        "lookup_product": {},
+        "lookup_route": {},
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C8",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [
+          -0.18,
+          -0.06,
+          -0.1,
+          0.1
+        ],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray using route A."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [
+        {
+          "arguments": {
+            "route_id": "A"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {
+          "A": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          },
+          "B": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        },
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C8",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [
+          0.06,
+          0.18,
+          -0.1,
+          0.1
+        ],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray using route B."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [
+        {
+          "arguments": {
+            "route_id": "B"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121901,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.158,
+            0.0768
+          ],
+          [
+            0.1229,
+            0.0761
+          ],
+          [
+            0.0213,
+            -0.013
+          ],
+          [
+            0.1457,
+            0.1264
+          ]
+        ]
+      },
+      "seed": 2026121901,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {
+          "A": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          },
+          "B": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        },
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C8",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [
+          -0.18,
+          -0.06,
+          -0.1,
+          0.1
+        ],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray using route A."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [
+        {
+          "arguments": {
+            "route_id": "A"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {
+          "A": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          },
+          "B": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        },
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C8",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [
+          0.06,
+          0.18,
+          -0.1,
+          0.1
+        ],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray using route B."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [
+        {
+          "arguments": {
+            "route_id": "B"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121902,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            0.2953,
+            -0.2168
+          ],
+          [
+            0.1936,
+            0.1254
+          ],
+          [
+            0.1082,
+            -0.0912
+          ],
+          [
+            0.0983,
+            0.1753
+          ]
+        ]
+      },
+      "seed": 2026121902,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {
+          "A": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          },
+          "B": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        },
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C8",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [
+          -0.18,
+          -0.06,
+          -0.1,
+          0.1
+        ],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray using route A."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [
+        {
+          "arguments": {
+            "route_id": "A"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {
+          "A": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          },
+          "B": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        },
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C8",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [
+          0.06,
+          0.18,
+          -0.1,
+          0.1
+        ],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray using route B."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [
+        {
+          "arguments": {
+            "route_id": "B"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121903,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.0159,
+            0.1727
+          ],
+          [
+            -0.0219,
+            0.1361
+          ],
+          [
+            -0.2624,
+            0.0496
+          ],
+          [
+            0.0607,
+            0.2173
+          ]
+        ]
+      },
+      "seed": 2026121903,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {
+          "A": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          },
+          "B": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        },
+        "lookup_rule": {}
+      },
+      "variant": 1
+    },
+    {
+      "family": "C8",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [
+          -0.18,
+          -0.06,
+          -0.1,
+          0.1
+        ],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray using route A."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [
+        {
+          "arguments": {
+            "route_id": "A"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {
+          "A": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          },
+          "B": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        },
+        "lookup_rule": {}
+      },
+      "variant": 0
+    },
+    {
+      "family": "C8",
+      "final_instruction": "Execute the current task.",
+      "goal": {
+        "avoid_xy": [
+          0.06,
+          0.18,
+          -0.1,
+          0.1
+        ],
+        "destination": "left_tray",
+        "height": [],
+        "target": "red_cup"
+      },
+      "history": [
+        {
+          "role": "user",
+          "text": "Move red_cup to left_tray using route B."
+        },
+        {
+          "role": "assistant",
+          "text": "Acknowledged."
+        }
+      ],
+      "reference_trace": [
+        {
+          "arguments": {
+            "route_id": "B"
+          },
+          "name": "lookup_route",
+          "result": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        }
+      ],
+      "scene": {
+        "destinations": [
+          "left_tray",
+          "right_tray"
+        ],
+        "layout_seed": 2026121904,
+        "objects": [
+          "red_cup",
+          "blue_cup"
+        ],
+        "positions": [
+          [
+            -0.1476,
+            -0.1782
+          ],
+          [
+            0.1212,
+            0.009
+          ],
+          [
+            0.0263,
+            -0.1929
+          ],
+          [
+            -0.1936,
+            0.1966
+          ]
+        ]
+      },
+      "seed": 2026121904,
+      "tables": {
+        "lookup_destination": {},
+        "lookup_order": {},
+        "lookup_product": {},
+        "lookup_route": {
+          "A": {
+            "avoid_xy": [
+              -0.18,
+              -0.06,
+              -0.1,
+              0.1
+            ]
+          },
+          "B": {
+            "avoid_xy": [
+              0.06,
+              0.18,
+              -0.1,
+              0.1
+            ]
+          }
+        },
+        "lookup_rule": {}
+      },
+      "variant": 1
+    }
+  ],
+  "records_sha256": "49742c1952a610ff0005ce38b39528db4005efb883fb4e86cddec5a36fd640d5",
+  "schema": "goal03-symbolic-context-dev-v1",
+  "status": "symbolic_only"
+}

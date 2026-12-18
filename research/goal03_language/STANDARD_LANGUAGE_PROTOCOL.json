@@ -1,0 +1,36 @@
+{
+  "arm": "G",
+  "created_utc": "2026-12-18T20:44:10.168804+00:00",
+  "guided_tools": false,
+  "holdout": "Only the registered standard states 0 and 1 are decoded. Candidate evaluation states 4 and 5 remain sealed.",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "orientation": "rotate180",
+  "scope": "Standard LIBERO-Spatial regression S2 language generation only; no S1 rollout",
+  "seed": 0,
+  "source_sha256_lf": {
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/standard_capture.py": "0f71951bc919038a83041cd24bf5754a8394495790493e8cae147fdd71668068",
+    "src/acaa_goal03/standard_language.py": "1398d9d550aae92bdf1efd364f6f8c47a492295ce5d88831171067b90a3f8e75"
+  },
+  "stabilization_steps": 10,
+  "states": [
+    0,
+    1
+  ],
+  "stopping": "Keep every failure and generation, no prompt repair or replacement.",
+  "submit_instruction": true,
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+}

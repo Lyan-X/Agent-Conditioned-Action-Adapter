@@ -1,0 +1,28 @@
+{
+  "baseline_source_sha256": "eaf7832583c761ec2b7418f7b50129fd14288e41d07b36bba3d334969e640b3c",
+  "capture_environment": "Windows isolated CPU simulator; GPU renderer differences may alter pixels on other hosts.",
+  "capture_sha256": "9a9a709c2b1540d00864f3fc5e8b099ed7a87fea1f15f206005078f17ca0bef1",
+  "created_utc": "2026-12-18T21:12:28.114338+00:00",
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "failure_policy": "Retain every raw output; no repairs or retries. Manual semantic review is post hoc.",
+  "guided": false,
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "scope": "Exploratory G+ paired standard regression language only; G was already observed. No S1 rollout.",
+  "source_sha256_lf": {
+    "scripts/run_goal03_standard_s2_plus.py": "120570689859f28a672bc01a8d7a3c14d98af59b12cdb74895a8d44999f83730",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/initial_relations.py": "b9455cb857998b99a601a7691cdeff0f0a01a7bb7603eefbc047c13ca116d18c",
+    "src/acaa_goal03/inventory.py": "cf1811ecd7b76a5e000bb8ca5c32f930ec6d9d463d07141684da18b5f2a67915",
+    "src/acaa_goal03/libero_cases.py": "8c1275dccdd62f1b07b180b98000c74ba3e8c6cc6402a1322a983884fdf84ad5",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_sim.py": "570fa2619475fcae2fd74fb582e389edfa139d1af2bd73ba0415085462f5cc4f",
+    "src/acaa_goal03/standard_language.py": "1398d9d550aae92bdf1efd364f6f8c47a492295ce5d88831171067b90a3f8e75",
+    "src/acaa_goal03/standard_s2_plus.py": "aa615d7b1a7490a370bae4df9784ecb0ca6a05c116f3d3a9f6e8b4e40971e5b5",
+    "src/acaa_goal03/telemetry.py": "c32bfcb349c7c34293396201f1fa7cef3cb2c9efb412200debe2867ca0a0dd6b"
+  },
+  "strong_prompt": true,
+  "submission_tool": true
+}

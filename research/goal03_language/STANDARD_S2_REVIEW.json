@@ -1,0 +1,147 @@
+{
+  "source_sha256": "eaf7832583c761ec2b7418f7b50129fd14288e41d07b36bba3d334969e640b3c",
+  "capture_sha256": "9a9a709c2b1540d00864f3fc5e8b099ed7a87fea1f15f206005078f17ca0bef1",
+  "method": "Post-hoc manual comparison of all generated text to the official instruction; added attributes checked against the captured image. No policy actions evaluated.",
+  "records": [
+    {
+      "task_id": 0,
+      "state_id": 0,
+      "image_sha256": "2b89352edb7fe95bce48312eee4912ce6818f25c628b50067131e14fa9be6aa5",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 0,
+      "state_id": 1,
+      "image_sha256": "b65eb8f235349819a0933168afaabe8b914c5142e477f9bf80d17c294a7884ef",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 1,
+      "state_id": 0,
+      "image_sha256": "d7b681f2dd98728df95eebdf496cd4b358812131479fe9e9e786b30fcb0db441",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 1,
+      "state_id": 1,
+      "image_sha256": "9715905a22a79058daea00b6afd15fd84f5f4efbe61f3337e41cfd510c36803b",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 2,
+      "state_id": 0,
+      "image_sha256": "1aecc5171c41c2503b439432815d45ba2544c3e3adc277fbf963156a4dc8c24b",
+      "label": "added_detail",
+      "note": "Adds white to the plate description; the view has a light center and colored rim."
+    },
+    {
+      "task_id": 2,
+      "state_id": 1,
+      "image_sha256": "c88ca9c667d68ed0568e0af4c1377461dff52a831e4d895e03786bc8fce04521",
+      "label": "added_detail",
+      "note": "Adds a white plate and red rim, visible in the captured view."
+    },
+    {
+      "task_id": 3,
+      "state_id": 0,
+      "image_sha256": "f7b08c2569af539548bb08b011d7092d3f753932767fbe2973b68f0972fb8c5c",
+      "label": "added_detail",
+      "note": "Adds white to the plate description; the view has a light center and colored rim."
+    },
+    {
+      "task_id": 3,
+      "state_id": 1,
+      "image_sha256": "be2bba3c8c45afcc0188e22bc71c44a5ff7e12e170f685ab6f3a73f9f69f14ed",
+      "label": "added_detail",
+      "note": "Adds white to the plate description; the view has a light center and colored rim."
+    },
+    {
+      "task_id": 4,
+      "state_id": 0,
+      "image_sha256": "5b0d00a8aa231c62d996f98b8f4b2f390a49a7e7b88b99b974dda031a3283e72",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 4,
+      "state_id": 1,
+      "image_sha256": "43d0297586317ef6d6f6f8ebd1a9d25a92f9ca475ef2064cd299b2d4106f5601",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 5,
+      "state_id": 0,
+      "image_sha256": "84d03407474d8a49690785ba42020809470f02e10c38e696c2ad08e1ef09d930",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 5,
+      "state_id": 1,
+      "image_sha256": "b779cd460e30d7bb1d0b1dd3e9183f9361e01e2fd0d1f4aab7dc05144602acd8",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 6,
+      "state_id": 0,
+      "image_sha256": "59835b14bc0d5ed9a7c5beffb61906921b72572d915d43616208fcc143cfe7c9",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 6,
+      "state_id": 1,
+      "image_sha256": "e10b9b31333e5f83d2c9ec1cab95b984b0b4fbcccddb9a41258a9eb84b0bc4a2",
+      "label": "added_detail",
+      "note": "Adds white to the plate description; the view has a light center and colored rim."
+    },
+    {
+      "task_id": 7,
+      "state_id": 0,
+      "image_sha256": "2e0c32634e688671b54fbd0b19941e8113d4be7f9a9847ce920a7ad433d3cc19",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 7,
+      "state_id": 1,
+      "image_sha256": "3a288ad783c086cc0c2b38d67eca3d59b741ef04d63701ad779177f19e35b41e",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 8,
+      "state_id": 0,
+      "image_sha256": "f057a60d31f37eb2de4faad1cd8993d2c9768f8eb04a5be28f1fbc3421f0db9c",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 8,
+      "state_id": 1,
+      "image_sha256": "b0e666625b29ce1789e72113918eb9adad78192c636b6240761efd3a3abee99e",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 9,
+      "state_id": 0,
+      "image_sha256": "aafac499dce7ba4cfe15867b15f2cf5a474537174423bac2390c38282f9e3896",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    },
+    {
+      "task_id": 9,
+      "state_id": 1,
+      "image_sha256": "a3c8aeac8db7aec58a23437a993bdddd81113d4421ab83fddfd0974f6368c38d",
+      "label": "faithful",
+      "note": "Preserves the source relation and placement destination in the official instruction."
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "orientation": "rotate180",
+  "records": [
+    {
+      "bddl_sha256": "50e94eb43b9b1de3ba89dc92737e85e6fc4bac85cbca99ec9ae89d416231f239",
+      "file": "t0_s0.png",
+      "image_sha256": "2b89352edb7fe95bce48312eee4912ce6818f25c628b50067131e14fa9be6aa5",
+      "initial_state_sha256": "4e3eaf7a315bc3bafb6db4837c8eef0e5f8aea717782a2a3ea33139392d966ed",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "rgb_sha256": "ba0741f70ed17f9f5ab074336370adbc0bef5551b33d13aba59397c8b40c438a",
+      "state_id": 0,
+      "task_id": 0
+    },
+    {
+      "bddl_sha256": "50e94eb43b9b1de3ba89dc92737e85e6fc4bac85cbca99ec9ae89d416231f239",
+      "file": "t0_s1.png",
+      "image_sha256": "b65eb8f235349819a0933168afaabe8b914c5142e477f9bf80d17c294a7884ef",
+      "initial_state_sha256": "6c2936dc25a97728b811f9db579687d011cbd231d5472e985775a67ca9892cf8",
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "rgb_sha256": "46576a07663264889c3e861189787b971bb18871670f6b01889a2b699dc777ac",
+      "state_id": 1,
+      "task_id": 0
+    },
+    {
+      "bddl_sha256": "a53686093e4bf4d2cedc4568d8ef9667a1488994fcf31ef4cbe6b714e0f6cb6a",
+      "file": "t1_s0.png",
+      "image_sha256": "d7b681f2dd98728df95eebdf496cd4b358812131479fe9e9e786b30fcb0db441",
+      "initial_state_sha256": "d116842e01703fbea595511db813a3816c8d9f2302b4e979ebec4f15b7a750a2",
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "rgb_sha256": "5ac2954526666fb0b875be2ceb0299c242b30cd2cb9cb20a44db2ab4a6013ee4",
+      "state_id": 0,
+      "task_id": 1
+    },
+    {
+      "bddl_sha256": "a53686093e4bf4d2cedc4568d8ef9667a1488994fcf31ef4cbe6b714e0f6cb6a",
+      "file": "t1_s1.png",
+      "image_sha256": "9715905a22a79058daea00b6afd15fd84f5f4efbe61f3337e41cfd510c36803b",
+      "initial_state_sha256": "b8757ca36fc25bb010af8934ff98b8d3a221cbd3a5e38e7b07cc8055c3108a0b",
+      "instruction": "pick up the black bowl next to the ramekin and place it on the plate",
+      "rgb_sha256": "1e52914a59bb9f48a23e404aee4cb38d9dd732ef067eccf30544c7a26ca7f6f1",
+      "state_id": 1,
+      "task_id": 1
+    },
+    {
+      "bddl_sha256": "abacd2f08be33c5c175885083e2dfa7e5acfcda5a2965861492123efb73944bf",
+      "file": "t2_s0.png",
+      "image_sha256": "1aecc5171c41c2503b439432815d45ba2544c3e3adc277fbf963156a4dc8c24b",
+      "initial_state_sha256": "408c455fb617e5320060d643ef80ec2035d4e98600659cc3deb5a1e85482bf76",
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "rgb_sha256": "90162d5e983bea34f3c020224c3c8cb481b17345c69936111d9d25ef28ede89f",
+      "state_id": 0,
+      "task_id": 2
+    },
+    {
+      "bddl_sha256": "abacd2f08be33c5c175885083e2dfa7e5acfcda5a2965861492123efb73944bf",
+      "file": "t2_s1.png",
+      "image_sha256": "c88ca9c667d68ed0568e0af4c1377461dff52a831e4d895e03786bc8fce04521",
+      "initial_state_sha256": "05962fe9baf173d80806225d32a331fa8eedcdb5c14a085ee5354715380c0f8f",
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "rgb_sha256": "8ba16175461a6f0109cf683738912af869294425223ed649d59878c07bf377b8",
+      "state_id": 1,
+      "task_id": 2
+    },
+    {
+      "bddl_sha256": "aed9b65fea9cecf7929e5985f9533bf3fcfc5506d266fb4318d6461037155ccf",
+      "file": "t3_s0.png",
+      "image_sha256": "f7b08c2569af539548bb08b011d7092d3f753932767fbe2973b68f0972fb8c5c",
+      "initial_state_sha256": "36424fa758f0e72399a35cefa285d0658e4b5bd17bfb3e2127f85aa2e0944517",
+      "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+      "rgb_sha256": "e3c720049b33811733ba869c7aeee6f67f3a138edeca866444cf8c3e2dde2c35",
+      "state_id": 0,
+      "task_id": 3
+    },
+    {
+      "bddl_sha256": "aed9b65fea9cecf7929e5985f9533bf3fcfc5506d266fb4318d6461037155ccf",
+      "file": "t3_s1.png",
+      "image_sha256": "be2bba3c8c45afcc0188e22bc71c44a5ff7e12e170f685ab6f3a73f9f69f14ed",
+      "initial_state_sha256": "3a92ca9cb754b9daca5db603179f05e323c01209edfaf5d287655d5998252f9f",
+      "instruction": "pick up the black bowl on the cookie box and place it on the plate",
+      "rgb_sha256": "94c0abd1ccc718d7c68ce2b7648f99a1eab36f9bd9a746b548eeb19132d7104b",
+      "state_id": 1,
+      "task_id": 3
+    },
+    {
+      "bddl_sha256": "132add01abd735504ae7af330e713d002ff0fa9b14e59deb369b7253c76ddb4b",
+      "file": "t4_s0.png",
+      "image_sha256": "5b0d00a8aa231c62d996f98b8f4b2f390a49a7e7b88b99b974dda031a3283e72",
+      "initial_state_sha256": "2e3f91b350eaef1b23c2d4ee14c513b2158a106bff7ed6c249b58e2cf89367f4",
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "rgb_sha256": "b05c25de8ca4d742c16667aa09aa2170e3d03c85910330cbd20d4d2d4bdb73f7",
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "bddl_sha256": "132add01abd735504ae7af330e713d002ff0fa9b14e59deb369b7253c76ddb4b",
+      "file": "t4_s1.png",
+      "image_sha256": "43d0297586317ef6d6f6f8ebd1a9d25a92f9ca475ef2064cd299b2d4106f5601",
+      "initial_state_sha256": "d1f552d41794709fdcdccf886e4be6384f15a50c1d0e6227a99e08d86e19e23e",
+      "instruction": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "rgb_sha256": "bb569aa42a1fbbbdf44c0e74e2990c30671962e5c0ce831e470988ec397126bf",
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "bddl_sha256": "1c97150dfcc8f60ec1262f507870e39fa7b638abc8f09e561ba92429d8cd31de",
+      "file": "t5_s0.png",
+      "image_sha256": "84d03407474d8a49690785ba42020809470f02e10c38e696c2ad08e1ef09d930",
+      "initial_state_sha256": "63f019944e240d60a5770936f1eaa3853e38bbfeb1c26c987826fb004ed4346c",
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "rgb_sha256": "f7fd2f54aa22f44078bf163857855d6d37897b9c0ee3e4887c53d59fe951bb48",
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "bddl_sha256": "1c97150dfcc8f60ec1262f507870e39fa7b638abc8f09e561ba92429d8cd31de",
+      "file": "t5_s1.png",
+      "image_sha256": "b779cd460e30d7bb1d0b1dd3e9183f9361e01e2fd0d1f4aab7dc05144602acd8",
+      "initial_state_sha256": "7e74f7975ea3899ecb94c8bee1f302127d74c600d13393826d7537db89bf9cc1",
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "rgb_sha256": "59e28499efe22f1e72d746c08c92a3e182101cbb60df1ad0bb01f70f82c69e08",
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "bddl_sha256": "e6d5c5b609516106afba03642042ebb405c5c671dca86ba7b5ce6e27def32742",
+      "file": "t6_s0.png",
+      "image_sha256": "59835b14bc0d5ed9a7c5beffb61906921b72572d915d43616208fcc143cfe7c9",
+      "initial_state_sha256": "d81530779b15be6bdfe4935a7a802102e3e3883823b29fefd40a2131e50fd515",
+      "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+      "rgb_sha256": "6af70301b7f1d8b8fcf787d7d3a04b3630d693f80f15924f48a828d5fd7461a4",
+      "state_id": 0,
+      "task_id": 6
+    },
+    {
+      "bddl_sha256": "e6d5c5b609516106afba03642042ebb405c5c671dca86ba7b5ce6e27def32742",
+      "file": "t6_s1.png",
+      "image_sha256": "e10b9b31333e5f83d2c9ec1cab95b984b0b4fbcccddb9a41258a9eb84b0bc4a2",
+      "initial_state_sha256": "1f2318d9cbd670217d18ba98020fb95f9969550b5cb30709224eb6f2d08319cf",
+      "instruction": "pick up the black bowl next to the cookie box and place it on the plate",
+      "rgb_sha256": "cf6d4b8d8f5d308eb5d0342cf1edf0bcbad1e4a97625a6dc27349d3082133359",
+      "state_id": 1,
+      "task_id": 6
+    },
+    {
+      "bddl_sha256": "4da2bd3716bc38ffebb732ac64186dac1dd60129e115588e06dbe1e717573416",
+      "file": "t7_s0.png",
+      "image_sha256": "2e0c32634e688671b54fbd0b19941e8113d4be7f9a9847ce920a7ad433d3cc19",
+      "initial_state_sha256": "501105aff4e1897d96cac0d0ee69fc702ad209e317511807e27df8b421ae1f2a",
+      "instruction": "pick up the black bowl on the stove and place it on the plate",
+      "rgb_sha256": "f3cb6fc72ada3c0192a512a42e7484c2f1097b58b276fff2094d6441d22eac71",
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "bddl_sha256": "4da2bd3716bc38ffebb732ac64186dac1dd60129e115588e06dbe1e717573416",
+      "file": "t7_s1.png",
+      "image_sha256": "3a288ad783c086cc0c2b38d67eca3d59b741ef04d63701ad779177f19e35b41e",
+      "initial_state_sha256": "9fb3287b9233e63f3c25de74a5c1697d6c3e3ce33d71da6cb975e98884df7b65",
+      "instruction": "pick up the black bowl on the stove and place it on the plate",
+      "rgb_sha256": "42e26698bb6fbfa3a664a952ec69e86af33f88e43aaec634205f3737ffb09b74",
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "bddl_sha256": "75cad79d580c93dc14d7b20ad98f5066a9ad171a21bd725fba6893160d939d0b",
+      "file": "t8_s0.png",
+      "image_sha256": "f057a60d31f37eb2de4faad1cd8993d2c9768f8eb04a5be28f1fbc3421f0db9c",
+      "initial_state_sha256": "aef30979e2ee8c9893c9161c881264362f750a34df952f381e3969a567688451",
+      "instruction": "pick up the black bowl next to the plate and place it on the plate",
+      "rgb_sha256": "affbb309f859bc6612bfd6306735cef8b529c5b72ff3a52711cb27b19c2a0653",
+      "state_id": 0,
+      "task_id": 8
+    },
+    {
+      "bddl_sha256": "75cad79d580c93dc14d7b20ad98f5066a9ad171a21bd725fba6893160d939d0b",
+      "file": "t8_s1.png",
+      "image_sha256": "b0e666625b29ce1789e72113918eb9adad78192c636b6240761efd3a3abee99e",
+      "initial_state_sha256": "50873b51eb943c92ce71438551a26675e253fe37622918167c060a16477577f7",
+      "instruction": "pick up the black bowl next to the plate and place it on the plate",
+      "rgb_sha256": "62a1970ca4ac62d6cac7759a9b67f119ff66081546a81242c9473f5472d8fc53",
+      "state_id": 1,
+      "task_id": 8
+    },
+    {
+      "bddl_sha256": "e8c6b97dc2bc539141d00882d54d793ec743f21ea5bc3924078d6330bf7f1a69",
+      "file": "t9_s0.png",
+      "image_sha256": "aafac499dce7ba4cfe15867b15f2cf5a474537174423bac2390c38282f9e3896",
+      "initial_state_sha256": "885cdd89e3d71824f79e4f0ae4711f9ca04367c0011147cb657ecc32be3f375b",
+      "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "rgb_sha256": "704925548fad0e6d65a06bf0837b2327797ea8cb81d99951aa6054dbc8131da0",
+      "state_id": 0,
+      "task_id": 9
+    },
+    {
+      "bddl_sha256": "e8c6b97dc2bc539141d00882d54d793ec743f21ea5bc3924078d6330bf7f1a69",
+      "file": "t9_s1.png",
+      "image_sha256": "a3c8aeac8db7aec58a23437a993bdddd81113d4421ab83fddfd0974f6368c38d",
+      "initial_state_sha256": "9f7e0be6c15a36f64dae1f64c4e89799ab70078be2b9977ab38bce16aee041cf",
+      "instruction": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "rgb_sha256": "9009afc5f7beccddf5ea18d222c36e6e8395d25fe9af91aa11d98399f7cf81b1",
+      "state_id": 1,
+      "task_id": 9
+    }
+  ],
+  "schema": "goal03-standard-capture-v1",
+  "stabilization_steps": 10,
+  "suite": "libero_spatial"
+}
