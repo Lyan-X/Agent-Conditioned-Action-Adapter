@@ -1,0 +1,12 @@
+# Goal 03 local research record
+
+- [Goal and boundaries](GOAL03.md)
+- [Protocol](PROTOCOL.md)
+- [Resource audit](RESOURCE_AUDIT.md)
+- [Official checkpoint lock](openvla_model_lock.json)
+- [Official task inventory](libero_task_inventory.json)
+- [Fast-RUA pilot 001](S2_PILOT_001.md)
+
+The independent code lives in src/acaa_goal03. The task inventory is derived from LIBERO commit 8f1084e3132a39270c3a13ebe37270a43ece2a01 using the official default task order. Skill tags are lexical candidates and require physical validation.
+
+No OpenVLA rollout or physical context benchmark has been completed. The official checkpoint cannot be deployed within the current combined storage budget. All historical results remain frozen. This record is local only.
