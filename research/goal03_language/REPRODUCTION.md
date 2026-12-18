@@ -54,3 +54,21 @@ To regenerate the separate text-only repair inputs, run
 ~~~
 
 These are candidate inputs for a future paired S1 diagnostic. The code only appends a placement sentence when the reviewed target is already correct. It retains the original and never changes the G record.
+
+## Supplied-context diagnostics and videos
+
+The supplied-transcript, retry and plain-text protocols are separate exploratory conditions. Their original outputs and failures are retained. Recompute the plain-text comparison with
+
+~~~powershell
+& $Python -B -m acaa_goal03.plain_review --plain research/goal03_language/runs/g03_20261218_s2_supplied_003.jsonl --interactive research/goal03_language/runs/g03_20261218_172225_s2_extended_pilot.jsonl --output .tmp/goal03-plain-audit-new.json
+~~~
+
+The offline bundler supports versions 1, 2 and 3 for the corresponding protocols. It emits source only and embeds no private paths. A remote run requires the existing verified checkpoint, four ordered historical images, a checked idle GPU and the authorized interpreter. The program checks the hashes and GPU before model loading. The caller must stream output to a new local file and preserve private preflight logs separately. No server files need be created. See the protocol files for the fixed matrices and constraints.
+
+To recreate the labeled telemetry videos in a new directory, use the isolated CPU environment
+
+~~~powershell
+& $Cpu -B scripts/render_goal03_traces.py --input research/goal03_language/runs/g03_20261218_cpu_oracle_matrix_001.jsonl --output-dir .tmp/goal03-traces-new
+~~~
+
+The renderer uses recorded samples, not camera frames. It selects the first completed success and first completed failure in source order. It decodes each output to check the frame count and records source and video hashes. Codec versions can change encoded bytes.

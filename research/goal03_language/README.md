@@ -21,3 +21,8 @@ No OpenVLA rollout or physical context benchmark has been completed. The officia
 - [Setup failures](SETUP_FAILURES.md)
 
 Status remains partial. The official OpenVLA rollouts have not run. The local CPU oracle and S2 language diagnostics are separate from the planned physical benchmark.
+
+- [Supplied-context and plain-text review](S2_PLAIN_AUDIT.json)
+- [First supplied-transcript failure](S2_SUPPLIED_001_REVIEW.md)
+- [Retry failure](S2_SUPPLIED_RETRY_REVIEW.md)
+- [Recorded telemetry videos](videos/manifest.json)

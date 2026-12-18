@@ -1,0 +1,31 @@
+{
+  "source_sha256": "7011ec8e39685d6ce3c9177f6e219929a667467a69c917dcbe76c68f7651f0da",
+  "scope": "Recorded CPU oracle telemetry, no camera",
+  "selection": "First completed success and first completed failure in source order",
+  "fps": 12,
+  "frames_per_sample": 8,
+  "videos": [
+    {
+      "label": "success",
+      "file": "success.mp4",
+      "sha256": "363cf1b676d169d2e332037392f1be2f168d5d4af7b7f6435e519d9944485458",
+      "task": 3,
+      "seed": 3300331,
+      "variant": 0,
+      "termination": "correct",
+      "samples": 11,
+      "frames": 88
+    },
+    {
+      "label": "failure",
+      "file": "failure.mp4",
+      "sha256": "d62d667294204e65d8602dea08e08eca7de6875cecd3c607f02abae202076921",
+      "task": 3,
+      "seed": 3300332,
+      "variant": 1,
+      "termination": "no_grasp_at_close",
+      "samples": 6,
+      "frames": 48
+    }
+  ]
+}

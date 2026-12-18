@@ -17,3 +17,9 @@ The S2 pilot used only the existing frozen Fast-RUA model, read a historical sce
 A later filesystem check found 8,242,671,616 bytes free on the server filesystem. GPU inspection found all four devices busy at that instant. Neither figure is a reservation or permission to allocate. Local D: free space after the isolated CPU environment was approximately 5.81 GB. The earlier 20,106,694,656-byte filesystem snapshot was not a stable capacity guarantee.
 
 The 9,744-query estimate applies to the initial 348 Spatial episodes at a 220-step ceiling and eight-action chunks. Early stopping can reduce it. A one-second query time is hypothetical. No S1 GPU hours or peak memory were measured. Longer cross-skill runs can require more queries. No 7B deployment was attempted.
+
+## Final read-only snapshot
+
+After the S2 diagnostics, project sizes remained 18,303,338,418 and 1,964,042,888 bytes. Filesystem free space was 605,356,032 bytes. No candidate directory or exact checkpoint-configuration match was found in the authorized original project. This name and configuration search cannot exclude an arbitrarily renamed artifact.
+
+GPU availability had changed again. No Goal 03 processes were found after the jobs completed. The storage ceiling remains the binding constraint for the official checkpoint. The minimum quota increase remains 14,247,244,927 bytes if reservations are ignored, or approximately 14.38 GiB if the prior reservation estimate is retained. Filesystem free space must separately cover the checkpoint and environment. These are not allocations.

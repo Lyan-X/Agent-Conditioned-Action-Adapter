@@ -1,0 +1,62 @@
+{
+  "groups": {
+    "C1/P": {
+      "category_strict_complete": 8,
+      "n": 8,
+      "placement_explicit": 8,
+      "target_far": 4,
+      "target_near": 4
+    },
+    "C1/P+": {
+      "category_strict_complete": 8,
+      "n": 8,
+      "placement_explicit": 8,
+      "target_far": 4,
+      "target_near": 4
+    },
+    "C3/P": {
+      "category_ambiguous": 8,
+      "n": 8,
+      "placement_ambiguous": 4,
+      "placement_missing": 4,
+      "target_ambiguous": 4,
+      "target_far": 4
+    },
+    "C3/P+": {
+      "category_ambiguous": 8,
+      "n": 8,
+      "placement_ambiguous": 4,
+      "placement_missing": 4,
+      "target_ambiguous": 4,
+      "target_far": 4
+    }
+  },
+  "input_sha256": {
+    "interactive": "b31d901e60d10f91025223940709d88cc9055cf304c89d4f4dfc5d87e8b4162a",
+    "plain": "0affa707de1b73a23c3edc57ca385c23768f45c561f69d76c8a2b79171eca9e2"
+  },
+  "median_model_seconds": 0.6956845849636011,
+  "model_seconds": 22.071735867182724,
+  "plain_vs_interactive": {
+    "C1/P": {
+      "pairs": 8,
+      "ties": 5,
+      "wins": 3
+    },
+    "C1/P+": {
+      "pairs": 8,
+      "ties": 7,
+      "wins": 1
+    },
+    "C3/P": {
+      "pairs": 8,
+      "ties": 8
+    },
+    "C3/P+": {
+      "losses": 1,
+      "pairs": 8,
+      "ties": 7
+    }
+  },
+  "scope": "Post hoc semantic review on four repeated historical images. Plain text changes prompt and response contract. No physical outcomes."
+}
