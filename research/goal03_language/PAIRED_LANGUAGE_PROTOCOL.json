@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-18T22:57:58.337651+00:00",
+  "rules": "U is the unchanged short instruction. F is the reference. T renders only visible tool fields or the latest history correction. C preserves the instruction, history and actual legal tool returns. No generated language is repaired.",
+  "schema": 1,
+  "scope": "Deterministic post-processing of development fixtures, no S1 execution.",
+  "sha256_lf": {
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/paired_context_common.py": "ae06edb25a956408692782813c18738773b1351c2458bcc32c57cf064629df26",
+    "src/acaa_goal03/skill_contexts.py": "a39611d244e70673de2d090128e52ce5418c1dbf61efd69ca83c3c3300dce683",
+    "src/acaa_goal03/skill_language_baselines.py": "250e8cad8c5d713b4155de2ca1e872eb1e1d47e58e09d2d59e953b49047b7bfb",
+    "tests/test_goal03_skill_language_baselines.py": "d3469301015164526f5f1d1018d401b6659cb69075e2f834696938bebf7a0a5b"
+  }
+}
