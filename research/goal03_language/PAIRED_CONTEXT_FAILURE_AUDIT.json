@@ -1,0 +1,236 @@
+{
+  "T_semantic_reference": {
+    "cases": 72,
+    "note": "Fixture-derived fields checked against reference by construction."
+  },
+  "counts": {
+    "G": {
+      "P_and_dependency_clean": 26,
+      "dependency_clean": 38,
+      "n": 72,
+      "semantic:A": 3,
+      "semantic:F": 18,
+      "semantic:P": 51,
+      "status:completed": 72,
+      "strict_clean": 38,
+      "tag:missing_destination": 8,
+      "tag:unverified_detail": 3,
+      "tag:wrong_destination": 10,
+      "tag:wrong_target": 8,
+      "tool_error:Unregistered tool": 26
+    },
+    "G+": {
+      "P_and_dependency_clean": 31,
+      "dependency_clean": 44,
+      "n": 72,
+      "semantic:F": 21,
+      "semantic:P": 51,
+      "status:completed": 72,
+      "strict_clean": 44,
+      "tag:missing_destination": 8,
+      "tag:wrong_destination": 13,
+      "tag:wrong_target": 8,
+      "tool_error:Unregistered tool": 20
+    }
+  },
+  "dependency_rule": "Order lookup first, then product and destination in either order. No errors or extra calls, with accepted submission.",
+  "groups": {
+    "drawer/C1/G": {
+      "P_and_dependency_clean": 0,
+      "dependency_clean": 0,
+      "n": 8,
+      "semantic:A": 1,
+      "semantic:P": 7,
+      "status:completed": 8,
+      "strict_clean": 0,
+      "tag:unverified_detail": 1,
+      "tool_error:Unregistered tool": 8
+    },
+    "drawer/C1/G+": {
+      "P_and_dependency_clean": 0,
+      "dependency_clean": 0,
+      "n": 8,
+      "semantic:P": 8,
+      "status:completed": 8,
+      "strict_clean": 0,
+      "tool_error:Unregistered tool": 8
+    },
+    "drawer/C3/G": {
+      "P_and_dependency_clean": 0,
+      "dependency_clean": 0,
+      "n": 8,
+      "semantic:P": 8,
+      "status:completed": 8,
+      "strict_clean": 0,
+      "tool_error:Unregistered tool": 8
+    },
+    "drawer/C3/G+": {
+      "P_and_dependency_clean": 6,
+      "dependency_clean": 6,
+      "n": 8,
+      "semantic:P": 8,
+      "status:completed": 8,
+      "strict_clean": 6,
+      "tool_error:Unregistered tool": 2
+    },
+    "drawer/C5/G": {
+      "P_and_dependency_clean": 8,
+      "dependency_clean": 8,
+      "n": 8,
+      "semantic:P": 8,
+      "status:completed": 8,
+      "strict_clean": 8
+    },
+    "drawer/C5/G+": {
+      "P_and_dependency_clean": 8,
+      "dependency_clean": 8,
+      "n": 8,
+      "semantic:P": 8,
+      "status:completed": 8,
+      "strict_clean": 8
+    },
+    "pick/C1/G": {
+      "P_and_dependency_clean": 8,
+      "dependency_clean": 8,
+      "n": 8,
+      "semantic:P": 8,
+      "status:completed": 8,
+      "strict_clean": 8
+    },
+    "pick/C1/G+": {
+      "P_and_dependency_clean": 5,
+      "dependency_clean": 8,
+      "n": 8,
+      "semantic:F": 3,
+      "semantic:P": 5,
+      "status:completed": 8,
+      "strict_clean": 8,
+      "tag:wrong_destination": 3
+    },
+    "pick/C3/G": {
+      "P_and_dependency_clean": 4,
+      "dependency_clean": 6,
+      "n": 8,
+      "semantic:F": 2,
+      "semantic:P": 6,
+      "status:completed": 8,
+      "strict_clean": 6,
+      "tag:wrong_destination": 2,
+      "tool_error:Unregistered tool": 2
+    },
+    "pick/C3/G+": {
+      "P_and_dependency_clean": 4,
+      "dependency_clean": 6,
+      "n": 8,
+      "semantic:F": 2,
+      "semantic:P": 6,
+      "status:completed": 8,
+      "strict_clean": 6,
+      "tag:wrong_destination": 2,
+      "tool_error:Unregistered tool": 2
+    },
+    "pick/C5/G": {
+      "P_and_dependency_clean": 4,
+      "dependency_clean": 8,
+      "n": 8,
+      "semantic:F": 4,
+      "semantic:P": 4,
+      "status:completed": 8,
+      "strict_clean": 8,
+      "tag:wrong_destination": 4
+    },
+    "pick/C5/G+": {
+      "P_and_dependency_clean": 4,
+      "dependency_clean": 8,
+      "n": 8,
+      "semantic:F": 4,
+      "semantic:P": 4,
+      "status:completed": 8,
+      "strict_clean": 8,
+      "tag:wrong_destination": 4
+    },
+    "push/C1/G": {
+      "P_and_dependency_clean": 0,
+      "dependency_clean": 0,
+      "n": 8,
+      "semantic:F": 8,
+      "status:completed": 8,
+      "strict_clean": 0,
+      "tag:missing_destination": 8,
+      "tag:wrong_target": 8
+    },
+    "push/C1/G+": {
+      "P_and_dependency_clean": 0,
+      "dependency_clean": 0,
+      "n": 8,
+      "semantic:F": 8,
+      "status:completed": 8,
+      "strict_clean": 0,
+      "tag:missing_destination": 8,
+      "tag:wrong_target": 8
+    },
+    "push/C3/G": {
+      "P_and_dependency_clean": 0,
+      "dependency_clean": 0,
+      "n": 8,
+      "semantic:P": 8,
+      "status:completed": 8,
+      "strict_clean": 0,
+      "tool_error:Unregistered tool": 8
+    },
+    "push/C3/G+": {
+      "P_and_dependency_clean": 0,
+      "dependency_clean": 0,
+      "n": 8,
+      "semantic:P": 8,
+      "status:completed": 8,
+      "strict_clean": 0,
+      "tool_error:Unregistered tool": 8
+    },
+    "push/C5/G": {
+      "P_and_dependency_clean": 2,
+      "dependency_clean": 8,
+      "n": 8,
+      "semantic:A": 2,
+      "semantic:F": 4,
+      "semantic:P": 2,
+      "status:completed": 8,
+      "strict_clean": 8,
+      "tag:unverified_detail": 2,
+      "tag:wrong_destination": 4
+    },
+    "push/C5/G+": {
+      "P_and_dependency_clean": 4,
+      "dependency_clean": 8,
+      "n": 8,
+      "semantic:F": 4,
+      "semantic:P": 4,
+      "status:completed": 8,
+      "strict_clean": 8,
+      "tag:wrong_destination": 4
+    }
+  },
+  "labels_sha256": "f8b1f7a393d13fc31f47380721b6063bed0900fcc102a26ccc3dade9a252ea2c",
+  "paired": {
+    "G": {
+      "P_and_dependency": 9,
+      "P_and_strict": 9,
+      "pairs": 36,
+      "semantic_P": 21
+    },
+    "G+": {
+      "P_and_dependency": 9,
+      "P_and_strict": 9,
+      "pairs": 36,
+      "semantic_P": 19
+    }
+  },
+  "s2_sha256": "c159a82cd269037d90ef1e795718bc15ff495a90994381213b1311fa1fe7657b",
+  "scope": "Post-hoc diagnostic. Text tags may overlap. No S1 execution.",
+  "transitions": {
+    "G_P=False,G+_P=False": 18,
+    "G_P=False,G+_P=True": 3,
+    "G_P=True,G+_P=False": 3,
+    "G_P=True,G+_P=True": 48
+  }
+}

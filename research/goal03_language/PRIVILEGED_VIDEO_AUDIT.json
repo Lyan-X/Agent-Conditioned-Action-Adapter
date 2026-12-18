@@ -1,0 +1,62 @@
+{
+  "all_valid": true,
+  "physical_sha256": "ffd84f15bd650d0120c8dd9963f20a58d266f734cf01cff94e9852647484f2d6",
+  "recording_sha256": "5ad9b5cc4f55677fd6c88c35396949c10d273e88bddaad0f9c4b154ba0be869c",
+  "records": {
+    "drawer/3300461/0": {
+      "frames": 18,
+      "hash_ok": true,
+      "original_result_differences": [],
+      "status": "completed",
+      "success": true,
+      "valid": true,
+      "video_sha256": "ca4618ac5297c163ef0575b1701c45f9e3c4725096d29eaef8211a54381456a9"
+    },
+    "drawer/3300461/1": {
+      "frames": 18,
+      "hash_ok": true,
+      "original_result_differences": [],
+      "status": "completed",
+      "success": true,
+      "valid": true,
+      "video_sha256": "cb9162994e19c3ec4bfed1e83d94ffcb5f6259c24c4a8801471e485833b6a3fe"
+    },
+    "pick/3300461/0": {
+      "frames": 15,
+      "hash_ok": true,
+      "original_result_differences": [],
+      "status": "completed",
+      "success": true,
+      "valid": true,
+      "video_sha256": "69346446a07c501df0f583ef9ec86969578654076e9928d5e17fb9d3830e2a4f"
+    },
+    "pick/3300461/1": {
+      "frames": 15,
+      "hash_ok": true,
+      "original_result_differences": [],
+      "status": "completed",
+      "success": true,
+      "valid": true,
+      "video_sha256": "5892493ee837d2c32cfeef73e0769e638884793c9784fe08333a4b2d29bce115"
+    },
+    "push/3300461/0": {
+      "frames": 31,
+      "hash_ok": true,
+      "original_result_differences": [],
+      "status": "completed",
+      "success": true,
+      "valid": true,
+      "video_sha256": "fc8b7ecd6fd23f1dfd019c6736d99e656e5ab87b4e53c18f439a26e28e4b64f9"
+    },
+    "push/3300461/1": {
+      "frames": 40,
+      "hash_ok": true,
+      "original_result_differences": [],
+      "status": "completed",
+      "success": true,
+      "valid": true,
+      "video_sha256": "13f85ed8f01cfb03845a8033cb450e87f705b6a5f8256fc8d74be056a94cf6d7"
+    }
+  },
+  "scope": "State-derived schematic video, not camera footage or learned-policy execution"
+}

@@ -142,4 +142,4 @@ The experiments use Fast-RUA and LIBERO. Related methods are credited in the [li
 
 ## Goal 03 · Independent language baseline
 
-The [local Goal 03 study](research/goal03_language/README.md) uses OpenVLA-OFT and Fast-RUA. Its [acceptance report](research/goal03_language/ACCEPTANCE.md) records partial evidence and the storage blocker. No pretrained OpenVLA closed-loop results are available.
+The [local Goal 03 study](research/goal03_language/README.md) targets OpenVLA-OFT and evaluates Fast-RUA language controls. The [paired development report](research/goal03_language/PAIRED_CONTEXT_REPORT.md) and [acceptance report](research/goal03_language/ACCEPTANCE.md) record the evidence and storage blocker. No pretrained OpenVLA closed-loop results are available.

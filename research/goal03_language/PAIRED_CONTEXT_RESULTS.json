@@ -1,0 +1,319 @@
+{
+  "G_to_Gplus_transitions": {
+    "G=False,G+=False": 18,
+    "G=False,G+=True": 3,
+    "G=True,G+=False": 3,
+    "G=True,G+=True": 48
+  },
+  "capture_sha256": "abe1be1efcc579eb4164fc25c9d2fca197971e3563eab210c89808a6a38b49ad",
+  "groups": {
+    "drawer/C1/G": {
+      "clean_trace": 0,
+      "complete_and_clean": 0,
+      "generations": 8,
+      "input_tokens": 12988,
+      "model_seconds": 31.651500417036004,
+      "output_tokens": 739,
+      "semantic:A": 1,
+      "semantic:P": 7,
+      "tool_errors": 8,
+      "tool_seconds": 0.00011415383778512478
+    },
+    "drawer/C1/G+": {
+      "clean_trace": 0,
+      "complete_and_clean": 0,
+      "generations": 8,
+      "input_tokens": 13560,
+      "model_seconds": 31.02932757581584,
+      "output_tokens": 720,
+      "semantic:P": 8,
+      "tool_errors": 8,
+      "tool_seconds": 0.00011337012983858585
+    },
+    "drawer/C3/G": {
+      "clean_trace": 0,
+      "complete_and_clean": 0,
+      "generations": 8,
+      "input_tokens": 30032,
+      "model_seconds": 52.41275022167247,
+      "output_tokens": 1194,
+      "semantic:P": 8,
+      "tool_errors": 8,
+      "tool_seconds": 0.00023015670012682676
+    },
+    "drawer/C3/G+": {
+      "clean_trace": 6,
+      "complete_and_clean": 6,
+      "generations": 8,
+      "input_tokens": 25816,
+      "model_seconds": 45.084860341157764,
+      "output_tokens": 1030,
+      "semantic:P": 8,
+      "tool_errors": 2,
+      "tool_seconds": 0.00018170825205743313
+    },
+    "drawer/C5/G": {
+      "clean_trace": 8,
+      "complete_and_clean": 8,
+      "generations": 8,
+      "input_tokens": 3680,
+      "model_seconds": 11.400652901036665,
+      "output_tokens": 272,
+      "semantic:P": 8,
+      "tool_errors": 0,
+      "tool_seconds": 0.0
+    },
+    "drawer/C5/G+": {
+      "clean_trace": 8,
+      "complete_and_clean": 8,
+      "generations": 8,
+      "input_tokens": 3880,
+      "model_seconds": 11.408362220274284,
+      "output_tokens": 272,
+      "semantic:P": 8,
+      "tool_errors": 0,
+      "tool_seconds": 0.0
+    },
+    "pick/C1/G": {
+      "clean_trace": 8,
+      "complete_and_clean": 8,
+      "generations": 8,
+      "input_tokens": 8280,
+      "model_seconds": 24.51146138936747,
+      "output_tokens": 540,
+      "semantic:P": 8,
+      "tool_errors": 0,
+      "tool_seconds": 6.684591062366962e-05
+    },
+    "pick/C1/G+": {
+      "clean_trace": 8,
+      "complete_and_clean": 5,
+      "generations": 8,
+      "input_tokens": 8680,
+      "model_seconds": 22.808653289917856,
+      "output_tokens": 529,
+      "semantic:F": 3,
+      "semantic:P": 5,
+      "tool_errors": 0,
+      "tool_seconds": 5.8041070587933064e-05
+    },
+    "pick/C3/G": {
+      "clean_trace": 6,
+      "complete_and_clean": 4,
+      "generations": 8,
+      "input_tokens": 25030,
+      "model_seconds": 46.74078589340206,
+      "output_tokens": 1052,
+      "semantic:F": 2,
+      "semantic:P": 6,
+      "tool_errors": 2,
+      "tool_seconds": 0.00020316324662417173
+    },
+    "pick/C3/G+": {
+      "clean_trace": 6,
+      "complete_and_clean": 4,
+      "generations": 8,
+      "input_tokens": 25880,
+      "model_seconds": 46.41109291545581,
+      "output_tokens": 1052,
+      "semantic:F": 2,
+      "semantic:P": 6,
+      "tool_errors": 2,
+      "tool_seconds": 0.00021321093663573265
+    },
+    "pick/C5/G": {
+      "clean_trace": 8,
+      "complete_and_clean": 4,
+      "generations": 8,
+      "input_tokens": 3744,
+      "model_seconds": 13.536722455988638,
+      "output_tokens": 328,
+      "semantic:F": 4,
+      "semantic:P": 4,
+      "tool_errors": 0,
+      "tool_seconds": 0.0
+    },
+    "pick/C5/G+": {
+      "clean_trace": 8,
+      "complete_and_clean": 4,
+      "generations": 8,
+      "input_tokens": 3944,
+      "model_seconds": 13.542266783071682,
+      "output_tokens": 328,
+      "semantic:F": 4,
+      "semantic:P": 4,
+      "tool_errors": 0,
+      "tool_seconds": 0.0
+    },
+    "push/C1/G": {
+      "clean_trace": 0,
+      "complete_and_clean": 0,
+      "generations": 8,
+      "input_tokens": 3880,
+      "model_seconds": 10.886918545002118,
+      "output_tokens": 256,
+      "semantic:F": 8,
+      "tool_errors": 0,
+      "tool_seconds": 0.0
+    },
+    "push/C1/G+": {
+      "clean_trace": 0,
+      "complete_and_clean": 0,
+      "generations": 8,
+      "input_tokens": 4080,
+      "model_seconds": 10.590683601796627,
+      "output_tokens": 248,
+      "semantic:F": 8,
+      "tool_errors": 0,
+      "tool_seconds": 0.0
+    },
+    "push/C3/G": {
+      "clean_trace": 0,
+      "complete_and_clean": 0,
+      "generations": 8,
+      "input_tokens": 30252,
+      "model_seconds": 55.07200943224598,
+      "output_tokens": 1266,
+      "semantic:P": 8,
+      "tool_errors": 8,
+      "tool_seconds": 0.00025089667178690434
+    },
+    "push/C3/G+": {
+      "clean_trace": 0,
+      "complete_and_clean": 0,
+      "generations": 8,
+      "input_tokens": 31412,
+      "model_seconds": 56.99011030839756,
+      "output_tokens": 1308,
+      "semantic:P": 8,
+      "tool_errors": 8,
+      "tool_seconds": 0.0002576555125415325
+    },
+    "push/C5/G": {
+      "clean_trace": 8,
+      "complete_and_clean": 2,
+      "generations": 8,
+      "input_tokens": 3712,
+      "model_seconds": 12.934525092015974,
+      "output_tokens": 312,
+      "semantic:A": 2,
+      "semantic:F": 4,
+      "semantic:P": 2,
+      "tool_errors": 0,
+      "tool_seconds": 0.0
+    },
+    "push/C5/G+": {
+      "clean_trace": 8,
+      "complete_and_clean": 4,
+      "generations": 8,
+      "input_tokens": 3912,
+      "model_seconds": 12.396527037024498,
+      "output_tokens": 296,
+      "semantic:F": 4,
+      "semantic:P": 4,
+      "tool_errors": 0,
+      "tool_seconds": 0.0
+    }
+  },
+  "paired_semantic_success": {
+    "G": 21,
+    "G+": 19
+  },
+  "pairs_per_arm": 36,
+  "physical": {
+    "drawer": {
+      "attempts": 8,
+      "cpu_seconds": 31.3125,
+      "paired_success": 4,
+      "pairs": 4,
+      "seconds": 124.541009,
+      "success": 8,
+      "termination:completed_phases": 8
+    },
+    "pick": {
+      "attempts": 8,
+      "cpu_seconds": 47.09375,
+      "paired_success": 3,
+      "pairs": 4,
+      "seconds": 186.85870979999999,
+      "success": 6,
+      "termination:no_grasp_at_close": 2,
+      "termination:released_and_settled": 6
+    },
+    "push": {
+      "attempts": 8,
+      "cpu_seconds": 41.75,
+      "paired_success": 2,
+      "pairs": 4,
+      "seconds": 166.8154995,
+      "success": 4,
+      "termination:completed_phases": 4,
+      "termination:phase_timeout:hover": 2,
+      "termination:phase_timeout:push": 2
+    }
+  },
+  "physical_sha256": "ffd84f15bd650d0120c8dd9963f20a58d266f734cf01cff94e9852647484f2d6",
+  "review_sha256": "f8b1f7a393d13fc31f47380721b6063bed0900fcc102a26ccc3dade9a252ea2c",
+  "s2": {
+    "G": {
+      "clean_trace": 38,
+      "complete_and_clean": 26,
+      "generations": 72,
+      "input_tokens": 121598,
+      "model_seconds": 259.1473263477674,
+      "output_tokens": 5959,
+      "semantic:A": 3,
+      "semantic:F": 18,
+      "semantic:P": 51,
+      "tool_errors": 26,
+      "tool_seconds": 0.0008652163669466972
+    },
+    "G+": {
+      "clean_trace": 44,
+      "complete_and_clean": 31,
+      "generations": 72,
+      "input_tokens": 121164,
+      "model_seconds": 250.26188407291193,
+      "output_tokens": 5783,
+      "semantic:F": 21,
+      "semantic:P": 51,
+      "tool_errors": 20,
+      "tool_seconds": 0.0008239859016612172
+    }
+  },
+  "s2_session": {
+    "decoding": "greedy",
+    "dtype": "bfloat16",
+    "gpu": {
+      "egl_index": 5,
+      "index": 2,
+      "memory_total_mib": 24564,
+      "memory_used_mib": 18,
+      "name": "NVIDIA GeForce RTX 4090",
+      "utilization": 0,
+      "uuid_sha256": "8dd64e56d622d4fb99c3c243a83addfd4c5669ff6babfc289c9e9b05e6163918"
+    },
+    "guided": true,
+    "load_seconds": 5.645101945963688,
+    "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+    "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+    "protocol_sha256": "8e7237506055a1377d9730c0a28417f0dc39d57c2489e6063069b53606e9f9ec",
+    "record_type": "session",
+    "scope": "development paired visual S2 only",
+    "storage_preflight": {
+      "peer_bytes": 1964042888,
+      "project_bytes": 18303338418,
+      "projected_bytes": 0,
+      "reserved_bytes": 1190000000
+    },
+    "submission_tool": true
+  },
+  "s2_sha256": "c159a82cd269037d90ef1e795718bc15ff495a90994381213b1311fa1fe7657b",
+  "scope": "Development-only privileged physics and reviewed S2 text. No learned S1 rollouts.",
+  "unique_images_per_skill": {
+    "drawer": 4,
+    "pick": 4,
+    "push": 4
+  },
+  "valid_capture_pairs": 12
+}

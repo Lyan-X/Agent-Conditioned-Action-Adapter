@@ -60,3 +60,13 @@ Local cleanup removed only recreatable installation and Python bytecode caches a
 ## 2026-12-19 symbolic S2 postflight
 
 The symbolic run used the checked RTX 4090 and generated 32 outputs. Afterward the used device showed 18 MiB and 0% utilization. The two project sizes remained 18,303,338,418 and 1,964,042,888 bytes. Filesystem free space was 34,009,088 bytes at the observation. No model was downloaded and no server artifact was deployed. The minimum additional quota for S1 remains 15,437,244,927 bytes before environment and outputs.
+
+## 2026-12-19 final read-only postflight
+
+The two project sizes remained 18,303,338,418 and 1,964,042,888 bytes. With the existing 1,190,000,000-byte reservation, 17,455,174 bytes remain under the 20 GiB cap. The locked 15,454,700,101-byte checkpoint needs at least 15,437,244,927 additional quota bytes. Environment, outputs and concurrent growth require separate headroom. The shared filesystem had 33,763,328 bytes free at this observation. All four server GPUs had zero compute processes at postflight.
+
+The two new S2 runs each used one preflighted RTX 4090 with verified EGL mapping. No full S1 deployment was attempted. The procedural RGB capture used local GLFW. Its local graphics utilization was not recorded at capture time. A later local check showed the display GPU in use. Subsequent state videos used CPU drawing with OpenGL disabled.
+
+For 348 planned S1 episodes, 8-action chunks and hypothetical 220–520 step ceilings imply 9,744–22,620 policy queries if every episode reaches its ceiling. At an unmeasured one second per query this would be 2.7–6.3 GPU hours. Early stopping, query speed, simulation and S2 change the actual cost. No S1 speed or peak VRAM has been measured. The measured S2 generation time across the two new runs was about 768.3 seconds, excluding loading and other overhead.
+
+[Sanitized snapshot](RESOURCE_POSTFLIGHT_20261219.json) · [Timing distributions](S2_CONTEXT_TIMING.json)

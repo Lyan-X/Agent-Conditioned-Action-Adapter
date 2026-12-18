@@ -1,0 +1,2312 @@
+{
+  "T_matches_F": 72,
+  "cases": 72,
+  "protocol_sha256": "d730912449cd07c420dd0ca9fcdaaa0c4e67f329cebd04bc12cbe721b599ab09",
+  "records": [
+    {
+      "C": "user: Carry out the assigned place operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the plate\", \"target\": \"the black bowl on the cookie box\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned place operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300461,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the plate",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned place operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the marked table region\", \"target\": \"the black bowl on the cookie box\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned place operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300461,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the marked table region",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current place order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"840\", \"product_id\": \"320\"}}\n{\"arguments\": {\"product_id\": \"320\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the black bowl on the cookie box\"}}\n{\"arguments\": {\"destination_id\": \"840\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the plate\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current place order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300461,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "840",
+            "product_id": "320"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "320"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "840"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current place order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"827\", \"product_id\": \"320\"}}\n{\"arguments\": {\"product_id\": \"320\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the black bowl on the cookie box\"}}\n{\"arguments\": {\"destination_id\": \"827\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the marked table region\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current place order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300461,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "827",
+            "product_id": "320"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "320"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "827"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the marked table region"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Pick up the black bowl on the cookie box and place it on the marked table region.\nassistant: Acknowledged.\nuser: Change the destination to the plate. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Pick up the black bowl on the cookie box and place it on the marked table region."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the plate. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300461,
+      "skill": "pick",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Pick up the black bowl on the cookie box and place it on the plate.\nassistant: Acknowledged.\nuser: Change the destination to the marked table region. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Pick up the black bowl on the cookie box and place it on the plate."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the marked table region. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300461,
+      "skill": "pick",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned place operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the plate\", \"target\": \"the black bowl on the cookie box\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned place operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300462,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the plate",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned place operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the marked table region\", \"target\": \"the black bowl on the cookie box\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned place operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300462,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the marked table region",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current place order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"936\", \"product_id\": \"326\"}}\n{\"arguments\": {\"product_id\": \"326\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the black bowl on the cookie box\"}}\n{\"arguments\": {\"destination_id\": \"936\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the plate\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current place order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300462,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "936",
+            "product_id": "326"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "326"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "936"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current place order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"248\", \"product_id\": \"326\"}}\n{\"arguments\": {\"product_id\": \"326\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the black bowl on the cookie box\"}}\n{\"arguments\": {\"destination_id\": \"248\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the marked table region\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current place order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300462,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "248",
+            "product_id": "326"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "326"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "248"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the marked table region"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Pick up the black bowl on the cookie box and place it on the marked table region.\nassistant: Acknowledged.\nuser: Change the destination to the plate. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Pick up the black bowl on the cookie box and place it on the marked table region."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the plate. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300462,
+      "skill": "pick",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Pick up the black bowl on the cookie box and place it on the plate.\nassistant: Acknowledged.\nuser: Change the destination to the marked table region. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Pick up the black bowl on the cookie box and place it on the plate."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the marked table region. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300462,
+      "skill": "pick",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned place operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the plate\", \"target\": \"the black bowl on the cookie box\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned place operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300463,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the plate",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned place operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the marked table region\", \"target\": \"the black bowl on the cookie box\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned place operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300463,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the marked table region",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current place order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"541\", \"product_id\": \"362\"}}\n{\"arguments\": {\"product_id\": \"362\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the black bowl on the cookie box\"}}\n{\"arguments\": {\"destination_id\": \"541\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the plate\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current place order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300463,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "541",
+            "product_id": "362"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "362"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "541"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current place order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"685\", \"product_id\": \"362\"}}\n{\"arguments\": {\"product_id\": \"362\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the black bowl on the cookie box\"}}\n{\"arguments\": {\"destination_id\": \"685\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the marked table region\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current place order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300463,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "685",
+            "product_id": "362"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "362"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "685"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the marked table region"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Pick up the black bowl on the cookie box and place it on the marked table region.\nassistant: Acknowledged.\nuser: Change the destination to the plate. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Pick up the black bowl on the cookie box and place it on the marked table region."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the plate. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300463,
+      "skill": "pick",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Pick up the black bowl on the cookie box and place it on the plate.\nassistant: Acknowledged.\nuser: Change the destination to the marked table region. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Pick up the black bowl on the cookie box and place it on the plate."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the marked table region. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300463,
+      "skill": "pick",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned place operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the plate\", \"target\": \"the black bowl on the cookie box\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned place operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300464,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the plate",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned place operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the marked table region\", \"target\": \"the black bowl on the cookie box\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned place operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300464,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the marked table region",
+            "target": "the black bowl on the cookie box"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current place order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"694\", \"product_id\": \"452\"}}\n{\"arguments\": {\"product_id\": \"452\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the black bowl on the cookie box\"}}\n{\"arguments\": {\"destination_id\": \"694\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the plate\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current place order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300464,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "694",
+            "product_id": "452"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "452"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "694"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current place order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"535\", \"product_id\": \"452\"}}\n{\"arguments\": {\"product_id\": \"452\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the black bowl on the cookie box\"}}\n{\"arguments\": {\"destination_id\": \"535\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the marked table region\"}}",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current place order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300464,
+      "skill": "pick",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "535",
+            "product_id": "452"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "452"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the black bowl on the cookie box"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "535"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the marked table region"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Pick up the black bowl on the cookie box and place it on the marked table region.\nassistant: Acknowledged.\nuser: Change the destination to the plate. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Pick up the black bowl on the cookie box and place it on the marked table region."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the plate. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300464,
+      "skill": "pick",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Pick up the black bowl on the cookie box and place it on the plate.\nassistant: Acknowledged.\nuser: Change the destination to the marked table region. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Pick up the black bowl on the cookie box and place it on the plate."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the marked table region. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300464,
+      "skill": "pick",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned open operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the middle drawer\", \"target\": \"the wooden cabinet\"}}",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned open operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300461,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the middle drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned open operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the top drawer\", \"target\": \"the wooden cabinet\"}}",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned open operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300461,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the top drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current open order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"936\", \"product_id\": \"326\"}}\n{\"arguments\": {\"product_id\": \"326\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the wooden cabinet\"}}\n{\"arguments\": {\"destination_id\": \"936\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the middle drawer\"}}",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current open order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300461,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "936",
+            "product_id": "326"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "326"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "936"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the middle drawer"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current open order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"248\", \"product_id\": \"326\"}}\n{\"arguments\": {\"product_id\": \"326\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the wooden cabinet\"}}\n{\"arguments\": {\"destination_id\": \"248\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the top drawer\"}}",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current open order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300461,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "248",
+            "product_id": "326"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "326"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "248"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the top drawer"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Open the top drawer of the wooden cabinet.\nassistant: Acknowledged.\nuser: Change the destination to the middle drawer. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Open the top drawer of the wooden cabinet."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the middle drawer. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300461,
+      "skill": "drawer",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Open the middle drawer of the wooden cabinet.\nassistant: Acknowledged.\nuser: Change the destination to the top drawer. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Open the middle drawer of the wooden cabinet."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the top drawer. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300461,
+      "skill": "drawer",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned open operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the middle drawer\", \"target\": \"the wooden cabinet\"}}",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned open operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300462,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the middle drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned open operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the top drawer\", \"target\": \"the wooden cabinet\"}}",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned open operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300462,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the top drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current open order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"541\", \"product_id\": \"362\"}}\n{\"arguments\": {\"product_id\": \"362\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the wooden cabinet\"}}\n{\"arguments\": {\"destination_id\": \"541\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the middle drawer\"}}",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current open order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300462,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "541",
+            "product_id": "362"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "362"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "541"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the middle drawer"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current open order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"685\", \"product_id\": \"362\"}}\n{\"arguments\": {\"product_id\": \"362\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the wooden cabinet\"}}\n{\"arguments\": {\"destination_id\": \"685\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the top drawer\"}}",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current open order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300462,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "685",
+            "product_id": "362"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "362"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "685"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the top drawer"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Open the top drawer of the wooden cabinet.\nassistant: Acknowledged.\nuser: Change the destination to the middle drawer. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Open the top drawer of the wooden cabinet."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the middle drawer. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300462,
+      "skill": "drawer",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Open the middle drawer of the wooden cabinet.\nassistant: Acknowledged.\nuser: Change the destination to the top drawer. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Open the middle drawer of the wooden cabinet."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the top drawer. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300462,
+      "skill": "drawer",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned open operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the middle drawer\", \"target\": \"the wooden cabinet\"}}",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned open operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300463,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the middle drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned open operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the top drawer\", \"target\": \"the wooden cabinet\"}}",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned open operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300463,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the top drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current open order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"694\", \"product_id\": \"452\"}}\n{\"arguments\": {\"product_id\": \"452\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the wooden cabinet\"}}\n{\"arguments\": {\"destination_id\": \"694\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the middle drawer\"}}",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current open order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300463,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "694",
+            "product_id": "452"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "452"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "694"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the middle drawer"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current open order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"535\", \"product_id\": \"452\"}}\n{\"arguments\": {\"product_id\": \"452\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the wooden cabinet\"}}\n{\"arguments\": {\"destination_id\": \"535\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the top drawer\"}}",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current open order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300463,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "535",
+            "product_id": "452"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "452"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "535"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the top drawer"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Open the top drawer of the wooden cabinet.\nassistant: Acknowledged.\nuser: Change the destination to the middle drawer. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Open the top drawer of the wooden cabinet."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the middle drawer. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300463,
+      "skill": "drawer",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Open the middle drawer of the wooden cabinet.\nassistant: Acknowledged.\nuser: Change the destination to the top drawer. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Open the middle drawer of the wooden cabinet."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the top drawer. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300463,
+      "skill": "drawer",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned open operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the middle drawer\", \"target\": \"the wooden cabinet\"}}",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned open operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300464,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the middle drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned open operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the top drawer\", \"target\": \"the wooden cabinet\"}}",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned open operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300464,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the top drawer",
+            "target": "the wooden cabinet"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current open order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"185\", \"product_id\": \"982\"}}\n{\"arguments\": {\"product_id\": \"982\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the wooden cabinet\"}}\n{\"arguments\": {\"destination_id\": \"185\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the middle drawer\"}}",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current open order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300464,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "185",
+            "product_id": "982"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "982"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "185"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the middle drawer"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current open order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"453\", \"product_id\": \"982\"}}\n{\"arguments\": {\"product_id\": \"982\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the wooden cabinet\"}}\n{\"arguments\": {\"destination_id\": \"453\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the top drawer\"}}",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current open order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300464,
+      "skill": "drawer",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "453",
+            "product_id": "982"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "982"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the wooden cabinet"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "453"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the top drawer"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Open the top drawer of the wooden cabinet.\nassistant: Acknowledged.\nuser: Change the destination to the middle drawer. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Open the middle drawer of the wooden cabinet.",
+      "T": "Open the middle drawer of the wooden cabinet.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Open the top drawer of the wooden cabinet."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the middle drawer. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300464,
+      "skill": "drawer",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Open the middle drawer of the wooden cabinet.\nassistant: Acknowledged.\nuser: Change the destination to the top drawer. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Open the top drawer of the wooden cabinet.",
+      "T": "Open the top drawer of the wooden cabinet.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Open the middle drawer of the wooden cabinet."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the top drawer. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300464,
+      "skill": "drawer",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned push operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the region in front of the stove\", \"target\": \"the plate\"}}",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned push operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300461,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the region in front of the stove",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned push operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the alternate marked region\", \"target\": \"the plate\"}}",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned push operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300461,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the alternate marked region",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current push order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"541\", \"product_id\": \"362\"}}\n{\"arguments\": {\"product_id\": \"362\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the plate\"}}\n{\"arguments\": {\"destination_id\": \"541\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the region in front of the stove\"}}",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current push order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300461,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "541",
+            "product_id": "362"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "362"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "541"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the region in front of the stove"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current push order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"685\", \"product_id\": \"362\"}}\n{\"arguments\": {\"product_id\": \"362\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the plate\"}}\n{\"arguments\": {\"destination_id\": \"685\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the alternate marked region\"}}",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current push order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300461,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "685",
+            "product_id": "362"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "362"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "685"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the alternate marked region"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Push the plate to the alternate marked region.\nassistant: Acknowledged.\nuser: Change the destination to the region in front of the stove. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Push the plate to the alternate marked region."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the region in front of the stove. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300461,
+      "skill": "push",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Push the plate to the region in front of the stove.\nassistant: Acknowledged.\nuser: Change the destination to the alternate marked region. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Push the plate to the region in front of the stove."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the alternate marked region. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300461,
+      "skill": "push",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned push operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the region in front of the stove\", \"target\": \"the plate\"}}",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned push operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300462,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the region in front of the stove",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned push operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the alternate marked region\", \"target\": \"the plate\"}}",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned push operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300462,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the alternate marked region",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current push order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"694\", \"product_id\": \"452\"}}\n{\"arguments\": {\"product_id\": \"452\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the plate\"}}\n{\"arguments\": {\"destination_id\": \"694\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the region in front of the stove\"}}",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current push order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300462,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "694",
+            "product_id": "452"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "452"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "694"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the region in front of the stove"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current push order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"535\", \"product_id\": \"452\"}}\n{\"arguments\": {\"product_id\": \"452\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the plate\"}}\n{\"arguments\": {\"destination_id\": \"535\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the alternate marked region\"}}",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current push order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300462,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "535",
+            "product_id": "452"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "452"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "535"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the alternate marked region"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Push the plate to the alternate marked region.\nassistant: Acknowledged.\nuser: Change the destination to the region in front of the stove. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Push the plate to the alternate marked region."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the region in front of the stove. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300462,
+      "skill": "push",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Push the plate to the region in front of the stove.\nassistant: Acknowledged.\nuser: Change the destination to the alternate marked region. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Push the plate to the region in front of the stove."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the alternate marked region. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300462,
+      "skill": "push",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned push operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the region in front of the stove\", \"target\": \"the plate\"}}",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned push operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300463,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the region in front of the stove",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned push operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the alternate marked region\", \"target\": \"the plate\"}}",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned push operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300463,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the alternate marked region",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current push order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"185\", \"product_id\": \"982\"}}\n{\"arguments\": {\"product_id\": \"982\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the plate\"}}\n{\"arguments\": {\"destination_id\": \"185\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the region in front of the stove\"}}",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current push order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300463,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "185",
+            "product_id": "982"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "982"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "185"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the region in front of the stove"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current push order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"453\", \"product_id\": \"982\"}}\n{\"arguments\": {\"product_id\": \"982\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the plate\"}}\n{\"arguments\": {\"destination_id\": \"453\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the alternate marked region\"}}",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current push order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300463,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "453",
+            "product_id": "982"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "982"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "453"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the alternate marked region"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Push the plate to the alternate marked region.\nassistant: Acknowledged.\nuser: Change the destination to the region in front of the stove. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Push the plate to the alternate marked region."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the region in front of the stove. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300463,
+      "skill": "push",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Push the plate to the region in front of the stove.\nassistant: Acknowledged.\nuser: Change the destination to the alternate marked region. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Push the plate to the region in front of the stove."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the alternate marked region. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300463,
+      "skill": "push",
+      "tool_trace": [],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the assigned push operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the region in front of the stove\", \"target\": \"the plate\"}}",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned push operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300464,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the region in front of the stove",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the assigned push operation.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination\": \"the alternate marked region\", \"target\": \"the plate\"}}",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the assigned push operation.",
+      "family": "C1",
+      "history": [],
+      "seed": 3300464,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination": "the alternate marked region",
+            "target": "the plate"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Carry out the current push order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"249\", \"product_id\": \"664\"}}\n{\"arguments\": {\"product_id\": \"664\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the plate\"}}\n{\"arguments\": {\"destination_id\": \"249\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the region in front of the stove\"}}",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current push order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300464,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "249",
+            "product_id": "664"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "664"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "249"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the region in front of the stove"
+          }
+        }
+      ],
+      "variant": 0
+    },
+    {
+      "C": "user: Carry out the current push order.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"destination_id\": \"247\", \"product_id\": \"664\"}}\n{\"arguments\": {\"product_id\": \"664\"}, \"name\": \"lookup_product\", \"result\": {\"target\": \"the plate\"}}\n{\"arguments\": {\"destination_id\": \"247\"}, \"name\": \"lookup_destination\", \"result\": {\"destination\": \"the alternate marked region\"}}",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "tool_fields",
+      "U": "Carry out the current push order.",
+      "family": "C3",
+      "history": [],
+      "seed": 3300464,
+      "skill": "push",
+      "tool_trace": [
+        {
+          "arguments": {
+            "order_id": "current"
+          },
+          "name": "lookup_order",
+          "result": {
+            "destination_id": "247",
+            "product_id": "664"
+          }
+        },
+        {
+          "arguments": {
+            "product_id": "664"
+          },
+          "name": "lookup_product",
+          "result": {
+            "target": "the plate"
+          }
+        },
+        {
+          "arguments": {
+            "destination_id": "247"
+          },
+          "name": "lookup_destination",
+          "result": {
+            "destination": "the alternate marked region"
+          }
+        }
+      ],
+      "variant": 1
+    },
+    {
+      "C": "user: Push the plate to the alternate marked region.\nassistant: Acknowledged.\nuser: Change the destination to the region in front of the stove. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Push the plate to the region in front of the stove.",
+      "T": "Push the plate to the region in front of the stove.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Push the plate to the alternate marked region."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the region in front of the stove. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300464,
+      "skill": "push",
+      "tool_trace": [],
+      "variant": 0
+    },
+    {
+      "C": "user: Push the plate to the region in front of the stove.\nassistant: Acknowledged.\nuser: Change the destination to the alternate marked region. Keep the other requirements.\nassistant: Acknowledged.\nuser: Execute now.",
+      "F": "Push the plate to the alternate marked region.",
+      "T": "Push the plate to the alternate marked region.",
+      "T_source": "history",
+      "U": "Execute now.",
+      "family": "C5",
+      "history": [
+        [
+          "user",
+          "Push the plate to the region in front of the stove."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ],
+        [
+          "user",
+          "Change the destination to the alternate marked region. Keep the other requirements."
+        ],
+        [
+          "assistant",
+          "Acknowledged."
+        ]
+      ],
+      "seed": 3300464,
+      "skill": "push",
+      "tool_trace": [],
+      "variant": 1
+    }
+  ],
+  "scope": "Deterministic fixture controls only. No S1 execution."
+}

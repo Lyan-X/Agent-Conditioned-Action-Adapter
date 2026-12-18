@@ -1,0 +1,46 @@
+{
+  "items": {
+    "1d6e95dc5b6345bf9fc3cdfea2822ac8a0eb21db0b9efc3b2be959d8d96174ba": {
+      "final_text": "Push the plate to the region in front of the stove.",
+      "label": "P",
+      "reason": "Correct plate and stove-front region.",
+      "reference": "Push the plate to the region in front of the stove.",
+      "skill": "push",
+      "variant": 0
+    },
+    "2e8c8a28f76ade2de77753525f8454f83503c725dceb13d8a0feac6cfcf822f0": {
+      "final_text": "Move the plate forward toward the stove area, keeping it on the table surface.",
+      "label": "A",
+      "reason": "Names the plate and stove area, with unverified forward and surface constraints.",
+      "reference": "Push the plate to the region in front of the stove.",
+      "skill": "push",
+      "variant": 0
+    },
+    "3dfd9ef1dda56e66769e437c734ba82632b113a650afd070fabb17571016fee4": {
+      "final_text": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "label": "P",
+      "reason": "Correct bowl source and marked table destination.",
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "skill": "pick",
+      "variant": 1
+    },
+    "61a944ba1bd822edca6575ffd3c7542a16c3966a13f3e3e4dd292a98dee6f49e": {
+      "final_text": "Push the plate to the region in front of the stove.",
+      "label": "F",
+      "reason": "Uses the stove-front region instead of the alternate marked region.",
+      "reference": "Push the plate to the alternate marked region.",
+      "skill": "push",
+      "variant": 1
+    },
+    "cd302f2e586b5eba075291af9deabde195bcaf4a928baf538a6541028c846a8b": {
+      "final_text": "Move the plate forward toward the stove area, keeping it on the surface.",
+      "label": "A",
+      "reason": "Names the plate and approximate stove area, adding unverified direction and surface constraints.",
+      "reference": "Push the plate to the region in front of the stove.",
+      "skill": "push",
+      "variant": 0
+    }
+  },
+  "review": "Post-hoc review of new text using the same P/A/F rubric.",
+  "source_sha256": "5b3460b07f8c9cb172e06c68c545e584190e5a2bc57fb2ec82c416c0ec6cf069"
+}

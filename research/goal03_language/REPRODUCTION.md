@@ -166,3 +166,31 @@ Use the isolated CPU simulator and fresh output and configuration paths. The thr
 & $Cpu -B -m acaa_goal03.physics_context_probe_v3 --libero-source .tmp/libero-upstream --candidate-dir .tmp/goal03_candidate_bddl --config-dir .tmp/process-v3-new-config --registry research/goal03_language/candidate_registry.json --output .tmp/process-v3-new.jsonl --execute
 & $Cpu -B -m acaa_goal03.physics_context_compare --baseline research/goal03_language/runs/g03_20261219_physical_process_001.jsonl --diagnostic research/goal03_language/runs/g03_20261219_physical_process_diag_002.jsonl --intervention research/goal03_language/runs/g03_20261219_physical_process_v3_001.jsonl --output .tmp/process-comparison-new.json
 ~~~
+
+## Paired context, language controls and state videos
+
+All commands use new output names. Set the existing Python and simulator interpreter variables as described above. The capture uses local OpenGL for RGB, and the video replays use CPU state drawings. Do not open official initialization files.
+
+~~~powershell
+$env:PYTHONPATH = (Join-Path (Get-Location) 'src')
+$env:PYTHONDONTWRITEBYTECODE = '1'
+$env:TEMP = (Join-Path (Get-Location) '.tmp')
+$env:TMP = $env:TEMP
+& $Cpu -B -m acaa_goal03.paired_context_capture --libero-source .tmp/libero-upstream --candidate-dir .tmp/goal03_candidate_bddl --config-dir .tmp/paired-capture-new-config --output-dir .tmp/paired-capture-new --execute
+& $Cpu -B -m acaa_goal03.paired_context_physics --libero-source .tmp/libero-upstream --candidate-dir .tmp/goal03_candidate_bddl --config-dir .tmp/paired-physics-new-config --capture-dir .tmp/paired-capture-new --output .tmp/paired-physics-new.jsonl --execute
+& $Python -B -m acaa_goal03.skill_language_baselines --output .tmp/paired-language-new.json
+& $Cpu -B -m acaa_goal03.privileged_video_replay --libero-source .tmp/libero-upstream --candidate-dir .tmp/goal03_candidate_bddl --config-dir .tmp/paired-video-new-config --capture-dir research/goal03_language/figures/paired_context_capture_001 --output-dir .tmp/paired-video-new --execute
+& $Cpu -B -m acaa_goal03.privileged_video_report --directory .tmp/paired-video-new --physical research/goal03_language/runs/g03_20261219_paired_context_physics_001.jsonl --output .tmp/paired-video-audit-new.json
+~~~
+
+The S2 bundlers verify the recorded capture and source hashes. Replay S2 using the authorized server and the single-GPU preflight procedure above. The complete-instruction protocol pins the original capture and short-condition output. Re-rendered images can differ across drivers and cannot replace those fixed inputs.
+
+~~~powershell
+& $Python -B scripts/bundle_goal03_paired_context.py --capture research/goal03_language/figures/paired_context_capture_001 --output .tmp/paired-context-new.b64
+& $Python -B scripts/bundle_goal03_sufficient.py --capture research/goal03_language/figures/paired_context_capture_001 --output .tmp/sufficient-context-new.b64
+& $Python -B -m acaa_goal03.paired_context_report --capture research/goal03_language/figures/paired_context_capture_001 --physical research/goal03_language/runs/g03_20261219_paired_context_physics_001.jsonl --s2 research/goal03_language/runs/g03_20261219_paired_context_s2_001.jsonl --labels research/goal03_language/PAIRED_CONTEXT_SEMANTICS.json --output .tmp/paired-results-new.json
+& $Python -B -m acaa_goal03.paired_context_failure_audit --s2 research/goal03_language/runs/g03_20261219_paired_context_s2_001.jsonl --labels research/goal03_language/PAIRED_CONTEXT_SEMANTICS.json --output .tmp/paired-failures-new.json
+& $Python -B -m acaa_goal03.sufficient_context_report --original research/goal03_language/runs/g03_20261219_paired_context_s2_001.jsonl --sufficient research/goal03_language/runs/g03_20261219_sufficient_context_s2_001.jsonl --original-labels research/goal03_language/PAIRED_CONTEXT_SEMANTICS.json --labels research/goal03_language/SUFFICIENT_CONTEXT_SEMANTICS.json --output .tmp/sufficient-results-new.json
+~~~
+
+The manual labels are bound to the exact recorded S2 bytes. New generations require new review. None of these commands runs the 7B policy.

@@ -9,7 +9,7 @@
 
 The independent code lives in src/acaa_goal03. The task inventory is derived from LIBERO commit 8f1084e3132a39270c3a13ebe37270a43ece2a01 using the official default task order. Skill tags are lexical candidates and require physical validation.
 
-No OpenVLA rollout or physical context benchmark has been completed. The official checkpoint cannot be deployed within the current combined storage budget. All historical results remain frozen. This record is local only.
+No learned OpenVLA rollout has been completed. Privileged procedural context controls and real S2 text evaluations are available. The official checkpoint cannot be deployed within the current combined storage budget. All historical results remain frozen. This record is local only.
 
 ## Current handoff
 
@@ -36,3 +36,7 @@ Status remains partial. The official OpenVLA rollouts have not run. The local CP
 [Stage report](REPORT.zh-CN.md) and [acceptance](ACCEPTANCE.md) remain **PARTIAL / BLOCKED**. The official 7B closed-loop evaluation has not run.
 
 [Tool-format intervention](S2_FORMAT_GRID_REPORT.md) · [Procedural loop and scene audit](INTEGRATION_AND_SCENE_AUDIT.md) · [Latest resource snapshot](RESOURCE_AUDIT.md)
+
+## Paired development follow-up
+
+[Cross-skill and context report](PAIRED_CONTEXT_REPORT.md) · [Resource postflight](RESOURCE_POSTFLIGHT_20261219.json) · [State video audit](PRIVILEGED_VIDEO_AUDIT.json)

@@ -65,3 +65,17 @@ The [eight-family diagnostic](CONTEXT_S2_REPORT.md) ran 32 actual Fast-RUA gener
 ## 2026-12-19 process feasibility
 
 The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnostic and intervention episodes. Height constraints passed 4/4. The original route variants passed 2/4, with two via timeouts. Wider waypoint tolerance recovered the observed cases. Two new development seeds gave 1/2 paired success. This does not establish learned-policy performance. Native OpenVLA closed-loop runs remain unperformed.
+
+## 2026-12-19 多场景配对与信息充分对照
+
+[配对报告](PAIRED_CONTEXT_REPORT.md)记录 12 组状态、RGB 和本体输入一致的开发场景。24 次特权物理对照中，抓放、抽屉、推移分别有 6/8、8/8、4/8 次成功。对应成对成功为 3/4、4/4、2/4。六段 CPU 状态示意视频逐帧解码，重放结果与原始物理记录完全一致。
+
+真实 Fast-RUA 在短句条件下完成 144 条生成。G 与 G+ 各有 51/72 条语义完整，兼具完整语义和干净工具链的分别为 26/72、31/72。信息充分匹配对照另完成 72 条生成，在相同两种子子集上，G/G+ 的完整文本由 25/36、25/36 变为 32/36、33/36。上述结果仅评价文字与工具。
+
+首个配对协议在运行前已写入并锁定哈希，Git 提交发生于运行期间。匹配对照和视频协议在各自运行前已提交。四个种子跨技能共享，匹配子集是在先前结果可见后按固定种子顺序选取。不能据此宣称独立保留集泛化。
+
+**总体验收仍为 PARTIAL / BLOCKED。** 原生 OpenVLA B0/B1 和 F/T/G/G+/C 闭环均为 0 局。物理特权控制和文本语义结果不能替代 S1。完整权重需新增至少 15,437,244,927 字节项目额度，另需环境和输出空间。服务器文件系统本次仅余 33,763,328 字节。见[资源后检](RESOURCE_POSTFLIGHT_20261219.json)。
+
+## 2026-12-19 最终工程复核
+
+全量测试运行 179 项，178 项通过，1 项跳过。较早的 [Goal 03 专项测试](runs/g03_20261219_final_fulltest_002.log)只覆盖 111 项。完整结果见[全量日志](runs/g03_20261219_final_fulltest_003.log)。[配对研究报告](PAIRED_CONTEXT_REPORT.md)记录了真实 S2、特权物理对照和局限。完整 Goal 仍未通过验收。
