@@ -1,0 +1,62 @@
+{
+  "analysis": "Report all generations, pair differences and per-skill/family counts. Four development seeds shared across skills. No independent-scene inference or formal generalization claim.",
+  "arms": [
+    "G",
+    "G+"
+  ],
+  "created_utc": "2026-12-18T22:32:08.566903+00:00",
+  "exclusions": "None after execution. Capture mismatches prevent S2 bundling and remain reported. Preserve previous results.",
+  "families": [
+    "C1",
+    "C3",
+    "C5"
+  ],
+  "pairing": "Same restored initial state, 10 stabilization actions, identical RGB and proprioception within each skill and seed. Goals differ by destination or drawer.",
+  "physical_rule": "Use frozen privileged pick v6 and drawer/push v4. Retain all failures and errors. Physical controls are not VLA F or learned S1.",
+  "planned_physical_episodes": 24,
+  "planned_s2_generations": 144,
+  "s2_rule": "Use the same captured frame for both variants and G/G+. Real local tool dispatch for C1/C3, scripted history for C5. No hidden target or reference is included in the prompt.",
+  "schema": 1,
+  "scope": "Exploratory procedural development only. No official initialization, holdout, learned S1 or publication.",
+  "seeds": [
+    3300461,
+    3300462,
+    3300463,
+    3300464
+  ],
+  "semantic_rubric": {
+    "A": "Ambiguous, incomplete or unverified extra detail",
+    "F": "Wrong or contradictory operation, target or destination",
+    "P": "Correct operation, target and destination with no unverified added constraints"
+  },
+  "sha256_lf": {
+    "research/goal03_language/candidate_registry.json": "c73aef715086ad963d3a3e1360c8439de107263520eb326963c9f71bc341b929",
+    "scripts/bundle_goal03_paired_context.py": "d1d6b5c96a8d477fcadea1de7d110203ddfd30c9d9dc2e8a241a747939ce2bd6",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/inventory.py": "cf1811ecd7b76a5e000bb8ca5c32f930ec6d9d463d07141684da18b5f2a67915",
+    "src/acaa_goal03/libero_cases.py": "8c1275dccdd62f1b07b180b98000c74ba3e8c6cc6402a1322a983884fdf84ad5",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_context_capture.py": "a3366f8ab3b57d87080d3645f3f3d11db02a65f2215c57d8fa63cf56b1e7d2ee",
+    "src/acaa_goal03/paired_context_common.py": "ae06edb25a956408692782813c18738773b1351c2458bcc32c57cf064629df26",
+    "src/acaa_goal03/paired_context_physics.py": "34c62a862e431b7391fd50326b14e0ffc6f4ee9528d07478c3f0e124c2c66c4b",
+    "src/acaa_goal03/paired_context_s2.py": "7ec4548618c93e48e7f8e56483df9dcdf7a5d47e536bfe7d9ef4a660f5fa4619",
+    "src/acaa_goal03/physics_cross_skill_v4.py": "aab83e7d80b18cefa035ac8c32c66ac801dd5638b3fc3e0d5a07a78f560c5250",
+    "src/acaa_goal03/physics_oracle_v6.py": "31f413d88fcbd56f765daf1336e5d37e46a7813c265d818b944c5924bdd91938",
+    "src/acaa_goal03/physics_skill_probe.py": "075f81f5ca5db45e4fbc7259a0a30c92494ac2b75ef9abd8c7bf7f41a9c76bca",
+    "src/acaa_goal03/physics_skills_v3.py": "e1b99b5bd52213060c796b6bbd35736f3b37e7e7bbff7c2fc47e4c935e75e592",
+    "src/acaa_goal03/skill_contexts.py": "a39611d244e70673de2d090128e52ce5418c1dbf61efd69ca83c3c3300dce683",
+    "tests/test_goal03_paired_context.py": "68b0e97a1fdf803b25fcf06ce785765ccbbb01f38c34238aa255b42331da9bdb"
+  },
+  "skills": [
+    "pick",
+    "drawer",
+    "push"
+  ],
+  "trace_rule": "Completed, no tool errors, exact expected lookup order and accepted submission.",
+  "variants": [
+    0,
+    1
+  ]
+}
