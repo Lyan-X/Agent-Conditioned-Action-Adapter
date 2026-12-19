@@ -1,0 +1,30 @@
+{
+  "created_date": "2026-12-19",
+  "limitations": [
+    "Matching token counts is not proof of identical token IDs",
+    "Processor versions may differ from original runtime",
+    "No downstream robot performance is measured"
+  ],
+  "parent_protocol_sha256": "003c878735246b7c5a868240f51749caa9a632fd6c7492e9770cecf32c01e0a2",
+  "primary_checks": [
+    "reconstruct exact initial prompt and tool traces",
+    "compare token counts with recorded generation inputs",
+    "check verbatim tool result payload and required bounds in rendered input"
+  ],
+  "question": "Did the numeric tool results enter the serialized processor inputs for all recorded constraint generations?",
+  "revision_reason": "Existing CPU environments failed under the read-only guard. Reuse the already audited in-memory PyTorch template shim and record sanitized failure stages.",
+  "run_sha256_lf": "3556e3355eef508d58c2ffa6a4d810106bbccd3f708c1ef07442116b6cbeef7f",
+  "schema": 1,
+  "scope": "CPU-only replay of all 32 already observed C7/C8 G+/G++ symbolic generations; no model weights, GPU, new tasks or sealed scenes",
+  "source_sha256_lf": {
+    "scripts/audit_goal03_tool_serialization_v2.py": "9ee15a62a62320debdf701fe75abd1bf9dd3e2227d1dfdc7877448ffee7faaae",
+    "scripts/audit_goal03_tool_serialization_v3.py": "600eb340c6461fd01ba6caebaf14a01b6692763fda46a968d6e1c0b7083096b5",
+    "src/acaa_goal03/constraint_runtime_memory.py": "8a53c1bacb0937bae82337f36ff565eaea7de0b8e336e09ecaa982eadf7ae285",
+    "src/acaa_goal03/constraint_runtime_shim.py": "f902734a4ff2e47889e11391464d9bd5ddbe7b132097074b17d3c4abd8582837",
+    "src/acaa_goal03/context_constraint_s2.py": "7d52dc85ae53d619ef75312c85562063f111d1d8723233b6cf8fd8cb94573aa9",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/context_suite.py": "7c8398f4a17113bac61439b871b5a5ef24294ec966c33986b5e168e2adaf8589",
+    "src/acaa_goal03/context_suite_s2.py": "2bcb819211e4cba7ea254c3522a4d373aac88ef402d3c80847f8797a687e55f9",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e"
+  }
+}

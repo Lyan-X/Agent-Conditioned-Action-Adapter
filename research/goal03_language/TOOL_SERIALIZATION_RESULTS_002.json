@@ -1,0 +1,16 @@
+{
+  "generations": 32,
+  "protocol_sha256": "003c878735246b7c5a868240f51749caa9a632fd6c7492e9770cecf32c01e0a2",
+  "scope": "CPU processor replay of recorded symbolic generations; no model inference",
+  "status": "ok",
+  "workers": [
+    {
+      "error_type": "FileNotFoundError",
+      "status": "error"
+    },
+    {
+      "error_type": "RuntimeError",
+      "status": "error"
+    }
+  ]
+}
