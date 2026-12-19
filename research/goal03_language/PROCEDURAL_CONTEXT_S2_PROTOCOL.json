@@ -1,0 +1,60 @@
+{
+  "arms": [
+    "G",
+    "G+"
+  ],
+  "controls": [
+    "U",
+    "F",
+    "T",
+    "C"
+  ],
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "families": [
+    "C1",
+    "C3",
+    "C5"
+  ],
+  "guided": true,
+  "max_new_tokens": 192,
+  "max_turns": 5,
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "model_seed": 314159,
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "planned_generations": 48,
+  "primary_observations": [
+    "generation status",
+    "canonical tool trace",
+    "literal target and destination indicators"
+  ],
+  "replacement_policy": "No replacement or retry of invalid layouts.",
+  "scope": "exploratory_procedural_s2_only",
+  "scope_limits": "Procedural development scenes only. No S1 or sealed evaluation. Text semantics require review.",
+  "seed_base": 3300701,
+  "source_sha256_lf": {
+    "scripts/run_goal03_procedural_context_s2.py": "df732e6c6961d6da20b3ee183d9faa5f3f1a9308e30ef771291a620d9a7bdd55",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/initial_relations.py": "b9455cb857998b99a601a7691cdeff0f0a01a7bb7603eefbc047c13ca116d18c",
+    "src/acaa_goal03/inventory.py": "cf1811ecd7b76a5e000bb8ca5c32f930ec6d9d463d07141684da18b5f2a67915",
+    "src/acaa_goal03/libero_cases.py": "8c1275dccdd62f1b07b180b98000c74ba3e8c6cc6402a1322a983884fdf84ad5",
+    "src/acaa_goal03/oft_component_audit.py": "37e9f8ae0d16a4d6b1d9e8084d1e81cf2888f76a786ac2e7bf0cc1324be63859",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/procedural_context_capture.py": "d375095035487b2553b1a0adf7e153b6b67c8b2c9fa0a3261175e21473edd0bc",
+    "src/acaa_goal03/procedural_context_s2.py": "641105ec188fd7d2b912fd2ddc9a2c40a50b089999f0791e3c8d18176020e590"
+  },
+  "submission_tool": true,
+  "tasks": [
+    3,
+    5,
+    6,
+    7
+  ],
+  "variants": [
+    0,
+    1
+  ],
+  "wait_steps": 10
+}
