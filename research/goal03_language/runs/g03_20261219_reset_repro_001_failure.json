@@ -1,0 +1,7 @@
+{
+  "status": "failed_before_simulation",
+  "source_commit": "9347ef6",
+  "error": "ImportError: bddl_paths imported from libero_cases instead of context_runtime",
+  "model_loaded": false,
+  "simulation_started": false
+}

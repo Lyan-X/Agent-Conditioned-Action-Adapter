@@ -7,7 +7,7 @@ from pathlib import Path
 import sys
 import time
 
-from .libero_cases import bddl_paths
+from .context_runtime import bddl_paths
 from .oft_component_audit import upstream_function, verify_sources
 from .openvla_bridge import LIBERO_COMMIT, git_head
 
