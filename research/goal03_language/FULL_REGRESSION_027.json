@@ -1,0 +1,9 @@
+{
+  "date_utc": "2026-12-19T07:17:33.909581+00:00",
+  "exit_code": 0,
+  "log_sha256": "f3c288cd0371bb795bdfaad92aa83a29c9a58136eb0263ec6c7eaaee2c82e8bc",
+  "scope": "Full unfiltered regression after paired camera audit",
+  "skipped": 1,
+  "status": "pass",
+  "tests": 260
+}

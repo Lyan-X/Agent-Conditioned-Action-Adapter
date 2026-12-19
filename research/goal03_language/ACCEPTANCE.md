@@ -139,3 +139,9 @@ After disk space recovered, the unfiltered local suite ran 247 tests with one sk
 [CPU 审计](PAIRED_PROCESSOR_REPORT.md)处理了 432 条真实及对照文本，全部与原始处理器一致，未发现截断。F/T 的词元在 72/72 个案例一致。24 个图像文件对应 12 个不同的处理后图像。仅检查主视角输入，尚无训练后 S1 前向或闭环证据。
 
 [最终完整回归](FULL_REGRESSION_026.json)通过 259 项测试，跳过 1 项。
+
+## 2026-12-19 双视角方向复核
+
+[恢复审计](PAIRED_VIEW_REPORT.md)发现旧 S2 主视角与官方 OpenVLA 主视角相差水平翻转。24/24 次复现旧状态，12/12 对官方双视角与本体一致。旧结果保留，需对齐图像后重新评估 S2。训练后 S1 仍未运行。
+
+[完整回归](FULL_REGRESSION_027.json)通过 260 项，跳过 1 项。
