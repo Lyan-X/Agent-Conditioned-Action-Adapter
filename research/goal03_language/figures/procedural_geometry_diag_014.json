@@ -1,0 +1,279 @@
+{
+  "capture_sha256": "cac6114af95261c367e3e9e7ba1886659a602d910f003778694af908376b88fe",
+  "diagnosis_sha256": "2a80499aa2096887656b9ca6fecbbbe4c311edf0acdf8e7b8e584b01afc9dfa1",
+  "protocol_sha256": "96da1e2b3228bd0a984470004129b61369f9177c63f2292b0703bbd10752d5e7",
+  "records": [
+    {
+      "original_pair_valid": true,
+      "targets": [
+        {
+          "contact": true,
+          "native": true,
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "cookies_1"
+          ],
+          "reconstructed": true,
+          "reconstruction_matches_native": true,
+          "support_body_position": [
+            0.06913311819940937,
+            0.027958980916794798,
+            0.9093538789076301
+          ],
+          "support_type": "object",
+          "target_body_position": [
+            0.0691720727317693,
+            0.02778797294370108,
+            0.9171638354576008
+          ],
+          "xy_distance": 0.00017538866113008068,
+          "z_order": true
+        },
+        {
+          "native": true,
+          "native_frame_delta": [
+            -0.012241359271444482,
+            0.02422893319269646,
+            -0.00012003160554852066
+          ],
+          "native_under": true,
+          "parent_contact": true,
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "wooden_cabinet_1_top_side"
+          ],
+          "reconstructed": true,
+          "reconstruction_matches_native": true,
+          "site_center": [
+            0.026959200468362858,
+            -0.27724789314915743,
+            1.12652
+          ],
+          "site_size": [
+            0.12534,
+            0.09438,
+            0.00147
+          ],
+          "support_type": "site",
+          "target_body_position": [
+            0.04811101358925507,
+            -0.2942623835078952,
+            1.1263999683944514
+          ],
+          "xy_inside": true,
+          "z_inside": true
+        }
+      ],
+      "task": 3
+    },
+    {
+      "original_pair_valid": true,
+      "targets": [
+        {
+          "contact": true,
+          "native": true,
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "glazed_rim_porcelain_ramekin_1"
+          ],
+          "reconstructed": true,
+          "reconstruction_matches_native": true,
+          "support_body_position": [
+            -0.1872114054574438,
+            0.21228366680317395,
+            0.8993372127229354
+          ],
+          "support_type": "object",
+          "target_body_position": [
+            -0.20172880975327173,
+            0.21280834613417168,
+            0.9343991625421852
+          ],
+          "xy_distance": 0.014526882524784849,
+          "z_order": true
+        },
+        {
+          "contact": true,
+          "native": true,
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "cookies_1"
+          ],
+          "reconstructed": true,
+          "reconstruction_matches_native": true,
+          "support_body_position": [
+            0.06913311819940873,
+            0.027958980916797573,
+            0.9093538789076301
+          ],
+          "support_type": "object",
+          "target_body_position": [
+            0.06917207273176956,
+            0.02778797294369886,
+            0.9171638354576008
+          ],
+          "xy_distance": 0.00017538866113515225,
+          "z_order": true
+        }
+      ],
+      "task": 5
+    },
+    {
+      "original_pair_valid": false,
+      "targets": [
+        {
+          "native": false,
+          "native_frame_delta": [
+            -0.013901432082325846,
+            0.003459857055650828,
+            0.003403871581213247
+          ],
+          "native_under": false,
+          "parent_contact": true,
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "main_table_next_to_box_region"
+          ],
+          "reconstructed": false,
+          "reconstruction_matches_native": true,
+          "site_center": [
+            0.13,
+            -0.07,
+            0.895
+          ],
+          "site_size": [
+            0.010000000000000009,
+            0.010000000000000002,
+            0.007
+          ],
+          "support_type": "site",
+          "target_body_position": [
+            0.11609856791767416,
+            -0.06654014294434918,
+            0.8984038715812133
+          ],
+          "xy_inside": false,
+          "z_inside": true
+        },
+        {
+          "native": true,
+          "native_frame_delta": [
+            -0.008934366125607829,
+            0.011097657855166976,
+            0.02046687187841889
+          ],
+          "native_under": true,
+          "parent_contact": true,
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "flat_stove_1_cook_region"
+          ],
+          "reconstructed": true,
+          "reconstruction_matches_native": true,
+          "site_center": [
+            -0.25438941647427094,
+            -0.14763451148262133,
+            0.905
+          ],
+          "site_size": [
+            0.075,
+            0.075,
+            0.0025
+          ],
+          "support_type": "site",
+          "target_body_position": [
+            -0.26332378259987876,
+            -0.13653685362745435,
+            0.9254668718784189
+          ],
+          "xy_inside": true,
+          "z_inside": true
+        }
+      ],
+      "task": 6
+    },
+    {
+      "original_pair_valid": true,
+      "targets": [
+        {
+          "native": true,
+          "native_frame_delta": [
+            0.0069950310963277085,
+            -0.009562204424349297,
+            0.02046687187841867
+          ],
+          "native_under": true,
+          "parent_contact": true,
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "flat_stove_1_cook_region"
+          ],
+          "reconstructed": true,
+          "reconstruction_matches_native": true,
+          "site_center": [
+            -0.2504276331553448,
+            -0.13401682871566553,
+            0.905
+          ],
+          "site_size": [
+            0.075,
+            0.075,
+            0.0025
+          ],
+          "support_type": "site",
+          "target_body_position": [
+            -0.24343260205901707,
+            -0.14357903314001483,
+            0.9254668718784187
+          ],
+          "xy_inside": true,
+          "z_inside": true
+        },
+        {
+          "native": true,
+          "native_frame_delta": [
+            0.01634158806501425,
+            -0.028992895181325973,
+            -0.00012003160554852066
+          ],
+          "native_under": true,
+          "parent_contact": true,
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "wooden_cabinet_1_top_side"
+          ],
+          "reconstructed": true,
+          "reconstruction_matches_native": true,
+          "site_center": [
+            0.026959200468362858,
+            -0.27724789314915743,
+            1.12652
+          ],
+          "site_size": [
+            0.12534,
+            0.09438,
+            0.00147
+          ],
+          "support_type": "site",
+          "target_body_position": [
+            0.00010618212123103225,
+            -0.2575869959892979,
+            1.1263999683944514
+          ],
+          "xy_inside": true,
+          "z_inside": true
+        }
+      ],
+      "task": 7
+    }
+  ],
+  "scope": "post_failure_geometry_decomposition"
+}

@@ -1,0 +1,45 @@
+{
+  "capture_sha256": "cac6114af95261c367e3e9e7ba1886659a602d910f003778694af908376b88fe",
+  "conditions": [
+    {
+      "name": "unchanged",
+      "native_delta": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "inward_x",
+      "native_delta": [
+        0.006,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "orthogonal_y",
+      "native_delta": [
+        0,
+        0.006,
+        0
+      ]
+    }
+  ],
+  "geometry_sha256": "d7e9db099ca02dd5cd925cd8e09e6f4e7c2d44acba258fc9fbc288adc7019588",
+  "policy": "Post hoc diagnostic only. Modify ephemeral simulator state, never the retained files. Not a replacement layout or formal success trial.",
+  "predicate": [
+    "on",
+    "akita_black_bowl_1",
+    "main_table_next_to_box_region"
+  ],
+  "scope": "post_hoc_in_memory_intervention_only",
+  "source_sha256_lf": {
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/procedural_context_capture.py": "d375095035487b2553b1a0adf7e153b6b67c8b2c9fa0a3261175e21473edd0bc",
+    "src/acaa_goal03/procedural_geometry_diagnosis.py": "c9e5d6105bda75f2c9a360aca0de5b4652327e77e50b73e96ac35e8d4dad0e3a",
+    "src/acaa_goal03/procedural_region_intervention.py": "ba0bb11a347c2a31a88109d940235755d95dea3814a7347100340e07ca5bb468"
+  },
+  "task": 6,
+  "wait_steps": 10
+}
