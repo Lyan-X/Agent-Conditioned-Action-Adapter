@@ -1,0 +1,9 @@
+{
+  "date_utc": "2026-12-19T06:40:01.988244+00:00",
+  "exit_code": 0,
+  "log_sha256": "d45819b3198b280ed37f3ab140fb6e34a9c4fcfdbfb7ded791232f7370e33b6f",
+  "scope": "Full unfiltered local regression after shared-seed statistics and own-project audit",
+  "skipped": 1,
+  "status": "pass",
+  "tests": 255
+}

@@ -1,0 +1,352 @@
+{
+  "limitations": [
+    "Four reused procedural seeds and repeated templates; intervals are descriptive and can be unstable.",
+    "All skills, families and variants sharing a seed are resampled together.",
+    "Text labels were reviewed after observing outputs. No independent held-out or robot success inference."
+  ],
+  "method": "Equal weight per shared procedural seed, skill and family. Exact enumeration of the empirical seed-block bootstrap, using percentile interpolation.",
+  "results": {
+    "clean": {
+      "both_variants": {
+        "empirical_cluster_bootstrap_95": [
+          0.027777777777777776,
+          0.1111111111111111
+        ],
+        "g": 19,
+        "gplus": 22,
+        "leave_one_seed_out": {
+          "3300461": 0.1111111111111111,
+          "3300462": 0.07407407407407407,
+          "3300463": 0.07407407407407407,
+          "3300464": 0.07407407407407407
+        },
+        "losses": 0,
+        "mean_difference": 0.08333333333333333,
+        "n": 36,
+        "ordered_bootstrap_draws": 256,
+        "per_seed": {
+          "3300461": {
+            "difference": 0.0,
+            "g": 5,
+            "gplus": 5,
+            "losses": 0,
+            "n": 9,
+            "wins": 0
+          },
+          "3300462": {
+            "difference": 0.1111111111111111,
+            "g": 5,
+            "gplus": 6,
+            "losses": 0,
+            "n": 9,
+            "wins": 1
+          },
+          "3300463": {
+            "difference": 0.1111111111111111,
+            "g": 5,
+            "gplus": 6,
+            "losses": 0,
+            "n": 9,
+            "wins": 1
+          },
+          "3300464": {
+            "difference": 0.1111111111111111,
+            "g": 4,
+            "gplus": 5,
+            "losses": 0,
+            "n": 9,
+            "wins": 1
+          }
+        },
+        "seed_blocks": 4,
+        "ties": 33,
+        "wins": 3
+      },
+      "individual_outputs": {
+        "empirical_cluster_bootstrap_95": [
+          0.027777777777777776,
+          0.1111111111111111
+        ],
+        "g": 38,
+        "gplus": 44,
+        "leave_one_seed_out": {
+          "3300461": 0.1111111111111111,
+          "3300462": 0.07407407407407407,
+          "3300463": 0.07407407407407407,
+          "3300464": 0.07407407407407407
+        },
+        "losses": 0,
+        "mean_difference": 0.08333333333333333,
+        "n": 72,
+        "ordered_bootstrap_draws": 256,
+        "per_seed": {
+          "3300461": {
+            "difference": 0.0,
+            "g": 10,
+            "gplus": 10,
+            "losses": 0,
+            "n": 18,
+            "wins": 0
+          },
+          "3300462": {
+            "difference": 0.1111111111111111,
+            "g": 10,
+            "gplus": 12,
+            "losses": 0,
+            "n": 18,
+            "wins": 2
+          },
+          "3300463": {
+            "difference": 0.1111111111111111,
+            "g": 10,
+            "gplus": 12,
+            "losses": 0,
+            "n": 18,
+            "wins": 2
+          },
+          "3300464": {
+            "difference": 0.1111111111111111,
+            "g": 8,
+            "gplus": 10,
+            "losses": 0,
+            "n": 18,
+            "wins": 2
+          }
+        },
+        "seed_blocks": 4,
+        "ties": 66,
+        "wins": 6
+      }
+    },
+    "complete": {
+      "both_variants": {
+        "empirical_cluster_bootstrap_95": [
+          -0.1111111111111111,
+          0.0
+        ],
+        "g": 21,
+        "gplus": 19,
+        "leave_one_seed_out": {
+          "3300461": -0.037037037037037035,
+          "3300462": -0.07407407407407407,
+          "3300463": -0.07407407407407407,
+          "3300464": -0.037037037037037035
+        },
+        "losses": 3,
+        "mean_difference": -0.05555555555555555,
+        "n": 36,
+        "ordered_bootstrap_draws": 256,
+        "per_seed": {
+          "3300461": {
+            "difference": -0.1111111111111111,
+            "g": 6,
+            "gplus": 5,
+            "losses": 1,
+            "n": 9,
+            "wins": 0
+          },
+          "3300462": {
+            "difference": 0.0,
+            "g": 4,
+            "gplus": 4,
+            "losses": 1,
+            "n": 9,
+            "wins": 1
+          },
+          "3300463": {
+            "difference": 0.0,
+            "g": 5,
+            "gplus": 5,
+            "losses": 0,
+            "n": 9,
+            "wins": 0
+          },
+          "3300464": {
+            "difference": -0.1111111111111111,
+            "g": 6,
+            "gplus": 5,
+            "losses": 1,
+            "n": 9,
+            "wins": 0
+          }
+        },
+        "seed_blocks": 4,
+        "ties": 32,
+        "wins": 1
+      },
+      "individual_outputs": {
+        "empirical_cluster_bootstrap_95": [
+          -0.041666666666666664,
+          0.041666666666666664
+        ],
+        "g": 51,
+        "gplus": 51,
+        "leave_one_seed_out": {
+          "3300461": 0.0,
+          "3300462": 0.0,
+          "3300463": -0.018518518518518517,
+          "3300464": 0.018518518518518517
+        },
+        "losses": 3,
+        "mean_difference": 0.0,
+        "n": 72,
+        "ordered_bootstrap_draws": 256,
+        "per_seed": {
+          "3300461": {
+            "difference": 0.0,
+            "g": 13,
+            "gplus": 13,
+            "losses": 1,
+            "n": 18,
+            "wins": 1
+          },
+          "3300462": {
+            "difference": 0.0,
+            "g": 12,
+            "gplus": 12,
+            "losses": 1,
+            "n": 18,
+            "wins": 1
+          },
+          "3300463": {
+            "difference": 0.05555555555555555,
+            "g": 12,
+            "gplus": 13,
+            "losses": 0,
+            "n": 18,
+            "wins": 1
+          },
+          "3300464": {
+            "difference": -0.05555555555555555,
+            "g": 14,
+            "gplus": 13,
+            "losses": 1,
+            "n": 18,
+            "wins": 0
+          }
+        },
+        "seed_blocks": 4,
+        "ties": 66,
+        "wins": 3
+      }
+    },
+    "complete_and_clean": {
+      "both_variants": {
+        "empirical_cluster_bootstrap_95": [
+          -0.08333333333333333,
+          0.08333333333333333
+        ],
+        "g": 9,
+        "gplus": 9,
+        "leave_one_seed_out": {
+          "3300461": 0.037037037037037035,
+          "3300462": 0.0,
+          "3300463": -0.037037037037037035,
+          "3300464": 0.0
+        },
+        "losses": 3,
+        "mean_difference": 0.0,
+        "n": 36,
+        "ordered_bootstrap_draws": 256,
+        "per_seed": {
+          "3300461": {
+            "difference": -0.1111111111111111,
+            "g": 3,
+            "gplus": 2,
+            "losses": 1,
+            "n": 9,
+            "wins": 0
+          },
+          "3300462": {
+            "difference": 0.0,
+            "g": 2,
+            "gplus": 2,
+            "losses": 1,
+            "n": 9,
+            "wins": 1
+          },
+          "3300463": {
+            "difference": 0.1111111111111111,
+            "g": 2,
+            "gplus": 3,
+            "losses": 0,
+            "n": 9,
+            "wins": 1
+          },
+          "3300464": {
+            "difference": 0.0,
+            "g": 2,
+            "gplus": 2,
+            "losses": 1,
+            "n": 9,
+            "wins": 1
+          }
+        },
+        "seed_blocks": 4,
+        "ties": 30,
+        "wins": 3
+      },
+      "individual_outputs": {
+        "empirical_cluster_bootstrap_95": [
+          0.013888888888888888,
+          0.13888888888888887
+        ],
+        "g": 26,
+        "gplus": 31,
+        "leave_one_seed_out": {
+          "3300461": 0.0925925925925926,
+          "3300462": 0.07407407407407407,
+          "3300463": 0.037037037037037035,
+          "3300464": 0.07407407407407407
+        },
+        "losses": 3,
+        "mean_difference": 0.06944444444444445,
+        "n": 72,
+        "ordered_bootstrap_draws": 256,
+        "per_seed": {
+          "3300461": {
+            "difference": 0.0,
+            "g": 7,
+            "gplus": 7,
+            "losses": 1,
+            "n": 18,
+            "wins": 1
+          },
+          "3300462": {
+            "difference": 0.05555555555555555,
+            "g": 7,
+            "gplus": 8,
+            "losses": 1,
+            "n": 18,
+            "wins": 2
+          },
+          "3300463": {
+            "difference": 0.16666666666666666,
+            "g": 6,
+            "gplus": 9,
+            "losses": 0,
+            "n": 18,
+            "wins": 3
+          },
+          "3300464": {
+            "difference": 0.05555555555555555,
+            "g": 6,
+            "gplus": 7,
+            "losses": 1,
+            "n": 18,
+            "wins": 2
+          }
+        },
+        "seed_blocks": 4,
+        "ties": 61,
+        "wins": 8
+      }
+    }
+  },
+  "scope": "Exploratory G+ minus G text/tool outcomes; no S1 execution.",
+  "source_sha256": {
+    "research/goal03_language/PAIRED_CONTEXT_RESULTS.json": "bd402484e2b87aa73acff2ba2b30d381617c2b82e8640bc69cc1422c4ee031de",
+    "research/goal03_language/PAIRED_CONTEXT_SEMANTICS.json": "f8b1f7a393d13fc31f47380721b6063bed0900fcc102a26ccc3dade9a252ea2c",
+    "research/goal03_language/runs/g03_20261219_paired_context_s2_001.jsonl": "c159a82cd269037d90ef1e795718bc15ff495a90994381213b1311fa1fe7657b"
+  }
+}

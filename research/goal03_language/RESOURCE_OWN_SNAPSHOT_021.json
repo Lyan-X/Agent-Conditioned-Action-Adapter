@@ -1,0 +1,17 @@
+{
+  "filesystem_free_bytes": 32616448,
+  "inventory": {
+    "errors": 0,
+    "files_hashed": 0,
+    "locked_files_checked": 6,
+    "matches": [],
+    "minimum_bytes": 10485760,
+    "other_filesystems_skipped": 0,
+    "regular_files_seen": 36197,
+    "size_candidates": 0,
+    "symlinks_skipped": 4
+  },
+  "observed_utc": "2026-12-19T06:28:51.108808+00:00",
+  "own_bytes": 18303338418,
+  "scope": "own authorized project only; no peer access, GPU or writes"
+}
