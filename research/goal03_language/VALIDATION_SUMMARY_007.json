@@ -1,0 +1,10 @@
+{
+  "passed": 198,
+  "resource_snapshot_sha256": "e71190892d74eb10cff68061a2a36b94b376d6e3783dafd17eb350cb10ee3fa2",
+  "scope": "Local unit regression, not native S1 evaluation",
+  "seconds": 4.005,
+  "skipped": 1,
+  "status": "pass",
+  "test_log_sha256": "03b58a6a6999bc579d0be1995fd859ce859581a1a9cea2e57ef3d978a56d8f72",
+  "tests": 199
+}

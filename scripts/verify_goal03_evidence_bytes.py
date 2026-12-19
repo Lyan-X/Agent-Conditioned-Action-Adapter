@@ -78,6 +78,9 @@ def verify(revision):
     check(BASE + "runs/g03_20261219_reset_repro_002.json", r["raw_sha256"])
     r = data("VALIDATION_SUMMARY_006.json")
     check(BASE + "runs/g03_20261219_regression_006.txt", r["test_log_sha256"])
+    r = data("VALIDATION_SUMMARY_007.json")
+    check(BASE + "runs/g03_20261219_regression_007.txt", r["test_log_sha256"])
+    check(BASE + "RESOURCE_CHECK_007.json", r["resource_snapshot_sha256"])
     return checks
 
 

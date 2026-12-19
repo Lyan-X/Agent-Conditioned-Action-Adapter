@@ -1,0 +1,70 @@
+{
+  "budget": {
+    "additional_quota_for_fresh_checkpoint_bytes": 15437244927,
+    "fresh_checkpoint_bytes": 15454700101,
+    "headroom_after_reservation_bytes": 17455174,
+    "limit_bytes": 21474836480,
+    "reservation_assumption_bytes": 1190000000
+  },
+  "filesystem_free_bytes": 33333248,
+  "gpu_note": "Snapshot only. No GPU selected or allocated and EGL mapping not checked.",
+  "gpus": [
+    {
+      "compute_process_count": 0,
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 4090",
+      "pci_sha256": "440eb5f10909f449b15fb942407c1fb60d315b52ad133542047792fa77b06a41",
+      "total_mib": 24564,
+      "used_mib": 16,
+      "utilization_pct": 0,
+      "uuid_sha256": "c93c1c62fed0ed48bfc1e428690f86e814c11542706a46c1d38287ccdc308e32"
+    },
+    {
+      "compute_process_count": 0,
+      "index": 1,
+      "name": "NVIDIA GeForce RTX 4090",
+      "pci_sha256": "d5733773ea33fd1cc5246d6be3b259ecb98f80dc37f5611deebcc263f652ce9d",
+      "total_mib": 24564,
+      "used_mib": 16,
+      "utilization_pct": 0,
+      "uuid_sha256": "89a44c4d0cab8a31f824894aabfd872b40d20dfbc573a1c0c65bf78925f06c7f"
+    },
+    {
+      "compute_process_count": 0,
+      "index": 2,
+      "name": "NVIDIA GeForce RTX 4090",
+      "pci_sha256": "303837f22bd2556ff98d248fb0651bde49d9578ccecc3deeed79403c92f36ac6",
+      "total_mib": 24564,
+      "used_mib": 18,
+      "utilization_pct": 0,
+      "uuid_sha256": "8dd64e56d622d4fb99c3c243a83addfd4c5669ff6babfc289c9e9b05e6163918"
+    },
+    {
+      "compute_process_count": 0,
+      "index": 3,
+      "name": "NVIDIA GeForce RTX 4090",
+      "pci_sha256": "c8a6a53f576ba896cf91f242104d01e50a7ebb96d1bf9e1f4ea72409957f2d39",
+      "total_mib": 24564,
+      "used_mib": 16,
+      "utilization_pct": 0,
+      "uuid_sha256": "acea51a0f61c4106a70ab0b3faf11574523bd4605be4209da205dd7dd254af4b"
+    }
+  ],
+  "inventory": {
+    "errors": 0,
+    "files_hashed": 0,
+    "locked_files_checked": 6,
+    "matches": [],
+    "minimum_bytes": 10485760,
+    "other_filesystems_skipped": 0,
+    "regular_files_seen": 36197,
+    "size_candidates": 0,
+    "symlinks_skipped": 4
+  },
+  "model_lock_sha256": "e66a2715151efd1f906f866e157bb0b0e1a1f2acbf4f799378be08cbb2251c84",
+  "model_revision": "638918f3d1c2e43a39a8a20772bdb8b91835e4b7",
+  "observed_utc": "2026-12-19T01:54:31.043137+00:00",
+  "own_bytes": 18303338418,
+  "peer_bytes": 1964042888,
+  "reservation_note": "Historical reservation assumption; confirm before deployment."
+}

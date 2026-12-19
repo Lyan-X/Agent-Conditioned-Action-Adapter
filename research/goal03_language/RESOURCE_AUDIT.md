@@ -70,3 +70,9 @@ The two new S2 runs each used one preflighted RTX 4090 with verified EGL mapping
 For 348 planned S1 episodes, 8-action chunks and hypothetical 220–520 step ceilings imply 9,744–22,620 policy queries if every episode reaches its ceiling. At an unmeasured one second per query this would be 2.7–6.3 GPU hours. Early stopping, query speed, simulation and S2 change the actual cost. No S1 speed or peak VRAM has been measured. The measured S2 generation time across the two new runs was about 768.3 seconds, excluding loading and other overhead.
 
 [Sanitized snapshot](RESOURCE_POSTFLIGHT_20261219.json) · [Timing distributions](S2_CONTEXT_TIMING.json)
+
+## Latest read-only resource check
+
+[Snapshot](RESOURCE_CHECK_007.json) recorded at 2026-12-19T01:54:31.043137+00:00. The authorized project and peer used 18,303,338,418 and 1,964,042,888 bytes. The filesystem had 33,333,248 bytes free. With the historical 1,190,000,000-byte reservation, the 20 GiB ceiling leaves 17,455,174 bytes. The locked fresh checkpoint requires 15,454,700,101 bytes, so at least 15,437,244,927 additional quota bytes are needed before environment and output space. The inventory found 0 matching large files and 0 scan errors. No GPU was selected or allocated. GPU and EGL checks must be repeated immediately before any future job.
+
+The read-only audit is reproducible with `scripts/audit_goal03_resources.py`. Supply the authorized SSH host, project root, peer parent and a new local output path. The peer is measured with directory metadata only. The reservation value is an assumption from the previous budget record.
