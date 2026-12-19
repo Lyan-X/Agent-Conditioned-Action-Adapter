@@ -1,0 +1,42 @@
+{
+  "checks": [
+    "Restore recorded state and ten stabilization steps",
+    "Compare saved S2 primary image with raw and official OFT primary orientation",
+    "Compare official wrist and proprioception across paired variants"
+  ],
+  "code_sha256_lf": {
+    "src/acaa_goal03/paired_context_capture.py": "a3366f8ab3b57d87080d3645f3f3d11db02a65f2215c57d8fa63cf56b1e7d2ee",
+    "src/acaa_goal03/paired_context_common.py": "ae06edb25a956408692782813c18738773b1351c2458bcc32c57cf064629df26",
+    "src/acaa_goal03/paired_view_alignment.py": "74b9c28d1f552ebd43829cb4e886a5c17a32271d90fc6d5dd7093f12fd3166ac",
+    "src/acaa_goal03/physics_cross_skill_v4.py": "aab83e7d80b18cefa035ac8c32c66ac801dd5638b3fc3e0d5a07a78f560c5250"
+  },
+  "data_sha256": {
+    "research/goal03_language/PAIRED_CONTEXT_PROTOCOL.json": "8e7237506055a1377d9730c0a28417f0dc39d57c2489e6063069b53606e9f9ec",
+    "research/goal03_language/candidate_registry.json": "6ede996351ce939558beddc63eacf79c48108fba63d470e2eba99b5cd53e15c1",
+    "research/goal03_language/figures/paired_context_capture_001/capture.jsonl": "abe1be1efcc579eb4164fc25c9d2fca197971e3563eab210c89808a6a38b49ad"
+  },
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "limits": [
+    "No official initial states, model forward, or learned rollout",
+    "No TensorFlow resize, crop, or pixel-level model equivalence"
+  ],
+  "official_source_sha256": "489c16dc8220845b2936ddb81aafd7469061d2009b0edddb2f85703bc51a204f",
+  "oft_commit": "e4287e94541f459edc4feabc4e181f537cd569a8",
+  "schema": 1,
+  "scope": "Existing procedural development states, dual raw views and official image orientation",
+  "seeds": [
+    3300461,
+    3300462,
+    3300463,
+    3300464
+  ],
+  "skills": [
+    "pick",
+    "drawer",
+    "push"
+  ],
+  "variants": [
+    0,
+    1
+  ]
+}
