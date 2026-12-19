@@ -1,0 +1,92 @@
+{
+  "episodes": 16,
+  "execution_errors": 0,
+  "formal_holdout_verified": false,
+  "layouts": {
+    "0": {
+      "episodes": 2,
+      "failures": {
+        "phase_timeout:pull": 2
+      },
+      "offset_m": [
+        -0.09,
+        0
+      ],
+      "successes": 0
+    },
+    "1": {
+      "episodes": 2,
+      "failures": {
+        "phase_timeout:pull": 2
+      },
+      "offset_m": [
+        -0.06,
+        0
+      ],
+      "successes": 0
+    },
+    "2": {
+      "episodes": 2,
+      "failures": {},
+      "offset_m": [
+        -0.03,
+        0
+      ],
+      "successes": 2
+    },
+    "3": {
+      "episodes": 2,
+      "failures": {},
+      "offset_m": [
+        0.03,
+        0
+      ],
+      "successes": 2
+    },
+    "4": {
+      "episodes": 2,
+      "failures": {
+        "phase_timeout:retreat": 1
+      },
+      "offset_m": [
+        0.06,
+        0
+      ],
+      "successes": 1
+    },
+    "5": {
+      "episodes": 2,
+      "failures": {
+        "phase_timeout:approach": 1
+      },
+      "offset_m": [
+        0.09,
+        0
+      ],
+      "successes": 1
+    },
+    "6": {
+      "episodes": 2,
+      "failures": {},
+      "offset_m": [
+        0,
+        -0.035
+      ],
+      "successes": 2
+    },
+    "7": {
+      "episodes": 2,
+      "failures": {},
+      "offset_m": [
+        0,
+        0.035
+      ],
+      "successes": 2
+    }
+  },
+  "protocol_sha256": "598c681f3fc9d96ca660c00ae4c3c601358ee48216a9162ae311ab0f39271c54",
+  "raw_sha256": "3926522fe3ee9898ceebeb8219cb184572df571163dd54db29d0c99c882aaae3",
+  "scope": "privileged CPU control, translated drawer layouts",
+  "successful_episodes": 10,
+  "successful_pairs": 4
+}

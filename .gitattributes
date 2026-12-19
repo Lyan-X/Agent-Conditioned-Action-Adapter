@@ -27,3 +27,15 @@ research/goal03_language/runs/g03_20261218_s2_supplied_*.jsonl -text whitespace=
 research/goal03_language/runs/g03_20261218_*_s2_cross_skill_*.jsonl -text whitespace=cr-at-eol
 
 research/goal03_language/runs/g03_20261218_*_s2_visual_cross_skill_*.jsonl -text whitespace=cr-at-eol
+
+# Byte-exact Goal 03 layout and factorial evidence
+research/goal03_language/openpi_pi05_libero_lock.json -text !eol whitespace=cr-at-eol
+research/goal03_language/OPENPI_FALLBACK_INVENTORY.json -text !eol whitespace=cr-at-eol
+research/goal03_language/FACTORIAL_S2_*.json -text !eol whitespace=cr-at-eol
+research/goal03_language/INDEPENDENT_LAYOUT_*.json -text !eol whitespace=cr-at-eol
+research/goal03_language/DRAWER_LAYOUT_*.json -text !eol whitespace=cr-at-eol
+research/goal03_language/DRAWER_REPLAY_AUDIT.json -text !eol whitespace=cr-at-eol
+research/goal03_language/runs/g03_20261219_factorial_s2_001.* -text !eol whitespace=cr-at-eol
+research/goal03_language/runs/g03_20261219_layout_validation_001.* -text !eol whitespace=cr-at-eol
+research/goal03_language/runs/g03_20261219_drawer_layouts_001/** -text !eol whitespace=cr-at-eol
+research/goal03_language/runs/g03_20261219_drawer_layout_replay_001.jsonl -text !eol whitespace=cr-at-eol
