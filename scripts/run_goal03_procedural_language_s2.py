@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shlex
 import subprocess
 import sys
 
@@ -88,7 +89,7 @@ def bundle(protocol_path, capture_dir, diagnosis_dir, runtime):
     return base64.b64encode(("\n".join(lines) + "\n").encode())
 def main():
     p = argparse.ArgumentParser()
-    for name in ("host", "model", "project-root", "peer-parent", "protocol", "capture-dir",
+    for name in ("host", "python-path", "model", "project-root", "peer-parent", "protocol", "capture-dir",
                  "diagnosis-dir", "output", "stderr", "run-id"):
         p.add_argument("--" + name, required=True)
     p.add_argument("--gpu-index", type=int, required=True)
@@ -99,6 +100,8 @@ def main():
     a = p.parse_args()
     if not re.fullmatch(r"[A-Za-z0-9._-]+", a.host) or a.host.startswith("-"):
         raise ValueError("Invalid host alias")
+    if not re.fullmatch(r"/[A-Za-z0-9/_.-]+", a.python_path) or ".." in a.python_path.split("/"):
+        raise ValueError("Invalid remote Python path")
     if not re.fullmatch(r"g03_[0-9]{8}_[0-9]{6}_[a-z0-9_]+", a.run_id):
         raise ValueError("Invalid run ID")
     output, err = Path(a.output).resolve(), Path(a.stderr).resolve()
@@ -116,7 +119,7 @@ def main():
     if not a.execute:
         p.error("Execution requires --execute")
     command = ["ssh", "-o", "BatchMode=yes", "-o", "ForwardAgent=no", "-o", "ConnectTimeout=10",
-               a.host, "base64 -d -i | python3 -B - " + a.run_id]
+               a.host, "base64 -d -i | " + shlex.quote(a.python_path) + " -B - " + a.run_id]
     with output.open("xb") as out, err.open("xb") as log:
         try:
             result = subprocess.run(command, input=payload, stdout=out, stderr=log, timeout=3600)
