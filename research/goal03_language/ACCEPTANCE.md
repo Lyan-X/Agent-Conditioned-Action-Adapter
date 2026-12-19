@@ -83,3 +83,7 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 备用模型资源复核
 
 [官方 OpenPI 清单与现有缓存审计](OPENPI_FALLBACK_AUDIT.md)确认 π0.5-LIBERO 需 12,439,085,481 字节。授权项目内未找到匹配的检查点对象。按上一轮预留后余量计算，至少还需约 11.57 GiB，未计环境和输出。主模型锁保持不变。原生 S1 闭环仍未运行，整体状态仍为 **PARTIAL / BLOCKED**。
+
+## 2026-12-19 补充验证
+
+[新增证据](ADDITIONAL_DIAGNOSTICS.md)包括多种子物理验证、任务几何审计、抽屉平移与恢复修复，以及真实 Fast-RUA 组合工具实验。原生 S1 仍为 0 局，整体保持 **PARTIAL / BLOCKED**。

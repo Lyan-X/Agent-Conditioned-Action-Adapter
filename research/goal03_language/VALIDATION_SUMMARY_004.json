@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "observed_utc": "2026-12-19T01:02:38.949692+00:00",
+  "tests_run": 193,
+  "passed": 192,
+  "skipped": 1,
+  "failed": 0,
+  "test_log_sha256": "7f3c404c90c0d3891ab2c43c06e2106a8980e343d061cbe07763a95d4d302ba8",
+  "report_recomputations": [
+    "independent layouts",
+    "factorial S2",
+    "drawer replay"
+  ],
+  "git_object_hash_references_verified": 59,
+  "sensitive_pattern_findings": 0
+}

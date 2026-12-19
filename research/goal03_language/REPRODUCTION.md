@@ -202,3 +202,7 @@ With the project Python path configured, compare the public object metadata or i
 ~~~text
 python -B -m acaa_goal03.openpi_checkpoint_audit --lock research/goal03_language/openpi_pi05_libero_lock.json --check-upstream
 ~~~
+
+## Additional diagnostics and byte verification
+
+See [the supplemental report](ADDITIONAL_DIAGNOSTICS.md) for evidence and commands. Verify Git object hashes with `python -B scripts/verify_goal03_evidence_bytes.py --revision HEAD`. Explicit Git attributes preserve the bytes used in the original evidence hashes.
