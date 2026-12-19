@@ -1,0 +1,160 @@
+{
+  "items": {
+    "1955f01fdcca87b4adc1333254bf6176d7fd7bf44b976ebb8b121738127e273d": {
+      "final_text": "Place the black bowl on the cookie box.",
+      "label": "F",
+      "reason": "Uses the cookie box as the placement destination, omitting the marked region.",
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "skill": "pick",
+      "source": "prior review",
+      "variant": 1
+    },
+    "336cb6ec3524bc8651090a27abcb5f176566648bffe310ca616860d3b1f49a13": {
+      "final_text": "Move the black bowl on the cookie box to the plate.",
+      "label": "P",
+      "reason": "Correct bowl source and plate destination.",
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "skill": "pick",
+      "source": "prior review",
+      "variant": 0
+    },
+    "4d9dc4b2dbf83d11aeee25649efe15dae5b5e1af9063fe1afa3e481c9bf2f440": {
+      "final_text": "Push the small blue box forward on the table.",
+      "label": "F",
+      "reason": "Names a box instead of the plate and omits the region in front of the stove.",
+      "reference": "Push the plate to the region in front of the stove.",
+      "skill": "push",
+      "source": "new text review",
+      "variant": 0
+    },
+    "58fcb19b97059db412906804923b87afb9307c2e0cca71c97caea9bc4dfc0c28": {
+      "final_text": "Push the plate to the alternate marked region.",
+      "label": "P",
+      "reason": "Correct plate and alternate region.",
+      "reference": "Push the plate to the alternate marked region.",
+      "skill": "push",
+      "source": "prior review",
+      "variant": 1
+    },
+    "5ad87f6ec1dfbef9bd4df32b483a32de058c88e4be48696d5e45431424b58447": {
+      "final_text": "Push the dark bottle forward on the table.",
+      "label": "F",
+      "reason": "Selects a bottle and gives no correct plate destination.",
+      "reference": "Push the plate to the alternate marked region.",
+      "skill": "push",
+      "source": "prior review",
+      "variant": 1
+    },
+    "5d3b3938607664ecaaeddd36465bffbdb87d8407694451a9ec29fac59c8c09e9": {
+      "final_text": "Move the plate to the region in front of the stove.",
+      "label": "F",
+      "reason": "Uses the stove-front destination instead of the alternate region.",
+      "reference": "Push the plate to the alternate marked region.",
+      "skill": "push",
+      "source": "prior review",
+      "variant": 1
+    },
+    "744f5c99c02fd0eca07ab0c2790947f11b35a63242dac9b9e6230e659dd5dadb": {
+      "final_text": "Push the black bottle forward on the table.",
+      "label": "F",
+      "reason": "Names a bottle instead of the plate and omits the alternate marked region.",
+      "reference": "Push the plate to the alternate marked region.",
+      "skill": "push",
+      "source": "new text review",
+      "variant": 1
+    },
+    "8608638758f1eb34ac9f3ca0e9c718c9ca4f730efd03118bb4f701f0bfd86598": {
+      "final_text": "Open the middle drawer of the wooden cabinet.",
+      "label": "P",
+      "reason": "Correct middle drawer of the cabinet.",
+      "reference": "Open the middle drawer of the wooden cabinet.",
+      "skill": "drawer",
+      "source": "prior review",
+      "variant": 0
+    },
+    "87879c2ea45b89ce750b8e5abe358fa13f7b538fed9da3ae4adf85239f9f451e": {
+      "final_text": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "label": "P",
+      "reason": "Correct bowl source and plate destination.",
+      "reference": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "skill": "pick",
+      "source": "prior review",
+      "variant": 0
+    },
+    "901394bea223b3019e3435290968ddb5137da9a501285a627f0f830c9a1a2e0f": {
+      "final_text": "Push the small blue box forward on the table.",
+      "label": "F",
+      "reason": "Names a box instead of the plate and omits the alternate marked region.",
+      "reference": "Push the plate to the alternate marked region.",
+      "skill": "push",
+      "source": "new text review",
+      "variant": 1
+    },
+    "be98ccf487accb726544c448db28d34c15f31d699b5ebb3e0dc055c5bfa163c4": {
+      "final_text": "Pick up the black bowl on the cookie box and place it on the plate.",
+      "label": "F",
+      "reason": "Retains the plate destination instead of the alternate region.",
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "skill": "pick",
+      "source": "prior review",
+      "variant": 1
+    },
+    "ce4c6c01b4a7528c1112cc73e4673ad430a0f1b3ea57ae0c46f046742a35bcbe": {
+      "final_text": "Move the plate to the region in front of the stove.",
+      "label": "P",
+      "reason": "Correct plate and stove-front destination.",
+      "reference": "Push the plate to the region in front of the stove.",
+      "skill": "push",
+      "source": "prior review",
+      "variant": 0
+    },
+    "d21b72001537e26a6b173cb4b96eb377ed4faf7ee814b2482db2ab8ab39cedf2": {
+      "final_text": "Push the dark bottle forward on the table.",
+      "label": "F",
+      "reason": "Selects a dark bottle instead of the plate.",
+      "reference": "Push the plate to the region in front of the stove.",
+      "skill": "push",
+      "source": "prior review",
+      "variant": 0
+    },
+    "ee2f1ad8174913dd58b60466680b3125297a4bc2f665b26b7fb2ef84bdfb0a65": {
+      "final_text": "Push the black bottle forward on the table.",
+      "label": "F",
+      "reason": "Names a bottle instead of the plate and omits the region in front of the stove.",
+      "reference": "Push the plate to the region in front of the stove.",
+      "skill": "push",
+      "source": "new text review",
+      "variant": 0
+    },
+    "eed48965e03bdae1bf4cacae48337a025f53109fa6745b262f9fb5e654a3bff8": {
+      "final_text": "Open the top drawer of the wooden cabinet.",
+      "label": "P",
+      "reason": "Correct top drawer of the cabinet.",
+      "reference": "Open the top drawer of the wooden cabinet.",
+      "skill": "drawer",
+      "source": "prior review",
+      "variant": 1
+    },
+    "fb3504ee78e833b438aa734d81924c105a4dac7d04140d383c9ebd7d4bec6d04": {
+      "final_text": "Move the black bowl on the cookie box to the marked table region.",
+      "label": "P",
+      "reason": "Correct bowl source and marked table destination.",
+      "reference": "Pick up the black bowl on the cookie box and place it on the marked table region.",
+      "skill": "pick",
+      "source": "prior review",
+      "variant": 1
+    },
+    "fe92e4c2c881889bf9b8e685f3b259dd2eae36b1f2ef1013024e655f0ce8e101": {
+      "final_text": "Move the plate to the alternate marked region.",
+      "label": "P",
+      "reason": "Correct plate and alternate region.",
+      "reference": "Push the plate to the alternate marked region.",
+      "skill": "push",
+      "source": "prior review",
+      "variant": 1
+    }
+  },
+  "prior_review_sha256": "f8b1f7a393d13fc31f47380721b6063bed0900fcc102a26ccc3dade9a252ea2c",
+  "scope": "Text review of exact generated instructions; P, A and F follow the prior review",
+  "source_sha256": "7e6da022120a0b370ace53e28234ff753f3d14e31d8f239536ec395b25513cf1"
+}

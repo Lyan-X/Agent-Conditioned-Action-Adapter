@@ -1,0 +1,33 @@
+{
+  "runs": [
+    {
+      "error": "Selected GPU is reserved or busy",
+      "exit_code": 1,
+      "finished_utc": "2026-12-19T16:15:13.311814+00:00",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run": "001",
+      "stderr_sha256": "939dce521d76f8e50f981b7c68fea4fc9264273c2e5d8c19b5d0bacdd31acdf1"
+    },
+    {
+      "error": "Unable to open /dev/urandom",
+      "exit_code": 1,
+      "finished_utc": "2026-12-19T16:21:46.256913+00:00",
+      "output_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "run": "002",
+      "stderr_sha256": "b06d53e859025688b2747dbf584757e506e805f9389803ec5b33db6269f98c25"
+    },
+    {
+      "exit_code": 0,
+      "finished_utc": "2026-12-19T16:54:32.995073+00:00",
+      "in_memory_rpc_source_sha256": {
+        "_remote_module_non_scriptable": "8205b16956fb264841ecd8644784a0d157f87df79b17c16825dc1163433ce5d8"
+      },
+      "kernel_cache": "Disabled by read-only filesystem",
+      "output_sha256": "7e6da022120a0b370ace53e28234ff753f3d14e31d8f239536ec395b25513cf1",
+      "run": "004",
+      "stderr_sha256": "aaf615e0465d31e9cf1861d3bc0380f320122b93b67847d57255b32ce568d480",
+      "torch_fallback": "Native torch path; optional fast path unavailable"
+    }
+  ],
+  "scope": "Sanitized runtime evidence; raw stderr retained privately"
+}

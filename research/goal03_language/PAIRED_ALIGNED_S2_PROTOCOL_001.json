@@ -1,0 +1,143 @@
+{
+  "code_sha256_lf": {
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_context_common.py": "ae06edb25a956408692782813c18738773b1351c2458bcc32c57cf064629df26",
+    "src/acaa_goal03/paired_context_s2.py": "7ec4548618c93e48e7f8e56483df9dcdf7a5d47e536bfe7d9ef4a660f5fa4619",
+    "src/acaa_goal03/paired_context_s2_aligned.py": "51af8672cd2f5450abf82c7ed45d76a3421037877db9251b0c7041b5c1c94fff",
+    "src/acaa_goal03/skill_contexts.py": "a39611d244e70673de2d090128e52ce5418c1dbf61efd69ca83c3c3300dce683",
+    "src/acaa_goal03/verify_paired_view.py": "7665be88172a820464755cb266cc9f0e13e60775f62edbfdb93748dca6a4bd25"
+  },
+  "comparison": "Same cases, prompts, model, tools and greedy decoding as original paired S2 run",
+  "data_sha256": {
+    "research/goal03_language/PAIRED_VIEW_PROTOCOL_001.json": "1758e9d625b860f6d4c7c9a3ef9b571eaaed6485bd9c6428f490d44a6dcb23be",
+    "research/goal03_language/PAIRED_VIEW_RESULTS_001.json": "d6673acb7eee00c55b6cb8502445fc0e8f6ae89140b8b3fb1c22e38a3023a972",
+    "research/goal03_language/figures/paired_context_capture_001/capture.jsonl": "abe1be1efcc579eb4164fc25c9d2fca197971e3563eab210c89808a6a38b49ad",
+    "research/goal03_language/runs/g03_20261219_paired_context_s2_001.jsonl": "c159a82cd269037d90ef1e795718bc15ff495a90994381213b1311fa1fe7657b",
+    "research/goal03_language/runs/g03_20261219_paired_view_001.jsonl": "45adbb708bb3fa1386164f839d682a22722aa10e7fb5810619820b957532ccc4"
+  },
+  "frame_transform": "Horizontal flip of saved S2 RGB, verified against official OFT raw RGB",
+  "frames": [
+    {
+      "aligned_png_sha256": "99133cf2ea272259308919fabe820dea05ec320a2822471f7a3d4c56762d86d1",
+      "aligned_rgb_sha256": "04412668081c17c8318d44997a2dc8610aea72a0fb652bdca3d60829b0908d7c",
+      "seed": 3300461,
+      "skill": "pick",
+      "source_png_sha256": "73e62a53f038f7bbb6ad0e29cdb2db9dd89dc06a9cfca9708cf441ce7fa3848a",
+      "source_rgb_sha256": "e9a53b55d9a804d760cc5e76f569a15ac0d8cf81febebefc7d67ab9426115f97"
+    },
+    {
+      "aligned_png_sha256": "51c329838a4d10aff3a4e66a4a0c34c7baa6a7fdf494d5aae5179a78224f81bf",
+      "aligned_rgb_sha256": "015978b6d2a5df67ca2ddfd1eebce65953fd54631fc69d0ba821cd71c50ab2a2",
+      "seed": 3300462,
+      "skill": "pick",
+      "source_png_sha256": "a2d23b2362f4b4414f844557179efb2733f21e5a8ead5a21131fd8108c3e756d",
+      "source_rgb_sha256": "6c3fdea8cef98182e170c40b4ebfa9edca3728f9d7ce5420e243d1a1a2cc78b4"
+    },
+    {
+      "aligned_png_sha256": "06a1969ae8e47f5ee8bf33db08e98bdd4bdcdcd0d9f278d10b525ba635ad8e7f",
+      "aligned_rgb_sha256": "737899a66b93edaa3887954730734a5a5c1138f24504894e3a849eca2afe22fe",
+      "seed": 3300463,
+      "skill": "pick",
+      "source_png_sha256": "4c3776c39928f7c4d35f4b940a13b45c455f9df0794c8cf4bd4c889a8230476d",
+      "source_rgb_sha256": "aa1ee57dc5a5a10544bd69d1b32b8e2bfa7e0bae835d159d2ee4ae721c3e3eb3"
+    },
+    {
+      "aligned_png_sha256": "e140a01efe8892169b87515a4a73b527a0cad662e997b14507c78da5080c7c47",
+      "aligned_rgb_sha256": "3af0dada2b57067398d59829aca082ac1875fc43f97ab693264fc920af9ed796",
+      "seed": 3300464,
+      "skill": "pick",
+      "source_png_sha256": "6529587ddbb420499192f27cf7b018d60d001bb5ccc48042c9855b8b095bc4fe",
+      "source_rgb_sha256": "837f9dba11c13a89cc7a87386ae441d0c9c6427039b690e3cb399ed4a0c2c56d"
+    },
+    {
+      "aligned_png_sha256": "bd0a920817596a24353cc2bfa0ba85eae3b81827d7ebe2404c37e74aab536c06",
+      "aligned_rgb_sha256": "c63d0c716832356abd4b36fbc85215afa88ab47bd59e804cfdd3f63092a9967d",
+      "seed": 3300461,
+      "skill": "drawer",
+      "source_png_sha256": "7006f690ba363730494e7c4f8a0a260517fa6b0229880257082dcb9879436eed",
+      "source_rgb_sha256": "b7f73a50cc44e7aae4f28d74b80ede3a44058c7699498d887a27ace8529676d9"
+    },
+    {
+      "aligned_png_sha256": "501ed49880d62e5ddb2ba7b8b4f09d357f7cf7c04c221e2a6246dce6ae36b613",
+      "aligned_rgb_sha256": "34010c26387f958422392e039e9e1117702769d329f7b6186d2df1b1a02d176b",
+      "seed": 3300462,
+      "skill": "drawer",
+      "source_png_sha256": "8aa57ddeb8b6b935f1bdebdcc4d95cd6fc1e017e01b1614aa27c86baa0ae6925",
+      "source_rgb_sha256": "ce42d8acdcb31a0c59a3cdf14c631a5f4e34a0c667f7d98b7d3b68402f3e94c0"
+    },
+    {
+      "aligned_png_sha256": "1d2771fa06d9c1ed0626d78889845b89bdee15dbcba001c9f04c1ed0c9c4c3c5",
+      "aligned_rgb_sha256": "9f27698bde0ad6f34333ca76d3498a64dffdf417ca5982c3a6ef3452e55fb837",
+      "seed": 3300463,
+      "skill": "drawer",
+      "source_png_sha256": "6c8ec419fdff18b2b3fda82109218fc0e115bb25dd90275720a13ce23977bc8a",
+      "source_rgb_sha256": "4c35283e04ee8235ea93760aa7f9a807be3233567730daa6352cb265c76009d7"
+    },
+    {
+      "aligned_png_sha256": "c53c34ad233e5c382676efc2545b1913dd2449196cd546a93634e5861151d791",
+      "aligned_rgb_sha256": "dc1c8606d73d9e0d309a762fb2c8ce8cc655553af51a2d892b3f016b7cd2e316",
+      "seed": 3300464,
+      "skill": "drawer",
+      "source_png_sha256": "e435aa696e0a0c30750dc7bd7017d0740e2c3780c2c0298f4a9964b1d96b2917",
+      "source_rgb_sha256": "f176ecc2a7fc7c591f5dc1c26167bbce3e8915ad13c79b0fbba2048c864d6011"
+    },
+    {
+      "aligned_png_sha256": "cc91da9c91cb0a05382beb1a5e1f421b9a002a19dd0adcf57479f518774b7211",
+      "aligned_rgb_sha256": "bc58681d1b74fbcef738176e2bca71d9fe7a5fd02f0faae8a5a61a9892b0348f",
+      "seed": 3300461,
+      "skill": "push",
+      "source_png_sha256": "f6009f98bab0984b9de04b155e859ed1c601233f3168ca4089967dde1bdb1f1b",
+      "source_rgb_sha256": "3015f80a32a1511a1ec02f42174a5c131ebbafccf8bb3c0f7d7717a0ce295365"
+    },
+    {
+      "aligned_png_sha256": "11ced9c427e2d3eb0558710d315f5262bd4836838acc642d8a9e2be616e1b3a8",
+      "aligned_rgb_sha256": "4fc603069c0a205be6a0169d7f114c6ad6495794bc7be4bfa69d1e3e5bdb0190",
+      "seed": 3300462,
+      "skill": "push",
+      "source_png_sha256": "5d63805611ed21104e2668a4b773c188e733adf627fee4995f61863ead981ac0",
+      "source_rgb_sha256": "a32644c63d78a4ea075c1c660e3d34462b9f3f4c8e6a3c8e13273fe6c3417f03"
+    },
+    {
+      "aligned_png_sha256": "7ed3ac93a3fca481580982eb2968f54c248da91a187bd29f33c8f839b4428577",
+      "aligned_rgb_sha256": "e1c2d06215c9c2e5da8b0130ec823c2a5e39d764d525072f6d909dfaead8823e",
+      "seed": 3300463,
+      "skill": "push",
+      "source_png_sha256": "aa75cd2f232fc071df40bb1d1370d966afa3f3c6d2ba2cfe045d798c6005507a",
+      "source_rgb_sha256": "5bb81606e7c63355b903ac8b16a230f67cebfd42357ecddf1f37f7e672931b98"
+    },
+    {
+      "aligned_png_sha256": "e11a11087c6e54faaf9363aff625741b9041ed61fe3a86a843c7d58cf55659d7",
+      "aligned_rgb_sha256": "99aa3e65fbeb221d67c15f6ef41d8a3db7d3cc855fe522569d13e2ccfe75c626",
+      "seed": 3300464,
+      "skill": "push",
+      "source_png_sha256": "cc2933ed0f2601fa6a0917959078410c9ef0942f4fda60b36fd509d314df40b1",
+      "source_rgb_sha256": "25b8cd799493ce6e0cbe5a6731ddb3afb1d44e8d106fd0e62f145ed696199397"
+    }
+  ],
+  "groups": [
+    "G",
+    "G+"
+  ],
+  "limits": [
+    "No S1 rollout or causal claim about previous errors",
+    "Shared development seeds and templates; no locked evaluation"
+  ],
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "pillow_version": "11.3.0",
+  "planned_generations": 144,
+  "schema": 1,
+  "scope": "Exploratory matched S2 orientation follow-up",
+  "seeds": [
+    3300461,
+    3300462,
+    3300463,
+    3300464
+  ],
+  "skills": [
+    "pick",
+    "drawer",
+    "push"
+  ]
+}

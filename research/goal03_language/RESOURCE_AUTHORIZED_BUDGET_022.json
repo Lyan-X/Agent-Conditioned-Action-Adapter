@@ -1,0 +1,13 @@
+{
+  "filesystem_free_bytes": 32464896,
+  "fresh_checkpoint_bytes": 15454700101,
+  "headroom_after_reservation_bytes": 17455174,
+  "limit_bytes": 21474836480,
+  "minimum_additional_quota_bytes": 15437244927,
+  "minimum_physical_shortfall_bytes": 15422235205,
+  "observed_utc": "2026-12-19T07:24:09.904392+00:00",
+  "own_bytes": 18303338418,
+  "peer_bytes": 1964042888,
+  "reservation_assumption_bytes": 1190000000,
+  "scope": "Authorized directory size totals only; no peer file content or metadata inventory"
+}

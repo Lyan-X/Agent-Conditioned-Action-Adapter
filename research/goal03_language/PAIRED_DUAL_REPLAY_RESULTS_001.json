@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "attempts": 24,
+    "capture_reproduced": 24,
+    "completed": 24,
+    "errors": 0,
+    "official_primary_equals_horizontal_flip_of_saved": 24,
+    "official_primary_equals_saved": 0,
+    "official_wrist_is_180_rotation": 24,
+    "paired_dual_view_and_proprio_equal": 11,
+    "planned_pairs": 12,
+    "status_counts": {
+      "completed": 24
+    }
+  },
+  "limitations": [
+    "No official initial states, model forward, or learned rollout",
+    "No TensorFlow resize, crop, or pixel-level model equivalence"
+  ],
+  "protocol_sha256": "1758e9d625b860f6d4c7c9a3ef9b571eaaed6485bd9c6428f490d44a6dcb23be",
+  "run_sha256": "eaf94c9e14787d014fbe27307980560ae9d830edf02a8ba481b0672253fc89f0",
+  "scope": "Existing procedural development states, dual raw views and official image orientation"
+}

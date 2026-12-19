@@ -1,0 +1,36 @@
+{
+  "code_sha256_lf": {
+    "src/acaa_goal03/oft_component_audit.py": "37e9f8ae0d16a4d6b1d9e8084d1e81cf2888f76a786ac2e7bf0cc1324be63859",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_aligned_processor.py": "cbf9b8f39402c2d6915180c71353f83f3f2d2e181117ae601c229e606f405188",
+    "src/acaa_goal03/paired_dual_input_audit_v2.py": "0ba5598b8aef885f0c2c78ab18e9c589df9dd1233c594579c01df505f3f4be17",
+    "src/acaa_goal03/paired_processor_audit.py": "fa02a4b098a04d03c357161450e4a30799f6d77e1f1ed165fb0686ee44277ca2",
+    "src/acaa_goal03/paired_view_alignment.py": "74b9c28d1f552ebd43829cb4e886a5c17a32271d90fc6d5dd7093f12fd3166ac"
+  },
+  "data_sha256": {
+    "research/goal03_language/PAIRED_ALIGNED_PROCESSOR_RESULTS_001.json": "0dece25850fc4455d5efa6c41720330c05e9538e728df4e8f00daf9b24e19e2a",
+    "research/goal03_language/PAIRED_ALIGNED_S2_PROTOCOL_001.json": "e7063f79a513865ce8c4e03035438a811842fb0abc30ccde17ee3174c8dc5c14",
+    "research/goal03_language/PAIRED_DUAL_INPUT_PROTOCOL_001.json": "5d16dae1075eaa42c7c34320bfffdfec087dba7d020a5f1b3c515481d626323d",
+    "research/goal03_language/PAIRED_DUAL_REPLAY_RESULTS_001.json": "84686f805cd99f9e92c33bb0ddc20e40c2313e8a51f8dcd2a93b60c46218fced",
+    "research/goal03_language/PAIRED_LANGUAGE_CONTROLS.json": "502ed8c26c2aaa9ed93ad67e7af9817127e51fcce143b0336ad3645b6a9887e0",
+    "research/goal03_language/PAIRED_VIEW_PROTOCOL_001.json": "1758e9d625b860f6d4c7c9a3ef9b571eaaed6485bd9c6428f490d44a6dcb23be",
+    "research/goal03_language/PAIRED_VIEW_RESULTS_001.json": "d6673acb7eee00c55b6cb8502445fc0e8f6ae89140b8b3fb1c22e38a3023a972",
+    "research/goal03_language/openvla_model_lock.json": "e66a2715151efd1f906f866e157bb0b0e1a1f2acbf4f799378be08cbb2251c84",
+    "research/goal03_language/runs/g03_20261219_aligned_processor_001.jsonl": "9385fd4770000f9969037cae1cfc38c66629e4d184513830fbd66fc8689aee55",
+    "research/goal03_language/runs/g03_20261219_dual_replay_001.jsonl": "eaf94c9e14787d014fbe27307980560ae9d830edf02a8ba481b0672253fc89f0",
+    "research/goal03_language/runs/g03_20261219_paired_aligned_readonly_004.jsonl": "7e6da022120a0b370ace53e28234ff753f3d14e31d8f239536ec395b25513cf1",
+    "research/goal03_language/runs/g03_20261219_paired_view_001.jsonl": "45adbb708bb3fa1386164f839d682a22722aa10e7fb5810619820b957532ccc4"
+  },
+  "inputs": 432,
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "limits": [
+    "Stops before predict_action; no model forward or robot actions",
+    "OpenCV resize differs from the official TensorFlow path",
+    "Wrist mismatches are retained and exclude the pair from exact comparisons"
+  ],
+  "oft_commit": "e4287e94541f459edc4feabc4e181f537cd569a8",
+  "replays": 24,
+  "resize": "OpenCV INTER_AREA surrogate",
+  "schema": 1,
+  "scope": "Development-only CPU dual-view and proprio input audit"
+}

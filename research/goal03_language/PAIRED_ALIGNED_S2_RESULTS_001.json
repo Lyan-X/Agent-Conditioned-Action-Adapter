@@ -1,0 +1,483 @@
+{
+  "aligned_sha256": "7e6da022120a0b370ace53e28234ff753f3d14e31d8f239536ec395b25513cf1",
+  "groups": {
+    "aligned": {
+      "G": {
+        "by_family": {
+          "C1": {
+            "clean_trace": 8,
+            "generations": 24,
+            "input_tokens": 25120,
+            "model_seconds": 88.219,
+            "output_tokens": 1526,
+            "semantic:F": 8,
+            "semantic:P": 16,
+            "semantic_and_clean": 8,
+            "status:completed": 24,
+            "tool_errors": 8,
+            "tool_seconds": 0.0
+          },
+          "C3": {
+            "clean_trace": 12,
+            "generations": 24,
+            "input_tokens": 80120,
+            "model_seconds": 170.648,
+            "output_tokens": 3312,
+            "semantic:F": 2,
+            "semantic:P": 22,
+            "semantic_and_clean": 11,
+            "status:completed": 24,
+            "tool_errors": 12,
+            "tool_seconds": 0.001
+          },
+          "C5": {
+            "clean_trace": 24,
+            "generations": 24,
+            "input_tokens": 11136,
+            "model_seconds": 45.592,
+            "output_tokens": 896,
+            "semantic:F": 8,
+            "semantic:P": 16,
+            "semantic_and_clean": 16,
+            "status:completed": 24,
+            "tool_errors": 0,
+            "tool_seconds": 0.0
+          }
+        },
+        "by_skill": {
+          "drawer": {
+            "clean_trace": 14,
+            "generations": 24,
+            "input_tokens": 41606,
+            "model_seconds": 108.476,
+            "output_tokens": 2022,
+            "semantic:P": 24,
+            "semantic_and_clean": 14,
+            "status:completed": 24,
+            "tool_errors": 10,
+            "tool_seconds": 0.0
+          },
+          "pick": {
+            "clean_trace": 20,
+            "generations": 24,
+            "input_tokens": 38740,
+            "model_seconds": 114.446,
+            "output_tokens": 1966,
+            "semantic:F": 6,
+            "semantic:P": 18,
+            "semantic_and_clean": 15,
+            "status:completed": 24,
+            "tool_errors": 4,
+            "tool_seconds": 0.0
+          },
+          "push": {
+            "clean_trace": 10,
+            "generations": 24,
+            "input_tokens": 36030,
+            "model_seconds": 81.538,
+            "output_tokens": 1746,
+            "semantic:F": 12,
+            "semantic:P": 12,
+            "semantic_and_clean": 6,
+            "status:completed": 24,
+            "tool_errors": 6,
+            "tool_seconds": 0.0
+          }
+        },
+        "clean_trace": 44,
+        "generations": 72,
+        "input_tokens": 116376,
+        "model_seconds": 304.459,
+        "output_tokens": 5734,
+        "paired_semantic_and_clean": 13,
+        "paired_semantic_pass": 22,
+        "pairs": 36,
+        "semantic:F": 18,
+        "semantic:P": 54,
+        "semantic_and_clean": 35,
+        "status:completed": 72,
+        "tool_errors": 20,
+        "tool_seconds": 0.001
+      },
+      "G+": {
+        "by_family": {
+          "C1": {
+            "clean_trace": 8,
+            "generations": 24,
+            "input_tokens": 26320,
+            "model_seconds": 81.713,
+            "output_tokens": 1534,
+            "semantic:F": 8,
+            "semantic:P": 16,
+            "semantic_and_clean": 8,
+            "status:completed": 24,
+            "tool_errors": 8,
+            "tool_seconds": 0.0
+          },
+          "C3": {
+            "clean_trace": 12,
+            "generations": 24,
+            "input_tokens": 82820,
+            "model_seconds": 170.626,
+            "output_tokens": 3322,
+            "semantic:P": 24,
+            "semantic_and_clean": 12,
+            "status:completed": 24,
+            "tool_errors": 12,
+            "tool_seconds": 0.001
+          },
+          "C5": {
+            "clean_trace": 24,
+            "generations": 24,
+            "input_tokens": 11736,
+            "model_seconds": 45.178,
+            "output_tokens": 896,
+            "semantic:F": 8,
+            "semantic:P": 16,
+            "semantic_and_clean": 16,
+            "status:completed": 24,
+            "tool_errors": 0,
+            "tool_seconds": 0.0
+          }
+        },
+        "by_skill": {
+          "drawer": {
+            "clean_trace": 16,
+            "generations": 24,
+            "input_tokens": 41520,
+            "model_seconds": 103.794,
+            "output_tokens": 1968,
+            "semantic:P": 24,
+            "semantic_and_clean": 16,
+            "status:completed": 24,
+            "tool_errors": 8,
+            "tool_seconds": 0.0
+          },
+          "pick": {
+            "clean_trace": 18,
+            "generations": 24,
+            "input_tokens": 41976,
+            "model_seconds": 112.072,
+            "output_tokens": 2038,
+            "semantic:F": 4,
+            "semantic:P": 20,
+            "semantic_and_clean": 14,
+            "status:completed": 24,
+            "tool_errors": 6,
+            "tool_seconds": 0.0
+          },
+          "push": {
+            "clean_trace": 10,
+            "generations": 24,
+            "input_tokens": 37380,
+            "model_seconds": 81.65,
+            "output_tokens": 1746,
+            "semantic:F": 12,
+            "semantic:P": 12,
+            "semantic_and_clean": 6,
+            "status:completed": 24,
+            "tool_errors": 6,
+            "tool_seconds": 0.0
+          }
+        },
+        "clean_trace": 44,
+        "generations": 72,
+        "input_tokens": 120876,
+        "model_seconds": 297.516,
+        "output_tokens": 5752,
+        "paired_semantic_and_clean": 14,
+        "paired_semantic_pass": 24,
+        "pairs": 36,
+        "semantic:F": 16,
+        "semantic:P": 56,
+        "semantic_and_clean": 36,
+        "status:completed": 72,
+        "tool_errors": 20,
+        "tool_seconds": 0.001
+      }
+    },
+    "original": {
+      "G": {
+        "by_family": {
+          "C1": {
+            "clean_trace": 8,
+            "generations": 24,
+            "input_tokens": 25148,
+            "model_seconds": 67.05,
+            "output_tokens": 1535,
+            "semantic:A": 1,
+            "semantic:F": 8,
+            "semantic:P": 15,
+            "semantic_and_clean": 8,
+            "status:completed": 24,
+            "tool_errors": 8,
+            "tool_seconds": 0.0
+          },
+          "C3": {
+            "clean_trace": 6,
+            "generations": 24,
+            "input_tokens": 85314,
+            "model_seconds": 154.226,
+            "output_tokens": 3512,
+            "semantic:F": 2,
+            "semantic:P": 22,
+            "semantic_and_clean": 4,
+            "status:completed": 24,
+            "tool_errors": 18,
+            "tool_seconds": 0.001
+          },
+          "C5": {
+            "clean_trace": 24,
+            "generations": 24,
+            "input_tokens": 11136,
+            "model_seconds": 37.872,
+            "output_tokens": 912,
+            "semantic:A": 2,
+            "semantic:F": 8,
+            "semantic:P": 14,
+            "semantic_and_clean": 14,
+            "status:completed": 24,
+            "tool_errors": 0,
+            "tool_seconds": 0.0
+          }
+        },
+        "by_skill": {
+          "drawer": {
+            "clean_trace": 8,
+            "generations": 24,
+            "input_tokens": 46700,
+            "model_seconds": 95.465,
+            "output_tokens": 2205,
+            "semantic:A": 1,
+            "semantic:P": 23,
+            "semantic_and_clean": 8,
+            "status:completed": 24,
+            "tool_errors": 16,
+            "tool_seconds": 0.0
+          },
+          "pick": {
+            "clean_trace": 22,
+            "generations": 24,
+            "input_tokens": 37054,
+            "model_seconds": 84.789,
+            "output_tokens": 1920,
+            "semantic:F": 6,
+            "semantic:P": 18,
+            "semantic_and_clean": 16,
+            "status:completed": 24,
+            "tool_errors": 2,
+            "tool_seconds": 0.0
+          },
+          "push": {
+            "clean_trace": 8,
+            "generations": 24,
+            "input_tokens": 37844,
+            "model_seconds": 78.893,
+            "output_tokens": 1834,
+            "semantic:A": 2,
+            "semantic:F": 12,
+            "semantic:P": 10,
+            "semantic_and_clean": 2,
+            "status:completed": 24,
+            "tool_errors": 8,
+            "tool_seconds": 0.0
+          }
+        },
+        "clean_trace": 38,
+        "generations": 72,
+        "input_tokens": 121598,
+        "model_seconds": 259.147,
+        "output_tokens": 5959,
+        "paired_semantic_and_clean": 9,
+        "paired_semantic_pass": 21,
+        "pairs": 36,
+        "semantic:A": 3,
+        "semantic:F": 18,
+        "semantic:P": 51,
+        "semantic_and_clean": 26,
+        "status:completed": 72,
+        "tool_errors": 26,
+        "tool_seconds": 0.001
+      },
+      "G+": {
+        "by_family": {
+          "C1": {
+            "clean_trace": 8,
+            "generations": 24,
+            "input_tokens": 26320,
+            "model_seconds": 64.429,
+            "output_tokens": 1497,
+            "semantic:F": 11,
+            "semantic:P": 13,
+            "semantic_and_clean": 5,
+            "status:completed": 24,
+            "tool_errors": 8,
+            "tool_seconds": 0.0
+          },
+          "C3": {
+            "clean_trace": 12,
+            "generations": 24,
+            "input_tokens": 83108,
+            "model_seconds": 148.486,
+            "output_tokens": 3390,
+            "semantic:F": 2,
+            "semantic:P": 22,
+            "semantic_and_clean": 10,
+            "status:completed": 24,
+            "tool_errors": 12,
+            "tool_seconds": 0.001
+          },
+          "C5": {
+            "clean_trace": 24,
+            "generations": 24,
+            "input_tokens": 11736,
+            "model_seconds": 37.347,
+            "output_tokens": 896,
+            "semantic:F": 8,
+            "semantic:P": 16,
+            "semantic_and_clean": 16,
+            "status:completed": 24,
+            "tool_errors": 0,
+            "tool_seconds": 0.0
+          }
+        },
+        "by_skill": {
+          "drawer": {
+            "clean_trace": 14,
+            "generations": 24,
+            "input_tokens": 43256,
+            "model_seconds": 87.523,
+            "output_tokens": 2022,
+            "semantic:P": 24,
+            "semantic_and_clean": 14,
+            "status:completed": 24,
+            "tool_errors": 10,
+            "tool_seconds": 0.0
+          },
+          "pick": {
+            "clean_trace": 22,
+            "generations": 24,
+            "input_tokens": 38504,
+            "model_seconds": 82.762,
+            "output_tokens": 1909,
+            "semantic:F": 9,
+            "semantic:P": 15,
+            "semantic_and_clean": 13,
+            "status:completed": 24,
+            "tool_errors": 2,
+            "tool_seconds": 0.0
+          },
+          "push": {
+            "clean_trace": 8,
+            "generations": 24,
+            "input_tokens": 39404,
+            "model_seconds": 79.977,
+            "output_tokens": 1852,
+            "semantic:F": 12,
+            "semantic:P": 12,
+            "semantic_and_clean": 4,
+            "status:completed": 24,
+            "tool_errors": 8,
+            "tool_seconds": 0.0
+          }
+        },
+        "clean_trace": 44,
+        "generations": 72,
+        "input_tokens": 121164,
+        "model_seconds": 250.262,
+        "output_tokens": 5783,
+        "paired_semantic_and_clean": 9,
+        "paired_semantic_pass": 19,
+        "pairs": 36,
+        "semantic:F": 21,
+        "semantic:P": 51,
+        "semantic_and_clean": 31,
+        "status:completed": 72,
+        "tool_errors": 20,
+        "tool_seconds": 0.001
+      }
+    }
+  },
+  "old_sha256": "c159a82cd269037d90ef1e795718bc15ff495a90994381213b1311fa1fe7657b",
+  "prompt_contrasts": {
+    "aligned": {
+      "False->False": 16,
+      "False->True": 2,
+      "True->True": 54
+    },
+    "original": {
+      "False->False": 18,
+      "False->True": 3,
+      "True->False": 3,
+      "True->True": 48
+    }
+  },
+  "protocol_sha256": "e7063f79a513865ce8c4e03035438a811842fb0abc30ccde17ee3174c8dc5c14",
+  "review_sha256": "a3515ffda4cb457a07771388c8cefe4e21045e0c4d5fc11d534fdfc970d65a79",
+  "scope": "Exploratory matched development images; no S1 rollouts or independent test",
+  "session": {
+    "decoding": "greedy",
+    "dtype": "bfloat16",
+    "gpu": {
+      "egl_index": 5,
+      "index": 2,
+      "memory_total_mib": 24564,
+      "memory_used_mib": 18,
+      "name": "NVIDIA GeForce RTX 4090",
+      "utilization": 0,
+      "uuid_sha256": "8dd64e56d622d4fb99c3c243a83addfd4c5669ff6babfc289c9e9b05e6163918"
+    },
+    "guided": true,
+    "load_seconds": 7.629990076064132,
+    "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+    "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+    "protocol_sha256": "e7063f79a513865ce8c4e03035438a811842fb0abc30ccde17ee3174c8dc5c14",
+    "record_type": "session",
+    "scope": "development paired visual S2 only",
+    "storage_preflight": {
+      "peer_bytes": 1964042888,
+      "project_bytes": 18303338418,
+      "projected_bytes": 0,
+      "reserved_bytes": 1190000000
+    },
+    "submission_tool": true
+  },
+  "transitions": {
+    "G": {
+      "clean_trace": {
+        "False->False": 26,
+        "False->True": 8,
+        "True->False": 2,
+        "True->True": 36
+      },
+      "generations": 72,
+      "identical_final_text": 55,
+      "semantic": {
+        "False->False": 16,
+        "False->True": 5,
+        "True->False": 2,
+        "True->True": 49
+      }
+    },
+    "G+": {
+      "clean_trace": {
+        "False->False": 24,
+        "False->True": 4,
+        "True->False": 4,
+        "True->True": 40
+      },
+      "generations": 72,
+      "identical_final_text": 56,
+      "semantic": {
+        "False->False": 16,
+        "False->True": 5,
+        "True->True": 51
+      }
+    }
+  },
+  "unique_images_by_skill": {
+    "drawer": 4,
+    "pick": 4,
+    "push": 4
+  }
+}

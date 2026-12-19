@@ -1,0 +1,21 @@
+{
+  "eligible_gpus": [
+    {
+      "egl_index": 7,
+      "index": 0,
+      "total_mib": 24564,
+      "used_mib": 16,
+      "utilization": 0,
+      "uuid_sha256": "c93c1c62fed0ed48bfc1e428690f86e814c11542706a46c1d38287ccdc308e32"
+    }
+  ],
+  "projected_bytes": 8388608,
+  "run_exists": false,
+  "scope": "Read-only preflight",
+  "storage": {
+    "filesystem_free_bytes": 51041058816,
+    "headroom_after_reservation_bytes": 17455174,
+    "own_bytes": 18303338418,
+    "peer_bytes": 1964042888
+  }
+}

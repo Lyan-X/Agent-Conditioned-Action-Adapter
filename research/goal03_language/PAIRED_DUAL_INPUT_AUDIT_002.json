@@ -1,0 +1,43 @@
+{
+  "counts": {
+    "C": {
+      "exact_pair": 72,
+      "processed": 72
+    },
+    "F": {
+      "exact_pair": 72,
+      "processed": 72
+    },
+    "G": {
+      "exact_pair": 72,
+      "processed": 72
+    },
+    "G+": {
+      "exact_pair": 72,
+      "processed": 72
+    },
+    "T": {
+      "exact_pair": 72,
+      "processed": 72
+    },
+    "U": {
+      "exact_pair": 72,
+      "processed": 72
+    }
+  },
+  "exact_paired_scenes": 12,
+  "inputs": 432,
+  "prior_failed_replay_wrist_mismatches": [
+    {
+      "frozen_wrist_sha256": "0f5c24bd8c577a318332285f04485462db31ded98719662052fbe5abd65fa3a5",
+      "replay_wrist_sha256": "810048327326b1f911a9da63a490a3b07e08b2bc44836ea1f5888a622e4b73a7",
+      "seed": 3300464,
+      "skill": "drawer",
+      "variant": 1
+    }
+  ],
+  "protocol_sha256": "87b1b647c00095311621effad633bfd74ad0d4d56916b3e6e5a42d267b9b79a2",
+  "replay_sha256": "56bc39466b03129aff5d8049d1132e136f82ac8e053ec7aaccd7de95513f5f7a",
+  "run_sha256": "7930dcb1c95b762433aa4afd14bb3aca90273e9289e73bd872cd9b8f5de224ae",
+  "scope": "Recomputed input records only; no model forward"
+}

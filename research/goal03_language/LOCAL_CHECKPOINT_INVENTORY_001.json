@@ -1,0 +1,28 @@
+{
+    "scope":  "Own research repository; no links or other filesystems",
+    "observed_utc":  "2026-12-19T17:41:46.5423502Z",
+    "inventory":  {
+                      "errors":  0,
+                      "files_hashed":  2,
+                      "locked_files_checked":  6,
+                      "matches":  [
+                                      {
+                                          "bytes":  302242674,
+                                          "name":  "action_head--300000_checkpoint.pt",
+                                          "sha256":  "f9647226ca9a1ee64ff8ed1ec380c89110afc6fc2bf6d0ae463cc4023165b4dc"
+                                      },
+                                      {
+                                          "bytes":  67275256,
+                                          "name":  "proprio_projector--300000_checkpoint.pt",
+                                          "sha256":  "1792c6e19381d3c7c814e2d49836a855d3a38b0693919416f52b3c5af39505c8"
+                                      }
+                                  ],
+                      "minimum_bytes":  10485760,
+                      "other_filesystems_skipped":  0,
+                      "regular_files_seen":  48606,
+                      "size_candidates":  2,
+                      "symlinks_skipped":  0
+                  },
+    "local_d_free_bytes":  4276400128,
+    "scanner_sha256":  "043ad24a70e390bb2c39440a95a733d33b68a193e79bf84f817d41c49cf7ee28"
+}

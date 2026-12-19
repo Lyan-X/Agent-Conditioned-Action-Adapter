@@ -145,3 +145,8 @@ After disk space recovered, the unfiltered local suite ran 247 tests with one sk
 [恢复审计](PAIRED_VIEW_REPORT.md)发现旧 S2 主视角与官方 OpenVLA 主视角相差水平翻转。24/24 次复现旧状态，12/12 对官方双视角与本体一致。旧结果保留，需对齐图像后重新评估 S2。训练后 S1 仍未运行。
 
 [完整回归](FULL_REGRESSION_027.json)通过 260 项，跳过 1 项。
+
+
+## 2026-12-19 aligned input and Windows diagnostics
+
+结论仍为 **PARTIAL / BLOCKED**。新增真实 S2 对齐复测和 CPU 双视角输入审计，完整训练后 S1 闭环仍为 0 局。诊断证据、复现命令及资源边界见[阶段报告](GOAL03_ALIGNED_STAGE_REPORT_001.md)。

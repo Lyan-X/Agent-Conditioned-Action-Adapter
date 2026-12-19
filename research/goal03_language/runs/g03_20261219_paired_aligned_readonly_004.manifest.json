@@ -1,0 +1,19 @@
+{
+  "bundle_sha256": "08ad8d54a9c2d4bd508de8a9e6e473a01e7128291f4ac87c921d761acebd0395",
+  "gpu_selection": "Live idle RTX 4090 preflight, identity recorded in session output",
+  "launcher_sha256": "65278d21aff088ea1711f0f8497bad6dc0d2289683c25ba714c3fe83f81b4357",
+  "module_sha256_lf": {
+    "benchmark": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "fast_rua": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "openvla_bridge": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "paired_context_common": "ae06edb25a956408692782813c18738773b1351c2458bcc32c57cf064629df26",
+    "paired_context_s2": "7ec4548618c93e48e7f8e56483df9dcdf7a5d47e536bfe7d9ef4a660f5fa4619",
+    "skill_contexts": "a39611d244e70673de2d090128e52ce5418c1dbf61efd69ca83c3c3300dce683"
+  },
+  "protocol_sha256": "e7063f79a513865ce8c4e03035438a811842fb0abc30ccde17ee3174c8dc5c14",
+  "rpc_adapter_sha256_lf": "4ee1ba9dd74d7bd27d6377fcb6375fd0e984d6cbd767d40f88fcd8f7994f4d60",
+  "run_id": "g03_20261219_164304_paired_aligned_s2_readonly004",
+  "runtime_sha256_lf": "2936e60cf9e2009d9f14bf84fb04e6d8e7863419e8a6b64a1731f570e0ff2ad7",
+  "scope": "Exploratory aligned S2 generation in a read-only server filesystem",
+  "started_utc": "2026-12-19T16:43:22.469591+00:00"
+}
