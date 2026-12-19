@@ -113,3 +113,7 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 configured cache audit
 
 [The exact public checkpoint cache check](CONFIGURED_CACHE_CHECK_002.json) found no matching OpenVLA or OpenPI files in the configured caches. This metadata-only check cannot establish what exists outside those locations. The trained S1 matrix remains unrun.
+
+## 2026-12-19 additional language review
+
+[The one-pass review](CONSTRAINT_REVIEW_REPORT.md) recovered numeric strings and units in 16/16 previously observed symbolic cases. Route outputs still lacked explicit XY labels. The extra pass adds compute and no S1 rollout was performed. Overall status remains **PARTIAL / BLOCKED**.

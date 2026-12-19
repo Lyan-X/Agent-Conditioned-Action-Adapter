@@ -1,0 +1,22 @@
+{
+  "date_utc": "2026-12-19T06:00:19.308230+00:00",
+  "discovered": 247,
+  "errors": 0,
+  "excluded": [
+    "test_policy_export.ExportTests.test_export_removes_optimizer_and_preserves_policy"
+  ],
+  "failures": 0,
+  "run": 246,
+  "scope": "Local filtered regression; full legacy export test excluded due to verified disk exhaustion in earlier full run",
+  "sha256": {
+    "research/goal03_language/CONSTRAINT_REVIEW_PROTOCOL_001.json": "35d5852b2c689b0566c93f9065905ffd4378621b5074dc1c197d14b9e7f4cc5b",
+    "research/goal03_language/CONSTRAINT_REVIEW_RESULTS_001.json": "15dba0ae2351281d5be39429d9e9fd41844683ec9df4ec9b4487d9a1ab860a6d",
+    "research/goal03_language/CONSTRAINT_REVIEW_SEMANTICS_001.json": "ab0811be835a132080ec089b1d0815855e2227f31a16aa94cc312eef4c0221e5",
+    "scripts/audit_goal03_constraint_review_semantics.py": "01cd558db7b9584949f7eecef03c8cd5d5f8e6367f52b2653c914e5541563c70",
+    "scripts/run_goal03_constraint_review.py": "375af8d76e55afcc934d0775dd0f3d6a6001f1ac2bd007a28fedcead3ea8e3a9",
+    "src/acaa_goal03/constraint_review.py": "a4cdb778b9112fe3ab0d330400d794ecac06edc4b9703ae2e12e531d65370e04",
+    "tests/test_goal03_constraint_review.py": "d8ce15a5495a7d4a4ecb809ade24dc58d4e11d470edeb80b42d73ad2fba21270"
+  },
+  "skipped": 1,
+  "status": "pass"
+}

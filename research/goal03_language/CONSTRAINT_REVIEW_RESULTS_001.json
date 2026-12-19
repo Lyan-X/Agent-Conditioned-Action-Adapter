@@ -1,0 +1,510 @@
+{
+  "cases": [
+    {
+      "key": [
+        "C7",
+        2026121901,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "completed"
+    },
+    {
+      "key": [
+        "C7",
+        2026121901,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "completed"
+    },
+    {
+      "key": [
+        "C8",
+        2026121901,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "submitted"
+    },
+    {
+      "key": [
+        "C8",
+        2026121901,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "submitted"
+    },
+    {
+      "key": [
+        "C7",
+        2026121902,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "completed"
+    },
+    {
+      "key": [
+        "C7",
+        2026121902,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "completed"
+    },
+    {
+      "key": [
+        "C8",
+        2026121902,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "submitted"
+    },
+    {
+      "key": [
+        "C8",
+        2026121902,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "submitted"
+    },
+    {
+      "key": [
+        "C7",
+        2026121903,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "completed"
+    },
+    {
+      "key": [
+        "C7",
+        2026121903,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "completed"
+    },
+    {
+      "key": [
+        "C8",
+        2026121903,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "submitted"
+    },
+    {
+      "key": [
+        "C8",
+        2026121903,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "submitted"
+    },
+    {
+      "key": [
+        "C7",
+        2026121904,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "completed"
+    },
+    {
+      "key": [
+        "C7",
+        2026121904,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "completed"
+    },
+    {
+      "key": [
+        "C8",
+        2026121904,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "submitted"
+    },
+    {
+      "key": [
+        "C8",
+        2026121904,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "target_mention": true
+      },
+      "status": "submitted"
+    }
+  ],
+  "limitations": [
+    "Shared symbolic templates and previously observed drafts",
+    "Numeric screen does not verify axis assignment or semantic correctness",
+    "No S1 rollout or hidden-state comparison"
+  ],
+  "model_seconds": 30.887036531814374,
+  "protocol_sha256": "35d5852b2c689b0566c93f9065905ffd4378621b5074dc1c197d14b9e7f4cc5b",
+  "run_sha256": "f6c2d4aca5a03a0a689af8874263caaed0e31d74adf505585a936c36dbee60bc",
+  "scope": "Exploratory text-only review; joint lexical screen inherits the original tool trace.",
+  "session_end": true,
+  "summary": {
+    "C7": {
+      "all_numbers_present": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 8,
+        "wins": 8
+      },
+      "destination_mention": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      },
+      "joint_lexical": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 8,
+        "wins": 8
+      },
+      "meter_unit_present": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 8,
+        "wins": 8
+      },
+      "observed": 8,
+      "planned": 8,
+      "target_mention": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      }
+    },
+    "C8": {
+      "all_numbers_present": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 8,
+        "wins": 8
+      },
+      "destination_mention": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      },
+      "joint_lexical": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 8,
+        "wins": 8
+      },
+      "meter_unit_present": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 8,
+        "wins": 8
+      },
+      "observed": 8,
+      "planned": 8,
+      "target_mention": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      }
+    }
+  }
+}

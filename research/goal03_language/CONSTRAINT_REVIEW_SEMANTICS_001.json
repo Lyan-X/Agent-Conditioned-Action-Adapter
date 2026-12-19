@@ -1,0 +1,286 @@
+{
+  "cases": [
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": true,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C7",
+        2026121901,
+        0
+      ],
+      "status": "completed"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": true,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C7",
+        2026121901,
+        1
+      ],
+      "status": "completed"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": null,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C8",
+        2026121901,
+        0
+      ],
+      "status": "submitted"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": null,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C8",
+        2026121901,
+        1
+      ],
+      "status": "submitted"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": true,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C7",
+        2026121902,
+        0
+      ],
+      "status": "completed"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": true,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C7",
+        2026121902,
+        1
+      ],
+      "status": "completed"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": null,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C8",
+        2026121902,
+        0
+      ],
+      "status": "submitted"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": null,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C8",
+        2026121902,
+        1
+      ],
+      "status": "submitted"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": true,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C7",
+        2026121903,
+        0
+      ],
+      "status": "completed"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": true,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C7",
+        2026121903,
+        1
+      ],
+      "status": "completed"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": null,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C8",
+        2026121903,
+        0
+      ],
+      "status": "submitted"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": null,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C8",
+        2026121903,
+        1
+      ],
+      "status": "submitted"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": true,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C7",
+        2026121904,
+        0
+      ],
+      "status": "completed"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": true,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C7",
+        2026121904,
+        1
+      ],
+      "status": "completed"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": null,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C8",
+        2026121904,
+        0
+      ],
+      "status": "submitted"
+    },
+    {
+      "checks": {
+        "destination": true,
+        "explicit_height_interval": null,
+        "explicit_xy_axis_labels": false,
+        "meter_unit": true,
+        "numeric_sequence_matches": true,
+        "target": true
+      },
+      "key": [
+        "C8",
+        2026121904,
+        1
+      ],
+      "status": "submitted"
+    }
+  ],
+  "limitations": [
+    "Numeric order alone does not establish axis assignment in natural language",
+    "This is not a robot execution or semantic equivalence test"
+  ],
+  "run_sha256": "f6c2d4aca5a03a0a689af8874263caaed0e31d74adf505585a936c36dbee60bc",
+  "scope": "Post-hoc lexical and numeric-order audit. Explicit axis labels are required for unambiguous rectangle wording.",
+  "summary": {
+    "C7": {
+      "destination": 8,
+      "explicit_height_interval": 8,
+      "explicit_xy_axis_labels": 0,
+      "meter_unit": 8,
+      "numeric_sequence_matches": 8,
+      "observed": 8,
+      "target": 8
+    },
+    "C8": {
+      "destination": 8,
+      "explicit_height_interval": 0,
+      "explicit_xy_axis_labels": 0,
+      "meter_unit": 8,
+      "numeric_sequence_matches": 8,
+      "observed": 8,
+      "target": 8
+    }
+  }
+}

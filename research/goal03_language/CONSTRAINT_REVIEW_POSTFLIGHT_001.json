@@ -1,0 +1,13 @@
+{
+  "compute_process_count": 0,
+  "filesystem_available_bytes": 32706560,
+  "gpu_index": 2,
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "matches_preflight_uuid": true,
+  "note": "Read-only snapshot after successful SSH command exit; other users may subsequently use the GPU.",
+  "observed_utc": "2026-12-19T05:55:19.177875+00:00",
+  "run_sha256": "f6c2d4aca5a03a0a689af8874263caaed0e31d74adf505585a936c36dbee60bc",
+  "used_mib": 18,
+  "utilization_pct": 0,
+  "uuid_sha256": "8dd64e56d622d4fb99c3c243a83addfd4c5669ff6babfc289c9e9b05e6163918"
+}
