@@ -1,0 +1,42 @@
+{
+  "cases": 16,
+  "comparison": "G++ tool generation followed by exactly one review with the previous review prompt",
+  "created_date": "2026-12-19",
+  "decoding": "greedy, bfloat16, max_new_tokens=192",
+  "families": [
+    "C7",
+    "C8"
+  ],
+  "limitations": [
+    "No physical scene independence or S1 evaluation",
+    "Same task templates as earlier development data"
+  ],
+  "metrics": [
+    "target and destination",
+    "numeric presence and order",
+    "meter units",
+    "explicit XY labels",
+    "joint lexical screen with original tool trace",
+    "paired wins and losses",
+    "model time"
+  ],
+  "payload_sha256": "e367ddca503df96166a2aee332429265cc99b565c428fe55ff01a4482d19bae6",
+  "question": "Does the fixed one-pass language review retain novel numeric constraints on new symbolic variants?",
+  "schema": 1,
+  "scope": "Development-only synthetic numeric constraints and target/destination combinations; original scene templates reused, no sealed scenes",
+  "source_sha256_lf": {
+    "research/goal03_language/CONSTRAINT_REVIEW_PROTOCOL_001.json": "35d5852b2c689b0566c93f9065905ffd4378621b5074dc1c197d14b9e7f4cc5b",
+    "research/goal03_language/CONSTRAINT_S2_PROTOCOL_V3.json": "6ef32ecae1f8a36639b2e0349e44bd84a16ac508bff93be4b020db5a9d8041d8",
+    "scripts/run_goal03_constraint_review.py": "375af8d76e55afcc934d0775dd0f3d6a6001f1ac2bd007a28fedcead3ea8e3a9",
+    "scripts/run_goal03_constraint_s2_v3.py": "98d426e4e7392644d41b6559043b740e8c58730bd54dfa353d0b14e8c7c83627",
+    "scripts/run_goal03_constraint_stress.py": "e3ba9b5c4e3f88e3e8eb8af4a8767475cdd5ca744cbacdd862d34254932dd746",
+    "src/acaa_goal03/constraint_stress.py": "5adb50b6797ae09fe5f5923430b06fa8a7f9e685a04f683f8a80e41991a0e195",
+    "src/acaa_goal03/context_constraint_s2.py": "7d52dc85ae53d619ef75312c85562063f111d1d8723233b6cf8fd8cb94573aa9",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/context_suite.py": "7c8398f4a17113bac61439b871b5a5ef24294ec966c33986b5e168e2adaf8589",
+    "src/acaa_goal03/context_suite_s2.py": "2bcb819211e4cba7ea254c3522a4d373aac88ef402d3c80847f8797a687e55f9",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e"
+  },
+  "stopping": "Keep all attempts and missing reviews. No selection, tuning or retry based on results.",
+  "variants_per_family": 8
+}
