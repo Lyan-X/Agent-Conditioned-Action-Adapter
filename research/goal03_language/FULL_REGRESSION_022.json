@@ -1,0 +1,12 @@
+{
+  "date_utc": "2026-12-19T06:02:11.302455+00:00",
+  "disk_free_before_bytes": 4325376,
+  "errors": 0,
+  "failures": 0,
+  "log_sha256": "20d621529c74976e6fbc17f57eaa8c5a7e9fba537d9ca5b8669299777f2b6361",
+  "previous_failure": "EXCLUSION_VALIDATION_020.json records earlier disk exhaustion",
+  "scope": "Full local unit regression, not model or simulator evaluation",
+  "skipped": 1,
+  "status": "pass",
+  "tests": 247
+}

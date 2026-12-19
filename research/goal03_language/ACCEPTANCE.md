@@ -117,3 +117,7 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 additional language review
 
 [The one-pass review](CONSTRAINT_REVIEW_REPORT.md) recovered numeric strings and units in 16/16 previously observed symbolic cases. Route outputs still lacked explicit XY labels. The extra pass adds compute and no S1 rollout was performed. Overall status remains **PARTIAL / BLOCKED**.
+
+## 2026-12-19 full regression recovery
+
+After disk space recovered, the unfiltered local suite ran 247 tests with one skip and no failures or errors. See [full regression](FULL_REGRESSION_022.json). The earlier disk-exhaustion failure remains recorded. Native S1 evaluation is still unrun.
