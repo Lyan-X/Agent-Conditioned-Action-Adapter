@@ -17,7 +17,7 @@ The model was the pinned Fast-RUA-4B-SFT in bfloat16, greedy decoding. Both prom
 
 All 48 generations completed. Manual text review judged the target, destination and active update against the registered textual reference. One cabinet-source paraphrase was accepted. Both arms selected the stove instead of the cookie-box target in task 6, C5 variant 0. G also selected the cookie-box target instead of the cabinet in task 3, C5 variant 1. In task 5, C1 variant 1, G repeated the same order lookup before submitting correct text. A canonical C5 submission alone gives no evidence of memory use.
 
-Paired complete-text outcomes were 22 both correct, one G+ only and one both incorrect. These 24 pairs share four layouts, so they are not 24 independent physical trials. For the three physically valid layouts, the text counts were 17/18 and 18/18. These counts are descriptive and do not establish a stable prompt advantage. The deterministic T reference is constructed from the same specified information.
+Paired complete-text outcomes were 22 both correct, one G+ only and one both incorrect. These 24 pairs share four layouts, so they are not 24 independent physical trials. For the three layouts passing target-relation and pair checks, the text counts were 17/18 and 18/18. These counts are descriptive and do not establish a stable prompt advantage. The deterministic T reference is constructed from the same specified information.
 
 ## Cost and provenance
 

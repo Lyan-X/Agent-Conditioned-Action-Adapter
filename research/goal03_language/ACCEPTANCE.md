@@ -95,3 +95,9 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 paired reset audit
 
 [Twenty-four procedural restorations](RESET_REPRO_AUDIT.md) matched both raw camera views, proprioception, simulator state and model body positions in all six tested groups. Official initial states remain untested.
+
+## 2026-12-19 最新验收增补
+
+结论仍为 **PARTIAL / BLOCKED**。新增 [48 次真实语言生成](PROCEDURAL_LANGUAGE_REPORT.md)，G 与 G+ 的完整文本分别为 22/24、23/24。此处包含一个原生目标关系失败的诊断布局。另有[几何干预](PROCEDURAL_GEOMETRY_REPORT.md)验证该目标谓词对区域第一轴偏移敏感，其他初始关系仍有失败。正式 B0/B1 与上下文闭环均为 0 局。没有取得原生 7B 成功率或文本到动作差距。
+
+最新资源后检中服务器文件系统剩余 33,189,888 字节。按历史预留计算，完整权重至少还需新增 15,437,244,927 字节项目额度，另需环境、输出及并行增长空间。未扩容、未部署完整权重。正式保留集未开启。

@@ -206,3 +206,15 @@ python -B -m acaa_goal03.openpi_checkpoint_audit --lock research/goal03_language
 ## Additional diagnostics and byte verification
 
 See [the supplemental report](ADDITIONAL_DIAGNOSTICS.md) for evidence and commands. Verify Git object hashes with `python -B scripts/verify_goal03_evidence_bytes.py --revision HEAD`. Explicit Git attributes preserve the bytes used in the original evidence hashes.
+
+## Procedural language and geometry diagnostics
+
+The executed protocol snapshots retain the exact Windows line endings used by the runs. The corresponding preregistered JSON files have identical parsed content. Use the executed snapshots when verifying raw protocol hashes.
+
+~~~text
+python -B scripts/verify_goal03_procedural_evidence.py --revision HEAD
+python -B scripts/analyze_goal03_procedural_language.py --run <recorded-jsonl> --protocol research/goal03_language/PROCEDURAL_LANGUAGE_DIAG_EXECUTED_PROTOCOL.json --output <fresh-output.json>
+python -B scripts/verify_goal03_procedural_semantics.py --run <recorded-jsonl> --review research/goal03_language/PROCEDURAL_LANGUAGE_REVIEW.json --output <fresh-review.json>
+~~~
+
+The original paired procedural S2 run was gated off after task 6 failed. The separate language-only diagnostic used all four retained images. Its launcher requires the authorized server, dedicated Python, existing model and project paths, a fresh run ID and output paths. The GPU and shared-storage checks run immediately before loading. Use one idle 4090 and preserve prior runs. The geometry and region-intervention modules require the pinned local LIBERO and OFT source, the retained capture and fresh D: configuration/output paths. Their protocols and executed results specify the inputs. They run without CUDA. The intervention changes only in-memory simulator state.

@@ -1,0 +1,540 @@
+{
+  "capture_sha256": "cac6114af95261c367e3e9e7ba1886659a602d910f003778694af908376b88fe",
+  "geometry_sha256": "d7e9db099ca02dd5cd925cd8e09e6f4e7c2d44acba258fc9fbc288adc7019588",
+  "protocol_sha256": "c24ee8cfddb44bacfa1429c2c3312447a3124634d856b9c42f90432107840afe",
+  "records": [
+    {
+      "after": {
+        "native": false,
+        "native_frame_delta": [
+          -0.01390143206336035,
+          0.003459857041756026,
+          0.0034041501882154934
+        ],
+        "native_under": false,
+        "parent_contact": true,
+        "predicate": [
+          "on",
+          "akita_black_bowl_1",
+          "main_table_next_to_box_region"
+        ],
+        "reconstructed": false,
+        "reconstruction_matches_native": true,
+        "site_center": [
+          0.13,
+          -0.07,
+          0.895
+        ],
+        "site_size": [
+          0.010000000000000009,
+          0.010000000000000002,
+          0.007
+        ],
+        "support_type": "site",
+        "target_body_position": [
+          0.11609856793663965,
+          -0.06654014295824398,
+          0.8984041501882155
+        ],
+        "xy_inside": false,
+        "z_inside": true
+      },
+      "before": {
+        "native": false,
+        "native_frame_delta": [
+          -0.013901432082325846,
+          0.003459857055650828,
+          0.003403871581213247
+        ],
+        "native_under": false,
+        "parent_contact": true,
+        "predicate": [
+          "on",
+          "akita_black_bowl_1",
+          "main_table_next_to_box_region"
+        ],
+        "reconstructed": false,
+        "reconstruction_matches_native": true,
+        "site_center": [
+          0.13,
+          -0.07,
+          0.895
+        ],
+        "site_size": [
+          0.010000000000000009,
+          0.010000000000000002,
+          0.007
+        ],
+        "support_type": "site",
+        "target_body_position": [
+          0.11609856791767416,
+          -0.06654014294434918,
+          0.8984038715812133
+        ],
+        "xy_inside": false,
+        "z_inside": true
+      },
+      "condition": "unchanged",
+      "immediate": {
+        "native": false,
+        "native_frame_delta": [
+          -0.01390143208143238,
+          0.003459857055044105,
+          0.0034038856841014375
+        ],
+        "native_under": false,
+        "parent_contact": true,
+        "predicate": [
+          "on",
+          "akita_black_bowl_1",
+          "main_table_next_to_box_region"
+        ],
+        "reconstructed": false,
+        "reconstruction_matches_native": true,
+        "site_center": [
+          0.13,
+          -0.07,
+          0.895
+        ],
+        "site_size": [
+          0.010000000000000009,
+          0.010000000000000002,
+          0.007
+        ],
+        "support_type": "site",
+        "target_body_position": [
+          0.11609856791856762,
+          -0.0665401429449559,
+          0.8984038856841015
+        ],
+        "xy_inside": false,
+        "z_inside": true
+      },
+      "initial_relations_after": [
+        {
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "main_table_next_to_box_region"
+          ],
+          "value": false
+        },
+        {
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "flat_stove_1_cook_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "plate_1",
+            "main_table_plate_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "cookies_1",
+            "main_table_box_region"
+          ],
+          "value": false
+        },
+        {
+          "predicate": [
+            "on",
+            "glazed_rim_porcelain_ramekin_1",
+            "main_table_ramekin_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "wooden_cabinet_1",
+            "main_table_cabinet_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "flat_stove_1",
+            "main_table_stove_region"
+          ],
+          "value": true
+        }
+      ],
+      "native_delta_requested": [
+        0,
+        0,
+        0
+      ],
+      "state_sha256_after": "5506dcbaab4414673b904fea2bb9ed830d15b0e9e55ad668463979ea5dc5095b",
+      "world_delta_requested": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "after": {
+        "native": true,
+        "native_frame_delta": [
+          -0.007901432063360345,
+          0.003459857041756026,
+          0.0034041501882154934
+        ],
+        "native_under": true,
+        "parent_contact": true,
+        "predicate": [
+          "on",
+          "akita_black_bowl_1",
+          "main_table_next_to_box_region"
+        ],
+        "reconstructed": true,
+        "reconstruction_matches_native": true,
+        "site_center": [
+          0.13,
+          -0.07,
+          0.895
+        ],
+        "site_size": [
+          0.010000000000000009,
+          0.010000000000000002,
+          0.007
+        ],
+        "support_type": "site",
+        "target_body_position": [
+          0.12209856793663966,
+          -0.06654014295824398,
+          0.8984041501882155
+        ],
+        "xy_inside": true,
+        "z_inside": true
+      },
+      "before": {
+        "native": false,
+        "native_frame_delta": [
+          -0.013901432082325846,
+          0.003459857055650828,
+          0.003403871581213247
+        ],
+        "native_under": false,
+        "parent_contact": true,
+        "predicate": [
+          "on",
+          "akita_black_bowl_1",
+          "main_table_next_to_box_region"
+        ],
+        "reconstructed": false,
+        "reconstruction_matches_native": true,
+        "site_center": [
+          0.13,
+          -0.07,
+          0.895
+        ],
+        "site_size": [
+          0.010000000000000009,
+          0.010000000000000002,
+          0.007
+        ],
+        "support_type": "site",
+        "target_body_position": [
+          0.11609856791767416,
+          -0.06654014294434918,
+          0.8984038715812133
+        ],
+        "xy_inside": false,
+        "z_inside": true
+      },
+      "condition": "inward_x",
+      "immediate": {
+        "native": true,
+        "native_frame_delta": [
+          -0.007901432081432375,
+          0.003459857055044105,
+          0.0034038856841014375
+        ],
+        "native_under": true,
+        "parent_contact": true,
+        "predicate": [
+          "on",
+          "akita_black_bowl_1",
+          "main_table_next_to_box_region"
+        ],
+        "reconstructed": true,
+        "reconstruction_matches_native": true,
+        "site_center": [
+          0.13,
+          -0.07,
+          0.895
+        ],
+        "site_size": [
+          0.010000000000000009,
+          0.010000000000000002,
+          0.007
+        ],
+        "support_type": "site",
+        "target_body_position": [
+          0.12209856791856763,
+          -0.0665401429449559,
+          0.8984038856841015
+        ],
+        "xy_inside": true,
+        "z_inside": true
+      },
+      "initial_relations_after": [
+        {
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "main_table_next_to_box_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "flat_stove_1_cook_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "plate_1",
+            "main_table_plate_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "cookies_1",
+            "main_table_box_region"
+          ],
+          "value": false
+        },
+        {
+          "predicate": [
+            "on",
+            "glazed_rim_porcelain_ramekin_1",
+            "main_table_ramekin_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "wooden_cabinet_1",
+            "main_table_cabinet_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "flat_stove_1",
+            "main_table_stove_region"
+          ],
+          "value": true
+        }
+      ],
+      "native_delta_requested": [
+        0.006,
+        0,
+        0
+      ],
+      "state_sha256_after": "a2314ca0047030a8024fc6e645f54b9e9d6ad82c3312af3168fc0a4df8320ca0",
+      "world_delta_requested": [
+        0.006,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "after": {
+        "native": false,
+        "native_frame_delta": [
+          -0.01390143206336035,
+          0.009459857041756045,
+          0.0034041501882154934
+        ],
+        "native_under": false,
+        "parent_contact": true,
+        "predicate": [
+          "on",
+          "akita_black_bowl_1",
+          "main_table_next_to_box_region"
+        ],
+        "reconstructed": false,
+        "reconstruction_matches_native": true,
+        "site_center": [
+          0.13,
+          -0.07,
+          0.895
+        ],
+        "site_size": [
+          0.010000000000000009,
+          0.010000000000000002,
+          0.007
+        ],
+        "support_type": "site",
+        "target_body_position": [
+          0.11609856793663965,
+          -0.06054014295824396,
+          0.8984041501882155
+        ],
+        "xy_inside": false,
+        "z_inside": true
+      },
+      "before": {
+        "native": false,
+        "native_frame_delta": [
+          -0.013901432082325846,
+          0.003459857055650828,
+          0.003403871581213247
+        ],
+        "native_under": false,
+        "parent_contact": true,
+        "predicate": [
+          "on",
+          "akita_black_bowl_1",
+          "main_table_next_to_box_region"
+        ],
+        "reconstructed": false,
+        "reconstruction_matches_native": true,
+        "site_center": [
+          0.13,
+          -0.07,
+          0.895
+        ],
+        "site_size": [
+          0.010000000000000009,
+          0.010000000000000002,
+          0.007
+        ],
+        "support_type": "site",
+        "target_body_position": [
+          0.11609856791767416,
+          -0.06654014294434918,
+          0.8984038715812133
+        ],
+        "xy_inside": false,
+        "z_inside": true
+      },
+      "condition": "orthogonal_y",
+      "immediate": {
+        "native": false,
+        "native_frame_delta": [
+          -0.01390143208143238,
+          0.009459857055044103,
+          0.0034038856841014375
+        ],
+        "native_under": false,
+        "parent_contact": true,
+        "predicate": [
+          "on",
+          "akita_black_bowl_1",
+          "main_table_next_to_box_region"
+        ],
+        "reconstructed": false,
+        "reconstruction_matches_native": true,
+        "site_center": [
+          0.13,
+          -0.07,
+          0.895
+        ],
+        "site_size": [
+          0.010000000000000009,
+          0.010000000000000002,
+          0.007
+        ],
+        "support_type": "site",
+        "target_body_position": [
+          0.11609856791856762,
+          -0.0605401429449559,
+          0.8984038856841015
+        ],
+        "xy_inside": false,
+        "z_inside": true
+      },
+      "initial_relations_after": [
+        {
+          "predicate": [
+            "on",
+            "akita_black_bowl_1",
+            "main_table_next_to_box_region"
+          ],
+          "value": false
+        },
+        {
+          "predicate": [
+            "on",
+            "akita_black_bowl_2",
+            "flat_stove_1_cook_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "plate_1",
+            "main_table_plate_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "cookies_1",
+            "main_table_box_region"
+          ],
+          "value": false
+        },
+        {
+          "predicate": [
+            "on",
+            "glazed_rim_porcelain_ramekin_1",
+            "main_table_ramekin_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "wooden_cabinet_1",
+            "main_table_cabinet_region"
+          ],
+          "value": true
+        },
+        {
+          "predicate": [
+            "on",
+            "flat_stove_1",
+            "main_table_stove_region"
+          ],
+          "value": true
+        }
+      ],
+      "native_delta_requested": [
+        0,
+        0.006,
+        0
+      ],
+      "state_sha256_after": "ea6a26c0fda1274f993d84946450f0d5f4953286d90619291ae4db584d5d388a",
+      "world_delta_requested": [
+        0.0,
+        0.006,
+        0.0
+      ]
+    }
+  ],
+  "scope": "post_hoc_in_memory_intervention_only",
+  "task": 6
+}
