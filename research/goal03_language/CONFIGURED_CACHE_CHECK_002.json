@@ -1,0 +1,31 @@
+{
+  "note": "Size matches require full integrity verification before use. No downloads or writes were requested on the server.",
+  "observed_utc": "2026-12-19T04:46:02.983077+00:00",
+  "oft_configured_cache_count": 2,
+  "oft_lock_sha256": "e66a2715151efd1f906f866e157bb0b0e1a1f2acbf4f799378be08cbb2251c84",
+  "oft_lock_sha256_lf": "2fef693abc7dd452cc4126c85a5bc90e4054ad3a41ed40d8ef9f68cba8d08608",
+  "oft_snapshots": [
+    {
+      "all_size_matches": false,
+      "directory_exists": false,
+      "matching_size_files": 0,
+      "required_files": 20
+    },
+    {
+      "all_size_matches": false,
+      "directory_exists": false,
+      "matching_size_files": 0,
+      "required_files": 20
+    }
+  ],
+  "openpi_cache": {
+    "all_size_matches": false,
+    "directory_exists": false,
+    "matching_size_files": 0,
+    "required_files": 16
+  },
+  "openpi_cache_rule_source": "https://github.com/Physical-Intelligence/openpi/blob/215abfb217dbac7d5f1273282331b9b1866c0479/src/openpi/shared/download.py",
+  "openpi_lock_sha256": "326b3b399012dc448e06ed896e8c956e3faef8fb9bd6f2b9acf3910ab8adb564",
+  "scope": "configured_public_checkpoint_caches_metadata_only",
+  "source_sha256_lf": "ffc4f09b7cd9c862cb2a8737f18d87561276db4ed5f8bd09401baa6ad53abb56"
+}

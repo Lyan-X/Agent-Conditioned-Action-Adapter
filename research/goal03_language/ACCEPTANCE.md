@@ -109,3 +109,7 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 constraint-language comparison
 
 [The 32-generation comparison](CONSTRAINT_S2_REPORT.md) found 8/8 completed and canonical tool chains for each arm in each of C7 and C8. Both G+ and G++ omitted all numeric bounds and units. These are shared symbolic templates. No trained S1 episode was run. The complete Goal remains **PARTIAL / BLOCKED**.
+
+## 2026-12-19 configured cache audit
+
+[The exact public checkpoint cache check](CONFIGURED_CACHE_CHECK_002.json) found no matching OpenVLA or OpenPI files in the configured caches. This metadata-only check cannot establish what exists outside those locations. The trained S1 matrix remains unrun.
