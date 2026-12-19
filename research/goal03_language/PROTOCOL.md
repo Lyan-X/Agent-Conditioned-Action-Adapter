@@ -49,3 +49,7 @@ The [CPU protocol](PROCESS_CPU_PROTOCOL.json) fixed the initial development seed
 ## CPU context integration follow-up
 
 The [registered smoke test](OFT_CONTEXT_CPU_SMOKE.md) uses a randomly initialized miniature OFT on a procedural scene. It checks two equivalent text paths for eight control steps. It does not change the primary evaluation or open the holdout.
+
+## Procedural reset audit
+
+The [registered audit](RESET_REPRO_AUDIT.md) checks both goal variants and repeated resets for three procedural tasks. It preserves the original evaluation protocol and does not open official initial states.

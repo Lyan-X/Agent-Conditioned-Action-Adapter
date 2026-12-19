@@ -73,6 +73,11 @@ def verify(revision):
     check(BASE + "runs/g03_20261219_oft_context_cpu_smoke_002.json", r["raw_sha256"])
     r = data("VALIDATION_SUMMARY_005.json")
     check(BASE + "runs/g03_20261219_regression_005.txt", r["test_log_sha256"])
+    r = data("RESET_REPRO_AUDIT_RESULTS.json")
+    check(BASE + "RESET_REPRO_AUDIT_PROTOCOL.json", r["protocol_sha256"])
+    check(BASE + "runs/g03_20261219_reset_repro_002.json", r["raw_sha256"])
+    r = data("VALIDATION_SUMMARY_006.json")
+    check(BASE + "runs/g03_20261219_regression_006.txt", r["test_log_sha256"])
     return checks
 
 

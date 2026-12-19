@@ -1,0 +1,71 @@
+{
+  "group_count": 6,
+  "groups": [
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "current",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 3
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "seed_before_construct_and_reset",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 3
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "current",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 5
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "seed_before_construct_and_reset",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 5
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "current",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 6
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "seed_before_construct_and_reset",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 6
+    }
+  ],
+  "matching_groups": {
+    "all_goals_initially_false": 6,
+    "same_model_body_pos": 6,
+    "same_observation": 6,
+    "same_sim_state": 6
+  },
+  "native_pretrained_s1_episodes": 0,
+  "official_initial_states_opened": false,
+  "protocol_sha256": "6a07ee7187d2cb2400225a9834ed7ccb8bf03318cd47b5c6d46823eeddb765a7",
+  "raw_sha256": "f1545330da688554eed5efaa6b5b1a876a13232dd9518c3490541270cca9fa31",
+  "reset_count": 24,
+  "scope": "procedural_reset_audit"
+}

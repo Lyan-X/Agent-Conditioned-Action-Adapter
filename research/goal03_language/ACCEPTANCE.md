@@ -91,3 +91,7 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 CPU context integration
 
 [The CPU smoke test](OFT_CONTEXT_CPU_SMOKE.md) exercised the official OFT action path with a random tiny model in a procedural simulator. F/T produced identical traces over eight control steps. Both timed out. This adds no trained S1 performance evidence.
+
+## 2026-12-19 paired reset audit
+
+[Twenty-four procedural restorations](RESET_REPRO_AUDIT.md) matched both raw camera views, proprioception, simulator state and model body positions in all six tested groups. Official initial states remain untested.

@@ -1,0 +1,524 @@
+{
+  "groups": [
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "current",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 3
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "seed_before_construct_and_reset",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 3
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "current",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 5
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "seed_before_construct_and_reset",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 5
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "current",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 6
+    },
+    {
+      "all_goals_initially_false": true,
+      "count": 4,
+      "mode": "seed_before_construct_and_reset",
+      "same_model_body_pos": true,
+      "same_observation": true,
+      "same_sim_state": true,
+      "task": 6
+    }
+  ],
+  "model_loaded": false,
+  "official_initial_states_opened": false,
+  "protocol_sha256": "6a07ee7187d2cb2400225a9834ed7ccb8bf03318cd47b5c6d46823eeddb765a7",
+  "records": [
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "708d5c0916d3b8999bc3951e87139728e5556682e87edbf3eb7ac0667434765a",
+        "robot0_eef_pos": "1804588cce4f1a7ca44245626a6a6c3ba4f7289ebdfcd63b2ef83d53b6226f7d",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "4b9eea66b63872e572e18ae478bfad9f72ec32a5f858793f4d870df0648f9e90",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+      "task": 3,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "708d5c0916d3b8999bc3951e87139728e5556682e87edbf3eb7ac0667434765a",
+        "robot0_eef_pos": "1804588cce4f1a7ca44245626a6a6c3ba4f7289ebdfcd63b2ef83d53b6226f7d",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "4b9eea66b63872e572e18ae478bfad9f72ec32a5f858793f4d870df0648f9e90",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+      "task": 3,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "708d5c0916d3b8999bc3951e87139728e5556682e87edbf3eb7ac0667434765a",
+        "robot0_eef_pos": "1804588cce4f1a7ca44245626a6a6c3ba4f7289ebdfcd63b2ef83d53b6226f7d",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "4b9eea66b63872e572e18ae478bfad9f72ec32a5f858793f4d870df0648f9e90",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+      "task": 3,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "708d5c0916d3b8999bc3951e87139728e5556682e87edbf3eb7ac0667434765a",
+        "robot0_eef_pos": "1804588cce4f1a7ca44245626a6a6c3ba4f7289ebdfcd63b2ef83d53b6226f7d",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "4b9eea66b63872e572e18ae478bfad9f72ec32a5f858793f4d870df0648f9e90",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+      "task": 3,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "708d5c0916d3b8999bc3951e87139728e5556682e87edbf3eb7ac0667434765a",
+        "robot0_eef_pos": "1804588cce4f1a7ca44245626a6a6c3ba4f7289ebdfcd63b2ef83d53b6226f7d",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "4b9eea66b63872e572e18ae478bfad9f72ec32a5f858793f4d870df0648f9e90",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+      "task": 3,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "708d5c0916d3b8999bc3951e87139728e5556682e87edbf3eb7ac0667434765a",
+        "robot0_eef_pos": "1804588cce4f1a7ca44245626a6a6c3ba4f7289ebdfcd63b2ef83d53b6226f7d",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "4b9eea66b63872e572e18ae478bfad9f72ec32a5f858793f4d870df0648f9e90",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+      "task": 3,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "708d5c0916d3b8999bc3951e87139728e5556682e87edbf3eb7ac0667434765a",
+        "robot0_eef_pos": "1804588cce4f1a7ca44245626a6a6c3ba4f7289ebdfcd63b2ef83d53b6226f7d",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "4b9eea66b63872e572e18ae478bfad9f72ec32a5f858793f4d870df0648f9e90",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+      "task": 3,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "708d5c0916d3b8999bc3951e87139728e5556682e87edbf3eb7ac0667434765a",
+        "robot0_eef_pos": "1804588cce4f1a7ca44245626a6a6c3ba4f7289ebdfcd63b2ef83d53b6226f7d",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "4b9eea66b63872e572e18ae478bfad9f72ec32a5f858793f4d870df0648f9e90",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+      "task": 3,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "cec5b304497f0115fc256a2f98f58bc4d02d77b540d7c311f4019c427279c53c",
+        "robot0_eef_pos": "e2b6071461413571e0a06da8c3bae4b482f197dd69adc92142c281e596ea9d43",
+        "robot0_eef_quat": "4e3a714e086815f54abc28a7c5241b3c6861197d120ebdffce6ab600c1b1d138",
+        "robot0_eye_in_hand_image": "1b7d2831e6c41c52b3535ca955cc8942d4198bafe17a0990de16cdc5e2ee1ad9",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+      "task": 5,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "cec5b304497f0115fc256a2f98f58bc4d02d77b540d7c311f4019c427279c53c",
+        "robot0_eef_pos": "e2b6071461413571e0a06da8c3bae4b482f197dd69adc92142c281e596ea9d43",
+        "robot0_eef_quat": "4e3a714e086815f54abc28a7c5241b3c6861197d120ebdffce6ab600c1b1d138",
+        "robot0_eye_in_hand_image": "1b7d2831e6c41c52b3535ca955cc8942d4198bafe17a0990de16cdc5e2ee1ad9",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+      "task": 5,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "cec5b304497f0115fc256a2f98f58bc4d02d77b540d7c311f4019c427279c53c",
+        "robot0_eef_pos": "e2b6071461413571e0a06da8c3bae4b482f197dd69adc92142c281e596ea9d43",
+        "robot0_eef_quat": "4e3a714e086815f54abc28a7c5241b3c6861197d120ebdffce6ab600c1b1d138",
+        "robot0_eye_in_hand_image": "1b7d2831e6c41c52b3535ca955cc8942d4198bafe17a0990de16cdc5e2ee1ad9",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+      "task": 5,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "cec5b304497f0115fc256a2f98f58bc4d02d77b540d7c311f4019c427279c53c",
+        "robot0_eef_pos": "e2b6071461413571e0a06da8c3bae4b482f197dd69adc92142c281e596ea9d43",
+        "robot0_eef_quat": "4e3a714e086815f54abc28a7c5241b3c6861197d120ebdffce6ab600c1b1d138",
+        "robot0_eye_in_hand_image": "1b7d2831e6c41c52b3535ca955cc8942d4198bafe17a0990de16cdc5e2ee1ad9",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+      "task": 5,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "cec5b304497f0115fc256a2f98f58bc4d02d77b540d7c311f4019c427279c53c",
+        "robot0_eef_pos": "e2b6071461413571e0a06da8c3bae4b482f197dd69adc92142c281e596ea9d43",
+        "robot0_eef_quat": "4e3a714e086815f54abc28a7c5241b3c6861197d120ebdffce6ab600c1b1d138",
+        "robot0_eye_in_hand_image": "1b7d2831e6c41c52b3535ca955cc8942d4198bafe17a0990de16cdc5e2ee1ad9",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+      "task": 5,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "cec5b304497f0115fc256a2f98f58bc4d02d77b540d7c311f4019c427279c53c",
+        "robot0_eef_pos": "e2b6071461413571e0a06da8c3bae4b482f197dd69adc92142c281e596ea9d43",
+        "robot0_eef_quat": "4e3a714e086815f54abc28a7c5241b3c6861197d120ebdffce6ab600c1b1d138",
+        "robot0_eye_in_hand_image": "1b7d2831e6c41c52b3535ca955cc8942d4198bafe17a0990de16cdc5e2ee1ad9",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+      "task": 5,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "cec5b304497f0115fc256a2f98f58bc4d02d77b540d7c311f4019c427279c53c",
+        "robot0_eef_pos": "e2b6071461413571e0a06da8c3bae4b482f197dd69adc92142c281e596ea9d43",
+        "robot0_eef_quat": "4e3a714e086815f54abc28a7c5241b3c6861197d120ebdffce6ab600c1b1d138",
+        "robot0_eye_in_hand_image": "1b7d2831e6c41c52b3535ca955cc8942d4198bafe17a0990de16cdc5e2ee1ad9",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+      "task": 5,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+      "observation": {
+        "agentview_image": "cec5b304497f0115fc256a2f98f58bc4d02d77b540d7c311f4019c427279c53c",
+        "robot0_eef_pos": "e2b6071461413571e0a06da8c3bae4b482f197dd69adc92142c281e596ea9d43",
+        "robot0_eef_quat": "4e3a714e086815f54abc28a7c5241b3c6861197d120ebdffce6ab600c1b1d138",
+        "robot0_eye_in_hand_image": "1b7d2831e6c41c52b3535ca955cc8942d4198bafe17a0990de16cdc5e2ee1ad9",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+      "task": 5,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "7d51215936deee42acfa09815b6845d7facefcbb4aa3984e911b1395724abb3d",
+      "observation": {
+        "agentview_image": "3f0e118c4f9cd62e8b0ebab94774d6222687260695be34a9e4261eb69151a79b",
+        "robot0_eef_pos": "74bd1cd914c8abebfe10d586570813d46e1a20dfcd205449ff44752d4da5fe69",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "3e94670c01435cdecde09d853bd9eee84b5f3adc913e579bf05a3a9bcff9cdcc",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "a437eafd90d9d89d12a8220a201acf3aefa7ef77d5256f647293a0131afc77fd",
+      "task": 6,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "7d51215936deee42acfa09815b6845d7facefcbb4aa3984e911b1395724abb3d",
+      "observation": {
+        "agentview_image": "3f0e118c4f9cd62e8b0ebab94774d6222687260695be34a9e4261eb69151a79b",
+        "robot0_eef_pos": "74bd1cd914c8abebfe10d586570813d46e1a20dfcd205449ff44752d4da5fe69",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "3e94670c01435cdecde09d853bd9eee84b5f3adc913e579bf05a3a9bcff9cdcc",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "a437eafd90d9d89d12a8220a201acf3aefa7ef77d5256f647293a0131afc77fd",
+      "task": 6,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "7d51215936deee42acfa09815b6845d7facefcbb4aa3984e911b1395724abb3d",
+      "observation": {
+        "agentview_image": "3f0e118c4f9cd62e8b0ebab94774d6222687260695be34a9e4261eb69151a79b",
+        "robot0_eef_pos": "74bd1cd914c8abebfe10d586570813d46e1a20dfcd205449ff44752d4da5fe69",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "3e94670c01435cdecde09d853bd9eee84b5f3adc913e579bf05a3a9bcff9cdcc",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "a437eafd90d9d89d12a8220a201acf3aefa7ef77d5256f647293a0131afc77fd",
+      "task": 6,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "current",
+      "model_body_pos": "7d51215936deee42acfa09815b6845d7facefcbb4aa3984e911b1395724abb3d",
+      "observation": {
+        "agentview_image": "3f0e118c4f9cd62e8b0ebab94774d6222687260695be34a9e4261eb69151a79b",
+        "robot0_eef_pos": "74bd1cd914c8abebfe10d586570813d46e1a20dfcd205449ff44752d4da5fe69",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "3e94670c01435cdecde09d853bd9eee84b5f3adc913e579bf05a3a9bcff9cdcc",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "a437eafd90d9d89d12a8220a201acf3aefa7ef77d5256f647293a0131afc77fd",
+      "task": 6,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "7d51215936deee42acfa09815b6845d7facefcbb4aa3984e911b1395724abb3d",
+      "observation": {
+        "agentview_image": "3f0e118c4f9cd62e8b0ebab94774d6222687260695be34a9e4261eb69151a79b",
+        "robot0_eef_pos": "74bd1cd914c8abebfe10d586570813d46e1a20dfcd205449ff44752d4da5fe69",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "3e94670c01435cdecde09d853bd9eee84b5f3adc913e579bf05a3a9bcff9cdcc",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "a437eafd90d9d89d12a8220a201acf3aefa7ef77d5256f647293a0131afc77fd",
+      "task": 6,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "7d51215936deee42acfa09815b6845d7facefcbb4aa3984e911b1395724abb3d",
+      "observation": {
+        "agentview_image": "3f0e118c4f9cd62e8b0ebab94774d6222687260695be34a9e4261eb69151a79b",
+        "robot0_eef_pos": "74bd1cd914c8abebfe10d586570813d46e1a20dfcd205449ff44752d4da5fe69",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "3e94670c01435cdecde09d853bd9eee84b5f3adc913e579bf05a3a9bcff9cdcc",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 0,
+      "sim_state": "a437eafd90d9d89d12a8220a201acf3aefa7ef77d5256f647293a0131afc77fd",
+      "task": 6,
+      "variant": 1
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "7d51215936deee42acfa09815b6845d7facefcbb4aa3984e911b1395724abb3d",
+      "observation": {
+        "agentview_image": "3f0e118c4f9cd62e8b0ebab94774d6222687260695be34a9e4261eb69151a79b",
+        "robot0_eef_pos": "74bd1cd914c8abebfe10d586570813d46e1a20dfcd205449ff44752d4da5fe69",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "3e94670c01435cdecde09d853bd9eee84b5f3adc913e579bf05a3a9bcff9cdcc",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "a437eafd90d9d89d12a8220a201acf3aefa7ef77d5256f647293a0131afc77fd",
+      "task": 6,
+      "variant": 0
+    },
+    {
+      "goals": [
+        false,
+        false
+      ],
+      "mode": "seed_before_construct_and_reset",
+      "model_body_pos": "7d51215936deee42acfa09815b6845d7facefcbb4aa3984e911b1395724abb3d",
+      "observation": {
+        "agentview_image": "3f0e118c4f9cd62e8b0ebab94774d6222687260695be34a9e4261eb69151a79b",
+        "robot0_eef_pos": "74bd1cd914c8abebfe10d586570813d46e1a20dfcd205449ff44752d4da5fe69",
+        "robot0_eef_quat": "019f5e79933712f571231611146288e8674cae13503dce1b22273a6e476b6787",
+        "robot0_eye_in_hand_image": "3e94670c01435cdecde09d853bd9eee84b5f3adc913e579bf05a3a9bcff9cdcc",
+        "robot0_gripper_qpos": "a0d2b20f02bab4bc9b65658c15cbbd49ff238b902aa40595e5d876519da34407"
+      },
+      "repeat": 1,
+      "sim_state": "a437eafd90d9d89d12a8220a201acf3aefa7ef77d5256f647293a0131afc77fd",
+      "task": 6,
+      "variant": 1
+    }
+  ],
+  "scope": "procedural_reset_audit",
+  "seconds": 249.50230870000001,
+  "source_sha256": {
+    "experiments/robot/libero/libero_utils.py": "489c16dc8220845b2936ddb81aafd7469061d2009b0edddb2f85703bc51a204f"
+  }
+}

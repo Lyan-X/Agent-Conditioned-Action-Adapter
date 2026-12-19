@@ -1,0 +1,9 @@
+{
+  "passed": 196,
+  "scope": "Local unit regression, not native S1 evaluation",
+  "seconds": 4.035,
+  "skipped": 1,
+  "status": "pass",
+  "test_log_sha256": "9018b4a0ed71c39029e0ac3f2f02be40b734abfb1138fceb591b48fc8b9e5bca",
+  "tests": 197
+}
