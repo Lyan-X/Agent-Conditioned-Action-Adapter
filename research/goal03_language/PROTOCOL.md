@@ -45,3 +45,7 @@ The [C1–C8 candidates](CONTEXT_SUITE_REPORT.md) are development-only symbolic 
 ## Physical process probe
 
 The [CPU protocol](PROCESS_CPU_PROTOCOL.json) fixed the initial development seeds, constraints and scoring. The [diagnostic](PROCESS_CPU_DIAG_PROTOCOL.json) repeated observed failures with additional target logging. The [intervention](PROCESS_CPU_V3_PROTOCOL.json) widened the via tolerance and added two development seeds. All 18 attempts remain recorded. No official initial states or learned policies were used.
+
+## CPU context integration follow-up
+
+The [registered smoke test](OFT_CONTEXT_CPU_SMOKE.md) uses a randomly initialized miniature OFT on a procedural scene. It checks two equivalent text paths for eight control steps. It does not change the primary evaluation or open the holdout.

@@ -87,3 +87,7 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 补充验证
 
 [新增证据](ADDITIONAL_DIAGNOSTICS.md)包括多种子物理验证、任务几何审计、抽屉平移与恢复修复，以及真实 Fast-RUA 组合工具实验。原生 S1 仍为 0 局，整体保持 **PARTIAL / BLOCKED**。
+
+## 2026-12-19 CPU context integration
+
+[The CPU smoke test](OFT_CONTEXT_CPU_SMOKE.md) exercised the official OFT action path with a random tiny model in a procedural simulator. F/T produced identical traces over eight control steps. Both timed out. This adds no trained S1 performance evidence.

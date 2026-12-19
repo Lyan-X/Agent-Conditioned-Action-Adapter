@@ -1,0 +1,16 @@
+{
+  "control_steps_per_episode": 8,
+  "episode_count": 2,
+  "native_pretrained_s1_episodes": 0,
+  "parity": {
+    "first_block": true,
+    "first_observation": true,
+    "trace": true
+  },
+  "protocol_sha256": "0b06ff245c38e3900092682c42b329ccd79577a891dcd59a70a12415eff503aa",
+  "raw_sha256": "15525fbc8f2d8abb696aa9133f04dc42209983f403ebe5979e7ae76979eb544b",
+  "real_s2_generations": 0,
+  "scope": "procedural_cpu_integration_only",
+  "stabilization_steps_per_episode": 10,
+  "status": "pass"
+}

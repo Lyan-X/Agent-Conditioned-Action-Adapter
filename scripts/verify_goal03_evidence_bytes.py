@@ -68,6 +68,11 @@ def verify(revision):
         check(BASE + "runs/" + name + ".jsonl", r["stdout_sha256" if name.endswith("s2_001") else "raw_sha256"])
     r = data("VALIDATION_SUMMARY_004.json")
     check(BASE + "runs/g03_20261219_regression_004.txt", r["test_log_sha256"])
+    r = data("OFT_CONTEXT_CPU_SMOKE_SUMMARY.json")
+    check(BASE + "OFT_CONTEXT_CPU_SMOKE_PROTOCOL.json", r["protocol_sha256"])
+    check(BASE + "runs/g03_20261219_oft_context_cpu_smoke_002.json", r["raw_sha256"])
+    r = data("VALIDATION_SUMMARY_005.json")
+    check(BASE + "runs/g03_20261219_regression_005.txt", r["test_log_sha256"])
     return checks
 
 

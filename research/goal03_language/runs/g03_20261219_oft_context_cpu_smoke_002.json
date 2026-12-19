@@ -1,0 +1,1796 @@
+{
+  "asset_sha256": {
+    "added_tokens.json": "ab43123267b190cb7990bc9f2ae4ad32dcb7ed029fb0fccb1b4e062c6f54a2a1",
+    "config.json": "edd5c5cf6d7927e07465cf086ebe41f7b3ec8f3b128a51f71d6db14dad7ad8b1",
+    "configuration_prismatic.py": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+    "dataset_statistics.json": "6ec6ef68d0d5bae4cb5f9fc9acb715a22b9f4545e9e9b300d0d88695cd7afec3",
+    "generation_config.json": "67fbe17b12e8beb5be98eb911483971cc78589e51a37ac0cce9cd499d06a8bf1",
+    "preprocessor_config.json": "bd024783fb785cbdfe35b710b621c5e8678d4c157a9ba625675e67d40d1757da",
+    "processing_prismatic.py": "06563586bbc73d36501a14a231a3174904ede830d33174d0c625ece8e931ef1e",
+    "processor_config.json": "167e026d8121f6cb0bf5c18310b97ba8139152f970822bb3824213bd37dc7a76",
+    "special_tokens_map.json": "cb90ee5cf5793aa444039af9795b00db59d3fef8942e7eca9cf1990bab370d61",
+    "tokenizer.json": "8f5e2869e1807b8bb3c7717a294539c37e9de5d728ad60e31ef57e83cc5ea527",
+    "tokenizer.model": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347",
+    "tokenizer_config.json": "f5f1d3ed015ebb71cf11686ff00bc8e0c25957bbf3952f95312cecc9b168fbea"
+  },
+  "episodes": [
+    {
+      "arm": "F",
+      "processor_calls": [
+        [
+          {
+            "actual_tokens": 27,
+            "matches_untruncated_text": true,
+            "untruncated_text_tokens": 27
+          },
+          {
+            "actual_tokens": 27,
+            "matches_untruncated_text": true,
+            "untruncated_text_tokens": 27
+          }
+        ]
+      ],
+      "result": {
+        "failure": "timeout",
+        "first_block": [
+          [
+            0.38691795026214193,
+            1.182191722445668,
+            -0.6015485479222799,
+            -0.08941615510100931,
+            0.11910017096447872,
+            0.007784602057200829,
+            0.25390625
+          ],
+          [
+            0.3556909080680545,
+            0.9960100777226304,
+            -0.6964913495964181,
+            -0.08405691927819967,
+            0.14457171098156169,
+            -0.004300359181026503,
+            0.10595703125
+          ],
+          [
+            0.3556909080680545,
+            0.9900042182154356,
+            -0.689188057159946,
+            -0.0819956747309652,
+            0.1468191998065984,
+            -0.0002720387682840497,
+            0.0859375
+          ],
+          [
+            0.3524038509949926,
+            0.9839983587082408,
+            -0.6818847647234738,
+            -0.0819956747309652,
+            0.1468191998065984,
+            0.0015004222133226108,
+            0.08154296875
+          ],
+          [
+            0.35897796514111635,
+            0.9839983587082408,
+            -0.6745814722870016,
+            -0.08240792364041209,
+            0.1453208739232406,
+            0.0035951488279486743,
+            0.0703125
+          ],
+          [
+            0.3524038509949926,
+            0.9779924992010463,
+            -0.6672781798505294,
+            -0.0815834258215183,
+            0.1453208739232406,
+            0.005528742626065036,
+            0.07275390625
+          ],
+          [
+            0.3425426797758072,
+            0.9719866396938515,
+            -0.6453683025411129,
+            -0.0811711769120714,
+            0.1453208739232406,
+            0.008106867690220204,
+            0.057373046875
+          ],
+          [
+            0.34089915123927617,
+            0.9659807801866567,
+            -0.6344133638864047,
+            -0.0815834258215183,
+            0.1430733850982039,
+            0.008912531772768711,
+            0.051025390625
+          ]
+        ],
+        "first_observation_sha256": "43d2ba71d0d6bc0ef56a8492fe7eed336dc3ae31df492f245268ac696cba143e",
+        "model_seconds": 6.048944600000006,
+        "steps": 8,
+        "success": false
+      },
+      "text": "Move the black bowl on the cookie box onto the plate.",
+      "trace": [
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582386,
+            -4.651441327749691e-13,
+            1.1732794757296394
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3092857294735417,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.011709262244707919,
+              "on_destination": false,
+              "position": [
+                0.08106617891188052,
+                0.02840634340854277,
+                1.0682907377552922
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37051908471674655,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.011709262244707919,
+              "on_destination": false,
+              "position": [
+                -0.005937315915804689,
+                -0.306760343693466,
+                1.2198107377552923
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582386,
+            2.266404502081169e-13,
+            1.1732794757296396
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3230516344986538,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.04717083563119284,
+              "on_destination": false,
+              "position": [
+                0.08106933651571667,
+                0.02839248359859349,
+                1.0328291643688072
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3677656241209351,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.04717083563119284,
+              "on_destination": false,
+              "position": [
+                -0.005934158311968554,
+                -0.3067742035034152,
+                1.1843491643688073
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.2084646605658237,
+            1.1818350682694294e-12,
+            1.17327947572964
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.35186209611725217,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10462634463042131,
+              "on_destination": false,
+              "position": [
+                0.08108191559397876,
+                0.028337275554298158,
+                0.9753736553695788
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3705666362712975,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1046263446304212,
+              "on_destination": false,
+              "position": [
+                -0.005921579233706466,
+                -0.30682941154771054,
+                1.126893655369579
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582375,
+            1.8627470184278624e-12,
+            1.1732794757296396
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38841294454264935,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1640467370847588,
+              "on_destination": false,
+              "position": [
+                0.08110480612880337,
+                0.028237557351594483,
+                0.9159532629152413
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37064331609404155,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10521018024635653,
+              "on_destination": false,
+              "position": [
+                -0.005920830300895912,
+                -0.30683271664402606,
+                1.1263098197536436
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582355,
+            2.2589724335091276e-12,
+            1.1732794757296396
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38773811603125735,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16302705416437646,
+              "on_destination": false,
+              "position": [
+                0.08110480204927438,
+                0.028237132965080382,
+                0.9169729458356236
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3706322915611447,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512323455119676,
+              "on_destination": false,
+              "position": [
+                -0.0059208344139066,
+                -0.30683269954642106,
+                1.1263967654488034
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582366,
+            2.4145987368815915e-12,
+            1.1732794757296399
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38764275411132043,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1628827677753013,
+              "on_destination": false,
+              "position": [
+                0.08110482703902519,
+                0.028236884848130077,
+                0.9171172322246988
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3706319002906318,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512014540458936,
+              "on_destination": false,
+              "position": [
+                -0.005920834543900794,
+                -0.3068326989978012,
+                1.1263998545954108
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582366,
+            2.468372121077962e-12,
+            1.1732794757296399
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38762007487662137,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16284844598030834,
+              "on_destination": false,
+              "position": [
+                0.08110483340193295,
+                0.028236825800663105,
+                0.9171515540196917
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37063188639113775,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003564859618,
+              "on_destination": false,
+              "position": [
+                -0.005920834548047518,
+                -0.3068326989800096,
+                1.126399964351404
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.2084646605658237,
+            2.485868240704142e-12,
+            1.17327947572964
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3876140371062371,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283930821472092,
+              "on_destination": false,
+              "position": [
+                0.0811048349417875,
+                0.028236811864391087,
+                0.9171606917852791
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.370631885897363,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003174902085,
+              "on_destination": false,
+              "position": [
+                -0.005920834548179623,
+                -0.30683269897943244,
+                1.1263999682509793
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582377,
+            2.4902543899790586e-12,
+            1.1732794757296399
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38761240314322415,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283683528742754,
+              "on_destination": false,
+              "position": [
+                0.08110483530983716,
+                0.028236808600307462,
+                0.9171631647125725
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3706318858798243,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003161047101,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183823,
+                -0.3068326989794136,
+                1.1263999683895292
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.2084646605658236,
+            2.4891830816898836e-12,
+            1.1732794757296399
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3876119599562642,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1628361645424502,
+              "on_destination": false,
+              "position": [
+                0.0811048353966996,
+                0.028236807845519324,
+                0.9171638354575499
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37063188587920026,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160554872,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683944514
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.38691795026214193,
+            1.182191722445668,
+            -0.6015485479222799,
+            -0.08941615510100931,
+            0.11910017096447872,
+            0.007784602057200829,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20764542175262712,
+            0.004833010482672478,
+            1.1687654181598148
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38370263692117307,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283598255537202,
+              "on_destination": false,
+              "position": [
+                0.0811048354168436,
+                0.02823680767419959,
+                0.917164017444628
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37366181885645594,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160537375,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946264
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3556909080680545,
+            0.9960100777226304,
+            -0.6964913495964181,
+            -0.08405691927819967,
+            0.14457171098156169,
+            -0.004300359181026503,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.2060506123822533,
+            0.015054247759152954,
+            1.159209582690842
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.37578991849110854,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283593317616396,
+              "on_destination": false,
+              "position": [
+                0.08110483542139085,
+                0.028236807636416384,
+                0.9171640668238361
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3804465865885203,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3556909080680545,
+            0.9900042182154356,
+            -0.689188057159946,
+            -0.0819956747309652,
+            0.1468191998065984,
+            -0.0002720387682840497,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20419409360283025,
+            0.02695803030163986,
+            1.1484871688761975
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3672975435785138,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283591977782264,
+              "on_destination": false,
+              "position": [
+                0.08110483542236391,
+                0.02823680762854258,
+                0.9171640802221774
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.38886550455811963,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3524038509949926,
+            0.9839983587082408,
+            -0.6818847647234738,
+            -0.0819956747309652,
+            0.1468191998065984,
+            0.0015004222133226108,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20208893822839896,
+            0.0394699689449123,
+            1.1377968278681836
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.35917085777868424,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283591614236947,
+              "on_destination": false,
+              "position": [
+                0.08110483542253989,
+                0.028236807627168896,
+                0.9171640838576306
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.39816749128834855,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.35897796514111635,
+            0.9839983587082408,
+            -0.6745814722870016,
+            -0.08240792364041209,
+            0.1453208739232406,
+            0.0035951488279486743,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.1997535387127445,
+            0.05219662322916357,
+            1.1273193079062696
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.35159737892357473,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283591515593965,
+              "on_destination": false,
+              "position": [
+                0.08110483542254503,
+                0.0282368076271462,
+                0.9171640848440604
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.40801227505362353,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3524038509949926,
+            0.9779924992010463,
+            -0.6672781798505294,
+            -0.0815834258215183,
+            0.1453208739232406,
+            0.005528742626065036,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.19726530557189792,
+            0.06497816970559087,
+            1.1170525193473344
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3446668670263785,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283591488828553,
+              "on_destination": false,
+              "position": [
+                0.0811048354225157,
+                0.028236807627384612,
+                0.9171640851117145
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.4182623620018111,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3425426797758072,
+            0.9719866396938515,
+            -0.6453683025411129,
+            -0.0811711769120714,
+            0.1453208739232406,
+            0.008106867690220204,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.19471541880304527,
+            0.07772121733269549,
+            1.107081841854425
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.33851775986421556,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1628359148156613,
+              "on_destination": false,
+              "position": [
+                0.08110483542248019,
+                0.02823680762766692,
+                0.9171640851843388
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.42883365027475356,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.34089915123927617,
+            0.9659807801866567,
+            -0.6344133638864047,
+            -0.0815834258215183,
+            0.1430733850982039,
+            0.008912531772768711,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.1920758316616443,
+            0.09037782545671166,
+            1.0974306944027519
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.333144463194724,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1628359147959556,
+              "on_destination": false,
+              "position": [
+                0.08110483542244377,
+                0.028236807627954254,
+                0.9171640852040445
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.4396238193145935,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "arm": "T",
+      "processor_calls": [
+        [
+          {
+            "actual_tokens": 27,
+            "matches_untruncated_text": true,
+            "untruncated_text_tokens": 27
+          },
+          {
+            "actual_tokens": 27,
+            "matches_untruncated_text": true,
+            "untruncated_text_tokens": 27
+          }
+        ]
+      ],
+      "result": {
+        "failure": "timeout",
+        "first_block": [
+          [
+            0.38691795026214193,
+            1.182191722445668,
+            -0.6015485479222799,
+            -0.08941615510100931,
+            0.11910017096447872,
+            0.007784602057200829,
+            0.25390625
+          ],
+          [
+            0.3556909080680545,
+            0.9960100777226304,
+            -0.6964913495964181,
+            -0.08405691927819967,
+            0.14457171098156169,
+            -0.004300359181026503,
+            0.10595703125
+          ],
+          [
+            0.3556909080680545,
+            0.9900042182154356,
+            -0.689188057159946,
+            -0.0819956747309652,
+            0.1468191998065984,
+            -0.0002720387682840497,
+            0.0859375
+          ],
+          [
+            0.3524038509949926,
+            0.9839983587082408,
+            -0.6818847647234738,
+            -0.0819956747309652,
+            0.1468191998065984,
+            0.0015004222133226108,
+            0.08154296875
+          ],
+          [
+            0.35897796514111635,
+            0.9839983587082408,
+            -0.6745814722870016,
+            -0.08240792364041209,
+            0.1453208739232406,
+            0.0035951488279486743,
+            0.0703125
+          ],
+          [
+            0.3524038509949926,
+            0.9779924992010463,
+            -0.6672781798505294,
+            -0.0815834258215183,
+            0.1453208739232406,
+            0.005528742626065036,
+            0.07275390625
+          ],
+          [
+            0.3425426797758072,
+            0.9719866396938515,
+            -0.6453683025411129,
+            -0.0811711769120714,
+            0.1453208739232406,
+            0.008106867690220204,
+            0.057373046875
+          ],
+          [
+            0.34089915123927617,
+            0.9659807801866567,
+            -0.6344133638864047,
+            -0.0815834258215183,
+            0.1430733850982039,
+            0.008912531772768711,
+            0.051025390625
+          ]
+        ],
+        "first_observation_sha256": "43d2ba71d0d6bc0ef56a8492fe7eed336dc3ae31df492f245268ac696cba143e",
+        "model_seconds": 6.614911399999997,
+        "steps": 8,
+        "success": false
+      },
+      "text": "Move the black bowl on the cookie box onto the plate.",
+      "trace": [
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582386,
+            -4.651441327749691e-13,
+            1.1732794757296394
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3092857294735417,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.011709262244707919,
+              "on_destination": false,
+              "position": [
+                0.08106617891188052,
+                0.02840634340854277,
+                1.0682907377552922
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37051908471674655,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.011709262244707919,
+              "on_destination": false,
+              "position": [
+                -0.005937315915804689,
+                -0.306760343693466,
+                1.2198107377552923
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582386,
+            2.266404502081169e-13,
+            1.1732794757296396
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3230516344986538,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.04717083563119284,
+              "on_destination": false,
+              "position": [
+                0.08106933651571667,
+                0.02839248359859349,
+                1.0328291643688072
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3677656241209351,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.04717083563119284,
+              "on_destination": false,
+              "position": [
+                -0.005934158311968554,
+                -0.3067742035034152,
+                1.1843491643688073
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.2084646605658237,
+            1.1818350682694294e-12,
+            1.17327947572964
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.35186209611725217,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10462634463042131,
+              "on_destination": false,
+              "position": [
+                0.08108191559397876,
+                0.028337275554298158,
+                0.9753736553695788
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3705666362712975,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1046263446304212,
+              "on_destination": false,
+              "position": [
+                -0.005921579233706466,
+                -0.30682941154771054,
+                1.126893655369579
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582375,
+            1.8627470184278624e-12,
+            1.1732794757296396
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38841294454264935,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1640467370847588,
+              "on_destination": false,
+              "position": [
+                0.08110480612880337,
+                0.028237557351594483,
+                0.9159532629152413
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37064331609404155,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10521018024635653,
+              "on_destination": false,
+              "position": [
+                -0.005920830300895912,
+                -0.30683271664402606,
+                1.1263098197536436
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582355,
+            2.2589724335091276e-12,
+            1.1732794757296396
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38773811603125735,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16302705416437646,
+              "on_destination": false,
+              "position": [
+                0.08110480204927438,
+                0.028237132965080382,
+                0.9169729458356236
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3706322915611447,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512323455119676,
+              "on_destination": false,
+              "position": [
+                -0.0059208344139066,
+                -0.30683269954642106,
+                1.1263967654488034
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582366,
+            2.4145987368815915e-12,
+            1.1732794757296399
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38764275411132043,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1628827677753013,
+              "on_destination": false,
+              "position": [
+                0.08110482703902519,
+                0.028236884848130077,
+                0.9171172322246988
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3706319002906318,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512014540458936,
+              "on_destination": false,
+              "position": [
+                -0.005920834543900794,
+                -0.3068326989978012,
+                1.1263998545954108
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582366,
+            2.468372121077962e-12,
+            1.1732794757296399
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38762007487662137,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16284844598030834,
+              "on_destination": false,
+              "position": [
+                0.08110483340193295,
+                0.028236825800663105,
+                0.9171515540196917
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37063188639113775,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003564859618,
+              "on_destination": false,
+              "position": [
+                -0.005920834548047518,
+                -0.3068326989800096,
+                1.126399964351404
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.2084646605658237,
+            2.485868240704142e-12,
+            1.17327947572964
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3876140371062371,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283930821472092,
+              "on_destination": false,
+              "position": [
+                0.0811048349417875,
+                0.028236811864391087,
+                0.9171606917852791
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.370631885897363,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003174902085,
+              "on_destination": false,
+              "position": [
+                -0.005920834548179623,
+                -0.30683269897943244,
+                1.1263999682509793
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20846466056582377,
+            2.4902543899790586e-12,
+            1.1732794757296399
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38761240314322415,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283683528742754,
+              "on_destination": false,
+              "position": [
+                0.08110483530983716,
+                0.028236808600307462,
+                0.9171631647125725
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3706318858798243,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003161047101,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183823,
+                -0.3068326989794136,
+                1.1263999683895292
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.2084646605658236,
+            2.4891830816898836e-12,
+            1.1732794757296399
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3876119599562642,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1628361645424502,
+              "on_destination": false,
+              "position": [
+                0.0811048353966996,
+                0.028236807845519324,
+                0.9171638354575499
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37063188587920026,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160554872,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683944514
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.38691795026214193,
+            1.182191722445668,
+            -0.6015485479222799,
+            -0.08941615510100931,
+            0.11910017096447872,
+            0.007784602057200829,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20764542175262712,
+            0.004833010482672478,
+            1.1687654181598148
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.38370263692117307,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283598255537202,
+              "on_destination": false,
+              "position": [
+                0.0811048354168436,
+                0.02823680767419959,
+                0.917164017444628
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.37366181885645594,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160537375,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946264
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3556909080680545,
+            0.9960100777226304,
+            -0.6964913495964181,
+            -0.08405691927819967,
+            0.14457171098156169,
+            -0.004300359181026503,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.2060506123822533,
+            0.015054247759152954,
+            1.159209582690842
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.37578991849110854,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283593317616396,
+              "on_destination": false,
+              "position": [
+                0.08110483542139085,
+                0.028236807636416384,
+                0.9171640668238361
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.3804465865885203,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3556909080680545,
+            0.9900042182154356,
+            -0.689188057159946,
+            -0.0819956747309652,
+            0.1468191998065984,
+            -0.0002720387682840497,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20419409360283025,
+            0.02695803030163986,
+            1.1484871688761975
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3672975435785138,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283591977782264,
+              "on_destination": false,
+              "position": [
+                0.08110483542236391,
+                0.02823680762854258,
+                0.9171640802221774
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.38886550455811963,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3524038509949926,
+            0.9839983587082408,
+            -0.6818847647234738,
+            -0.0819956747309652,
+            0.1468191998065984,
+            0.0015004222133226108,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.20208893822839896,
+            0.0394699689449123,
+            1.1377968278681836
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.35917085777868424,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283591614236947,
+              "on_destination": false,
+              "position": [
+                0.08110483542253989,
+                0.028236807627168896,
+                0.9171640838576306
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.39816749128834855,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.35897796514111635,
+            0.9839983587082408,
+            -0.6745814722870016,
+            -0.08240792364041209,
+            0.1453208739232406,
+            0.0035951488279486743,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.1997535387127445,
+            0.05219662322916357,
+            1.1273193079062696
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.35159737892357473,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283591515593965,
+              "on_destination": false,
+              "position": [
+                0.08110483542254503,
+                0.0282368076271462,
+                0.9171640848440604
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.40801227505362353,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3524038509949926,
+            0.9779924992010463,
+            -0.6672781798505294,
+            -0.0815834258215183,
+            0.1453208739232406,
+            0.005528742626065036,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.19726530557189792,
+            0.06497816970559087,
+            1.1170525193473344
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.3446668670263785,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.16283591488828553,
+              "on_destination": false,
+              "position": [
+                0.0811048354225157,
+                0.028236807627384612,
+                0.9171640851117145
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.4182623620018111,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.3425426797758072,
+            0.9719866396938515,
+            -0.6453683025411129,
+            -0.0811711769120714,
+            0.1453208739232406,
+            0.008106867690220204,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.19471541880304527,
+            0.07772121733269549,
+            1.107081841854425
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.33851775986421556,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1628359148156613,
+              "on_destination": false,
+              "position": [
+                0.08110483542248019,
+                0.02823680762766692,
+                0.9171640851843388
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.42883365027475356,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        },
+        {
+          "action": [
+            0.34089915123927617,
+            0.9659807801866567,
+            -0.6344133638864047,
+            -0.0815834258215183,
+            0.1430733850982039,
+            0.008912531772768711,
+            1.0
+          ],
+          "done": false,
+          "eef_position": [
+            -0.1920758316616443,
+            0.09037782545671166,
+            1.0974306944027519
+          ],
+          "objects": {
+            "akita_black_bowl_1": {
+              "eef_distance": 0.333144463194724,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.1628359147959556,
+              "on_destination": false,
+              "position": [
+                0.08110483542244377,
+                0.028236807627954254,
+                0.9171640852040445
+              ]
+            },
+            "akita_black_bowl_2": {
+              "eef_distance": 0.4396238193145935,
+              "grasp_proxy": false,
+              "gripper_contact": false,
+              "height_change": -0.10512003160536798,
+              "on_destination": false,
+              "position": [
+                -0.005920834548183952,
+                -0.3068326989794132,
+                1.1263999683946322
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "initial_state_sha256": "3ea20ddec37fcd38a8e69c0d1c94ad89c0aaab28651a75feab0c979bfd8c43a0",
+  "limitations": [
+    "Random miniature model and heads",
+    "Procedural initial state",
+    "OpenCV resize surrogate",
+    "No real S2 generation or official policy evaluation"
+  ],
+  "parity": {
+    "first_block": true,
+    "first_observation": true,
+    "trace": true
+  },
+  "protocol_sha256": "0b06ff245c38e3900092682c42b329ccd79577a891dcd59a70a12415eff503aa",
+  "scope": "procedural_cpu_integration_only",
+  "seconds": 33.6708991,
+  "source_sha256": {
+    "experiments/robot/libero/libero_utils.py": "489c16dc8220845b2936ddb81aafd7469061d2009b0edddb2f85703bc51a204f",
+    "experiments/robot/libero/run_libero_eval.py": "701a20b6ca2942aa36e0e7d567b25647268b936a23af79c5893534f10bec7802",
+    "experiments/robot/openvla_utils.py": "eed754d7c5f9821aae2fe0531dbe01df8c11df0d5c79b4aeeb9bb4452124bdf5",
+    "experiments/robot/robot_utils.py": "93541b01edd4de49fcc9a1d9249e11fea008b9502fd755096503aaec93773da0",
+    "prismatic/extern/hf/configuration_prismatic.py": "68cc5ae34f1b46af3168d8d479cb81bb776965653453fd904aa8eefb6c8f9f68",
+    "prismatic/extern/hf/modeling_prismatic.py": "b5431a074c0025a12e46dc954a5e18d1d73477babb5ae42e3a12ab4b907f33a6",
+    "prismatic/models/action_heads.py": "8e42df65d6407d64d47457286d9be05466d25d8a0f094aa9dfb90de84a9aa7cc",
+    "prismatic/models/projectors.py": "3ac1ef82215b30792bdaf9c980cf8b93046dec1b220597cfc0f536bfe5ebdf42",
+    "prismatic/training/train_utils.py": "6ecc95436fde63ce023e2ba7151826d96a915b5d5c2ec5698750022580b0e7b3",
+    "prismatic/vla/constants.py": "5b53c3a07cf1ed27bf94a88da9929e82818792d6fdc32343d133afea1a0acf3d"
+  },
+  "status": "pass"
+}
