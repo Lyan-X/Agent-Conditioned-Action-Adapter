@@ -1,0 +1,38 @@
+{
+  "control_steps": 16,
+  "dtype": "bfloat16",
+  "failed_run": "research/goal03_language/runs/g03_20261219_111912_native_loop_parity_017.jsonl",
+  "failed_run_sha256": "8d01d8cb6466532ba06edccda8e2963759b9b1134c81e4854af51b391bec03f0",
+  "initial_state_sha256": "069a2f0400893ea4e89cb7ad7fb6128c0fa58fe517c6fc74da0a2643aa7a412a",
+  "model_seed": 314159,
+  "orders": [
+    [
+      "B0",
+      "B1"
+    ],
+    [
+      "B1",
+      "B0"
+    ]
+  ],
+  "pretrained_model": false,
+  "scope": "post_failure_tiny_cpu_instrumentation",
+  "seed_base": 3300800,
+  "source_sha256_lf": {
+    "src/acaa_goal03/oft_component_audit.py": "37e9f8ae0d16a4d6b1d9e8084d1e81cf2888f76a786ac2e7bf0cc1324be63859",
+    "src/acaa_goal03/oft_loop_integration.py": "e0d8dc5add4198b5c70ebbdf61f56ddd29013580c649ff21139a2335924f6788",
+    "src/acaa_goal03/oft_native_loop_instrument.py": "cb630794ee7bcfa3ce9dde4e73d00a6cc18358d5920ebde6de86a87b63d68f8d",
+    "src/acaa_goal03/oft_native_loop_parity.py": "dee0a7c232298bff91aba1b1094ad02eb4ccce2f95f68f7a85492876c5d485b3",
+    "src/acaa_goal03/oft_preprocess.py": "5b4a9eccce06bfe64ce2cb4a98daeac449290a5596e0cfa06d75ad4533973b74",
+    "src/acaa_goal03/oft_synthetic_integration.py": "cb58b3d34fbde510849ddccf3a243cea09ee210fa47635713aeb3f4da17ccc59",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed"
+  },
+  "tasks": [
+    {
+      "bddl_sha256_lf": "5e19880ebc844f86b89f63b172aab0b7a89f85b6e6955891f544f0ea7d0795d5",
+      "instruction": "pick up the black bowl from table center and place it on the plate",
+      "task_id": 2
+    }
+  ],
+  "wait_steps": 10
+}

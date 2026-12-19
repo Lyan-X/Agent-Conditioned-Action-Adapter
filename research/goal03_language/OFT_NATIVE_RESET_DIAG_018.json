@@ -1,0 +1,684 @@
+{
+  "groups": [
+    {
+      "mode": "fresh_hard",
+      "same_components": true,
+      "same_observation": true
+    },
+    {
+      "mode": "same_hard",
+      "same_components": true,
+      "same_observation": true
+    },
+    {
+      "mode": "same_soft",
+      "same_components": true,
+      "same_observation": true
+    }
+  ],
+  "initial_state_sha256": "069a2f0400893ea4e89cb7ad7fb6128c0fa58fe517c6fc74da0a2643aa7a412a",
+  "model_loaded": false,
+  "official_initial_states_opened": false,
+  "original_observations": {
+    "B0": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+    "B1": "83054dfff068b3c54d6f94c505614e293d3fcbfcd70b98c0414a609d9fc4e07f"
+  },
+  "protocol_sha256": "f5c810a99fc80e444e669d1f894e861324aa1a4178f320a0bd2c22f3703e192f",
+  "records": [
+    {
+      "component_sha256": {
+        "body_pos": "f8823518e6b879ad9c38a15289c828e0a2d8ba37e822dfc269b0261c2b662683",
+        "body_quat": "b31fd2b5a0ad842df23e25db91b7bb895c2a99a24d9f70216afa90eaa9c6e45f",
+        "cam_pos": "0fc2f0213024478b58d9861e5ff55460d205c461569ca9965d12a05f9cb624d5",
+        "cam_quat": "4f6507bdf4f8573e35c7d3789409cf8115c726d3c693fa363543684a3e4df274",
+        "full_image": "26ed17749f4b680bff22a1b193c54235838338cb9c53a8983a4ca35be4c961a3",
+        "sim_state": "5153aa14875fc6caa5eabe4e44b1bc25b97d7b9ff89eefd965d8080fbe6eb359",
+        "site_pos": "9c1222b009c99974c5d01baa225a623d21f22623fe8bef710685f85a572f0c3b",
+        "state": "6f9d53b85c63b74781222856f3b497f84faefac05112fdd7c2d3291c43155e58",
+        "wrist_image": "2d33b99262e4821d56dbd7a2c496a0bd2364af82619b299db0022ba9ceb4fac3"
+      },
+      "differences_from_first": {
+        "body_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "body_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "full_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "sim_state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "site_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "wrist_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        }
+      },
+      "mode": "fresh_hard",
+      "observation_sha256": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+      "repeat": 0
+    },
+    {
+      "component_sha256": {
+        "body_pos": "f8823518e6b879ad9c38a15289c828e0a2d8ba37e822dfc269b0261c2b662683",
+        "body_quat": "b31fd2b5a0ad842df23e25db91b7bb895c2a99a24d9f70216afa90eaa9c6e45f",
+        "cam_pos": "0fc2f0213024478b58d9861e5ff55460d205c461569ca9965d12a05f9cb624d5",
+        "cam_quat": "4f6507bdf4f8573e35c7d3789409cf8115c726d3c693fa363543684a3e4df274",
+        "full_image": "26ed17749f4b680bff22a1b193c54235838338cb9c53a8983a4ca35be4c961a3",
+        "sim_state": "5153aa14875fc6caa5eabe4e44b1bc25b97d7b9ff89eefd965d8080fbe6eb359",
+        "site_pos": "9c1222b009c99974c5d01baa225a623d21f22623fe8bef710685f85a572f0c3b",
+        "state": "6f9d53b85c63b74781222856f3b497f84faefac05112fdd7c2d3291c43155e58",
+        "wrist_image": "2d33b99262e4821d56dbd7a2c496a0bd2364af82619b299db0022ba9ceb4fac3"
+      },
+      "differences_from_first": {
+        "body_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "body_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "full_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "sim_state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "site_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "wrist_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        }
+      },
+      "mode": "fresh_hard",
+      "observation_sha256": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+      "repeat": 1
+    },
+    {
+      "component_sha256": {
+        "body_pos": "f8823518e6b879ad9c38a15289c828e0a2d8ba37e822dfc269b0261c2b662683",
+        "body_quat": "b31fd2b5a0ad842df23e25db91b7bb895c2a99a24d9f70216afa90eaa9c6e45f",
+        "cam_pos": "0fc2f0213024478b58d9861e5ff55460d205c461569ca9965d12a05f9cb624d5",
+        "cam_quat": "4f6507bdf4f8573e35c7d3789409cf8115c726d3c693fa363543684a3e4df274",
+        "full_image": "26ed17749f4b680bff22a1b193c54235838338cb9c53a8983a4ca35be4c961a3",
+        "sim_state": "5153aa14875fc6caa5eabe4e44b1bc25b97d7b9ff89eefd965d8080fbe6eb359",
+        "site_pos": "9c1222b009c99974c5d01baa225a623d21f22623fe8bef710685f85a572f0c3b",
+        "state": "6f9d53b85c63b74781222856f3b497f84faefac05112fdd7c2d3291c43155e58",
+        "wrist_image": "2d33b99262e4821d56dbd7a2c496a0bd2364af82619b299db0022ba9ceb4fac3"
+      },
+      "differences_from_first": {
+        "body_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "body_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "full_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "sim_state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "site_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "wrist_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        }
+      },
+      "mode": "fresh_hard",
+      "observation_sha256": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+      "repeat": 2
+    },
+    {
+      "component_sha256": {
+        "body_pos": "f8823518e6b879ad9c38a15289c828e0a2d8ba37e822dfc269b0261c2b662683",
+        "body_quat": "b31fd2b5a0ad842df23e25db91b7bb895c2a99a24d9f70216afa90eaa9c6e45f",
+        "cam_pos": "0fc2f0213024478b58d9861e5ff55460d205c461569ca9965d12a05f9cb624d5",
+        "cam_quat": "4f6507bdf4f8573e35c7d3789409cf8115c726d3c693fa363543684a3e4df274",
+        "full_image": "26ed17749f4b680bff22a1b193c54235838338cb9c53a8983a4ca35be4c961a3",
+        "sim_state": "5153aa14875fc6caa5eabe4e44b1bc25b97d7b9ff89eefd965d8080fbe6eb359",
+        "site_pos": "9c1222b009c99974c5d01baa225a623d21f22623fe8bef710685f85a572f0c3b",
+        "state": "6f9d53b85c63b74781222856f3b497f84faefac05112fdd7c2d3291c43155e58",
+        "wrist_image": "2d33b99262e4821d56dbd7a2c496a0bd2364af82619b299db0022ba9ceb4fac3"
+      },
+      "differences_from_first": {
+        "body_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "body_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "full_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "sim_state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "site_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "wrist_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        }
+      },
+      "mode": "same_hard",
+      "observation_sha256": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+      "repeat": 0
+    },
+    {
+      "component_sha256": {
+        "body_pos": "f8823518e6b879ad9c38a15289c828e0a2d8ba37e822dfc269b0261c2b662683",
+        "body_quat": "b31fd2b5a0ad842df23e25db91b7bb895c2a99a24d9f70216afa90eaa9c6e45f",
+        "cam_pos": "0fc2f0213024478b58d9861e5ff55460d205c461569ca9965d12a05f9cb624d5",
+        "cam_quat": "4f6507bdf4f8573e35c7d3789409cf8115c726d3c693fa363543684a3e4df274",
+        "full_image": "26ed17749f4b680bff22a1b193c54235838338cb9c53a8983a4ca35be4c961a3",
+        "sim_state": "5153aa14875fc6caa5eabe4e44b1bc25b97d7b9ff89eefd965d8080fbe6eb359",
+        "site_pos": "9c1222b009c99974c5d01baa225a623d21f22623fe8bef710685f85a572f0c3b",
+        "state": "6f9d53b85c63b74781222856f3b497f84faefac05112fdd7c2d3291c43155e58",
+        "wrist_image": "2d33b99262e4821d56dbd7a2c496a0bd2364af82619b299db0022ba9ceb4fac3"
+      },
+      "differences_from_first": {
+        "body_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "body_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "full_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "sim_state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "site_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "wrist_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        }
+      },
+      "mode": "same_hard",
+      "observation_sha256": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+      "repeat": 1
+    },
+    {
+      "component_sha256": {
+        "body_pos": "f8823518e6b879ad9c38a15289c828e0a2d8ba37e822dfc269b0261c2b662683",
+        "body_quat": "b31fd2b5a0ad842df23e25db91b7bb895c2a99a24d9f70216afa90eaa9c6e45f",
+        "cam_pos": "0fc2f0213024478b58d9861e5ff55460d205c461569ca9965d12a05f9cb624d5",
+        "cam_quat": "4f6507bdf4f8573e35c7d3789409cf8115c726d3c693fa363543684a3e4df274",
+        "full_image": "26ed17749f4b680bff22a1b193c54235838338cb9c53a8983a4ca35be4c961a3",
+        "sim_state": "5153aa14875fc6caa5eabe4e44b1bc25b97d7b9ff89eefd965d8080fbe6eb359",
+        "site_pos": "9c1222b009c99974c5d01baa225a623d21f22623fe8bef710685f85a572f0c3b",
+        "state": "6f9d53b85c63b74781222856f3b497f84faefac05112fdd7c2d3291c43155e58",
+        "wrist_image": "2d33b99262e4821d56dbd7a2c496a0bd2364af82619b299db0022ba9ceb4fac3"
+      },
+      "differences_from_first": {
+        "body_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "body_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "full_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "sim_state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "site_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "wrist_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        }
+      },
+      "mode": "same_hard",
+      "observation_sha256": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+      "repeat": 2
+    },
+    {
+      "component_sha256": {
+        "body_pos": "f8823518e6b879ad9c38a15289c828e0a2d8ba37e822dfc269b0261c2b662683",
+        "body_quat": "b31fd2b5a0ad842df23e25db91b7bb895c2a99a24d9f70216afa90eaa9c6e45f",
+        "cam_pos": "0fc2f0213024478b58d9861e5ff55460d205c461569ca9965d12a05f9cb624d5",
+        "cam_quat": "4f6507bdf4f8573e35c7d3789409cf8115c726d3c693fa363543684a3e4df274",
+        "full_image": "26ed17749f4b680bff22a1b193c54235838338cb9c53a8983a4ca35be4c961a3",
+        "sim_state": "5153aa14875fc6caa5eabe4e44b1bc25b97d7b9ff89eefd965d8080fbe6eb359",
+        "site_pos": "9c1222b009c99974c5d01baa225a623d21f22623fe8bef710685f85a572f0c3b",
+        "state": "6f9d53b85c63b74781222856f3b497f84faefac05112fdd7c2d3291c43155e58",
+        "wrist_image": "2d33b99262e4821d56dbd7a2c496a0bd2364af82619b299db0022ba9ceb4fac3"
+      },
+      "differences_from_first": {
+        "body_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "body_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "full_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "sim_state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "site_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "wrist_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        }
+      },
+      "mode": "same_soft",
+      "observation_sha256": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+      "repeat": 0
+    },
+    {
+      "component_sha256": {
+        "body_pos": "f8823518e6b879ad9c38a15289c828e0a2d8ba37e822dfc269b0261c2b662683",
+        "body_quat": "b31fd2b5a0ad842df23e25db91b7bb895c2a99a24d9f70216afa90eaa9c6e45f",
+        "cam_pos": "0fc2f0213024478b58d9861e5ff55460d205c461569ca9965d12a05f9cb624d5",
+        "cam_quat": "4f6507bdf4f8573e35c7d3789409cf8115c726d3c693fa363543684a3e4df274",
+        "full_image": "26ed17749f4b680bff22a1b193c54235838338cb9c53a8983a4ca35be4c961a3",
+        "sim_state": "5153aa14875fc6caa5eabe4e44b1bc25b97d7b9ff89eefd965d8080fbe6eb359",
+        "site_pos": "9c1222b009c99974c5d01baa225a623d21f22623fe8bef710685f85a572f0c3b",
+        "state": "6f9d53b85c63b74781222856f3b497f84faefac05112fdd7c2d3291c43155e58",
+        "wrist_image": "2d33b99262e4821d56dbd7a2c496a0bd2364af82619b299db0022ba9ceb4fac3"
+      },
+      "differences_from_first": {
+        "body_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "body_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "full_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "sim_state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "site_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "wrist_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        }
+      },
+      "mode": "same_soft",
+      "observation_sha256": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+      "repeat": 1
+    },
+    {
+      "component_sha256": {
+        "body_pos": "f8823518e6b879ad9c38a15289c828e0a2d8ba37e822dfc269b0261c2b662683",
+        "body_quat": "b31fd2b5a0ad842df23e25db91b7bb895c2a99a24d9f70216afa90eaa9c6e45f",
+        "cam_pos": "0fc2f0213024478b58d9861e5ff55460d205c461569ca9965d12a05f9cb624d5",
+        "cam_quat": "4f6507bdf4f8573e35c7d3789409cf8115c726d3c693fa363543684a3e4df274",
+        "full_image": "26ed17749f4b680bff22a1b193c54235838338cb9c53a8983a4ca35be4c961a3",
+        "sim_state": "5153aa14875fc6caa5eabe4e44b1bc25b97d7b9ff89eefd965d8080fbe6eb359",
+        "site_pos": "9c1222b009c99974c5d01baa225a623d21f22623fe8bef710685f85a572f0c3b",
+        "state": "6f9d53b85c63b74781222856f3b497f84faefac05112fdd7c2d3291c43155e58",
+        "wrist_image": "2d33b99262e4821d56dbd7a2c496a0bd2364af82619b299db0022ba9ceb4fac3"
+      },
+      "differences_from_first": {
+        "body_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "body_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "cam_quat": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "full_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "sim_state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "site_pos": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "state": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        },
+        "wrist_image": {
+          "different_elements": 0,
+          "equal": true,
+          "max_absolute_difference": 0.0,
+          "shape_match": true
+        }
+      },
+      "mode": "same_soft",
+      "observation_sha256": "77c3c3662dcbabdcf5de2dc81e4a6c8a58c1e69d622c6b77c95bb449efaa7f05",
+      "repeat": 2
+    }
+  ],
+  "run_sha256": "8d01d8cb6466532ba06edccda8e2963759b9b1134c81e4854af51b391bec03f0",
+  "scope": "post_failure_reset_diagnostic",
+  "seconds": 56.503973,
+  "source_sha256": {
+    "experiments/robot/libero/libero_utils.py": "489c16dc8220845b2936ddb81aafd7469061d2009b0edddb2f85703bc51a204f",
+    "experiments/robot/libero/run_libero_eval.py": "701a20b6ca2942aa36e0e7d567b25647268b936a23af79c5893534f10bec7802"
+  }
+}
