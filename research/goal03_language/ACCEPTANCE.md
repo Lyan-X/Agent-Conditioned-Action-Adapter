@@ -121,3 +121,7 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 full regression recovery
 
 After disk space recovered, the unfiltered local suite ran 247 tests with one skip and no failures or errors. See [full regression](FULL_REGRESSION_022.json). The earlier disk-exhaustion failure remains recorded. Native S1 evaluation is still unrun.
+
+## 2026-12-19 新数值符号压力测试
+
+[压力测试](CONSTRAINT_STRESS_REPORT.md)在 16 个预登记开发样例上完成真实 Fast-RUA 调用和一次额外校对。C7 的词面联合通过率为 8/8 → 8/8，C8 为 0/8 → 7/8。C8 校对输出的数值顺序均匹配，但均缺少显式轴标签，一例缺单位。额外模型时间为 31.81 秒。任务措辞、目标组合和数值同时变化，无法独立归因。所有机器人闭环结果仍未运行。总体结论保持 PARTIAL / BLOCKED。

@@ -1,0 +1,621 @@
+{
+  "cases": [
+    {
+      "key": [
+        "C7",
+        91001,
+        0
+      ],
+      "original": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C7",
+        91001,
+        1
+      ],
+      "original": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C7",
+        91002,
+        0
+      ],
+      "original": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C7",
+        91002,
+        1
+      ],
+      "original": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C7",
+        91003,
+        0
+      ],
+      "original": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C7",
+        91003,
+        1
+      ],
+      "original": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C7",
+        91004,
+        0
+      ],
+      "original": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C7",
+        91004,
+        1
+      ],
+      "original": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "completed",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C8",
+        91001,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "numeric_order_matches": false,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "submitted",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C8",
+        91001,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "numeric_order_matches": false,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "submitted",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C8",
+        91002,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "numeric_order_matches": false,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "submitted",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C8",
+        91002,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "numeric_order_matches": false,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "submitted",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C8",
+        91003,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "numeric_order_matches": false,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "submitted",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C8",
+        91003,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "numeric_order_matches": false,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "submitted",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C8",
+        91004,
+        0
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "numeric_order_matches": false,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "numeric_order_matches": true,
+        "status": "submitted",
+        "target_mention": true
+      }
+    },
+    {
+      "key": [
+        "C8",
+        91004,
+        1
+      ],
+      "original": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "numeric_order_matches": false,
+        "status": "completed",
+        "target_mention": true
+      },
+      "review": {
+        "all_numbers_present": true,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "explicit_xy_axis_labels": false,
+        "joint_lexical": true,
+        "meter_unit_present": true,
+        "numeric_order_matches": true,
+        "status": "submitted",
+        "target_mention": true
+      }
+    }
+  ],
+  "limitations": [
+    "No physical scenes or S1 rollouts",
+    "Axis labels and numeric order are lexical checks",
+    "Novel numeric values share the original task templates"
+  ],
+  "model_seconds": {
+    "original": 51.17194965737872,
+    "review": 31.80525582190603
+  },
+  "protocol_sha256": "f7265afeda860a9b2ba91cf7bec8b8e0601fe159b71a62540392e3f6b6bb82bb",
+  "run_sha256": "77e122553c594456ca9b8399ea0785eeab27b7b2a03ad3ee013254eaf4409a43",
+  "scope": "Development-only symbolic stress; review screen inherits original tool trace",
+  "session_end": true,
+  "summary": {
+    "C7": {
+      "all_numbers_present": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      },
+      "destination_mention": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      },
+      "explicit_xy_axis_labels": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 0,
+        "wins": 0
+      },
+      "joint_lexical": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      },
+      "meter_unit_present": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      },
+      "numeric_order_matches": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      },
+      "observed": 8,
+      "planned": 8,
+      "target_mention": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      }
+    },
+    "C8": {
+      "all_numbers_present": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 8,
+        "wins": 8
+      },
+      "destination_mention": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      },
+      "explicit_xy_axis_labels": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 0,
+        "wins": 0
+      },
+      "joint_lexical": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 7,
+        "wins": 7
+      },
+      "meter_unit_present": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 7,
+        "wins": 7
+      },
+      "numeric_order_matches": {
+        "losses": 0,
+        "original": 0,
+        "paired": 8,
+        "review": 8,
+        "wins": 8
+      },
+      "observed": 8,
+      "planned": 8,
+      "target_mention": {
+        "losses": 0,
+        "original": 8,
+        "paired": 8,
+        "review": 8,
+        "wins": 0
+      }
+    }
+  }
+}

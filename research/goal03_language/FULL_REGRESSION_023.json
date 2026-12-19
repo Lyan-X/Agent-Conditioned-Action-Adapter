@@ -1,0 +1,11 @@
+{
+  "date_utc": "2026-12-19T06:17:35.276530+00:00",
+  "disk_free_before_bytes": 3350528,
+  "errors": 0,
+  "failures": 0,
+  "log_sha256": "8be1176d002401eec30f766f4aa8c6b81ef5d372322af3a2ae1f71c7dcf32e0d",
+  "scope": "Full local unit regression after symbolic stress test",
+  "skipped": 1,
+  "status": "pass",
+  "tests": 249
+}
