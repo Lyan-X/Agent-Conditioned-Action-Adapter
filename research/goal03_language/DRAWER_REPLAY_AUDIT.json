@@ -1,0 +1,262 @@
+{
+  "records": [
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.01693211172495885,
+      "handle_matches": false,
+      "layout": 0,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 6.106226635438361e-16,
+      "handle_matches": true,
+      "layout": 0,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.01693211172495885,
+      "handle_matches": false,
+      "layout": 0,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 6.106226635438361e-16,
+      "handle_matches": true,
+      "layout": 0,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010922131347791667,
+      "handle_matches": false,
+      "layout": 1,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 2.220446049250313e-16,
+      "handle_matches": true,
+      "layout": 1,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010922131347791667,
+      "handle_matches": false,
+      "layout": 1,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 2.220446049250313e-16,
+      "handle_matches": true,
+      "layout": 1,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288418,
+      "handle_matches": false,
+      "layout": 2,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 2,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288418,
+      "handle_matches": false,
+      "layout": 2,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 2,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288423,
+      "handle_matches": false,
+      "layout": 3,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 3,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288423,
+      "handle_matches": false,
+      "layout": 3,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 3,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288423,
+      "handle_matches": false,
+      "layout": 4,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 4,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288423,
+      "handle_matches": false,
+      "layout": 4,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 4,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288414,
+      "handle_matches": false,
+      "layout": 5,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 5,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288414,
+      "handle_matches": false,
+      "layout": 5,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 5,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288418,
+      "handle_matches": false,
+      "layout": 6,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 6,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288418,
+      "handle_matches": false,
+      "layout": 6,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 6,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288435,
+      "handle_matches": false,
+      "layout": 7,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 7,
+      "state_matches": true,
+      "variant": 0
+    },
+    {
+      "extra_reset": true,
+      "handle_distance_m": 0.010888108170288435,
+      "handle_matches": false,
+      "layout": 7,
+      "state_matches": true,
+      "variant": 1
+    },
+    {
+      "extra_reset": false,
+      "handle_distance_m": 0.0,
+      "handle_matches": true,
+      "layout": 7,
+      "state_matches": true,
+      "variant": 1
+    }
+  ],
+  "scope": "initialization diagnostic only, no control episodes",
+  "source_sha256": "37fc3ea12fee3e82f3cb9eb793faacee29df6ec755a441cf7a80923d7fe080a3"
+}

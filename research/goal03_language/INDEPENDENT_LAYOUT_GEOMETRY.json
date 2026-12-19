@@ -1,0 +1,36 @@
+{
+  "new_sha256": "e703709415e009e9fee44a486dad23db9844aa1dad7ebc42184222993892b700",
+  "prior_sha256": "ffd84f15bd650d0120c8dd9963f20a58d266f734cf01cff94e9852647484f2d6",
+  "proxies": {
+    "drawer": "first recorded hover target, fixed offset from handle",
+    "pick": "first recorded object position",
+    "push": "initial plate position"
+  },
+  "scope": "post hoc geometric proxies, not independent tasks or learned performance",
+  "skills": {
+    "drawer": {
+      "distinct_at_1e_5_m": 1,
+      "maximum_separation_m": 4.1960432938242916e-23,
+      "minimum_separation_m": 2.353506557298092e-24,
+      "nearest_prior_max_m": 1.0133366400558062e-23,
+      "nearest_prior_min_m": 5.101216375265986e-25,
+      "samples": 8
+    },
+    "pick": {
+      "distinct_at_1e_5_m": 8,
+      "maximum_separation_m": 0.03197162743660667,
+      "minimum_separation_m": 0.0021909788163339194,
+      "nearest_prior_max_m": 0.016759435809110417,
+      "nearest_prior_min_m": 0.003370640302905778,
+      "samples": 8
+    },
+    "push": {
+      "distinct_at_1e_5_m": 8,
+      "maximum_separation_m": 0.034298317814257816,
+      "minimum_separation_m": 0.0068874993094720505,
+      "nearest_prior_max_m": 0.015036810308400197,
+      "nearest_prior_min_m": 0.0011346863529078195,
+      "samples": 8
+    }
+  }
+}

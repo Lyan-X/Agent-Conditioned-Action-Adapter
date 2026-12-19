@@ -1,0 +1,51 @@
+{
+  "observed_utc": "2026-12-19T00:22:00.771902+00:00",
+  "project_bytes": [
+    18303338418,
+    1964042888
+  ],
+  "filesystem_free_bytes": 33583104,
+  "gpus": [
+    {
+      "index": 0,
+      "uuid_sha256": "c93c1c62fed0ed48bfc1e428690f86e814c11542706a46c1d38287ccdc308e32",
+      "used_mib": 16,
+      "total_mib": 24564,
+      "utilization": 0,
+      "compute_process_count": 0
+    },
+    {
+      "index": 1,
+      "uuid_sha256": "89a44c4d0cab8a31f824894aabfd872b40d20dfbc573a1c0c65bf78925f06c7f",
+      "used_mib": 16,
+      "total_mib": 24564,
+      "utilization": 0,
+      "compute_process_count": 0
+    },
+    {
+      "index": 2,
+      "uuid_sha256": "8dd64e56d622d4fb99c3c243a83addfd4c5669ff6babfc289c9e9b05e6163918",
+      "used_mib": 18,
+      "total_mib": 24564,
+      "utilization": 0,
+      "compute_process_count": 0
+    },
+    {
+      "index": 3,
+      "uuid_sha256": "acea51a0f61c4106a70ab0b3faf11574523bd4605be4209da205dd7dd254af4b",
+      "used_mib": 16,
+      "total_mib": 24564,
+      "utilization": 0,
+      "compute_process_count": 0
+    }
+  ],
+  "selected_gpu_postflight": {
+    "index": 0,
+    "uuid_sha256": "c93c1c62fed0ed48bfc1e428690f86e814c11542706a46c1d38287ccdc308e32",
+    "used_mib": 16,
+    "total_mib": 24564,
+    "utilization": 0,
+    "compute_process_count": 0
+  },
+  "selected_gpu_idle": true
+}

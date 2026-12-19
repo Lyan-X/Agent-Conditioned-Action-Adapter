@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "ssh_exit": 0,
+  "stdout_sha256": "04018c36f276e4c773b5dc6c6eb33adf4441b609925744ef86e564a736235a46",
+  "stdout_bytes": 77891,
+  "wall_seconds": 197.2649553,
+  "observed_utc": "2026-12-19T00:19:39.135542+00:00"
+}

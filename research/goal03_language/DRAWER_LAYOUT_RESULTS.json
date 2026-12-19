@@ -1,0 +1,110 @@
+{
+  "formal_holdout_verified": false,
+  "geometry_gate": true,
+  "minimum_baseline_distance_m": 0.03,
+  "minimum_separation_m": 0.03,
+  "per_layout": {
+    "0": {
+      "episodes": 2,
+      "geometry_status": "valid",
+      "offset_m": [
+        -0.09,
+        0
+      ],
+      "successes": 0,
+      "termination": {
+        "ValueError": 2
+      }
+    },
+    "1": {
+      "episodes": 2,
+      "geometry_status": "valid",
+      "offset_m": [
+        -0.06,
+        0
+      ],
+      "successes": 0,
+      "termination": {
+        "ValueError": 2
+      }
+    },
+    "2": {
+      "episodes": 2,
+      "geometry_status": "valid",
+      "offset_m": [
+        -0.03,
+        0
+      ],
+      "successes": 0,
+      "termination": {
+        "ValueError": 2
+      }
+    },
+    "3": {
+      "episodes": 2,
+      "geometry_status": "valid",
+      "offset_m": [
+        0.03,
+        0
+      ],
+      "successes": 0,
+      "termination": {
+        "ValueError": 2
+      }
+    },
+    "4": {
+      "episodes": 2,
+      "geometry_status": "valid",
+      "offset_m": [
+        0.06,
+        0
+      ],
+      "successes": 0,
+      "termination": {
+        "ValueError": 2
+      }
+    },
+    "5": {
+      "episodes": 2,
+      "geometry_status": "valid",
+      "offset_m": [
+        0.09,
+        0
+      ],
+      "successes": 0,
+      "termination": {
+        "ValueError": 2
+      }
+    },
+    "6": {
+      "episodes": 2,
+      "geometry_status": "valid",
+      "offset_m": [
+        0,
+        -0.035
+      ],
+      "successes": 0,
+      "termination": {
+        "ValueError": 2
+      }
+    },
+    "7": {
+      "episodes": 2,
+      "geometry_status": "valid",
+      "offset_m": [
+        0,
+        0.035
+      ],
+      "successes": 0,
+      "termination": {
+        "ValueError": 2
+      }
+    }
+  },
+  "protocol_sha256": "07a4f1462b0e9d80e0e3eecac629da9ee0a74a34b5ffe46c9a27d90a35dff30d",
+  "raw_sha256": "37fc3ea12fee3e82f3cb9eb793faacee29df6ec755a441cf7a80923d7fe080a3",
+  "scope": "privileged drawer control on translated procedural layouts",
+  "successful_episodes": 0,
+  "successful_pairs": 0,
+  "total_episodes": 16
+}

@@ -1,0 +1,53 @@
+{
+  "arms": {
+    "G": {
+      "clean_trace": 16,
+      "complete_and_clean": 16,
+      "destination_pairs_complete": 8,
+      "destination_pairs_total": 8,
+      "four_cell_frames_complete": 4,
+      "frames_total": 4,
+      "model_seconds": 87.29477536363993,
+      "semantic": {
+        "P": 16
+      },
+      "status": {
+        "completed": 16
+      },
+      "target_pairs_complete": 8,
+      "target_pairs_total": 8,
+      "tool_seconds": 0.00033962307497859,
+      "total": 16
+    },
+    "G+": {
+      "clean_trace": 16,
+      "complete_and_clean": 16,
+      "destination_pairs_complete": 8,
+      "destination_pairs_total": 8,
+      "four_cell_frames_complete": 4,
+      "frames_total": 4,
+      "model_seconds": 87.38368119089864,
+      "semantic": {
+        "P": 16
+      },
+      "status": {
+        "completed": 16
+      },
+      "target_pairs_complete": 8,
+      "target_pairs_total": 8,
+      "tool_seconds": 0.00035342935007065535,
+      "total": 16
+    }
+  },
+  "load_seconds": 5.655603443970904,
+  "paired_completeness_transitions": {
+    "G_false_Gplus_false": 0,
+    "G_false_Gplus_true": 0,
+    "G_true_Gplus_false": 0,
+    "G_true_Gplus_true": 16
+  },
+  "protocol_sha256": "41f9c9b2de935b3fd9bccbce1816b12a0f0f7fe70fd386ac83ffdabfad4698a2",
+  "raw_sha256": "04018c36f276e4c773b5dc6c6eb33adf4441b609925744ef86e564a736235a46",
+  "review_sha256": "7b7ecee10f8281add4959353689de94d119ffd14c572e2024ead88fd410b6a22",
+  "scope": "fixed-frame S2 language only"
+}

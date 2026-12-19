@@ -1,0 +1,136 @@
+{
+  "cells": {
+    "3300461:0:0:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300461:0:0:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300461:0:1:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300461:0:1:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300461:1:0:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300461:1:0:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300461:1:1:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300461:1:1:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300462:0:0:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300462:0:0:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300462:0:1:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300462:0:1:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300462:1:0:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300462:1:0:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300462:1:1:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300462:1:1:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300463:0:0:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300463:0:0:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300463:0:1:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300463:0:1:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300463:1:0:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300463:1:0:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300463:1:1:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300463:1:1:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300464:0:0:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300464:0:0:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300464:0:1:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300464:0:1:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300464:1:0:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300464:1:0:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300464:1:1:G": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    },
+    "3300464:1:1:G+": {
+      "label": "P",
+      "reason": "Correct bowl location and destination; no added constraint."
+    }
+  },
+  "protocol_sha256": "41f9c9b2de935b3fd9bccbce1816b12a0f0f7fe70fd386ac83ffdabfad4698a2",
+  "raw_sha256": "04018c36f276e4c773b5dc6c6eb33adf4441b609925744ef86e564a736235a46",
+  "reviewed_utc": "2026-12-19T00:21:07.723994+00:00",
+  "reviewer": "Assistant review of all 32 final texts against the frozen rubric"
+}

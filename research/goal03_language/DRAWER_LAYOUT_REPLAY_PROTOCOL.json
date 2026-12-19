@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-19T00:48:36.435491+00:00",
+  "seed": 7711001,
+  "source_sha256_lf": {
+    "src/acaa_goal03/drawer_layout_replay.py": "58ecad02ce5e00b20b99d3360fdd42ad040e7ecc9fbcac5cb127652940a46e0a",
+    "src/acaa_goal03/drawer_layouts.py": "1173dd2289338c948e70a376545751618f6c685f534144004864fe8d8d327f4f",
+    "src/acaa_goal03/physics_cross_skill_v4.py": "aab83e7d80b18cefa035ac8c32c66ac801dd5638b3fc3e0d5a07a78f560c5250",
+    "src/acaa_goal03/physics_skill_probe.py": "075f81f5ca5db45e4fbc7259a0a30c92494ac2b75ef9abd8c7bf7f41a9c76bca",
+    "research/goal03_language/DRAWER_LAYOUT_PROTOCOL.json": "aa109d17c1486cd50c417be7629b1aac2545e6de95bdf4d3b1b938ad7cf41864"
+  },
+  "audit_sha256": "278ae132048278a8c5bef7f8f1e776a437719429bed737893dcff8048bcbe5a5",
+  "original_raw_sha256": "37fc3ea12fee3e82f3cb9eb793faacee29df6ec755a441cf7a80923d7fe080a3",
+  "change": "Fresh environment with the original seed, restore state without an extra reset. Check the stabilized handle on the tenth step before control continues.",
+  "scope": "Same eight locked offsets and two goals. All original attempts failed before control. No layout, controller, threshold or success predicate changes.",
+  "outcomes": "All 16 episodes, with errors retained. No official holdout or learned S1."
+}

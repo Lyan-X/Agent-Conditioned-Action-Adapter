@@ -1,0 +1,41 @@
+{
+  "formal_holdout_verified": false,
+  "protocol_sha256": "4a8ff9fc2166ef0a451ed634e8eecb82a7384684aada70f8f971ae9ad6c5c5ee",
+  "raw_sha256": "e703709415e009e9fee44a486dad23db9844aa1dad7ebc42184222993892b700",
+  "scope": "privileged procedural feasibility only",
+  "skills": {
+    "drawer": {
+      "failures": {},
+      "paired_success": 8,
+      "pairs": 8,
+      "prior_state_overlap": 0,
+      "single_success": 16,
+      "single_total": 16,
+      "unique_initial_states": 8,
+      "valid_restored_pairs": 8
+    },
+    "pick": {
+      "failures": {},
+      "paired_success": 8,
+      "pairs": 8,
+      "prior_state_overlap": 0,
+      "single_success": 16,
+      "single_total": 16,
+      "unique_initial_states": 8,
+      "valid_restored_pairs": 8
+    },
+    "push": {
+      "failures": {
+        "phase_timeout:hover": 3,
+        "phase_timeout:push": 9
+      },
+      "paired_success": 2,
+      "pairs": 8,
+      "prior_state_overlap": 0,
+      "single_success": 4,
+      "single_total": 16,
+      "unique_initial_states": 8,
+      "valid_restored_pairs": 8
+    }
+  }
+}
