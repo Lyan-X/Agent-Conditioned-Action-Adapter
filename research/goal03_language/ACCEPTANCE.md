@@ -133,3 +133,9 @@ After disk space recovered, the unfiltered local suite ran 247 tests with one sk
 [自身容量下界](RESOURCE_OWN_REPORT.md)只读核实自身项目。双目录复核因自动审批对对等目录元数据的风险提示而未执行，已请求单独授权。即使忽略对等项目，完整检查点仍至少需要约 12.55 GiB 新额度，另需环境和输出空间。训练后 S1 闭环仍为 0 局，整体保持 **PARTIAL / BLOCKED**。
 
 [最终完整回归](FULL_REGRESSION_025.json)通过 256 项测试，跳过 1 项。先前的回归记录保留。
+
+## 2026-12-19 配对文本的官方处理器审计
+
+[CPU 审计](PAIRED_PROCESSOR_REPORT.md)处理了 432 条真实及对照文本，全部与原始处理器一致，未发现截断。F/T 的词元在 72/72 个案例一致。24 个图像文件对应 12 个不同的处理后图像。仅检查主视角输入，尚无训练后 S1 前向或闭环证据。
+
+[最终完整回归](FULL_REGRESSION_026.json)通过 259 项测试，跳过 1 项。

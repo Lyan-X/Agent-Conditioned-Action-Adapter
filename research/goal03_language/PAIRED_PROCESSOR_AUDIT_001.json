@@ -1,0 +1,72 @@
+{
+  "distinct_image_paths": 24,
+  "distinct_png_hashes": 12,
+  "distinct_processed_pixel_hashes": 12,
+  "f_t_token_equal_pairs": 72,
+  "groups": {
+    "C": {
+      "max_tokens": 141,
+      "median_tokens": 68.0,
+      "min_tokens": 63,
+      "over_model_max": 0,
+      "planned": 72,
+      "processed": 72,
+      "total_tokens": 6472,
+      "truncated": 0
+    },
+    "F": {
+      "max_tokens": 33,
+      "median_tokens": 25.5,
+      "min_tokens": 23,
+      "over_model_max": 0,
+      "planned": 72,
+      "processed": 72,
+      "total_tokens": 1944,
+      "truncated": 0
+    },
+    "G": {
+      "max_tokens": 36,
+      "median_tokens": 24.0,
+      "min_tokens": 20,
+      "over_model_max": 0,
+      "planned": 72,
+      "processed": 72,
+      "total_tokens": 1887,
+      "truncated": 0
+    },
+    "G+": {
+      "max_tokens": 31,
+      "median_tokens": 24.0,
+      "min_tokens": 20,
+      "over_model_max": 0,
+      "planned": 72,
+      "processed": 72,
+      "total_tokens": 1847,
+      "truncated": 0
+    },
+    "T": {
+      "max_tokens": 33,
+      "median_tokens": 25.5,
+      "min_tokens": 23,
+      "over_model_max": 0,
+      "planned": 72,
+      "processed": 72,
+      "total_tokens": 1944,
+      "truncated": 0
+    },
+    "U": {
+      "max_tokens": 21,
+      "median_tokens": 21.0,
+      "min_tokens": 17,
+      "over_model_max": 0,
+      "planned": 72,
+      "processed": 72,
+      "total_tokens": 1416,
+      "truncated": 0
+    }
+  },
+  "inputs": 432,
+  "protocol_sha256": "17c4ea2502373136db263b06a78456392533486e69a146e31eaf237e1ab4a995",
+  "run_sha256": "8a851f096ca42fc17d52937fdb273d408d320f24bee5dcca2e51eed8f141b274",
+  "scope": "Recomputed audit of CPU primary-view input records, not model actions"
+}

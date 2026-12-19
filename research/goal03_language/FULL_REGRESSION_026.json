@@ -1,0 +1,9 @@
+{
+  "date_utc": "2026-12-19T06:57:35.393994+00:00",
+  "exit_code": 0,
+  "log_sha256": "5803854041dfb06f626f3263b4622d5830f8512c991a9dc35f722d42b5794abd",
+  "scope": "Full unfiltered regression after paired processor audit",
+  "skipped": 1,
+  "status": "pass",
+  "tests": 259
+}
