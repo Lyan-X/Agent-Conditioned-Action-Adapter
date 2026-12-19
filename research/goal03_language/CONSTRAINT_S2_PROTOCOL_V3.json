@@ -1,0 +1,62 @@
+{
+  "added_prompt": " Before submitting, compare your instruction with the actual tool results. Copy both endpoints and meter units for each requested carrying-height interval. For a route exclusion rectangle, preserve x_min, x_max, y_min and y_max with their axis labels and meter units. Correct missing or changed values. Include only constraints belonging to the active task.",
+  "arms": [
+    "G+",
+    "G++"
+  ],
+  "created_utc": "2026-12-19T04:30:01.006539+00:00",
+  "decoding": "greedy",
+  "dtype": "bfloat16",
+  "failed_attempt_sha256": "90c2524abc041c4abc205332d9f9004973a57440d1c1441576311bd0e6014a21",
+  "families": [
+    "C7",
+    "C8"
+  ],
+  "fixture_sha256": "d9391355dd22a43c4d8b3e6c2a74d20a1ad4d8a29141f6ae8a7263897fbce63b",
+  "generations": 32,
+  "limitations": "Shared symbolic templates; lexical numeric presence does not verify axis assignment or constraints. Manually review outputs. No execution claim.",
+  "max_new_tokens": 192,
+  "max_turns": 5,
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "motivation": "Earlier G and G+ omitted numeric height and route bounds in the first development seed.",
+  "parent_protocol_sha256": "e729e5a204d0722cd65e1a092667cc46290082646d4a7c798fbaec18fb12cda2",
+  "primary_measure": "joint_lexical screen, with canonical tool chain",
+  "prior_evidence_sha256_lf": {
+    "research/goal03_language/CONTEXT_S2_PROTOCOL.json": "23eb465ec61bf8cf4fa629f7ecde361d8351981cb515077cedcdfa758a7866b5",
+    "research/goal03_language/CONTEXT_S2_RESULTS.json": "e380c738b62af1125176f0ab96f929546b357a85366d86e54a91a837d01db7d6"
+  },
+  "runtime_compatibility": "Compile the unchanged non-scriptable PyTorch distributed template in memory. Scripted distributed templates are rejected. Python filesystem writes remain blocked. Model, prompts, decoding and samples are unchanged.",
+  "schema": "goal03-constraint-s2-v1",
+  "scope": "Post-hoc exploratory symbolic text diagnostic. No images, S1, or formal holdout.",
+  "seeds": [
+    2026121901,
+    2026121902,
+    2026121903,
+    2026121904
+  ],
+  "source_sha256_lf": {
+    "scripts/run_goal03_constraint_s2.py": "64de2f502a1c1bec881fc3748498ac15177dbe68c4fa28cf04782ff29e125ead",
+    "scripts/run_goal03_constraint_s2_v2.py": "3b7e8f3c526d087def3cffa7ca0a9fb0b16f5a5facee3fb5e35a8aa3939d5d4e",
+    "scripts/run_goal03_constraint_s2_v3.py": "98d426e4e7392644d41b6559043b740e8c58730bd54dfa353d0b14e8c7c83627",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/constraint_runtime_memory.py": "8a53c1bacb0937bae82337f36ff565eaea7de0b8e336e09ecaa982eadf7ae285",
+    "src/acaa_goal03/constraint_runtime_shim.py": "f902734a4ff2e47889e11391464d9bd5ddbe7b132097074b17d3c4abd8582837",
+    "src/acaa_goal03/context_constraint_s2.py": "7d52dc85ae53d619ef75312c85562063f111d1d8723233b6cf8fd8cb94573aa9",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/context_suite.py": "7c8398f4a17113bac61439b871b5a5ef24294ec966c33986b5e168e2adaf8589",
+    "src/acaa_goal03/context_suite_s2.py": "2bcb819211e4cba7ea254c3522a4d373aac88ef402d3c80847f8797a687e55f9",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/initial_relations.py": "b9455cb857998b99a601a7691cdeff0f0a01a7bb7603eefbc047c13ca116d18c",
+    "src/acaa_goal03/inventory.py": "cf1811ecd7b76a5e000bb8ca5c32f930ec6d9d463d07141684da18b5f2a67915",
+    "src/acaa_goal03/libero_cases.py": "8c1275dccdd62f1b07b180b98000c74ba3e8c6cc6402a1322a983884fdf84ad5",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_sim.py": "570fa2619475fcae2fd74fb582e389edfa139d1af2bd73ba0415085462f5cc4f",
+    "src/acaa_goal03/telemetry.py": "c32bfcb349c7c34293396201f1fa7cef3cb2c9efb412200debe2867ca0a0dd6b"
+  },
+  "stopping": "Keep all outputs, errors and missing cases. No retries to improve results. Timings descriptive only.",
+  "variants": [
+    0,
+    1
+  ]
+}

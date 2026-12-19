@@ -12,7 +12,7 @@ from acaa_goal03.context_runtime import canonical_json_hash
 from acaa_goal03.context_suite import DEV_SEEDS, build, make_pair
 from acaa_goal03 import fast_rua
 
-PROTOCOL = ROOT / "research/goal03_language/CONSTRAINT_S2_PROTOCOL_V2.json"
+PROTOCOL = ROOT / "research/goal03_language/CONSTRAINT_S2_PROTOCOL_V3.json"
 METRICS = ("completed", "target_mention", "destination_mention", "all_numbers_present",
            "meter_unit_present", "canonical_tools", "joint_lexical")
 

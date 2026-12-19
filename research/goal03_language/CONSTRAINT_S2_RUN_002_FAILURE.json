@@ -1,0 +1,11 @@
+{
+  "cause": "PyTorch generated the non-scriptable distributed template on disk during import. The Python write guard blocked it.",
+  "exception": "PermissionError",
+  "generations": 0,
+  "private_stderr_sha256": "55083ffd0076974d4dd92037122e841eef018e21eeac01c307895ac6b30b398b",
+  "protocol_sha256": "e729e5a204d0722cd65e1a092667cc46290082646d4a7c798fbaec18fb12cda2",
+  "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "run": "g03_20261219_122651_constraint_s2_002.jsonl",
+  "scope": "No model loaded, no generation. Private stderr retained locally.",
+  "status": "failed_before_generation"
+}
