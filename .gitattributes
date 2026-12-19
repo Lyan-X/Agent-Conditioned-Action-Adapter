@@ -40,3 +40,7 @@ research/goal03_language/runs/g03_20261219_layout_validation_001.* -text !eol wh
 research/goal03_language/runs/g03_20261219_drawer_layouts_001/** -text !eol whitespace=cr-at-eol
 research/goal03_language/runs/g03_20261219_drawer_layout_replay_001.jsonl -text !eol whitespace=cr-at-eol
 research/goal03_language/runs/g03_20261219_regression_004.txt -text !eol whitespace=cr-at-eol
+
+# Preserve exact executed protocol bytes for the procedural diagnostics.
+research/goal03_language/PROCEDURAL_LANGUAGE_DIAG_EXECUTED_PROTOCOL.json -text !eol whitespace=cr-at-eol
+research/goal03_language/PROCEDURAL_GEOMETRY_DIAG_EXECUTED_PROTOCOL.json -text !eol whitespace=cr-at-eol
