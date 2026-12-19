@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19T13:17:04.437350+08:00",
+  "discovered": 243,
+  "earlier_full_run": {
+    "errors": 1,
+    "log_sha256": "834f7f7ba1bf9eb1e647ccfab4aae7628c3d8ecaaa5b3555cc6dae7a733c2d48",
+    "note": "Before the final additional namespaced-layout test.",
+    "reason": "OSError 28 while writing a temporary policy checkpoint",
+    "skipped": 1,
+    "tests": 242
+  },
+  "errors": 0,
+  "excluded": [
+    "test_policy_export.ExportTests.test_export_removes_optimizer_and_preserves_policy"
+  ],
+  "failures": 0,
+  "run": 242,
+  "scope": "Local regression with one explicitly excluded disk-intensive legacy test; no simulator or model evaluation",
+  "skipped": 1,
+  "source_sha256": {
+    "src/acaa_goal03/exclusion_provenance.py": "7a3ff1bbe0e35c0e52bc9b25970651e5997ee4c75d07236addb22854bc0bf50f",
+    "src/acaa_goal03/verified_openvla.py": "fde9996c63f737149e25adf317a2002e67cdb3f07d10e997b888a32a5c22e76f",
+    "tests/test_goal03_exclusion_provenance.py": "397cdedfdbaed7326b2248bd9130236f60f45569e74b2eed5a485147896db136"
+  },
+  "status": "pass"
+}
