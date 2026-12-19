@@ -15,7 +15,7 @@ git --version
 exec_command failed: CreateProcess { message: "Rejected(\"Failed to create unified exec process: helper_unknown_error: setup refresh had errors\")" }
 ```
 
-同一错误也出现在项目目录、项目的 `.tmp` 目录和 Windows System32 工作目录。工具仅返回 `helper_unknown_error`，没有提供 Windows 数字错误码。首次发生的准确时间未找到，以上是本轮可复核的复现时间范围。既有跟踪文件中未检索到该原始错误。
+同一错误也出现在项目目录、项目的 `.tmp` 目录和 Windows System32 工作目录。工具仅返回 `helper_unknown_error`，没有提供 Windows 数字错误码。同一 Codex 线程中最早可查的失败记录位于 2026-12-15 21:01:01 至 22:11:06 UTC 的对话轮次。该条目执行 `pwsh.exe -Command Get-Location`，工具返回 `Failed to create unified exec process: helper_unknown_error: setup refresh had errors`，工具退出值为 -1。条目没有逐命令时间戳，无法精确确定首次发生时刻。原始命令和工具输出保存在个人私有诊断记录中。以上 12 月 19 日的时间为本轮复现范围。
 
 2026-12-19 17:48:23 UTC，经过授权的主机执行环境中四项命令分别退出 0。Windows 版本为 10.0.22631.6199，Python 为 3.9.13，Git 为 2.45.1.windows.1，PowerShell 成功返回时间。17:50:26 UTC，两个个人项目目录均通过独占新建并删除临时空文件的探针。C 盘与 D 盘分别剩余 23,021,707,264 和 4,273,590,272 字节。
 
