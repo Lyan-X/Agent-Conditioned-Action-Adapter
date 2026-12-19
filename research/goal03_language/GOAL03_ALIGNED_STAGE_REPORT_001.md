@@ -81,3 +81,10 @@ python -B -m unittest discover -s tests
 | G+ 双目标 | 14/36 与 9/36 | +13.89 pp [2.78, 27.78] |
 
 G 双目标区间退化来自四个块的差值相同。仅四个共享种子且语义评分为事后复核，区间可能不稳定，不能用于独立场景泛化或机器人成功率的推断。工具步骤仍有提示引导，自主选择工具的能力尚未验证。
+
+
+## 现有环境复用审计
+
+[现有解释器包版本](S2_ENV_REUSE_AUDIT_001.json)和[个人项目环境清点](OWN_ENV_INVENTORY_001.json)均来自只读、禁网进程。个人项目只发现一套 site-packages，未发生遍历错误。其 torch 2.7.1、torchvision 0.22.1、tokenizers 0.22.2 与 [固定上游依赖](https://github.com/moojink/openvla-oft/blob/e4287e94541f459edc4feabc4e181f537cd569a8/pyproject.toml)不一致。timm、peft、diffusers、robosuite 和 TensorFlow 未发现。未取得 Transformers 的安装源提交信息。
+
+当前环境未经修改，不能视为已验证可复用。额外 16 GiB 额度在扣除权重后仅约余 1.62 GiB，完整隔离环境和运行输出的真实需求尚未测量。须先核定依赖及解包空间，再按用户批准的总额度和实际磁盘余量决定是否部署。

@@ -1,0 +1,24 @@
+{
+  "limits": "Installed metadata does not establish functional compatibility or exact installation size",
+  "observed_utc": "2026-12-19T18:37:21.624141+00:00",
+  "reference": "https://github.com/moojink/openvla-oft/blob/e4287e94541f459edc4feabc4e181f537cd569a8/pyproject.toml",
+  "scope": "Existing S2 Python distribution metadata, read-only network-isolated process; no model imports or installations",
+  "versions": {
+    "accelerate": "1.10.1",
+    "diffusers": null,
+    "draccus": null,
+    "einops": null,
+    "mujoco": null,
+    "numpy": "1.26.4",
+    "peft": null,
+    "prismatic": null,
+    "robosuite": null,
+    "tensorflow": null,
+    "timm": null,
+    "tokenizers": "0.22.2",
+    "torch": "2.7.1",
+    "torchvision": "0.22.1",
+    "transformers": "5.5.2",
+    "transformers_commit": null
+  }
+}
