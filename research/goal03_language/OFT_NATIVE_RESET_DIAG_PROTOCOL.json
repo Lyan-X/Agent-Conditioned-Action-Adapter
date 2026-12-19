@@ -1,0 +1,21 @@
+{
+  "bddl_sha256_lf": "5e19880ebc844f86b89f63b172aab0b7a89f85b6e6955891f544f0ea7d0795d5",
+  "modes": [
+    "fresh_hard",
+    "same_hard",
+    "same_soft"
+  ],
+  "repeats": 3,
+  "run": "research/goal03_language/runs/g03_20261219_111912_native_loop_parity_017.jsonl",
+  "run_sha256": "8d01d8cb6466532ba06edccda8e2963759b9b1134c81e4854af51b391bec03f0",
+  "scope": "post_failure_reset_diagnostic",
+  "seed": 3300802,
+  "source_sha256_lf": {
+    "src/acaa_goal03/oft_component_audit.py": "37e9f8ae0d16a4d6b1d9e8084d1e81cf2888f76a786ac2e7bf0cc1324be63859",
+    "src/acaa_goal03/oft_native_loop_parity.py": "dee0a7c232298bff91aba1b1094ad02eb4ccce2f95f68f7a85492876c5d485b3",
+    "src/acaa_goal03/oft_native_reset_diagnosis.py": "08f68ebee458b709e08b8761971189b3b051895dbd54880a6d61b7bf7cd745d0",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed"
+  },
+  "task_id": 2,
+  "wait_steps": 10
+}

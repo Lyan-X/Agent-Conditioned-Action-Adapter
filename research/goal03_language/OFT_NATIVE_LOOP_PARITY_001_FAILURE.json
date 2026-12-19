@@ -1,0 +1,26 @@
+{
+  "failed_tasks": [
+    {
+      "parity": {
+        "both_completed": true,
+        "expected_steps": true,
+        "first_block": false,
+        "first_observation": false,
+        "outcome": true,
+        "queries": false,
+        "trace": false
+      },
+      "task_id": 2
+    }
+  ],
+  "interpretation": "Task 2 has different initial processed observations. This does not establish policy-loop divergence; investigate reset and rendering components.",
+  "protocol_sha256": "bfc851d2bfc4f1d10db1f74c4a5d2c97c8ca1737dd64cb8846de2e4605b64ecf",
+  "raw_sha256": "8d01d8cb6466532ba06edccda8e2963759b9b1134c81e4854af51b391bec03f0",
+  "scope": "random_tiny_cpu_procedural_only",
+  "summary": {
+    "failed": 1,
+    "seconds": 547.2734789,
+    "tasks": 10,
+    "type": "summary"
+  }
+}
