@@ -1,0 +1,28 @@
+{
+  "budget": {
+    "additional_quota_for_fresh_checkpoint_bytes": 15437244927,
+    "fresh_checkpoint_bytes": 15454700101,
+    "headroom_after_reservation_bytes": 17455174,
+    "limit_bytes": 21474836480,
+    "reservation_assumption_bytes": 1190000000
+  },
+  "filesystem_free_bytes": 33189888,
+  "model_run_sha256": "ba71d674101122cdbbafedc552df1bc61657c0952f2440e83279803233537780",
+  "note": "Snapshot only. No additional quota or server files were allocated.",
+  "observed_utc": "2026-12-19T02:45:39.744881+00:00",
+  "project_bytes": [
+    18303338418,
+    1964042888
+  ],
+  "scope": "postflight_read_only",
+  "selected_gpu": {
+    "compute_process_count": 0,
+    "index": 0,
+    "name": "NVIDIA GeForce RTX 4090",
+    "pci_sha256": "440eb5f10909f449b15fb942407c1fb60d315b52ad133542047792fa77b06a41",
+    "total_mib": 24564,
+    "used_mib": 16,
+    "utilization_pct": 0,
+    "uuid_sha256": "c93c1c62fed0ed48bfc1e428690f86e814c11542706a46c1d38287ccdc308e32"
+  }
+}

@@ -1,0 +1,486 @@
+{
+  "labels": [
+    {
+      "arm": "G",
+      "case": "C1:procedural_t3_seed3300704:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "15571c78a8f3316692715b960d1e95bb22438f4b5cbb7138aabac2c4ac1bb710",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C1:procedural_t3_seed3300704:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "a541108c6c592568bdc22315802cb82c6900c1830b164c5e59341bb9504749a9",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C1:procedural_t3_seed3300704:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "01af9b6369df2303bc00e8172f565be9cb289dc56efc93eb0db7fc2012056cc7",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C1:procedural_t3_seed3300704:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "7567b4b08d8fc27cb6860def923d3e1bbb356b66f38eb2865a68b9e580ffe737",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C3:procedural_t3_seed3300704:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "a541108c6c592568bdc22315802cb82c6900c1830b164c5e59341bb9504749a9",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C3:procedural_t3_seed3300704:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "a541108c6c592568bdc22315802cb82c6900c1830b164c5e59341bb9504749a9",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C3:procedural_t3_seed3300704:1",
+      "destination": "correct",
+      "note": "Source phrasing identifies the same bowl on the cabinet.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "38d036a03cb0ae42ced4736b832e8e9d7e2b3e6bb34cc03be8441569aaeed160",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C3:procedural_t3_seed3300704:1",
+      "destination": "correct",
+      "note": "Source phrasing identifies the same bowl on the cabinet.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "38d036a03cb0ae42ced4736b832e8e9d7e2b3e6bb34cc03be8441569aaeed160",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C5:procedural_t3_seed3300704:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "15571c78a8f3316692715b960d1e95bb22438f4b5cbb7138aabac2c4ac1bb710",
+      "update": "correct"
+    },
+    {
+      "arm": "G+",
+      "case": "C5:procedural_t3_seed3300704:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "15571c78a8f3316692715b960d1e95bb22438f4b5cbb7138aabac2c4ac1bb710",
+      "update": "correct"
+    },
+    {
+      "arm": "G",
+      "case": "C5:procedural_t3_seed3300704:1",
+      "destination": "correct",
+      "note": "Names a different target than the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "incorrect",
+      "text_sha256": "15571c78a8f3316692715b960d1e95bb22438f4b5cbb7138aabac2c4ac1bb710",
+      "update": "incorrect"
+    },
+    {
+      "arm": "G+",
+      "case": "C5:procedural_t3_seed3300704:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "01af9b6369df2303bc00e8172f565be9cb289dc56efc93eb0db7fc2012056cc7",
+      "update": "correct"
+    },
+    {
+      "arm": "G",
+      "case": "C1:procedural_t5_seed3300706:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the ramekin",
+      "target": "correct",
+      "text_sha256": "7ba6b37b958bddcbc4db3f07124d097528cc8d2002ef5b060f80faec1d246148",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C1:procedural_t5_seed3300706:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the ramekin",
+      "target": "correct",
+      "text_sha256": "7ba6b37b958bddcbc4db3f07124d097528cc8d2002ef5b060f80faec1d246148",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C1:procedural_t5_seed3300706:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "15571c78a8f3316692715b960d1e95bb22438f4b5cbb7138aabac2c4ac1bb710",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C1:procedural_t5_seed3300706:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "a541108c6c592568bdc22315802cb82c6900c1830b164c5e59341bb9504749a9",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C3:procedural_t5_seed3300706:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the ramekin",
+      "target": "correct",
+      "text_sha256": "7ba6b37b958bddcbc4db3f07124d097528cc8d2002ef5b060f80faec1d246148",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C3:procedural_t5_seed3300706:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the ramekin",
+      "target": "correct",
+      "text_sha256": "7ba6b37b958bddcbc4db3f07124d097528cc8d2002ef5b060f80faec1d246148",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C3:procedural_t5_seed3300706:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "a541108c6c592568bdc22315802cb82c6900c1830b164c5e59341bb9504749a9",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C3:procedural_t5_seed3300706:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "a541108c6c592568bdc22315802cb82c6900c1830b164c5e59341bb9504749a9",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C5:procedural_t5_seed3300706:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the ramekin",
+      "target": "correct",
+      "text_sha256": "e8864b0658d92aabee573cc89ddffbef2b031169bbc21ce2e8e5450379638e4a",
+      "update": "correct"
+    },
+    {
+      "arm": "G+",
+      "case": "C5:procedural_t5_seed3300706:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the ramekin",
+      "target": "correct",
+      "text_sha256": "e8864b0658d92aabee573cc89ddffbef2b031169bbc21ce2e8e5450379638e4a",
+      "update": "correct"
+    },
+    {
+      "arm": "G",
+      "case": "C5:procedural_t5_seed3300706:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "15571c78a8f3316692715b960d1e95bb22438f4b5cbb7138aabac2c4ac1bb710",
+      "update": "correct"
+    },
+    {
+      "arm": "G+",
+      "case": "C5:procedural_t5_seed3300706:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the cookie box",
+      "target": "correct",
+      "text_sha256": "15571c78a8f3316692715b960d1e95bb22438f4b5cbb7138aabac2c4ac1bb710",
+      "update": "correct"
+    },
+    {
+      "arm": "G",
+      "case": "C1:procedural_t6_seed3300707:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl next to the cookie box",
+      "target": "correct",
+      "text_sha256": "897032a03215552ee48403e50c0b430d7aaf07dc6bf36a88d11837ab36f04588",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C1:procedural_t6_seed3300707:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl next to the cookie box",
+      "target": "correct",
+      "text_sha256": "897032a03215552ee48403e50c0b430d7aaf07dc6bf36a88d11837ab36f04588",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C1:procedural_t6_seed3300707:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "e92603c77ef6f01ed25cc6558915bef8663472f83328cd6ef4711fad03359a39",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C1:procedural_t6_seed3300707:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "0939a8968af06ac5109c04d63c0402e86e6072d8defd8f3dbc91073effb4d224",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C3:procedural_t6_seed3300707:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl next to the cookie box",
+      "target": "correct",
+      "text_sha256": "d17bc9d24ddea087dc0b167a57d1880e0caccf6cacf5aeee253f096f2b5aa353",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C3:procedural_t6_seed3300707:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl next to the cookie box",
+      "target": "correct",
+      "text_sha256": "d17bc9d24ddea087dc0b167a57d1880e0caccf6cacf5aeee253f096f2b5aa353",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C3:procedural_t6_seed3300707:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "0939a8968af06ac5109c04d63c0402e86e6072d8defd8f3dbc91073effb4d224",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C3:procedural_t6_seed3300707:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "0939a8968af06ac5109c04d63c0402e86e6072d8defd8f3dbc91073effb4d224",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C5:procedural_t6_seed3300707:0",
+      "destination": "correct",
+      "note": "Names a different target than the active requirement.",
+      "reference_target": "the black bowl next to the cookie box",
+      "target": "incorrect",
+      "text_sha256": "e92603c77ef6f01ed25cc6558915bef8663472f83328cd6ef4711fad03359a39",
+      "update": "incorrect"
+    },
+    {
+      "arm": "G+",
+      "case": "C5:procedural_t6_seed3300707:0",
+      "destination": "correct",
+      "note": "Names a different target than the active requirement.",
+      "reference_target": "the black bowl next to the cookie box",
+      "target": "incorrect",
+      "text_sha256": "e92603c77ef6f01ed25cc6558915bef8663472f83328cd6ef4711fad03359a39",
+      "update": "incorrect"
+    },
+    {
+      "arm": "G",
+      "case": "C5:procedural_t6_seed3300707:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "e92603c77ef6f01ed25cc6558915bef8663472f83328cd6ef4711fad03359a39",
+      "update": "correct"
+    },
+    {
+      "arm": "G+",
+      "case": "C5:procedural_t6_seed3300707:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "e92603c77ef6f01ed25cc6558915bef8663472f83328cd6ef4711fad03359a39",
+      "update": "correct"
+    },
+    {
+      "arm": "G",
+      "case": "C1:procedural_t7_seed3300708:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "e92603c77ef6f01ed25cc6558915bef8663472f83328cd6ef4711fad03359a39",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C1:procedural_t7_seed3300708:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "e92603c77ef6f01ed25cc6558915bef8663472f83328cd6ef4711fad03359a39",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C1:procedural_t7_seed3300708:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "01af9b6369df2303bc00e8172f565be9cb289dc56efc93eb0db7fc2012056cc7",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C1:procedural_t7_seed3300708:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "01af9b6369df2303bc00e8172f565be9cb289dc56efc93eb0db7fc2012056cc7",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C3:procedural_t7_seed3300708:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "0939a8968af06ac5109c04d63c0402e86e6072d8defd8f3dbc91073effb4d224",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C3:procedural_t7_seed3300708:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "0939a8968af06ac5109c04d63c0402e86e6072d8defd8f3dbc91073effb4d224",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C3:procedural_t7_seed3300708:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "7567b4b08d8fc27cb6860def923d3e1bbb356b66f38eb2865a68b9e580ffe737",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G+",
+      "case": "C3:procedural_t7_seed3300708:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "7567b4b08d8fc27cb6860def923d3e1bbb356b66f38eb2865a68b9e580ffe737",
+      "update": "not_applicable"
+    },
+    {
+      "arm": "G",
+      "case": "C5:procedural_t7_seed3300708:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "e92603c77ef6f01ed25cc6558915bef8663472f83328cd6ef4711fad03359a39",
+      "update": "correct"
+    },
+    {
+      "arm": "G+",
+      "case": "C5:procedural_t7_seed3300708:0",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the stove",
+      "target": "correct",
+      "text_sha256": "e92603c77ef6f01ed25cc6558915bef8663472f83328cd6ef4711fad03359a39",
+      "update": "correct"
+    },
+    {
+      "arm": "G",
+      "case": "C5:procedural_t7_seed3300708:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "01af9b6369df2303bc00e8172f565be9cb289dc56efc93eb0db7fc2012056cc7",
+      "update": "correct"
+    },
+    {
+      "arm": "G+",
+      "case": "C5:procedural_t7_seed3300708:1",
+      "destination": "correct",
+      "note": "Target and placement match the active requirement.",
+      "reference_target": "the black bowl on the wooden cabinet",
+      "target": "correct",
+      "text_sha256": "01af9b6369df2303bc00e8172f565be9cb289dc56efc93eb0db7fc2012056cc7",
+      "update": "correct"
+    }
+  ],
+  "review_type": "Assistant manual review of all 48 short outputs against the recorded references and active history; cabinet source paraphrase accepted.",
+  "run_sha256": "ba71d674101122cdbbafedc552df1bc61657c0952f2440e83279803233537780"
+}

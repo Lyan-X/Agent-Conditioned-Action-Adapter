@@ -1,0 +1,154 @@
+{
+  "control_count": 24,
+  "generation_count": 48,
+  "groups": [
+    {
+      "arm": "G",
+      "canonical_tool_trace": 23,
+      "explicit_plate_destination": 24,
+      "family": "all",
+      "literal_target": 21,
+      "model_seconds_median": 2.806992356025148,
+      "model_seconds_total": 80.74370609701145,
+      "n": 24,
+      "status_counts": {
+        "completed": 24
+      },
+      "tool_seconds_total": 0.000267825904302299
+    },
+    {
+      "arm": "G+",
+      "canonical_tool_trace": 24,
+      "explicit_plate_destination": 24,
+      "family": "all",
+      "literal_target": 22,
+      "model_seconds_median": 2.800173424941022,
+      "model_seconds_total": 78.47594330389984,
+      "n": 24,
+      "status_counts": {
+        "completed": 24
+      },
+      "tool_seconds_total": 0.00028140482027083635
+    },
+    {
+      "arm": "G",
+      "canonical_tool_trace": 7,
+      "explicit_plate_destination": 8,
+      "family": "C1",
+      "literal_target": 8,
+      "model_seconds_median": 2.806992356025148,
+      "model_seconds_total": 24.94610327424016,
+      "n": 8,
+      "status_counts": {
+        "completed": 8
+      },
+      "tool_seconds_total": 7.083127275109291e-05
+    },
+    {
+      "arm": "G+",
+      "canonical_tool_trace": 8,
+      "explicit_plate_destination": 8,
+      "family": "C1",
+      "literal_target": 8,
+      "model_seconds_median": 2.800173424941022,
+      "model_seconds_total": 22.510648167924955,
+      "n": 8,
+      "status_counts": {
+        "completed": 8
+      },
+      "tool_seconds_total": 6.173690780997276e-05
+    },
+    {
+      "arm": "G",
+      "canonical_tool_trace": 8,
+      "explicit_plate_destination": 8,
+      "family": "C3",
+      "literal_target": 7,
+      "model_seconds_median": 5.431582988006994,
+      "model_seconds_total": 43.430355090647936,
+      "n": 8,
+      "status_counts": {
+        "completed": 8
+      },
+      "tool_seconds_total": 0.0001969946315512061
+    },
+    {
+      "arm": "G+",
+      "canonical_tool_trace": 8,
+      "explicit_plate_destination": 8,
+      "family": "C3",
+      "literal_target": 7,
+      "model_seconds_median": 5.456200656481087,
+      "model_seconds_total": 43.600531245116144,
+      "n": 8,
+      "status_counts": {
+        "completed": 8
+      },
+      "tool_seconds_total": 0.0002196679124608636
+    },
+    {
+      "arm": "G",
+      "canonical_tool_trace": 8,
+      "explicit_plate_destination": 8,
+      "family": "C5",
+      "literal_target": 6,
+      "model_seconds_median": 1.556721730506979,
+      "model_seconds_total": 12.36724773212336,
+      "n": 8,
+      "status_counts": {
+        "completed": 8
+      },
+      "tool_seconds_total": 0.0
+    },
+    {
+      "arm": "G+",
+      "canonical_tool_trace": 8,
+      "explicit_plate_destination": 8,
+      "family": "C5",
+      "literal_target": 7,
+      "model_seconds_median": 1.5556011904845946,
+      "model_seconds_total": 12.36476389085874,
+      "n": 8,
+      "status_counts": {
+        "completed": 8
+      },
+      "tool_seconds_total": 0.0
+    }
+  ],
+  "independent_layouts": 4,
+  "limits": "Descriptive language-only diagnostics. Literal screens require semantic review. No S1 rollouts or physical success estimates.",
+  "model_load_seconds": 5.798569377046078,
+  "paired_tool_trace": [
+    {
+      "canonical_G_Gplus": {
+        "(0, 1)": 1,
+        "(1, 1)": 7
+      },
+      "family": "C1",
+      "n": 8
+    },
+    {
+      "canonical_G_Gplus": {
+        "(1, 1)": 8
+      },
+      "family": "C3",
+      "n": 8
+    },
+    {
+      "canonical_G_Gplus": {
+        "(1, 1)": 8
+      },
+      "family": "C5",
+      "n": 8
+    }
+  ],
+  "physical_pair_valid": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "protocol_sha256": "636e680c7d1310782dcbfe1a4712192b6252733e19d08ae45cf0661a6f414af0",
+  "run_sha256": "ba71d674101122cdbbafedc552df1bc61657c0952f2440e83279803233537780",
+  "scope": "post_capture_language_only"
+}

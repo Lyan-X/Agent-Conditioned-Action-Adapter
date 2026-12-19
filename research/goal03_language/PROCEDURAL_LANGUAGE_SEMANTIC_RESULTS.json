@@ -1,0 +1,188 @@
+{
+  "groups": [
+    {
+      "arm": "G",
+      "complete": 22,
+      "destination_counts": {
+        "correct": 24
+      },
+      "family": "all",
+      "n": 24,
+      "physical_pair_valid_complete": 17,
+      "physical_pair_valid_n": 18,
+      "target_counts": {
+        "correct": 22,
+        "incorrect": 2
+      },
+      "update_counts": {
+        "correct": 6,
+        "incorrect": 2,
+        "not_applicable": 16
+      }
+    },
+    {
+      "arm": "G+",
+      "complete": 23,
+      "destination_counts": {
+        "correct": 24
+      },
+      "family": "all",
+      "n": 24,
+      "physical_pair_valid_complete": 18,
+      "physical_pair_valid_n": 18,
+      "target_counts": {
+        "correct": 23,
+        "incorrect": 1
+      },
+      "update_counts": {
+        "correct": 7,
+        "incorrect": 1,
+        "not_applicable": 16
+      }
+    },
+    {
+      "arm": "G",
+      "complete": 8,
+      "destination_counts": {
+        "correct": 8
+      },
+      "family": "C1",
+      "n": 8,
+      "physical_pair_valid_complete": 6,
+      "physical_pair_valid_n": 6,
+      "target_counts": {
+        "correct": 8
+      },
+      "update_counts": {
+        "not_applicable": 8
+      }
+    },
+    {
+      "arm": "G+",
+      "complete": 8,
+      "destination_counts": {
+        "correct": 8
+      },
+      "family": "C1",
+      "n": 8,
+      "physical_pair_valid_complete": 6,
+      "physical_pair_valid_n": 6,
+      "target_counts": {
+        "correct": 8
+      },
+      "update_counts": {
+        "not_applicable": 8
+      }
+    },
+    {
+      "arm": "G",
+      "complete": 8,
+      "destination_counts": {
+        "correct": 8
+      },
+      "family": "C3",
+      "n": 8,
+      "physical_pair_valid_complete": 6,
+      "physical_pair_valid_n": 6,
+      "target_counts": {
+        "correct": 8
+      },
+      "update_counts": {
+        "not_applicable": 8
+      }
+    },
+    {
+      "arm": "G+",
+      "complete": 8,
+      "destination_counts": {
+        "correct": 8
+      },
+      "family": "C3",
+      "n": 8,
+      "physical_pair_valid_complete": 6,
+      "physical_pair_valid_n": 6,
+      "target_counts": {
+        "correct": 8
+      },
+      "update_counts": {
+        "not_applicable": 8
+      }
+    },
+    {
+      "arm": "G",
+      "complete": 6,
+      "destination_counts": {
+        "correct": 8
+      },
+      "family": "C5",
+      "n": 8,
+      "physical_pair_valid_complete": 5,
+      "physical_pair_valid_n": 6,
+      "target_counts": {
+        "correct": 6,
+        "incorrect": 2
+      },
+      "update_counts": {
+        "correct": 6,
+        "incorrect": 2
+      }
+    },
+    {
+      "arm": "G+",
+      "complete": 7,
+      "destination_counts": {
+        "correct": 8
+      },
+      "family": "C5",
+      "n": 8,
+      "physical_pair_valid_complete": 6,
+      "physical_pair_valid_n": 6,
+      "target_counts": {
+        "correct": 7,
+        "incorrect": 1
+      },
+      "update_counts": {
+        "correct": 7,
+        "incorrect": 1
+      }
+    }
+  ],
+  "limits": "Manual text judgments against specified targets only. No physical success or independent S1 trials.",
+  "paired": [
+    {
+      "G_Gplus_counts": {
+        "(0, 0)": 1,
+        "(0, 1)": 1,
+        "(1, 1)": 22
+      },
+      "family": "all",
+      "n": 24
+    },
+    {
+      "G_Gplus_counts": {
+        "(1, 1)": 8
+      },
+      "family": "C1",
+      "n": 8
+    },
+    {
+      "G_Gplus_counts": {
+        "(1, 1)": 8
+      },
+      "family": "C3",
+      "n": 8
+    },
+    {
+      "G_Gplus_counts": {
+        "(0, 0)": 1,
+        "(0, 1)": 1,
+        "(1, 1)": 6
+      },
+      "family": "C5",
+      "n": 8
+    }
+  ],
+  "review_sha256": "69667e17a0b3f285cb26e970acc6b1721c7f2f8ebfd7ccb4f0e7175c0045b3ae",
+  "review_type": "Assistant manual review of all 48 short outputs against the recorded references and active history; cabinet source paraphrase accepted.",
+  "run_sha256": "ba71d674101122cdbbafedc552df1bc61657c0952f2440e83279803233537780"
+}
