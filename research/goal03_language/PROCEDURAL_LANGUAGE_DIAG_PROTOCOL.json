@@ -1,0 +1,59 @@
+{
+  "arms": [
+    "G",
+    "G+"
+  ],
+  "capture_sha256": "cac6114af95261c367e3e9e7ba1886659a602d910f003778694af908376b88fe",
+  "controls": [
+    "U",
+    "F",
+    "T",
+    "C"
+  ],
+  "decoding": "greedy",
+  "diagnosis_sha256": "2a80499aa2096887656b9ca6fecbbbe4c311edf0acdf8e7b8e584b01afc9dfa1",
+  "dtype": "bfloat16",
+  "families": [
+    "C1",
+    "C3",
+    "C5"
+  ],
+  "max_new_tokens": 192,
+  "max_turns": 5,
+  "model_seed": 314159,
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "observations": [
+    "generation status",
+    "canonical tool trace",
+    "literal target and destination indicators; semantic review required"
+  ],
+  "original_pair_valid": [
+    true,
+    true,
+    false,
+    true
+  ],
+  "planned_generations": 48,
+  "policy": "Use all four retained layouts. Task 6 image is diagnostic only; no claim of physical validity, grounding or S1 success. No replacement or retry.",
+  "registered_after": "procedural capture failed on task 6; no S2 outputs observed",
+  "scope": "post_capture_language_only",
+  "source_sha256_lf": {
+    "scripts/run_goal03_procedural_language_s2.py": "fee222f89ffd7891ad5e5f7ee4c1fb9bf6246c081c3a67e102d0c49817fd4f46",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/initial_relations.py": "b9455cb857998b99a601a7691cdeff0f0a01a7bb7603eefbc047c13ca116d18c",
+    "src/acaa_goal03/inventory.py": "cf1811ecd7b76a5e000bb8ca5c32f930ec6d9d463d07141684da18b5f2a67915",
+    "src/acaa_goal03/libero_cases.py": "8c1275dccdd62f1b07b180b98000c74ba3e8c6cc6402a1322a983884fdf84ad5",
+    "src/acaa_goal03/oft_component_audit.py": "37e9f8ae0d16a4d6b1d9e8084d1e81cf2888f76a786ac2e7bf0cc1324be63859",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/procedural_context_capture.py": "d375095035487b2553b1a0adf7e153b6b67c8b2c9fa0a3261175e21473edd0bc",
+    "src/acaa_goal03/procedural_language_s2.py": "98075bad0d468e8ff55ed7d03c82c12661c8cf6ed63c40cf97c50fe477b55de8"
+  },
+  "tasks": [
+    3,
+    5,
+    6,
+    7
+  ]
+}
