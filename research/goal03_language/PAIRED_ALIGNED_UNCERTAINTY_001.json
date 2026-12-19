@@ -1,0 +1,694 @@
+{
+  "limitations": [
+    "Four shared seeds and repeated templates",
+    "Post-hoc text labels",
+    "Descriptive intervals only"
+  ],
+  "method": "Exact empirical bootstrap over four shared seeds; all skills and families kept together",
+  "results": {
+    "G": {
+      "both": {
+        "individual": {
+          "aligned": 35,
+          "empirical_cluster_bootstrap_95": [
+            0.06944444444444445,
+            0.19444444444444445
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.0925925925925926,
+            "3300462": 0.14814814814814814,
+            "3300463": 0.12962962962962962,
+            "3300464": 0.12962962962962962
+          },
+          "losses": 2,
+          "mean_difference": 0.125,
+          "n": 72,
+          "ordered_bootstrap_draws": 256,
+          "original": 26,
+          "per_seed": {
+            "3300461": {
+              "aligned": 11,
+              "difference": 0.2222222222222222,
+              "losses": 1,
+              "n": 18,
+              "original": 7,
+              "wins": 5
+            },
+            "3300462": {
+              "aligned": 8,
+              "difference": 0.05555555555555555,
+              "losses": 1,
+              "n": 18,
+              "original": 7,
+              "wins": 2
+            },
+            "3300463": {
+              "aligned": 8,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 18,
+              "original": 6,
+              "wins": 2
+            },
+            "3300464": {
+              "aligned": 8,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 18,
+              "original": 6,
+              "wins": 2
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 59,
+          "wins": 11
+        },
+        "paired_variants": {
+          "aligned": 13,
+          "empirical_cluster_bootstrap_95": [
+            0.1111111111111111,
+            0.1111111111111111
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.1111111111111111,
+            "3300462": 0.1111111111111111,
+            "3300463": 0.1111111111111111,
+            "3300464": 0.1111111111111111
+          },
+          "losses": 1,
+          "mean_difference": 0.1111111111111111,
+          "n": 36,
+          "ordered_bootstrap_draws": 256,
+          "original": 9,
+          "per_seed": {
+            "3300461": {
+              "aligned": 4,
+              "difference": 0.1111111111111111,
+              "losses": 1,
+              "n": 9,
+              "original": 3,
+              "wins": 2
+            },
+            "3300462": {
+              "aligned": 3,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 2,
+              "wins": 1
+            },
+            "3300463": {
+              "aligned": 3,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 2,
+              "wins": 1
+            },
+            "3300464": {
+              "aligned": 3,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 2,
+              "wins": 1
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 30,
+          "wins": 5
+        }
+      },
+      "clean": {
+        "individual": {
+          "aligned": 44,
+          "empirical_cluster_bootstrap_95": [
+            0.0,
+            0.16666666666666669
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.037037037037037035,
+            "3300462": 0.1111111111111111,
+            "3300463": 0.1111111111111111,
+            "3300464": 0.07407407407407407
+          },
+          "losses": 2,
+          "mean_difference": 0.08333333333333333,
+          "n": 72,
+          "ordered_bootstrap_draws": 256,
+          "original": 38,
+          "per_seed": {
+            "3300461": {
+              "aligned": 14,
+              "difference": 0.2222222222222222,
+              "losses": 0,
+              "n": 18,
+              "original": 10,
+              "wins": 4
+            },
+            "3300462": {
+              "aligned": 10,
+              "difference": 0.0,
+              "losses": 2,
+              "n": 18,
+              "original": 10,
+              "wins": 2
+            },
+            "3300463": {
+              "aligned": 10,
+              "difference": 0.0,
+              "losses": 0,
+              "n": 18,
+              "original": 10,
+              "wins": 0
+            },
+            "3300464": {
+              "aligned": 10,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 18,
+              "original": 8,
+              "wins": 2
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 62,
+          "wins": 8
+        },
+        "paired_variants": {
+          "aligned": 22,
+          "empirical_cluster_bootstrap_95": [
+            0.0,
+            0.16666666666666669
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.037037037037037035,
+            "3300462": 0.1111111111111111,
+            "3300463": 0.1111111111111111,
+            "3300464": 0.07407407407407407
+          },
+          "losses": 1,
+          "mean_difference": 0.08333333333333333,
+          "n": 36,
+          "ordered_bootstrap_draws": 256,
+          "original": 19,
+          "per_seed": {
+            "3300461": {
+              "aligned": 7,
+              "difference": 0.2222222222222222,
+              "losses": 0,
+              "n": 9,
+              "original": 5,
+              "wins": 2
+            },
+            "3300462": {
+              "aligned": 5,
+              "difference": 0.0,
+              "losses": 1,
+              "n": 9,
+              "original": 5,
+              "wins": 1
+            },
+            "3300463": {
+              "aligned": 5,
+              "difference": 0.0,
+              "losses": 0,
+              "n": 9,
+              "original": 5,
+              "wins": 0
+            },
+            "3300464": {
+              "aligned": 5,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 4,
+              "wins": 1
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 31,
+          "wins": 4
+        }
+      },
+      "semantic": {
+        "individual": {
+          "aligned": 54,
+          "empirical_cluster_bootstrap_95": [
+            -0.027777777777777776,
+            0.1111111111111111
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.05555555555555555,
+            "3300462": 0.018518518518518517,
+            "3300463": 0.018518518518518517,
+            "3300464": 0.07407407407407407
+          },
+          "losses": 2,
+          "mean_difference": 0.041666666666666664,
+          "n": 72,
+          "ordered_bootstrap_draws": 256,
+          "original": 51,
+          "per_seed": {
+            "3300461": {
+              "aligned": 13,
+              "difference": 0.0,
+              "losses": 1,
+              "n": 18,
+              "original": 13,
+              "wins": 1
+            },
+            "3300462": {
+              "aligned": 14,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 18,
+              "original": 12,
+              "wins": 2
+            },
+            "3300463": {
+              "aligned": 14,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 18,
+              "original": 12,
+              "wins": 2
+            },
+            "3300464": {
+              "aligned": 13,
+              "difference": -0.05555555555555555,
+              "losses": 1,
+              "n": 18,
+              "original": 14,
+              "wins": 0
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 65,
+          "wins": 5
+        },
+        "paired_variants": {
+          "aligned": 22,
+          "empirical_cluster_bootstrap_95": [
+            -0.1111111111111111,
+            0.16666666666666669
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.07407407407407407,
+            "3300462": -0.037037037037037035,
+            "3300463": 0.0,
+            "3300464": 0.07407407407407407
+          },
+          "losses": 2,
+          "mean_difference": 0.027777777777777776,
+          "n": 36,
+          "ordered_bootstrap_draws": 256,
+          "original": 21,
+          "per_seed": {
+            "3300461": {
+              "aligned": 5,
+              "difference": -0.1111111111111111,
+              "losses": 1,
+              "n": 9,
+              "original": 6,
+              "wins": 0
+            },
+            "3300462": {
+              "aligned": 6,
+              "difference": 0.2222222222222222,
+              "losses": 0,
+              "n": 9,
+              "original": 4,
+              "wins": 2
+            },
+            "3300463": {
+              "aligned": 6,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 5,
+              "wins": 1
+            },
+            "3300464": {
+              "aligned": 5,
+              "difference": -0.1111111111111111,
+              "losses": 1,
+              "n": 9,
+              "original": 6,
+              "wins": 0
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 31,
+          "wins": 3
+        }
+      }
+    },
+    "G+": {
+      "both": {
+        "individual": {
+          "aligned": 36,
+          "empirical_cluster_bootstrap_95": [
+            -0.027777777777777776,
+            0.20833333333333334
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.0,
+            "3300462": 0.0925925925925926,
+            "3300463": 0.11111111111111112,
+            "3300464": 0.07407407407407408
+          },
+          "losses": 2,
+          "mean_difference": 0.06944444444444445,
+          "n": 72,
+          "ordered_bootstrap_draws": 256,
+          "original": 31,
+          "per_seed": {
+            "3300461": {
+              "aligned": 12,
+              "difference": 0.2777777777777778,
+              "losses": 0,
+              "n": 18,
+              "original": 7,
+              "wins": 5
+            },
+            "3300462": {
+              "aligned": 8,
+              "difference": 0.0,
+              "losses": 1,
+              "n": 18,
+              "original": 8,
+              "wins": 1
+            },
+            "3300463": {
+              "aligned": 8,
+              "difference": -0.05555555555555555,
+              "losses": 1,
+              "n": 18,
+              "original": 9,
+              "wins": 0
+            },
+            "3300464": {
+              "aligned": 8,
+              "difference": 0.05555555555555555,
+              "losses": 0,
+              "n": 18,
+              "original": 7,
+              "wins": 1
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 63,
+          "wins": 7
+        },
+        "paired_variants": {
+          "aligned": 14,
+          "empirical_cluster_bootstrap_95": [
+            0.027777777777777776,
+            0.27777777777777773
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.07407407407407407,
+            "3300462": 0.14814814814814814,
+            "3300463": 0.1851851851851852,
+            "3300464": 0.14814814814814814
+          },
+          "losses": 0,
+          "mean_difference": 0.1388888888888889,
+          "n": 36,
+          "ordered_bootstrap_draws": 256,
+          "original": 9,
+          "per_seed": {
+            "3300461": {
+              "aligned": 5,
+              "difference": 0.3333333333333333,
+              "losses": 0,
+              "n": 9,
+              "original": 2,
+              "wins": 3
+            },
+            "3300462": {
+              "aligned": 3,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 2,
+              "wins": 1
+            },
+            "3300463": {
+              "aligned": 3,
+              "difference": 0.0,
+              "losses": 0,
+              "n": 9,
+              "original": 3,
+              "wins": 0
+            },
+            "3300464": {
+              "aligned": 3,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 2,
+              "wins": 1
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 31,
+          "wins": 5
+        }
+      },
+      "clean": {
+        "individual": {
+          "aligned": 44,
+          "empirical_cluster_bootstrap_95": [
+            -0.1111111111111111,
+            0.1388888888888889
+          ],
+          "leave_one_seed_out": {
+            "3300461": -0.07407407407407407,
+            "3300462": 0.037037037037037035,
+            "3300463": 0.037037037037037035,
+            "3300464": 0.0
+          },
+          "losses": 4,
+          "mean_difference": 0.0,
+          "n": 72,
+          "ordered_bootstrap_draws": 256,
+          "original": 44,
+          "per_seed": {
+            "3300461": {
+              "aligned": 14,
+              "difference": 0.2222222222222222,
+              "losses": 0,
+              "n": 18,
+              "original": 10,
+              "wins": 4
+            },
+            "3300462": {
+              "aligned": 10,
+              "difference": -0.1111111111111111,
+              "losses": 2,
+              "n": 18,
+              "original": 12,
+              "wins": 0
+            },
+            "3300463": {
+              "aligned": 10,
+              "difference": -0.1111111111111111,
+              "losses": 2,
+              "n": 18,
+              "original": 12,
+              "wins": 0
+            },
+            "3300464": {
+              "aligned": 10,
+              "difference": 0.0,
+              "losses": 0,
+              "n": 18,
+              "original": 10,
+              "wins": 0
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 64,
+          "wins": 4
+        },
+        "paired_variants": {
+          "aligned": 22,
+          "empirical_cluster_bootstrap_95": [
+            -0.1111111111111111,
+            0.1388888888888889
+          ],
+          "leave_one_seed_out": {
+            "3300461": -0.07407407407407407,
+            "3300462": 0.037037037037037035,
+            "3300463": 0.037037037037037035,
+            "3300464": 0.0
+          },
+          "losses": 2,
+          "mean_difference": 0.0,
+          "n": 36,
+          "ordered_bootstrap_draws": 256,
+          "original": 22,
+          "per_seed": {
+            "3300461": {
+              "aligned": 7,
+              "difference": 0.2222222222222222,
+              "losses": 0,
+              "n": 9,
+              "original": 5,
+              "wins": 2
+            },
+            "3300462": {
+              "aligned": 5,
+              "difference": -0.1111111111111111,
+              "losses": 1,
+              "n": 9,
+              "original": 6,
+              "wins": 0
+            },
+            "3300463": {
+              "aligned": 5,
+              "difference": -0.1111111111111111,
+              "losses": 1,
+              "n": 9,
+              "original": 6,
+              "wins": 0
+            },
+            "3300464": {
+              "aligned": 5,
+              "difference": 0.0,
+              "losses": 0,
+              "n": 9,
+              "original": 5,
+              "wins": 0
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 32,
+          "wins": 2
+        }
+      },
+      "semantic": {
+        "individual": {
+          "aligned": 56,
+          "empirical_cluster_bootstrap_95": [
+            0.05555555555555555,
+            0.09722222222222222
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.07407407407407407,
+            "3300462": 0.05555555555555555,
+            "3300463": 0.07407407407407407,
+            "3300464": 0.07407407407407407
+          },
+          "losses": 0,
+          "mean_difference": 0.06944444444444445,
+          "n": 72,
+          "ordered_bootstrap_draws": 256,
+          "original": 51,
+          "per_seed": {
+            "3300461": {
+              "aligned": 14,
+              "difference": 0.05555555555555555,
+              "losses": 0,
+              "n": 18,
+              "original": 13,
+              "wins": 1
+            },
+            "3300462": {
+              "aligned": 14,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 18,
+              "original": 12,
+              "wins": 2
+            },
+            "3300463": {
+              "aligned": 14,
+              "difference": 0.05555555555555555,
+              "losses": 0,
+              "n": 18,
+              "original": 13,
+              "wins": 1
+            },
+            "3300464": {
+              "aligned": 14,
+              "difference": 0.05555555555555555,
+              "losses": 0,
+              "n": 18,
+              "original": 13,
+              "wins": 1
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 67,
+          "wins": 5
+        },
+        "paired_variants": {
+          "aligned": 24,
+          "empirical_cluster_bootstrap_95": [
+            0.1111111111111111,
+            0.19444444444444445
+          ],
+          "leave_one_seed_out": {
+            "3300461": 0.14814814814814814,
+            "3300462": 0.1111111111111111,
+            "3300463": 0.14814814814814814,
+            "3300464": 0.14814814814814814
+          },
+          "losses": 0,
+          "mean_difference": 0.1388888888888889,
+          "n": 36,
+          "ordered_bootstrap_draws": 256,
+          "original": 19,
+          "per_seed": {
+            "3300461": {
+              "aligned": 6,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 5,
+              "wins": 1
+            },
+            "3300462": {
+              "aligned": 6,
+              "difference": 0.2222222222222222,
+              "losses": 0,
+              "n": 9,
+              "original": 4,
+              "wins": 2
+            },
+            "3300463": {
+              "aligned": 6,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 5,
+              "wins": 1
+            },
+            "3300464": {
+              "aligned": 6,
+              "difference": 0.1111111111111111,
+              "losses": 0,
+              "n": 9,
+              "original": 5,
+              "wins": 1
+            }
+          },
+          "seed_blocks": 4,
+          "ties": 31,
+          "wins": 5
+        }
+      }
+    }
+  },
+  "scope": "Exploratory aligned minus original S2 outcomes; no S1",
+  "source_sha256": {
+    "research/goal03_language/PAIRED_ALIGNED_S2_RESULTS_001.json": "96e6c66dcbdc3758579f44aa9c502bc4549cb388d9ff8457df174b1fc429d501",
+    "research/goal03_language/PAIRED_ALIGNED_S2_SEMANTICS_001.json": "a3515ffda4cb457a07771388c8cefe4e21045e0c4d5fc11d534fdfc970d65a79",
+    "research/goal03_language/PAIRED_CONTEXT_SEMANTICS.json": "f8b1f7a393d13fc31f47380721b6063bed0900fcc102a26ccc3dade9a252ea2c",
+    "research/goal03_language/runs/g03_20261219_paired_aligned_readonly_004.jsonl": "7e6da022120a0b370ace53e28234ff753f3d14e31d8f239536ec395b25513cf1",
+    "research/goal03_language/runs/g03_20261219_paired_context_s2_001.jsonl": "c159a82cd269037d90ef1e795718bc15ff495a90994381213b1311fa1fe7657b"
+  }
+}
