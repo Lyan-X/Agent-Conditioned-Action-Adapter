@@ -1,0 +1,76 @@
+{
+  "instrument": {
+    "initial_state_matches": true,
+    "orders": [
+      {
+        "comparison": {
+          "comparable": true,
+          "first_block_difference": null,
+          "first_trace_difference": null,
+          "outcome_equal": true,
+          "parity": true
+        },
+        "component_hashes_equal": true,
+        "order": [
+          "B0",
+          "B1"
+        ],
+        "queries_equal": true
+      },
+      {
+        "comparison": {
+          "comparable": true,
+          "first_block_difference": null,
+          "first_trace_difference": null,
+          "outcome_equal": true,
+          "parity": true
+        },
+        "component_hashes_equal": true,
+        "order": [
+          "B1",
+          "B0"
+        ],
+        "queries_equal": true
+      }
+    ]
+  },
+  "original": {
+    "noncomparable": [
+      2
+    ],
+    "pairs": 10,
+    "parity_pairs": 9
+  },
+  "pretrained_model": false,
+  "raw_run_sha256": "8d01d8cb6466532ba06edccda8e2963759b9b1134c81e4854af51b391bec03f0",
+  "reset": {
+    "groups": [
+      {
+        "mode": "fresh_hard",
+        "same_components": true,
+        "same_observation": true
+      },
+      {
+        "mode": "same_hard",
+        "same_components": true,
+        "same_observation": true
+      },
+      {
+        "mode": "same_soft",
+        "same_components": true,
+        "same_observation": true
+      }
+    ],
+    "original_mismatch_reproduced": false,
+    "records": 9
+  },
+  "scope": "random_tiny_cpu_procedural_only",
+  "sha256": {
+    "OFT_NATIVE_INSTRUMENT_019.json": "67d103fca0c3749e4dc8c4b98efea9b86bcc551dab4f95a20f7e96156d5e874e",
+    "OFT_NATIVE_INSTRUMENT_PROTOCOL.json": "23a33ffb1897057b50dc930ff9e44a0803d918f0470aa363eb1aedc8b4ab9be1",
+    "OFT_NATIVE_LOOP_PARITY_001_FAILURE.json": "07845f03044d6914550ffe14f89467b0b1fa6e3794f4d309c38ca1fef9f59bf4",
+    "OFT_NATIVE_LOOP_PARITY_PROTOCOL.json": "bfc851d2bfc4f1d10db1f74c4a5d2c97c8ca1737dd64cb8846de2e4605b64ecf",
+    "OFT_NATIVE_RESET_DIAG_018.json": "84715477147aa3ff0f537208c70ef5329199e51c0aa80898301f9d4e202a5c7b",
+    "OFT_NATIVE_RESET_DIAG_PROTOCOL.json": "f5c810a99fc80e444e669d1f894e861324aa1a4178f320a0bd2c22f3703e192f"
+  }
+}

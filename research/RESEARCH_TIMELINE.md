@@ -114,3 +114,7 @@ Completed the replicated Stage 1 baseline comparison and final export audit. Pre
 ## 2026-12-18 · Stage 2 accepted and frozen
 
 The project owner accepted [Goal 02](stage2/ACCEPTANCE.md) as PASS and froze [v0.8.2-ablation](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.8.2-ablation). The [sanitized handoff](stage2/RESIDUAL_HANDOFF_PUBLIC.md) records reuse boundaries and scene exposure. The original project enters maintenance and independent review.
+
+## 2026-12-19 · Native loop parity audit
+
+Added [CPU loop parity evidence](goal03_language/OFT_NATIVE_LOOP_PARITY_REPORT.md) and a strict offline B0/B1 audit. The initial 9/10 result remains the registered smoke outcome.
