@@ -200,3 +200,7 @@ The frozen v0.8.2-ablation release and all historical results remain unchanged. 
 ## 2026-12-19 · Native loop diagnostic
 
 The [CPU parity diagnostic](goal03_language/OFT_NATIVE_LOOP_PARITY_REPORT.md) found one initial-observation mismatch in ten procedural task pairs. Counterbalanced replays did not reproduce the mismatch. The original failure remains recorded, and the trained S1 comparison remains unrun.
+
+## 2026-12-19 · Numeric language handoff
+
+The [constraint comparison](goal03_language/CONSTRAINT_S2_REPORT.md) completed 32 real Fast-RUA generations on symbolic C7/C8 inputs. Both prompts followed the canonical tools, but neither preserved numeric bounds. Two failed import attempts were retained. No trained S1 outcome was measured.

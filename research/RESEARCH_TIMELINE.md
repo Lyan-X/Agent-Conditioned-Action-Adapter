@@ -118,3 +118,7 @@ The project owner accepted [Goal 02](stage2/ACCEPTANCE.md) as PASS and froze [v0
 ## 2026-12-19 · Native loop parity audit
 
 Added [CPU loop parity evidence](goal03_language/OFT_NATIVE_LOOP_PARITY_REPORT.md) and a strict offline B0/B1 audit. The initial 9/10 result remains the registered smoke outcome.
+
+## 2026-12-19 · Constraint-language evidence
+
+Completed the [paired language diagnostic](goal03_language/CONSTRAINT_S2_REPORT.md) with a read-only runtime compatibility fix. The stronger prompt did not recover numeric constraints in the tested templates. The full OpenVLA-OFT deployment remains blocked by quota and physical capacity.

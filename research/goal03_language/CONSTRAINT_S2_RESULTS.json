@@ -1,0 +1,626 @@
+{
+  "cases": [
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121901,
+      "variant": 0
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121901,
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121901,
+      "variant": 1
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121901,
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121901,
+      "variant": 0
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121901,
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121901,
+      "variant": 1
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121901,
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121902,
+      "variant": 0
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121902,
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121902,
+      "variant": 1
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121902,
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121902,
+      "variant": 0
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121902,
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121902,
+      "variant": 1
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121902,
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121903,
+      "variant": 0
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121903,
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121903,
+      "variant": 1
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121903,
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121903,
+      "variant": 0
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121903,
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121903,
+      "variant": 1
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121903,
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121904,
+      "variant": 0
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121904,
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121904,
+      "variant": 1
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C7",
+      "seed": 2026121904,
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121904,
+      "variant": 0
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121904,
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121904,
+      "variant": 1
+    },
+    {
+      "arm": "G++",
+      "checks": {
+        "all_numbers_present": false,
+        "canonical_tools": true,
+        "completed": true,
+        "destination_mention": true,
+        "joint_lexical": false,
+        "meter_unit_present": false,
+        "target_mention": true
+      },
+      "family": "C8",
+      "seed": 2026121904,
+      "variant": 1
+    }
+  ],
+  "generations": 32,
+  "groups": {
+    "C7": {
+      "arms": {
+        "G+": {
+          "all_numbers_present": 0,
+          "canonical_tools": 8,
+          "completed": 8,
+          "destination_mention": 8,
+          "joint_lexical": 0,
+          "meter_unit_present": 0,
+          "target_mention": 8
+        },
+        "G++": {
+          "all_numbers_present": 0,
+          "canonical_tools": 8,
+          "completed": 8,
+          "destination_mention": 8,
+          "joint_lexical": 0,
+          "meter_unit_present": 0,
+          "target_mention": 8
+        }
+      },
+      "paired": {
+        "all_numbers_present": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 0,
+          "neither": 8
+        },
+        "canonical_tools": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 8,
+          "neither": 0
+        },
+        "completed": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 8,
+          "neither": 0
+        },
+        "destination_mention": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 8,
+          "neither": 0
+        },
+        "joint_lexical": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 0,
+          "neither": 8
+        },
+        "meter_unit_present": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 0,
+          "neither": 8
+        },
+        "target_mention": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 8,
+          "neither": 0
+        }
+      },
+      "pairs": 8
+    },
+    "C8": {
+      "arms": {
+        "G+": {
+          "all_numbers_present": 0,
+          "canonical_tools": 8,
+          "completed": 8,
+          "destination_mention": 8,
+          "joint_lexical": 0,
+          "meter_unit_present": 0,
+          "target_mention": 8
+        },
+        "G++": {
+          "all_numbers_present": 0,
+          "canonical_tools": 8,
+          "completed": 8,
+          "destination_mention": 8,
+          "joint_lexical": 0,
+          "meter_unit_present": 0,
+          "target_mention": 8
+        }
+      },
+      "paired": {
+        "all_numbers_present": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 0,
+          "neither": 8
+        },
+        "canonical_tools": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 8,
+          "neither": 0
+        },
+        "completed": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 8,
+          "neither": 0
+        },
+        "destination_mention": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 8,
+          "neither": 0
+        },
+        "joint_lexical": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 0,
+          "neither": 8
+        },
+        "meter_unit_present": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 0,
+          "neither": 8
+        },
+        "target_mention": {
+          "G++_only": 0,
+          "G+_only": 0,
+          "both": 8,
+          "neither": 0
+        }
+      },
+      "pairs": 8
+    }
+  },
+  "load_seconds": 5.726252433960326,
+  "model_seconds": 91.08163360483013,
+  "protocol_sha256": "6ef32ecae1f8a36639b2e0349e44bd84a16ac508bff93be4b020db5a9d8041d8",
+  "raw_sha256": "3556e3355eef508d58c2ffa6a4d810106bbccd3f708c1ef07442116b6cbeef7f",
+  "scope": "exploratory_symbolic_text_only"
+}

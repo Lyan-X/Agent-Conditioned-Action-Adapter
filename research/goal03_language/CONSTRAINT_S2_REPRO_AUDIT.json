@@ -1,0 +1,13 @@
+{
+  "failed_launches_preserved": 2,
+  "generations": 32,
+  "model_calls": 64,
+  "prior_Gplus_matching_text_and_tools": 4,
+  "prior_Gplus_overlap": 4,
+  "prior_raw_sha256": "fb27a3c557c1acabd16fd72e05b2cb65bc40dc4f0b5739dc442df5563fcc2ae4",
+  "protocol_sha256": "6ef32ecae1f8a36639b2e0349e44bd84a16ac508bff93be4b020db5a9d8041d8",
+  "raw_sha256": "3556e3355eef508d58c2ffa6a4d810106bbccd3f708c1ef07442116b6cbeef7f",
+  "scope": "symbolic_text_only",
+  "tool_errors": 0,
+  "unique_final_texts": 3
+}

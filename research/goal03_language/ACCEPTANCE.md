@@ -105,3 +105,7 @@ The [privileged CPU probe](PROCESS_CPU_REPORT.md) completed 18 original, diagnos
 ## 2026-12-19 native loop diagnostic
 
 [The ten-task random-model CPU smoke](OFT_NATIVE_LOOP_PARITY_REPORT.md) matched 9/10 pairs. Task 2 had an initial-observation mismatch. Nine reset repetitions and two counterbalanced replay pairs did not reproduce it. The original failure remains unresolved. A strict offline B0/B1 audit is available. Trained S1 episodes remain at zero and the overall verdict remains **PARTIAL / BLOCKED**.
+
+## 2026-12-19 constraint-language comparison
+
+[The 32-generation comparison](CONSTRAINT_S2_REPORT.md) found 8/8 completed and canonical tool chains for each arm in each of C7 and C8. Both G+ and G++ omitted all numeric bounds and units. These are shared symbolic templates. No trained S1 episode was run. The complete Goal remains **PARTIAL / BLOCKED**.
