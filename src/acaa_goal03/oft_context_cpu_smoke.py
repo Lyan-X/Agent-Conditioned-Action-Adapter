@@ -13,7 +13,8 @@ import types
 from collections import deque
 import math
 
-from .libero_cases import baseline_text, make_case
+from .benchmark import baseline_text
+from .libero_cases import make_case
 from .oft_component_audit import SOURCE_FILES, load_upstream_components, upstream_function, verify_sources
 from .oft_loop_integration import FILES as LOOP_FILES
 from .oft_preprocess import checked_assets, official_template

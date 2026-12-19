@@ -1,0 +1,8 @@
+{
+  "status": "failed_before_simulation",
+  "source_commit": "7cd4154",
+  "error": "ImportError: baseline_text imported from libero_cases instead of benchmark",
+  "model_loaded": false,
+  "simulation_started": false,
+  "resolution": "Corrected import in a new commit; repeat uses a new run ID."
+}
