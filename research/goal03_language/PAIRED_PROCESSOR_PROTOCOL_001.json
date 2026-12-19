@@ -1,0 +1,34 @@
+{
+  "code_sha256_lf": {
+    "src/acaa_goal03/oft_preprocess.py": "5b4a9eccce06bfe64ce2cb4a98daeac449290a5596e0cfa06d75ad4533973b74",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "src/acaa_goal03/paired_context_common.py": "ae06edb25a956408692782813c18738773b1351c2458bcc32c57cf064629df26",
+    "src/acaa_goal03/paired_processor_audit.py": "fa02a4b098a04d03c357161450e4a30799f6d77e1f1ed165fb0686ee44277ca2"
+  },
+  "data_sha256": {
+    "research/goal03_language/PAIRED_CONTEXT_RESULTS.json": "bd402484e2b87aa73acff2ba2b30d381617c2b82e8640bc69cc1422c4ee031de",
+    "research/goal03_language/PAIRED_LANGUAGE_CONTROLS.json": "502ed8c26c2aaa9ed93ad67e7af9817127e51fcce143b0336ad3645b6a9887e0",
+    "research/goal03_language/figures/paired_context_capture_001/capture.jsonl": "abe1be1efcc579eb4164fc25c9d2fca197971e3563eab210c89808a6a38b49ad",
+    "research/goal03_language/openvla_model_lock.json": "e66a2715151efd1f906f866e157bb0b0e1a1f2acbf4f799378be08cbb2251c84",
+    "research/goal03_language/runs/g03_20261219_paired_context_s2_001.jsonl": "c159a82cd269037d90ef1e795718bc15ff495a90994381213b1311fa1fe7657b"
+  },
+  "expected_cases": 72,
+  "expected_inputs": 432,
+  "groups": [
+    "U",
+    "F",
+    "T",
+    "C",
+    "G",
+    "G+"
+  ],
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "limits": [
+    "No wrist view, proprioception or model forward",
+    "No robot success measurement"
+  ],
+  "model_revision": "638918f3d1c2e43a39a8a20772bdb8b91835e4b7",
+  "oft_commit": "e4287e94541f459edc4feabc4e181f537cd569a8",
+  "schema": 1,
+  "scope": "CPU primary-view processor only"
+}
