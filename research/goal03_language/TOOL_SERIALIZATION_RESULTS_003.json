@@ -1,0 +1,863 @@
+{
+  "generations": 32,
+  "protocol_sha256": "a3828e3957bcd60fb77597ad7370eb19cdf41f877e5a8a104eab3c8b3fe7ef8b",
+  "scope": "CPU processor replay of recorded symbolic generations; no model inference",
+  "status": "ok",
+  "workers": [
+    {
+      "cases": [
+        {
+          "key": [
+            "C7",
+            2026121901,
+            0,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 462,
+              "payloads_present": 0,
+              "rendered_sha256": "f3c9853425aa8df2692a7642035726a54141350435eb950bf34ec94cc6823354",
+              "tokens": 462,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 538,
+              "payloads_present": 1,
+              "rendered_sha256": "440b9d5c711449331cc4b92c62e0ac098a2199819738e0f1d16db17b9ed3be30",
+              "tokens": 538,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121901,
+            0,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 528,
+              "payloads_present": 0,
+              "rendered_sha256": "d2b9f060ae28e75327f28871cc64281d70f04cf5b9d05dcc402a57b70c8f1896",
+              "tokens": 528,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 604,
+              "payloads_present": 1,
+              "rendered_sha256": "da600561afc798b5e2e483751e1beb3623ba9581b430bed26bd2200db3baf382",
+              "tokens": 604,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121901,
+            1,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 462,
+              "payloads_present": 0,
+              "rendered_sha256": "f3c9853425aa8df2692a7642035726a54141350435eb950bf34ec94cc6823354",
+              "tokens": 462,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 538,
+              "payloads_present": 1,
+              "rendered_sha256": "2bbd431546580a09b51c45d09c6be851e3909cd3d64160ab94ad79ee65d49e09",
+              "tokens": 538,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121901,
+            1,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 528,
+              "payloads_present": 0,
+              "rendered_sha256": "d2b9f060ae28e75327f28871cc64281d70f04cf5b9d05dcc402a57b70c8f1896",
+              "tokens": 528,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 604,
+              "payloads_present": 1,
+              "rendered_sha256": "efd7eb3c7e1bd3636a916fa276d41de0001b5d768024f7d039453394cf849979",
+              "tokens": 604,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121901,
+            0,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 491,
+              "payloads_present": 0,
+              "rendered_sha256": "38c77a84dc4d5b00463e676410f75a581c411aadc411bf802b1a9f94b204ecfd",
+              "tokens": 491,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 562,
+              "payloads_present": 1,
+              "rendered_sha256": "488a54c996c3af0d00eb37418f351b3f923b021c274803c7b810d88b9201186d",
+              "tokens": 562,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121901,
+            0,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 557,
+              "payloads_present": 0,
+              "rendered_sha256": "12a222451d7ef988d27633b510281f05226b64607b563b4689c563046025ddc9",
+              "tokens": 557,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 628,
+              "payloads_present": 1,
+              "rendered_sha256": "65eedafea3e6fbf7217365e41f82a9a4a1ba9ae61baec95d6ace536e426fccae",
+              "tokens": 628,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121901,
+            1,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 491,
+              "payloads_present": 0,
+              "rendered_sha256": "4d3afe249e16265f29b61aa6a6c82c09b2b29ccbe3e83bdff89704764cbfc2ba",
+              "tokens": 491,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 562,
+              "payloads_present": 1,
+              "rendered_sha256": "13e5d56a2f4525c6f5bd851a0fb43e21fdcd51b69d0a743cffa31a51cdd09fb7",
+              "tokens": 562,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121901,
+            1,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 557,
+              "payloads_present": 0,
+              "rendered_sha256": "f3cf160ec9cf5a1898300305e6c659c51797b60650a34d89b50b4b77b9596b76",
+              "tokens": 557,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 628,
+              "payloads_present": 1,
+              "rendered_sha256": "c9d4a72bf5c9d3684e34031d98a281ba48085cba3db8d4f69834cc3abbde57ba",
+              "tokens": 628,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121902,
+            0,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 462,
+              "payloads_present": 0,
+              "rendered_sha256": "f3c9853425aa8df2692a7642035726a54141350435eb950bf34ec94cc6823354",
+              "tokens": 462,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 538,
+              "payloads_present": 1,
+              "rendered_sha256": "440b9d5c711449331cc4b92c62e0ac098a2199819738e0f1d16db17b9ed3be30",
+              "tokens": 538,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121902,
+            0,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 528,
+              "payloads_present": 0,
+              "rendered_sha256": "d2b9f060ae28e75327f28871cc64281d70f04cf5b9d05dcc402a57b70c8f1896",
+              "tokens": 528,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 604,
+              "payloads_present": 1,
+              "rendered_sha256": "da600561afc798b5e2e483751e1beb3623ba9581b430bed26bd2200db3baf382",
+              "tokens": 604,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121902,
+            1,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 462,
+              "payloads_present": 0,
+              "rendered_sha256": "f3c9853425aa8df2692a7642035726a54141350435eb950bf34ec94cc6823354",
+              "tokens": 462,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 538,
+              "payloads_present": 1,
+              "rendered_sha256": "2bbd431546580a09b51c45d09c6be851e3909cd3d64160ab94ad79ee65d49e09",
+              "tokens": 538,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121902,
+            1,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 528,
+              "payloads_present": 0,
+              "rendered_sha256": "d2b9f060ae28e75327f28871cc64281d70f04cf5b9d05dcc402a57b70c8f1896",
+              "tokens": 528,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 604,
+              "payloads_present": 1,
+              "rendered_sha256": "efd7eb3c7e1bd3636a916fa276d41de0001b5d768024f7d039453394cf849979",
+              "tokens": 604,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121902,
+            0,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 491,
+              "payloads_present": 0,
+              "rendered_sha256": "38c77a84dc4d5b00463e676410f75a581c411aadc411bf802b1a9f94b204ecfd",
+              "tokens": 491,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 562,
+              "payloads_present": 1,
+              "rendered_sha256": "488a54c996c3af0d00eb37418f351b3f923b021c274803c7b810d88b9201186d",
+              "tokens": 562,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121902,
+            0,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 557,
+              "payloads_present": 0,
+              "rendered_sha256": "12a222451d7ef988d27633b510281f05226b64607b563b4689c563046025ddc9",
+              "tokens": 557,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 628,
+              "payloads_present": 1,
+              "rendered_sha256": "65eedafea3e6fbf7217365e41f82a9a4a1ba9ae61baec95d6ace536e426fccae",
+              "tokens": 628,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121902,
+            1,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 491,
+              "payloads_present": 0,
+              "rendered_sha256": "4d3afe249e16265f29b61aa6a6c82c09b2b29ccbe3e83bdff89704764cbfc2ba",
+              "tokens": 491,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 562,
+              "payloads_present": 1,
+              "rendered_sha256": "13e5d56a2f4525c6f5bd851a0fb43e21fdcd51b69d0a743cffa31a51cdd09fb7",
+              "tokens": 562,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121902,
+            1,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 557,
+              "payloads_present": 0,
+              "rendered_sha256": "f3cf160ec9cf5a1898300305e6c659c51797b60650a34d89b50b4b77b9596b76",
+              "tokens": 557,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 628,
+              "payloads_present": 1,
+              "rendered_sha256": "c9d4a72bf5c9d3684e34031d98a281ba48085cba3db8d4f69834cc3abbde57ba",
+              "tokens": 628,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121903,
+            0,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 462,
+              "payloads_present": 0,
+              "rendered_sha256": "f3c9853425aa8df2692a7642035726a54141350435eb950bf34ec94cc6823354",
+              "tokens": 462,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 538,
+              "payloads_present": 1,
+              "rendered_sha256": "440b9d5c711449331cc4b92c62e0ac098a2199819738e0f1d16db17b9ed3be30",
+              "tokens": 538,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121903,
+            0,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 528,
+              "payloads_present": 0,
+              "rendered_sha256": "d2b9f060ae28e75327f28871cc64281d70f04cf5b9d05dcc402a57b70c8f1896",
+              "tokens": 528,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 604,
+              "payloads_present": 1,
+              "rendered_sha256": "da600561afc798b5e2e483751e1beb3623ba9581b430bed26bd2200db3baf382",
+              "tokens": 604,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121903,
+            1,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 462,
+              "payloads_present": 0,
+              "rendered_sha256": "f3c9853425aa8df2692a7642035726a54141350435eb950bf34ec94cc6823354",
+              "tokens": 462,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 538,
+              "payloads_present": 1,
+              "rendered_sha256": "2bbd431546580a09b51c45d09c6be851e3909cd3d64160ab94ad79ee65d49e09",
+              "tokens": 538,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121903,
+            1,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 528,
+              "payloads_present": 0,
+              "rendered_sha256": "d2b9f060ae28e75327f28871cc64281d70f04cf5b9d05dcc402a57b70c8f1896",
+              "tokens": 528,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 604,
+              "payloads_present": 1,
+              "rendered_sha256": "efd7eb3c7e1bd3636a916fa276d41de0001b5d768024f7d039453394cf849979",
+              "tokens": 604,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121903,
+            0,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 491,
+              "payloads_present": 0,
+              "rendered_sha256": "38c77a84dc4d5b00463e676410f75a581c411aadc411bf802b1a9f94b204ecfd",
+              "tokens": 491,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 562,
+              "payloads_present": 1,
+              "rendered_sha256": "488a54c996c3af0d00eb37418f351b3f923b021c274803c7b810d88b9201186d",
+              "tokens": 562,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121903,
+            0,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 557,
+              "payloads_present": 0,
+              "rendered_sha256": "12a222451d7ef988d27633b510281f05226b64607b563b4689c563046025ddc9",
+              "tokens": 557,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 628,
+              "payloads_present": 1,
+              "rendered_sha256": "65eedafea3e6fbf7217365e41f82a9a4a1ba9ae61baec95d6ace536e426fccae",
+              "tokens": 628,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121903,
+            1,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 491,
+              "payloads_present": 0,
+              "rendered_sha256": "4d3afe249e16265f29b61aa6a6c82c09b2b29ccbe3e83bdff89704764cbfc2ba",
+              "tokens": 491,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 562,
+              "payloads_present": 1,
+              "rendered_sha256": "13e5d56a2f4525c6f5bd851a0fb43e21fdcd51b69d0a743cffa31a51cdd09fb7",
+              "tokens": 562,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121903,
+            1,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 557,
+              "payloads_present": 0,
+              "rendered_sha256": "f3cf160ec9cf5a1898300305e6c659c51797b60650a34d89b50b4b77b9596b76",
+              "tokens": 557,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 628,
+              "payloads_present": 1,
+              "rendered_sha256": "c9d4a72bf5c9d3684e34031d98a281ba48085cba3db8d4f69834cc3abbde57ba",
+              "tokens": 628,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121904,
+            0,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 462,
+              "payloads_present": 0,
+              "rendered_sha256": "f3c9853425aa8df2692a7642035726a54141350435eb950bf34ec94cc6823354",
+              "tokens": 462,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 538,
+              "payloads_present": 1,
+              "rendered_sha256": "440b9d5c711449331cc4b92c62e0ac098a2199819738e0f1d16db17b9ed3be30",
+              "tokens": 538,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121904,
+            0,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 528,
+              "payloads_present": 0,
+              "rendered_sha256": "d2b9f060ae28e75327f28871cc64281d70f04cf5b9d05dcc402a57b70c8f1896",
+              "tokens": 528,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 604,
+              "payloads_present": 1,
+              "rendered_sha256": "da600561afc798b5e2e483751e1beb3623ba9581b430bed26bd2200db3baf382",
+              "tokens": 604,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121904,
+            1,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 462,
+              "payloads_present": 0,
+              "rendered_sha256": "f3c9853425aa8df2692a7642035726a54141350435eb950bf34ec94cc6823354",
+              "tokens": 462,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 538,
+              "payloads_present": 1,
+              "rendered_sha256": "2bbd431546580a09b51c45d09c6be851e3909cd3d64160ab94ad79ee65d49e09",
+              "tokens": 538,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C7",
+            2026121904,
+            1,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 528,
+              "payloads_present": 0,
+              "rendered_sha256": "d2b9f060ae28e75327f28871cc64281d70f04cf5b9d05dcc402a57b70c8f1896",
+              "tokens": 528,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 604,
+              "payloads_present": 1,
+              "rendered_sha256": "efd7eb3c7e1bd3636a916fa276d41de0001b5d768024f7d039453394cf849979",
+              "tokens": 604,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121904,
+            0,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 491,
+              "payloads_present": 0,
+              "rendered_sha256": "38c77a84dc4d5b00463e676410f75a581c411aadc411bf802b1a9f94b204ecfd",
+              "tokens": 491,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 562,
+              "payloads_present": 1,
+              "rendered_sha256": "488a54c996c3af0d00eb37418f351b3f923b021c274803c7b810d88b9201186d",
+              "tokens": 562,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121904,
+            0,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 557,
+              "payloads_present": 0,
+              "rendered_sha256": "12a222451d7ef988d27633b510281f05226b64607b563b4689c563046025ddc9",
+              "tokens": 557,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 628,
+              "payloads_present": 1,
+              "rendered_sha256": "65eedafea3e6fbf7217365e41f82a9a4a1ba9ae61baec95d6ace536e426fccae",
+              "tokens": 628,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121904,
+            1,
+            "G+"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 491,
+              "payloads_present": 0,
+              "rendered_sha256": "4d3afe249e16265f29b61aa6a6c82c09b2b29ccbe3e83bdff89704764cbfc2ba",
+              "tokens": 491,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 562,
+              "payloads_present": 1,
+              "rendered_sha256": "13e5d56a2f4525c6f5bd851a0fb43e21fdcd51b69d0a743cffa31a51cdd09fb7",
+              "tokens": 562,
+              "tool_payloads": 1
+            }
+          ]
+        },
+        {
+          "key": [
+            "C8",
+            2026121904,
+            1,
+            "G++"
+          ],
+          "steps": [
+            {
+              "bounds_present": false,
+              "expected_tokens": 557,
+              "payloads_present": 0,
+              "rendered_sha256": "f3cf160ec9cf5a1898300305e6c659c51797b60650a34d89b50b4b77b9596b76",
+              "tokens": 557,
+              "tool_payloads": 0
+            },
+            {
+              "bounds_present": true,
+              "expected_tokens": 628,
+              "payloads_present": 1,
+              "rendered_sha256": "c9d4a72bf5c9d3684e34031d98a281ba48085cba3db8d4f69834cc3abbde57ba",
+              "tokens": 628,
+              "tool_payloads": 1
+            }
+          ]
+        }
+      ],
+      "status": "ok",
+      "transformers": "5.5.2"
+    },
+    {
+      "error_type": "ValueError",
+      "frames": [
+        {
+          "file": "<string>",
+          "function": "<module>",
+          "line": 43
+        },
+        {
+          "file": "processing_auto.py",
+          "function": "from_pretrained",
+          "line": 342
+        }
+      ],
+      "stage": "processor_load",
+      "status": "error"
+    }
+  ]
+}
