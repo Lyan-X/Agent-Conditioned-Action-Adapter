@@ -1,0 +1,505 @@
+{
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "official_initial_states_opened": false,
+  "protocol_sha256": "8f85b33f0a9430a9c0d81b435b9e58c0f6087043badd8229b91b3626c6ed880f",
+  "records": [
+    {
+      "layout": "procedural_t3_seed3300704",
+      "pair_valid": true,
+      "seed": 3300704,
+      "state": {
+        "array_sha256": "004439f6cd38a46801f0f1220fdb4941d6d7eb56859f31d06ad19fd471878720",
+        "file": "state_3.npy",
+        "sha256": "00f9afb12cbe0d825c16369900b62fb1b9e6572c10f9ba463fcd714d59813ef9"
+      },
+      "task": 3,
+      "variants": [
+        {
+          "full": {
+            "file": "task_3_full.png",
+            "pixels_sha256": "1f7509385f35a9c3de28918c1f3bac5dc780b5f0edcdb36ae758afedabf908c1",
+            "sha256": "0a1f5f54e6853b294f4cf37fb9ce4a304bb81ebbd4878464158b31db78e9d97f"
+          },
+          "hashes": {
+            "full_pixels": "1f7509385f35a9c3de28918c1f3bac5dc780b5f0edcdb36ae758afedabf908c1",
+            "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+            "proprio": "01913a249e3d663022bb9e9c8adaeb9d1aa9de1b87988a9b3c02b53ae39d2b95",
+            "restored_state": "004439f6cd38a46801f0f1220fdb4941d6d7eb56859f31d06ad19fd471878720",
+            "stabilized_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+            "wrist_pixels": "55ba12297c55375aefb85c538edcccf52a28d3456a5ad667896c753e26294b13"
+          },
+          "initial_relations": [
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_1",
+                "cookies_1"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_2",
+                "wooden_cabinet_1_top_side"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "plate_1",
+                "main_table_plate_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "cookies_1",
+                "main_table_box_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "glazed_rim_porcelain_ramekin_1",
+                "main_table_ramekin_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "wooden_cabinet_1",
+                "main_table_cabinet_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "flat_stove_1",
+                "main_table_stove_region"
+              ],
+              "value": true
+            }
+          ],
+          "variant": 0,
+          "wrist": {
+            "file": "task_3_wrist.png",
+            "pixels_sha256": "55ba12297c55375aefb85c538edcccf52a28d3456a5ad667896c753e26294b13",
+            "sha256": "1c970375cc061745cadd2c29c437f9ec131868df677c99cffc313ca19c105c0c"
+          }
+        },
+        {
+          "hashes": {
+            "full_pixels": "1f7509385f35a9c3de28918c1f3bac5dc780b5f0edcdb36ae758afedabf908c1",
+            "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+            "proprio": "01913a249e3d663022bb9e9c8adaeb9d1aa9de1b87988a9b3c02b53ae39d2b95",
+            "restored_state": "004439f6cd38a46801f0f1220fdb4941d6d7eb56859f31d06ad19fd471878720",
+            "stabilized_state": "07371eb2c076d5c90ebd944a39569fd55f01bbb7cdecd063879fa2ad0f2199e5",
+            "wrist_pixels": "55ba12297c55375aefb85c538edcccf52a28d3456a5ad667896c753e26294b13"
+          },
+          "initial_relations": [
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_1",
+                "cookies_1"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_2",
+                "wooden_cabinet_1_top_side"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "plate_1",
+                "main_table_plate_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "cookies_1",
+                "main_table_box_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "glazed_rim_porcelain_ramekin_1",
+                "main_table_ramekin_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "wooden_cabinet_1",
+                "main_table_cabinet_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "flat_stove_1",
+                "main_table_stove_region"
+              ],
+              "value": true
+            }
+          ],
+          "variant": 1
+        }
+      ]
+    },
+    {
+      "layout": "procedural_t5_seed3300706",
+      "pair_valid": true,
+      "seed": 3300706,
+      "state": {
+        "array_sha256": "48002ed1c9b18b58f0ec895d3c65e9bea25d0211a90f3e4e6f24580f2b1323cf",
+        "file": "state_5.npy",
+        "sha256": "a73b55f5c4d6433871c3989d44b7f43c35ea7780d6509435fc6b5dbedfe83e40"
+      },
+      "task": 5,
+      "variants": [
+        {
+          "full": {
+            "file": "task_5_full.png",
+            "pixels_sha256": "de07b4621dcc3b50c8c6310833bca47cc466f990575b0bbfc9505e65c0cd816c",
+            "sha256": "e81c6b23c61b6969a529e9d7792e046961853ab34c99d84c623f30ea72189176"
+          },
+          "hashes": {
+            "full_pixels": "de07b4621dcc3b50c8c6310833bca47cc466f990575b0bbfc9505e65c0cd816c",
+            "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+            "proprio": "32867aeb58fb844d2a1b9d739644967c07b7422b05cfde74c160a5b0dd942b21",
+            "restored_state": "48002ed1c9b18b58f0ec895d3c65e9bea25d0211a90f3e4e6f24580f2b1323cf",
+            "stabilized_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+            "wrist_pixels": "53224272ea9032bb2c6dd399d66dba2ce18c7c4f7f51c169d1ba2634d756448f"
+          },
+          "initial_relations": [
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_1",
+                "glazed_rim_porcelain_ramekin_1"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_2",
+                "cookies_1"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "plate_1",
+                "main_table_plate_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "cookies_1",
+                "main_table_box_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "glazed_rim_porcelain_ramekin_1",
+                "main_table_ramekin_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "wooden_cabinet_1",
+                "main_table_cabinet_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "flat_stove_1",
+                "main_table_stove_region"
+              ],
+              "value": true
+            }
+          ],
+          "variant": 0,
+          "wrist": {
+            "file": "task_5_wrist.png",
+            "pixels_sha256": "53224272ea9032bb2c6dd399d66dba2ce18c7c4f7f51c169d1ba2634d756448f",
+            "sha256": "5ec82768371b352ebd2ffd47e330f3b288dfeb6d264c071c8ed5f596437fb236"
+          }
+        },
+        {
+          "hashes": {
+            "full_pixels": "de07b4621dcc3b50c8c6310833bca47cc466f990575b0bbfc9505e65c0cd816c",
+            "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+            "proprio": "32867aeb58fb844d2a1b9d739644967c07b7422b05cfde74c160a5b0dd942b21",
+            "restored_state": "48002ed1c9b18b58f0ec895d3c65e9bea25d0211a90f3e4e6f24580f2b1323cf",
+            "stabilized_state": "c62f9016463041cbbe9f03533d3996b90f0dcaefb8f9627238347f8c6587b492",
+            "wrist_pixels": "53224272ea9032bb2c6dd399d66dba2ce18c7c4f7f51c169d1ba2634d756448f"
+          },
+          "initial_relations": [
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_1",
+                "glazed_rim_porcelain_ramekin_1"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_2",
+                "cookies_1"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "plate_1",
+                "main_table_plate_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "cookies_1",
+                "main_table_box_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "glazed_rim_porcelain_ramekin_1",
+                "main_table_ramekin_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "wooden_cabinet_1",
+                "main_table_cabinet_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "flat_stove_1",
+                "main_table_stove_region"
+              ],
+              "value": true
+            }
+          ],
+          "variant": 1
+        }
+      ]
+    },
+    {
+      "error": "Invalid native initial target relation: 'akita_black_bowl_1'",
+      "error_type": "ValueError",
+      "layout": "procedural_t6_seed3300707",
+      "pair_valid": false,
+      "seed": 3300707,
+      "state": {
+        "array_sha256": "580ee9c0e169fdc519c6471a4d90997d94832c6ac0239f6ebe896a1ad4de10c9",
+        "file": "state_6.npy",
+        "sha256": "0f75e6aac9bfc2172fe1616ff6411b80ae2fa1bef1aca8598673094c87d7daa5"
+      },
+      "task": 6,
+      "variants": []
+    },
+    {
+      "layout": "procedural_t7_seed3300708",
+      "pair_valid": true,
+      "seed": 3300708,
+      "state": {
+        "array_sha256": "c313d36a4130715cb32ed6a172fa2a69ae29a9bd1ec1c0bf69bafe6c275e2539",
+        "file": "state_7.npy",
+        "sha256": "5d4c6f0460f2237427c9d2a4066bc846e1f660e21218508dd42991882569a491"
+      },
+      "task": 7,
+      "variants": [
+        {
+          "full": {
+            "file": "task_7_full.png",
+            "pixels_sha256": "6a428073599ab878e185e96ad586c4e4dc2f28da13eb3b4b377dd43afc68287c",
+            "sha256": "9d35184fe2ca8356d879e9a099f1d4c4ea5d4b8b32ffcd1e10a70469be3aa15a"
+          },
+          "hashes": {
+            "full_pixels": "6a428073599ab878e185e96ad586c4e4dc2f28da13eb3b4b377dd43afc68287c",
+            "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+            "proprio": "598b46610824c8d61c2309a2e5b932c28608baf4e14f468e60d98be118d082cb",
+            "restored_state": "c313d36a4130715cb32ed6a172fa2a69ae29a9bd1ec1c0bf69bafe6c275e2539",
+            "stabilized_state": "7b87d1319004f917614c2d11769cba4e0b70bbdd25d89a654a33e030ebcacc78",
+            "wrist_pixels": "1ba48cc8b26d80bbda467aa808a619491571378434e845ee70024991dac01134"
+          },
+          "initial_relations": [
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_1",
+                "flat_stove_1_cook_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_2",
+                "wooden_cabinet_1_top_side"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "plate_1",
+                "main_table_plate_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "cookies_1",
+                "main_table_box_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "glazed_rim_porcelain_ramekin_1",
+                "main_table_ramekin_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "wooden_cabinet_1",
+                "main_table_cabinet_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "flat_stove_1",
+                "main_table_stove_region"
+              ],
+              "value": true
+            }
+          ],
+          "variant": 0,
+          "wrist": {
+            "file": "task_7_wrist.png",
+            "pixels_sha256": "1ba48cc8b26d80bbda467aa808a619491571378434e845ee70024991dac01134",
+            "sha256": "3cc6cde8796f618e6c77dbd25551697533972d9bc6cc42d79a8d49b846b2ce73"
+          }
+        },
+        {
+          "hashes": {
+            "full_pixels": "6a428073599ab878e185e96ad586c4e4dc2f28da13eb3b4b377dd43afc68287c",
+            "model_body_pos": "05d12a2d79b037c62e9bd5e6e1ae2c6d10630b12672a530a4fe86cfd5fd48f20",
+            "proprio": "598b46610824c8d61c2309a2e5b932c28608baf4e14f468e60d98be118d082cb",
+            "restored_state": "c313d36a4130715cb32ed6a172fa2a69ae29a9bd1ec1c0bf69bafe6c275e2539",
+            "stabilized_state": "7b87d1319004f917614c2d11769cba4e0b70bbdd25d89a654a33e030ebcacc78",
+            "wrist_pixels": "1ba48cc8b26d80bbda467aa808a619491571378434e845ee70024991dac01134"
+          },
+          "initial_relations": [
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_1",
+                "flat_stove_1_cook_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "akita_black_bowl_2",
+                "wooden_cabinet_1_top_side"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "plate_1",
+                "main_table_plate_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "cookies_1",
+                "main_table_box_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "glazed_rim_porcelain_ramekin_1",
+                "main_table_ramekin_region"
+              ],
+              "value": false
+            },
+            {
+              "predicate": [
+                "on",
+                "wooden_cabinet_1",
+                "main_table_cabinet_region"
+              ],
+              "value": true
+            },
+            {
+              "predicate": [
+                "on",
+                "flat_stove_1",
+                "main_table_stove_region"
+              ],
+              "value": true
+            }
+          ],
+          "variant": 1
+        }
+      ]
+    }
+  ],
+  "scope": "procedural_development_only"
+}

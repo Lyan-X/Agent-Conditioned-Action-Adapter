@@ -1,0 +1,19 @@
+{
+  "capture_manifest_sha256": "cac6114af95261c367e3e9e7ba1886659a602d910f003778694af908376b88fe",
+  "failed_task": 6,
+  "policy": "Replay retained states for diagnosis only. No replacement, no model, no formal evaluation.",
+  "scope": "post_failure_diagnostic_only",
+  "source_sha256_lf": {
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/initial_relations.py": "b9455cb857998b99a601a7691cdeff0f0a01a7bb7603eefbc047c13ca116d18c",
+    "src/acaa_goal03/oft_component_audit.py": "37e9f8ae0d16a4d6b1d9e8084d1e81cf2888f76a786ac2e7bf0cc1324be63859",
+    "src/acaa_goal03/procedural_relation_diagnosis.py": "1107f8057988a3d325344d2d8c5815e486cfa9f2f38bda4f254d8abb7bfcd5ee"
+  },
+  "tasks": [
+    3,
+    5,
+    6,
+    7
+  ],
+  "wait_steps": 10
+}
