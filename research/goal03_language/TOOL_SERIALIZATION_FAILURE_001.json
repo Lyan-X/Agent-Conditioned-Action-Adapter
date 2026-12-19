@@ -1,0 +1,8 @@
+{
+  "error_type": "LookupError",
+  "protocol_sha256": "6c7dc3883d5d2a190e2b67c778f853b7ba01c64b6b87fb3aa5c28350d67ae0d4",
+  "reason": "Python 3.9 does not recognize utf8-sig; use utf-8-sig.",
+  "remote_execution": false,
+  "schema": 1,
+  "stage": "local_check_only"
+}
