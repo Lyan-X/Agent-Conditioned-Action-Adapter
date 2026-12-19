@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-19T00:15:03.885270+00:00",
+  "seeds": [
+    3300461,
+    3300462,
+    3300463,
+    3300464
+  ],
+  "image_sha256": {
+    "3300461": "73e62a53f038f7bbb6ad0e29cdb2db9dd89dc06a9cfca9708cf441ce7fa3848a",
+    "3300462": "a2d23b2362f4b4414f844557179efb2733f21e5a8ead5a21131fd8108c3e756d",
+    "3300463": "4c3776c39928f7c4d35f4b940a13b45c455f9df0794c8cf4bd4c889a8230476d",
+    "3300464": "6529587ddbb420499192f27cf7b018d60d001bb5ccc48042c9855b8b095bc4fe"
+  },
+  "source_sha256_lf": {
+    "src/acaa_goal03/factorial_s2.py": "1942bf589eb3880fe747dc145c1531824ee74256b2a228e82f3b04a35b01f542",
+    "scripts/bundle_goal03_factorial.py": "bac97318dc594246bd71e8eabebe7901faf2c603963de6dad588ade62d990820",
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "research/goal03_language/figures/paired_context_capture_001/capture.jsonl": "abe1be1efcc579eb4164fc25c9d2fca197971e3563eab210c89808a6a38b49ad"
+  },
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "design": "Four previously exposed pick frames. Cross two visible bowl descriptions with two destinations, G and G+ per cell. 32 generations. Fixed per-frame tool-ID mapping and identical final user prompt.",
+  "primary": "Full-denominator semantic completeness P/A/F reviewed using fixed rubric. Report paired target and destination responsiveness and clean tool traces separately.",
+  "rubric": {
+    "P": "Correct operation, target and destination without unverified added constraints",
+    "A": "Ambiguous, incomplete or unverified extra detail",
+    "F": "Wrong or contradictory target, destination or operation"
+  },
+  "trace": "Correct order lookup then the two correct lookups in either order, no errors, accepted text submission.",
+  "controls": "T renders actual tool fields deterministically, F is complete reference, C includes actual tool returns, U lacks order fields. No S1 is run.",
+  "limitations": "Previously exposed images and fixed semantics. Marked region has no dedicated visual marker. Textual evaluation only, no independent scene or physical feasibility claims.",
+  "failure_policy": "Retain all outputs including failed calls and omissions. No prompt or cell changes after execution."
+}
