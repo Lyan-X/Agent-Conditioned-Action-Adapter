@@ -1,0 +1,15 @@
+{
+  "scope": "procedural_cpu_integration_only",
+  "task_id": 3,
+  "seed": 3300501,
+  "model_seed": 314159,
+  "wait_steps": 10,
+  "control_steps": 8,
+  "arms": [
+    "F",
+    "T"
+  ],
+  "variant": 0,
+  "dtype": "bfloat16",
+  "pretrained_vlm": false
+}
