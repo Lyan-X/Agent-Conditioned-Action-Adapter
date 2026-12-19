@@ -1,0 +1,15 @@
+{
+  "scope": "procedural_reset_audit",
+  "tasks": [
+    3,
+    5,
+    6
+  ],
+  "seed": 3300601,
+  "repeats": 2,
+  "wait_steps": 10,
+  "modes": [
+    "current",
+    "seed_before_construct_and_reset"
+  ]
+}
