@@ -1,0 +1,11 @@
+{
+  "cause": "PyTorch distributed JIT import requests a temporary directory; the Python write guard blocked all candidates.",
+  "exception": "FileNotFoundError",
+  "generations": 0,
+  "private_stderr_sha256": "4b31bf71cacc12cfcb7c25b3d9d1cb7ade29dbda15335093989b4e8389094ed0",
+  "protocol_sha256": "a5acc3b6f8a3107e6d42b0de96765f3967e8546d06c70f6d2329064fa2897e5e",
+  "raw_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "run": "g03_20261219_122047_constraint_s2_001.jsonl",
+  "scope": "No model loaded, no generation. Private stderr retained locally.",
+  "status": "failed_before_generation"
+}
