@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "created_utc": "2026-12-19T00:31:07.810393+00:00",
+  "seed": 7711001,
+  "offsets_m": [
+    [
+      -0.09,
+      0
+    ],
+    [
+      -0.06,
+      0
+    ],
+    [
+      -0.03,
+      0
+    ],
+    [
+      0.03,
+      0
+    ],
+    [
+      0.06,
+      0
+    ],
+    [
+      0.09,
+      0
+    ],
+    [
+      0,
+      -0.035
+    ],
+    [
+      0,
+      0.035
+    ]
+  ],
+  "source_sha256_lf": {
+    "src/acaa_goal03/drawer_layouts.py": "1173dd2289338c948e70a376545751618f6c685f534144004864fe8d8d327f4f",
+    "src/acaa_goal03/physics_cross_skill_v4.py": "aab83e7d80b18cefa035ac8c32c66ac801dd5638b3fc3e0d5a07a78f560c5250",
+    "src/acaa_goal03/physics_oracle_v6.py": "31f413d88fcbd56f765daf1336e5d37e46a7813c265d818b944c5924bdd91938",
+    "src/acaa_goal03/physics_oracle_v4.py": "89cc96406814084cfec9dd5282bb9468ea685882754ba02339e14f66cd4a48f5",
+    "src/acaa_goal03/physics_skills_v3.py": "e1b99b5bd52213060c796b6bbd35736f3b37e7e7bbff7c2fc47e4c935e75e592",
+    "src/acaa_goal03/physics_skill_probe.py": "075f81f5ca5db45e4fbc7259a0a30c92494ac2b75ef9abd8c7bf7f41a9c76bca",
+    "src/acaa_goal03/context_runtime.py": "9c459637933cc65657dff33d7328071ed60aa6063863010d273ef4e5aae30062",
+    "src/acaa_goal03/libero_cases.py": "8c1275dccdd62f1b07b180b98000c74ba3e8c6cc6402a1322a983884fdf84ad5",
+    "src/acaa_goal03/openvla_bridge.py": "fa9f45e2ef6b2a7db5e10ebbc2a9b0e7628b61162df8ea33bf9e7552350289ed",
+    "research/goal03_language/candidate_registry.json": "c73aef715086ad963d3a3e1360c8439de107263520eb326963c9f71bc341b929"
+  },
+  "design": "Translate the cabinet placement range in eight fixed directions. Hold the seed, other scene definitions, goal variants and controller constant. Compare actual handle geometry before running control.",
+  "gate": "All eight layouts must initialize without an already-satisfied goal. Handle positions must differ from each other and the original by at least 1 mm. Otherwise retain geometry and do not run control.",
+  "outcomes": "All 16 privileged episodes if geometry gate passes. Require correct open goal, no wrong goal and completed phases. Retain all failures.",
+  "limitations": "Procedural development only. No formal holdout, peer artifacts or learned S1. Offsets do not establish new task families."
+}
