@@ -35,3 +35,7 @@ easydict
 cloudpickle
 gym==0.25.2
 dlimp @ git+https://github.com/moojink/dlimp_openvla.git@040105d256bd28866cc6620621a3d5f7b6b91b46
+
+# Required by upstream logging and BDDL imports in the verified environment.
+rich==13.9.4
+future==1.0.0

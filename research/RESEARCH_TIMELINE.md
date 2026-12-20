@@ -130,3 +130,7 @@ The [Goal 03 research branch](https://github.com/Lyan-X/Agent-Conditioned-Action
 ## 2026-12-20 - Unprompted S2 tool comparison
 
 The [matched comparison](goal03_language/S2_UNGUIDED_SUBMISSION_REPORT.md) preserves 48 new unguided generations and a failed pre-model launch. Native S1 evaluation remains unrun.
+
+## 2026-12-20 UTC - OpenVLA deployment
+
+Official checkpoint verification completed. The first two native pilots stopped before episodes. A small NVIDIA EGL probe passed. See [deployment evidence](goal03_language/OFT_DEPLOYMENT_EVIDENCE_001.md) for the scope and limits.

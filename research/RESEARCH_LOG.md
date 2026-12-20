@@ -258,3 +258,7 @@ A launch-chain review found that the read-only checkpoint entry still called the
 ## 2026-12-20 unprompted tool submission
 
 The [matched S2 comparison](goal03_language/S2_UNGUIDED_SUBMISSION_REPORT.md) completed 48 unguided generations on the four exposed images. Guided versus unguided completion was 44/48 versus 20/48, clean traces 26/48 versus 16/48, and strictly complete text 15/48 versus 2/48. Unguided cases produced no valid lookups. The first SSH launch failed before model execution and is retained in the failure record. These are exploratory text and tool outcomes. Native OpenVLA rollouts remain unrun.
+
+## 2026-12-20 UTC - OpenVLA deployment and rendering diagnosis
+
+[Deployment evidence](goal03_language/OFT_DEPLOYMENT_EVIDENCE_001.md) records verification of all 20 official checkpoint files. The model loaded in pilot 002, but EGL initialization failed before any episode. An isolated NVIDIA EGL probe succeeded with verified physical PCI mapping. The new guarded entry has unit coverage and still requires a real closed-loop test.
