@@ -222,3 +222,11 @@ Across 72 matched outputs per prompt, G+ gained two complete texts and lost none
 Each prompt had 20 unregistered-tool errors, eight in C1 and twelve in C3. G produced complete text despite errors in 19 of those 20 outputs, and G+ did so in 20 of 20. In C1, another eight outputs per prompt submitted text without the required order lookup and all eight were semantically incorrect. C5 had 24/24 clean traces and 16/24 complete texts for each prompt. A clean trace alone therefore does not establish correct language.
 
 These are guided development cases with post-hoc labels and four shared seeds. The review cannot establish autonomous tool selection or S1 success.
+
+## 2026-12-20 - Read-only tool-template inspection
+
+The initial Fast-RUA prompts for C1, C3 and C5 were rendered with the existing processor, using a synthetic 256 x 256 RGB image, seed 3300461, and both G and G+ prompt variants. The actual CPU-tokenized inputs contained a tool schema block with every registered function name in all six cases. The example placeholder `example_function_name` was also present in all six inputs. Input token counts were 485/510 for C1, 639/664 for C3 and 468/493 for C5, in G/G+ order.
+
+This rules out a missing registered name in the inspected initial inputs. It does not show that the example placeholder caused the observed malformed calls, and it does not cover later tool-return turns or actual model generation. The comparison used synthetic images, so these token counts should not be treated as historical generation lengths.
+
+To reproduce, use the source fingerprints in [the aligned S2 protocol](goal03_language/PAIRED_ALIGNED_S2_PROTOCOL_001.json) and [the context protocol](goal03_language/PAIRED_CONTEXT_PROTOCOL.json), the locally cached Fast-RUA processor and `make_skill_case("pick", family, 0, 3300461)`. Build `initial_messages` with `guided=True` and `submit_tool=True`, register the case tools plus `submit_instruction`, then call `apply_chat_template` with `tokenize=True`, `add_generation_prompt=True`, `return_dict=True`, `return_tensors="pt"` and `enable_thinking=False`. Decode the input IDs without skipping special tokens and inspect the `<tools>` block. The check ran with an offline, read-only filesystem and no GPU or model weights.
