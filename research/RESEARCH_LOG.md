@@ -212,3 +212,13 @@ The combined project authorization is now 50 GiB. A read-only inventory found no
 The new guarded evaluation entry point checks the 50 GiB project ceiling and the 50 GiB shared free-space reserve. Its local tests passed with the full suite of 324 tests, 6 skipped. The native pretrained rollout remains blocked by physical space. The prior source and experiment records are unchanged.
 Postflight found 5693026304 shared free bytes and 0 eligible idle GPUs. A separate read-only GPU query reported four compute processes. No GPU was started.
 The guarded entry point also rejected a checkpoint-sized write in a read-only, network-isolated Linux process. This verifies the refusal path only. No checkpoint was deployed.
+
+## 2026-12-20 - Aligned S2 tool failure review
+
+A read-only review reproduced the [aligned results](goal03_language/PAIRED_ALIGNED_S2_RESULTS_001.json) and [semantic labels](goal03_language/PAIRED_ALIGNED_S2_SEMANTICS_001.json) from the [raw generations](goal03_language/runs/g03_20261219_paired_aligned_readonly_004.jsonl). The existing dependency-aware trace check permits either order for independent C3 lookups.
+
+Across 72 matched outputs per prompt, G+ gained two complete texts and lost none. Both gains were in C3, which moved from 22/24 to 24/24. Both prompts had 44/72 clean traces. Two traces improved and two worsened. Complete text with a clean trace moved from 35/72 to 36/72. The paired difference was +1.39 percentage points with a descriptive four-seed block bootstrap interval of 0 to +4.17 points.
+
+Each prompt had 20 unregistered-tool errors, eight in C1 and twelve in C3. G produced complete text despite errors in 19 of those 20 outputs, and G+ did so in 20 of 20. In C1, another eight outputs per prompt submitted text without the required order lookup and all eight were semantically incorrect. C5 had 24/24 clean traces and 16/24 complete texts for each prompt. A clean trace alone therefore does not establish correct language.
+
+These are guided development cases with post-hoc labels and four shared seeds. The review cannot establish autonomous tool selection or S1 success.
