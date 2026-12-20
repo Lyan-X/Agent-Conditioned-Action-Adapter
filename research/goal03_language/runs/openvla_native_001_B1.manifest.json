@@ -1,0 +1,8 @@
+{
+  "episodes": 20,
+  "public_sha256": "272d3ec8188c901e1484b8dad1876163093eb5a5992dff87c25a93f8d270afa4",
+  "redaction": "GPU identifiers, storage details and raw errors withheld",
+  "rows": 21,
+  "scope": "sanitized_native_evidence",
+  "source_sha256": "00a721886045daa937d023e2f96e4e64cd6e84c8021891ccd9d03080e6ea889a"
+}

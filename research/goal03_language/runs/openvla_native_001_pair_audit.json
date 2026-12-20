@@ -1,0 +1,196 @@
+{
+  "comparable_pairs": 20,
+  "coverage_errors": [],
+  "expected_pairs": 20,
+  "input_sha256": {
+    "B0": "a5e7b124721d55be8035f06ec72a9f4ecb6d79372747d7ef8ebb12130ec7b596",
+    "B1": "272d3ec8188c901e1484b8dad1876163093eb5a5992dff87c25a93f8d270afa4"
+  },
+  "pairs": [
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 0
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 0
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 1
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 1
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 2
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 2
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 3
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 3
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 4
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 4
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 5
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 5
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 6
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 6
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 7
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 7
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 8
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 8
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 0,
+      "task_id": 9
+    },
+    {
+      "comparable": true,
+      "first_block_difference": null,
+      "first_trace_difference": null,
+      "outcome_equal": true,
+      "parity": true,
+      "state_id": 1,
+      "task_id": 9
+    }
+  ],
+  "parity_pairs": 20,
+  "passed": true,
+  "scope": "native_checkpoint_B0_B1",
+  "suite": "libero_spatial",
+  "tolerance": 1e-06
+}

@@ -134,3 +134,7 @@ The [matched comparison](goal03_language/S2_UNGUIDED_SUBMISSION_REPORT.md) prese
 ## 2026-12-20 UTC - OpenVLA deployment
 
 Official checkpoint verification completed. The first two native pilots stopped before episodes. A small NVIDIA EGL probe passed. See [deployment evidence](goal03_language/OFT_DEPLOYMENT_EVIDENCE_001.md) for the scope and limits.
+
+## 2026-12-20 UTC - Native OpenVLA regression
+
+Completed the official 10-task, two-state B0/B1 regression and the [paired audit](goal03_language/OFT_NATIVE_REGRESSION_REPORT_001.md). Both arms achieved 19/20 and matched on all 20 traces.

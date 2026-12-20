@@ -262,3 +262,7 @@ The [matched S2 comparison](goal03_language/S2_UNGUIDED_SUBMISSION_REPORT.md) co
 ## 2026-12-20 UTC - OpenVLA deployment and rendering diagnosis
 
 [Deployment evidence](goal03_language/OFT_DEPLOYMENT_EVIDENCE_001.md) records verification of all 20 official checkpoint files. The model loaded in pilot 002, but EGL initialization failed before any episode. An isolated NVIDIA EGL probe succeeded with verified physical PCI mapping. The new guarded entry has unit coverage and still requires a real closed-loop test.
+
+## 2026-12-20 UTC - Native OpenVLA paired regression
+
+The [native regression](goal03_language/OFT_NATIVE_REGRESSION_REPORT_001.md) completed 20 matched scene-state pairs. B0 and B1 each succeeded 19/20, with 20/20 trace parity. Both failed task 5 state 1 at the step limit. The raw streams remain private and the sanitized traces and hash manifests are public. The cause of the shared failure remains unknown. Context-language rollouts remain to be evaluated.
