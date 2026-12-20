@@ -1,0 +1,42 @@
+{
+  "by_family": {
+    "C1": {
+      "F_different_tokens": 12,
+      "F_matches_reference": 12,
+      "F_same_visual_state": 12,
+      "T_different_tokens": 12,
+      "T_matches_reference": 12,
+      "T_same_visual_state": 12,
+      "U_matches_current_instruction": 12,
+      "different_reference": 12,
+      "pairs": 12,
+      "verified_U_same_input": 12
+    },
+    "C3": {
+      "F_different_tokens": 12,
+      "F_matches_reference": 12,
+      "F_same_visual_state": 12,
+      "T_different_tokens": 12,
+      "T_matches_reference": 12,
+      "T_same_visual_state": 12,
+      "U_matches_current_instruction": 12,
+      "different_reference": 12,
+      "pairs": 12,
+      "verified_U_same_input": 12
+    },
+    "C5": {
+      "F_different_tokens": 12,
+      "F_matches_reference": 12,
+      "F_same_visual_state": 12,
+      "T_different_tokens": 12,
+      "T_matches_reference": 12,
+      "T_same_visual_state": 12,
+      "U_matches_current_instruction": 12,
+      "different_reference": 12,
+      "pairs": 12,
+      "verified_U_same_input": 12
+    }
+  },
+  "input_sha256": "7930dcb1c95b762433aa4afd14bb3aca90273e9289e73bd872cd9b8f5de224ae",
+  "scope": "Recorded input identity and symbolic reference audit; no model rollout"
+}

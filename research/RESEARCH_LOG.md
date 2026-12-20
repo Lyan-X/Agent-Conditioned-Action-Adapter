@@ -244,3 +244,9 @@ The Goal 03 research branch was published at [3d4fac5](https://github.com/Lyan-X
 A fresh read-only resource probe found 2,021,912,576 bytes free on the shared filesystem and three eligible idle GPUs at observation time. The combined project usage was 20,267,381,306 bytes. Under the authorized 50 GiB ceiling, after the 1,190,000,000-byte reservation, the calculated project headroom was 32,229,709,894 bytes. The legacy probe also reports a 20 GiB headroom field; the calculation above uses the current authorization.
 
 The locked checkpoint alone requires 15,454,700,101 bytes. Retaining the required 50 GiB shared reserve after that single copy would need at least 67,119,878,725 additional free bytes at this observation, before environment, temporary files or outputs. No download, installation or native S1 rollout was started. The estimate is a lower bound and available space can change.
+
+## 2026-12-20 - Paired input identifiability
+
+The [offline audit](goal03_language/PAIRED_IDENTIFIABILITY_AUDIT_001.json) found 12/12 matched pairs in each of C1, C3 and C5 with identical recorded U inputs, including both camera views, normalized proprioception and current instruction tokens. All 36 pairs have different reference instructions. F and T each produced distinct token inputs for every pair while keeping the recorded visual and proprioceptive inputs fixed. Their text matched the reference in all cases.
+
+For a deterministic exact-reference predictor restricted to the U input, at most one member of each balanced pair can be correct. This is a symbolic identifiability bound. It gives no measured robot success rate and does not establish that F or T can execute the instruction. The 36 pairs share four seeds and three skill templates. Reproduce with `python -B -m acaa_goal03.paired_identifiability --verify research/goal03_language/PAIRED_IDENTIFIABILITY_AUDIT_001.json` with `src` on the Python path.
