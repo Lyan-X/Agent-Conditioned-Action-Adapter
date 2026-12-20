@@ -1,4 +1,4 @@
-# Goal 03 local research record
+# Goal 03 research record
 
 - [Goal and boundaries](GOAL03.md)
 - [Protocol](PROTOCOL.md)
@@ -9,7 +9,7 @@
 
 The independent code lives in src/acaa_goal03. The task inventory is derived from LIBERO commit 8f1084e3132a39270c3a13ebe37270a43ece2a01 using the official default task order. Skill tags are lexical candidates and require physical validation.
 
-No learned OpenVLA rollout has been completed. Privileged procedural context controls and real S2 text evaluations are available. The 50 GiB combined budget covers the checkpoint alone, but the shared filesystem reserve currently prevents deployment. All historical results remain frozen. This record is local only.
+No learned OpenVLA rollout has been completed. Privileged procedural context controls and real S2 text evaluations are available. The 50 GiB combined budget covers the checkpoint alone, but the shared filesystem reserve currently prevents deployment. All historical results remain frozen. The research branch is publicly available.
 
 ## Current handoff
 
@@ -40,3 +40,7 @@ Status remains partial. The official OpenVLA rollouts have not run. The local CP
 ## Paired development follow-up
 
 [Cross-skill and context report](PAIRED_CONTEXT_REPORT.md) · [Resource postflight](RESOURCE_POSTFLIGHT_20261219.json) · [State video audit](PRIVILEGED_VIDEO_AUDIT.json)
+
+## Current status
+
+[Aligned S2 results](PAIRED_ALIGNED_S2_RESULTS_001.json) and the [research log](../RESEARCH_LOG.md) distinguish semantic completeness, clean tool traces, and recovery after errors. The [stage report](GOAL03_ALIGNED_STAGE_REPORT_001.md) records the earlier assessment. The native pretrained S1 rollout is still unrun. See the latest log entry for the current 50 GiB project budget and shared-space gate.

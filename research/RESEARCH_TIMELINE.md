@@ -122,3 +122,7 @@ Added [CPU loop parity evidence](goal03_language/OFT_NATIVE_LOOP_PARITY_REPORT.m
 ## 2026-12-19 · Constraint-language evidence
 
 Completed the [paired language diagnostic](goal03_language/CONSTRAINT_S2_REPORT.md) with a read-only runtime compatibility fix. The stronger prompt did not recover numeric constraints in the tested templates. The full OpenVLA-OFT deployment remains blocked by quota and physical capacity.
+
+## 2026-12-20 - Goal 03 public research sync
+
+The [Goal 03 research branch](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/tree/research/acaa-g03-language-v2) was synchronized without changing main or the frozen releases. The [research log](RESEARCH_LOG.md) records the aligned S2 tool recovery analysis and the latest storage gate. The pretrained S1 evaluation remains unrun.
