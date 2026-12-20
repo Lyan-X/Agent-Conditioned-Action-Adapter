@@ -266,3 +266,7 @@ The [matched S2 comparison](goal03_language/S2_UNGUIDED_SUBMISSION_REPORT.md) co
 ## 2026-12-20 UTC - Native OpenVLA paired regression
 
 The [native regression](goal03_language/OFT_NATIVE_REGRESSION_REPORT_001.md) completed 20 matched scene-state pairs. B0 and B1 each succeeded 19/20, with 20/20 trace parity. Both failed task 5 state 1 at the step limit. The raw streams remain private and the sanitized traces and hash manifests are public. The cause of the shared failure remains unknown. Context-language rollouts remain to be evaluated.
+
+## 2026-12-20 UTC - Development language and wording diagnostics
+
+The [development diagnostic](goal03_language/DEVELOPMENT_001_DIAGNOSTICS.md) records four exposed matched layouts, 48 guided Fast-RUA generations, and the U/F/T closed-loop runs. F and T had identical traces in 24 pairs and both timed out in every episode. An eight-episode official-style wording pilot succeeded 5/8. Its four original-target traces match native B1. The alternate targets remain difficult. Additional generated-language and full-context rollouts are in progress. The independent evaluation split remains unopened.

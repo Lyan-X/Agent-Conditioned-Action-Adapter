@@ -138,3 +138,7 @@ Official checkpoint verification completed. The first two native pilots stopped 
 ## 2026-12-20 UTC - Native OpenVLA regression
 
 Completed the official 10-task, two-state B0/B1 regression and the [paired audit](goal03_language/OFT_NATIVE_REGRESSION_REPORT_001.md). Both arms achieved 19/20 and matched on all 20 traces.
+
+## 2026-12-20 UTC - Development language diagnostics
+
+Completed [matched development capture and wording pilot](goal03_language/DEVELOPMENT_001_DIAGNOSTICS.md). The official wording pilot succeeded 5/8 and exposed a target-variant failure. Generated-language replay remains in progress.

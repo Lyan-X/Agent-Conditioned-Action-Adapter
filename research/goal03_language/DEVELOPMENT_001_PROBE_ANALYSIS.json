@@ -1,0 +1,262 @@
+{
+  "counts": {
+    "attempts": 8,
+    "failure_none": 5,
+    "failure_wrong_goal": 3,
+    "native_original_trace_parity": 4,
+    "success": 5,
+    "variant_0_attempts": 4,
+    "variant_0_success": 4,
+    "variant_1_attempts": 4,
+    "variant_1_success": 1
+  },
+  "records": [
+    {
+      "failure": null,
+      "native_trace_parity": true,
+      "stable_events": {
+        "first_approach": {
+          "object": "akita_black_bowl_1",
+          "step": 42
+        },
+        "first_contact": {
+          "object": "akita_black_bowl_1",
+          "step": 44
+        },
+        "first_grasp": {
+          "object": "akita_black_bowl_1",
+          "step": 53
+        },
+        "first_lift": {
+          "object": "akita_black_bowl_1",
+          "step": 55
+        },
+        "first_placement": {
+          "object": "akita_black_bowl_1",
+          "step": 79
+        },
+        "telemetry_errors": 0
+      },
+      "state": 0,
+      "success": true,
+      "task": 3,
+      "variant": 0
+    },
+    {
+      "failure": "wrong_goal",
+      "native_trace_parity": null,
+      "stable_events": {
+        "first_approach": {
+          "object": "akita_black_bowl_1",
+          "step": 43
+        },
+        "first_contact": {
+          "object": "akita_black_bowl_1",
+          "step": 45
+        },
+        "first_grasp": {
+          "object": "akita_black_bowl_1",
+          "step": 54
+        },
+        "first_lift": {
+          "object": "akita_black_bowl_1",
+          "step": 57
+        },
+        "first_placement": {
+          "object": "akita_black_bowl_1",
+          "step": 79
+        },
+        "telemetry_errors": 0
+      },
+      "state": 0,
+      "success": false,
+      "task": 3,
+      "variant": 1
+    },
+    {
+      "failure": null,
+      "native_trace_parity": true,
+      "stable_events": {
+        "first_approach": {
+          "object": "akita_black_bowl_1",
+          "step": 33
+        },
+        "first_contact": {
+          "object": "akita_black_bowl_1",
+          "step": 33
+        },
+        "first_grasp": {
+          "object": "akita_black_bowl_1",
+          "step": 63
+        },
+        "first_lift": {
+          "object": "akita_black_bowl_1",
+          "step": 63
+        },
+        "first_placement": {
+          "object": "akita_black_bowl_1",
+          "step": 89
+        },
+        "telemetry_errors": 0
+      },
+      "state": 0,
+      "success": true,
+      "task": 5,
+      "variant": 0
+    },
+    {
+      "failure": "wrong_goal",
+      "native_trace_parity": null,
+      "stable_events": {
+        "first_approach": null,
+        "first_contact": {
+          "object": "akita_black_bowl_1",
+          "step": 36
+        },
+        "first_grasp": {
+          "object": "akita_black_bowl_1",
+          "step": 46
+        },
+        "first_lift": {
+          "object": "akita_black_bowl_1",
+          "step": 51
+        },
+        "first_placement": {
+          "object": "akita_black_bowl_1",
+          "step": 88
+        },
+        "telemetry_errors": 0
+      },
+      "state": 0,
+      "success": false,
+      "task": 5,
+      "variant": 1
+    },
+    {
+      "failure": null,
+      "native_trace_parity": true,
+      "stable_events": {
+        "first_approach": {
+          "object": "akita_black_bowl_1",
+          "step": 49
+        },
+        "first_contact": {
+          "object": "akita_black_bowl_1",
+          "step": 49
+        },
+        "first_grasp": {
+          "object": "akita_black_bowl_1",
+          "step": 63
+        },
+        "first_lift": {
+          "object": "akita_black_bowl_1",
+          "step": 66
+        },
+        "first_placement": {
+          "object": "akita_black_bowl_1",
+          "step": 108
+        },
+        "telemetry_errors": 0
+      },
+      "state": 0,
+      "success": true,
+      "task": 6,
+      "variant": 0
+    },
+    {
+      "failure": "wrong_goal",
+      "native_trace_parity": null,
+      "stable_events": {
+        "first_approach": {
+          "object": "akita_black_bowl_1",
+          "step": 53
+        },
+        "first_contact": {
+          "object": "akita_black_bowl_1",
+          "step": 53
+        },
+        "first_grasp": {
+          "object": "akita_black_bowl_1",
+          "step": 63
+        },
+        "first_lift": {
+          "object": "akita_black_bowl_1",
+          "step": 68
+        },
+        "first_placement": {
+          "object": "akita_black_bowl_1",
+          "step": 106
+        },
+        "telemetry_errors": 0
+      },
+      "state": 0,
+      "success": false,
+      "task": 6,
+      "variant": 1
+    },
+    {
+      "failure": null,
+      "native_trace_parity": true,
+      "stable_events": {
+        "first_approach": {
+          "object": "akita_black_bowl_1",
+          "step": 28
+        },
+        "first_contact": {
+          "object": "akita_black_bowl_1",
+          "step": 28
+        },
+        "first_grasp": {
+          "object": "akita_black_bowl_1",
+          "step": 46
+        },
+        "first_lift": {
+          "object": "akita_black_bowl_1",
+          "step": 51
+        },
+        "first_placement": {
+          "object": "akita_black_bowl_1",
+          "step": 114
+        },
+        "telemetry_errors": 0
+      },
+      "state": 0,
+      "success": true,
+      "task": 7,
+      "variant": 0
+    },
+    {
+      "failure": null,
+      "native_trace_parity": null,
+      "stable_events": {
+        "first_approach": {
+          "object": "akita_black_bowl_2",
+          "step": 48
+        },
+        "first_contact": {
+          "object": "akita_black_bowl_2",
+          "step": 48
+        },
+        "first_grasp": {
+          "object": "akita_black_bowl_2",
+          "step": 58
+        },
+        "first_lift": {
+          "object": "akita_black_bowl_2",
+          "step": 62
+        },
+        "first_placement": {
+          "object": "akita_black_bowl_2",
+          "step": 114
+        },
+        "telemetry_errors": 0
+      },
+      "state": 0,
+      "success": true,
+      "task": 7,
+      "variant": 1
+    }
+  ],
+  "scope": "Post-hoc official wording pilot on exposed development scenes",
+  "source_sha256": "32cfee595828f625f1377aa8dbc962b4f10c5c7b3906f72b145e1f95cfe5531f"
+}

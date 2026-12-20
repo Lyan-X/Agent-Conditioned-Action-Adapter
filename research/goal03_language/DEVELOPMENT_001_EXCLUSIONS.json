@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "scope": [
+    "registered_evaluation_layout_ids"
+  ],
+  "coverage": "registered official layout IDs only",
+  "layout_sha256": [
+    "078033448348452449f6dc64435e5f035b753abc777ff2a3d1120c64229a551c",
+    "141dc77880390033737f81830b700ab1b92babb78d5b0d39721bbd0f5d914b9b",
+    "3b39df42ee0a53538f9cb69cbb04cddb97cd8e51a25facceef80990d28ea0fb7",
+    "5b73c67d3e43f1acb4047c6a203ba39f070f97fd72132acba43deb6312157eac",
+    "6d1c00908d69a44d16d56272e1018541e7df585ebba11248170ca1596fe6eafc",
+    "70059466294c6b60b83f5cc98f764e76d9b32c220ce8609433d0cf0977c38fb6",
+    "8afe930e954ab69c24ff8c1d4a3b922517d54ca362bb7bd6edb1cccb8bfe7cec",
+    "eadac632df5e6e97eb38c7de06db5d3f01a5ba7a05d05c92fbc714a0e6eda99c"
+  ],
+  "state_sha256": []
+}
