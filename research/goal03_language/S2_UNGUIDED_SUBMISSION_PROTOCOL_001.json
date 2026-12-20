@@ -1,0 +1,53 @@
+{
+  "comparison": {
+    "guided": true,
+    "run": "research/goal03_language/runs/g03_20261218_172225_s2_extended_pilot.jsonl",
+    "sha256": "b31d901e60d10f91025223940709d88cc9055cf304c89d4f4dfc5d87e8b4162a",
+    "submission_tool": true
+  },
+  "decoding": "greedy bfloat16, up to five turns and 192 new tokens per turn",
+  "execution": "Existing fast_rua CLI and benchmark, read-only network-isolated filesystem, one verified idle RTX 4090",
+  "families": [
+    "C1",
+    "C3",
+    "C5"
+  ],
+  "guided": false,
+  "image_sha256_list": [
+    "db507aac6accf73d07b6c7bc08cd81d33b7c0beb6e033a5bfb5d7e6f4f5a0573",
+    "9c9f453118e19995e6a698fc6ae4a4c1ef97533757d2b0749f2355806d6c2302",
+    "af22d3168f9d29fecfea09b4dce471bf1b40e03e0028b84e7b776c6592bb267d",
+    "8311eeb66a43cc34c831ced30b377656c1ba6e7a6d93131a8ef80d6ea00e7c20"
+  ],
+  "layouts": 4,
+  "limits": [
+    "Previously exposed images and symbolic tasks",
+    "No trained S1 rollout",
+    "Exploratory condition motivated by earlier pilot failures"
+  ],
+  "measures": [
+    "tool calls and errors",
+    "completion",
+    "semantic screen and manual text review",
+    "prompt-guided comparison on matched image and case"
+  ],
+  "model_revision": "80e4eac50d9a9a63e3c828af3ab6b6ec41c4d101",
+  "model_sha256": "9df2b14eab3608b60ad6dbdf07471ec4c2b64304561edd988aeeeb713123aab2",
+  "planned_generations": 48,
+  "prompts": [
+    "G",
+    "G+"
+  ],
+  "schema": 1,
+  "scope": "Exploratory unprompted tool selection with the existing text submission tool",
+  "source_sha256_lf": {
+    "src/acaa_goal03/benchmark.py": "edeec94c1938c5fdf697cfade073f29fcba633044cb0e0b610e0e767a2d7e8bc",
+    "src/acaa_goal03/fast_rua.py": "4a73a2beedd98b1e88ac4fa72ac0d11fb28aca480fdaee2d98ae11dde6f8f69e",
+    "src/acaa_goal03/readonly_rpc_memory.py": "4ee1ba9dd74d7bd27d6377fcb6375fd0e984d6cbd767d40f88fcd8f7994f4d60"
+  },
+  "submission_tool": true,
+  "variants": [
+    0,
+    1
+  ]
+}
