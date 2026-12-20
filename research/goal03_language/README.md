@@ -9,7 +9,7 @@
 
 The independent code lives in src/acaa_goal03. The task inventory is derived from LIBERO commit 8f1084e3132a39270c3a13ebe37270a43ece2a01 using the official default task order. Skill tags are lexical candidates and require physical validation.
 
-No learned OpenVLA rollout has been completed. Privileged procedural context controls and real S2 text evaluations are available. The official checkpoint cannot be deployed within the current combined storage budget. All historical results remain frozen. This record is local only.
+No learned OpenVLA rollout has been completed. Privileged procedural context controls and real S2 text evaluations are available. The 50 GiB combined budget covers the checkpoint alone, but the shared filesystem reserve currently prevents deployment. All historical results remain frozen. This record is local only.
 
 ## Current handoff
 

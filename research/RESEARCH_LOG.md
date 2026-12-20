@@ -204,3 +204,11 @@ The [CPU parity diagnostic](goal03_language/OFT_NATIVE_LOOP_PARITY_REPORT.md) fo
 ## 2026-12-19 · Numeric language handoff
 
 The [constraint comparison](goal03_language/CONSTRAINT_S2_REPORT.md) completed 32 real Fast-RUA generations on symbolic C7/C8 inputs. Both prompts followed the canonical tools, but neither preserved numeric bounds. Two failed import attempts were retained. No trained S1 outcome was measured.
+
+## 2026-12-20 - Goal 03 resource check
+
+The combined project authorization is now 50 GiB. A read-only inventory found no matching locked OpenVLA-OFT large files in the authorized project. The shared filesystem had 6,339,670,016 bytes free at the inventory observation. The user quota query returned ESRCH. Four idle RTX 4090s were eligible at the earlier preflight. No GPU was allocated and no server files were written.
+
+The new guarded evaluation entry point checks the 50 GiB project ceiling and the 50 GiB shared free-space reserve. Its local tests passed with the full suite of 324 tests, 6 skipped. The native pretrained rollout remains blocked by physical space. The prior source and experiment records are unchanged.
+Postflight found 5693026304 shared free bytes and 0 eligible idle GPUs. A separate read-only GPU query reported four compute processes. No GPU was started.
+The guarded entry point also rejected a checkpoint-sized write in a read-only, network-isolated Linux process. This verifies the refusal path only. No checkpoint was deployed.
