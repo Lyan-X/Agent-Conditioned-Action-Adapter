@@ -19,3 +19,7 @@ The session record currently includes a GPU UUID and errors may contain private 
 ## Next verification
 
 Run one matched B0/B1 pilot on one freshly verified idle RTX 4090. Check checkpoint hashes, EGL mapping, image orientation, action shape and gripper conversion, first observation and success. Then run ten Spatial tasks with two official states per arm. Use the native pair audit for all 20 pairs. Preserve mismatches, including those attributable to reset or runtime nondeterminism. The [earlier CPU smoke](OFT_NATIVE_LOOP_PARITY_REPORT.md) remains limited to a random tiny model and procedural scenes.
+
+## Additional launch-chain finding
+
+The [context S2 entry](../../src/acaa_goal03/context_s2.py) imports the historical bridge's 20 GiB storage check directly. The [guarded check](../../src/acaa_goal03/openvla_bridge_guarded.py) implements the current 50 GiB combined limit and 50 GiB free-space reserve. As project usage grows, the old S2 entry can reject a launch that is within the current authorization. This is a code-path finding. A new guarded S2 entry and a regression test are needed before resuming that path. The original hashed source should remain unchanged. The existing read-only S1 entry already installs the guarded check in its bridge.
