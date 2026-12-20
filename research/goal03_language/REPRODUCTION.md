@@ -39,7 +39,7 @@ Use a fresh config directory for each script. The v1–v4 scripts accept the sam
 
 ## Official model path
 
-The official OpenVLA model path has not been executed. The bridge requires Linux, the pinned upstream source, the pinned Transformers fork and LIBERO checkout, an isolated compatible environment, the complete locked checkpoint and an authorized project with sufficient space. See [MODEL_AUDIT.md](MODEL_AUDIT.md) and [RESOURCE_AUDIT.md](RESOURCE_AUDIT.md). Do not run until the resource audit passes. The bridge requires the two project roots, current reserved bytes, physical GPU and EGL indices and any reserved GPU UUIDs. It checks the shared 20 GiB limit and fails on unverified GPU mapping. A unique overlay and output must reside inside the authorized project. The overlay links immutable checkpoint files and copies mutable loader files.
+The official OpenVLA model path has not been executed. The bridge requires Linux, the pinned upstream source, the pinned Transformers fork and LIBERO checkout, an isolated compatible environment, the complete locked checkpoint and an authorized project with sufficient space. See [MODEL_AUDIT.md](MODEL_AUDIT.md) and [RESOURCE_AUDIT.md](RESOURCE_AUDIT.md). Do not run until the resource audit passes. The bridge requires the two project roots, current reserved bytes, physical GPU and EGL indices and any reserved GPU UUIDs. The current read-only entry checks the combined 50 GiB project limit, the 50 GiB shared free-space reserve and the GPU mapping. A unique overlay and output must reside inside the authorized project. The overlay links immutable checkpoint files and copies mutable loader files.
 
 The `B0` and `B1` arms use the same checkpoint and official initial states. Run the 10 Spatial tasks with states 0 and 1, then inspect first action chunks and traces. The official source and checkpoint need their own verified dependencies. `--execute` is required. Do not infer runtime parity from unit tests.
 
@@ -218,3 +218,7 @@ python -B scripts/verify_goal03_procedural_semantics.py --run <recorded-jsonl> -
 ~~~
 
 The original paired procedural S2 run was gated off after task 6 failed. The separate language-only diagnostic used all four retained images. Its launcher requires the authorized server, dedicated Python, existing model and project paths, a fresh run ID and output paths. The GPU and shared-storage checks run immediately before loading. Use one idle 4090 and preserve prior runs. The geometry and region-intervention modules require the pinned local LIBERO and OFT source, the retained capture and fresh D: configuration/output paths. Their protocols and executed results specify the inputs. They run without CUDA. The intervention changes only in-memory simulator state.
+
+## Guarded pretrained entry
+
+Use `python -B -m acaa_goal03.verified_openvla_readonly` for a new pretrained run. Set `ACAA_PERSONAL_ROOT` to the authorized personal directory under the shared data filesystem. The entry checks the selected GPU before launch and installs the current storage guard in the actual bridge. Supply the pinned sources, verified checkpoint and lock, fresh project-local overlay and output, both project roots, reservation, GPU and EGL indices, arm and `--execute`. Locked context evaluations also require exclusion provenance. The bridge-only entry does not install the read-only checkpoint loader.

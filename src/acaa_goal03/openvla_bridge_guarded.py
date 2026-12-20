@@ -1,7 +1,9 @@
 """Goal 03 entry point with the current storage authorization.
 
 The original bridge remains unchanged because historical protocols hash it.
-Use this module for new runs. The bridge calls check_storage before writing.
+For pretrained evaluations use verified_openvla_readonly, which also
+installs the read-only checkpoint loader. The bridge calls check_storage
+before writing.
 """
 import argparse
 import os

@@ -14,6 +14,7 @@ from types import SimpleNamespace
 
 from . import oft_checkpoint_audit as audit
 from . import oft_readonly_loader as loader
+from . import openvla_bridge_guarded as storage_guard
 
 UPSTREAM_EVAL = "experiments.robot.libero.run_libero_eval"
 CACHE_KEYS = ("HF_HUB_OFFLINE", "TRANSFORMERS_OFFLINE", "HF_HOME",
@@ -121,6 +122,17 @@ def initialize_readonly(cfg, state, evaluation_module):
 
 
 @contextmanager
+def guarded_storage(bridge):
+    """Apply the current storage limits throughout the actual launch chain."""
+    original = bridge.check_storage
+    bridge.check_storage = storage_guard.check_storage
+    try:
+        yield
+    finally:
+        bridge.check_storage = original
+
+
+@contextmanager
 def readonly_bridge(bridge):
     """Install hooks only on this bridge instance and restore them on exit."""
     original_prepare, original_importlib = bridge.prepare_overlay, bridge.importlib
@@ -160,19 +172,25 @@ def main():
     parser = argparse.ArgumentParser(add_help=False, allow_abbrev=False)
     for name in ("overlay", "output", "arm", "checkpoint", "lock"):
         parser.add_argument("--" + name)
+    for name in ("gpu-index", "egl-index"):
+        parser.add_argument("--" + name, type=int)
+    parser.add_argument("--reserved-uuid", action="append", default=[])
     args, _ = parser.parse_known_args()
     if "--help" in sys.argv or "-h" in sys.argv:
         from . import verified_openvla
         return verified_openvla.main()
     if not all((args.overlay, args.output, args.arm, args.checkpoint, args.lock)) or args.arm == "CAPTURE":
         raise ValueError("Read-only model entry requires arm, checkpoint, lock, overlay and output")
+    if "--execute" not in sys.argv or any(i is None or i < 0 for i in (args.gpu_index, args.egl_index)):
+        raise ValueError("Explicit execution and valid GPU and EGL indices are required")
     for destination in (args.overlay, args.output):
         require_separate_checkpoint(args.checkpoint, destination)
+    storage_guard.bridge.preflight_gpu(args.gpu_index, args.egl_index, args.reserved_uuid)
     old_cwd, old_path, old_argv = Path.cwd(), sys.path[:], sys.argv[:]
     try:
         with isolated_cache(args.overlay):
             from . import openvla_bridge, verified_openvla
-            with readonly_bridge(openvla_bridge):
+            with guarded_storage(openvla_bridge), readonly_bridge(openvla_bridge):
                 verified_openvla.main()
     finally:
         os.chdir(old_cwd)
