@@ -47,3 +47,6 @@ research/goal03_language/PROCEDURAL_GEOMETRY_DIAG_EXECUTED_PROTOCOL.json -text !
 
 # Preserve the observed bytes of the local checkpoint inventory.
 research/goal03_language/LOCAL_CHECKPOINT_INVENTORY_001.json -text !eol whitespace=cr-at-eol
+
+# Preserve the byte-exact S2 submission output streamed to Windows.
+research/goal03_language/runs/g03_20261220_unguided_submit_*.jsonl -text !eol whitespace=cr-at-eol

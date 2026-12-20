@@ -1,0 +1,339 @@
+{
+  "errors": {
+    "guided/C3": {
+      "Unregistered tool": 14
+    },
+    "guided/G": {
+      "Unregistered tool": 8
+    },
+    "guided/G+": {
+      "Unregistered tool": 6
+    },
+    "guided/all": {
+      "Unregistered tool": 14
+    },
+    "unguided/C1": {
+      "Unknown key": 58,
+      "Unregistered tool": 2
+    },
+    "unguided/C3": {
+      "Unknown key": 68,
+      "Unregistered tool": 12
+    },
+    "unguided/G": {
+      "Unknown key": 52,
+      "Unregistered tool": 8
+    },
+    "unguided/G+": {
+      "Unknown key": 74,
+      "Unregistered tool": 6
+    },
+    "unguided/all": {
+      "Unknown key": 126,
+      "Unregistered tool": 14
+    }
+  },
+  "groups": {
+    "guided/C1": {
+      "any_tool_error": 0,
+      "calls": 48,
+      "clean_trace": 8,
+      "completed": 12,
+      "n": 16,
+      "status:completed": 12,
+      "status:turn_limit": 4,
+      "strict_and_clean": 8,
+      "strict_text": 12,
+      "text:no_output": 4,
+      "text:strict_complete": 12,
+      "valid_lookup": 16
+    },
+    "guided/C3": {
+      "any_tool_error": 14,
+      "calls": 78,
+      "clean_trace": 2,
+      "completed": 16,
+      "n": 16,
+      "status:completed": 16,
+      "strict_and_clean": 1,
+      "strict_text": 1,
+      "text:ambiguous": 15,
+      "text:strict_complete": 1,
+      "valid_lookup": 16
+    },
+    "guided/C5": {
+      "any_tool_error": 0,
+      "calls": 16,
+      "clean_trace": 16,
+      "completed": 16,
+      "n": 16,
+      "status:completed": 16,
+      "strict_and_clean": 2,
+      "strict_text": 2,
+      "text:ambiguous": 8,
+      "text:strict_complete": 2,
+      "text:wrong_target": 6,
+      "valid_lookup": 0
+    },
+    "guided/G": {
+      "any_tool_error": 8,
+      "calls": 74,
+      "clean_trace": 12,
+      "completed": 21,
+      "n": 24,
+      "status:completed": 21,
+      "status:turn_limit": 3,
+      "strict_and_clean": 5,
+      "strict_text": 6,
+      "text:ambiguous": 12,
+      "text:no_output": 3,
+      "text:strict_complete": 6,
+      "text:wrong_target": 3,
+      "valid_lookup": 16
+    },
+    "guided/G+": {
+      "any_tool_error": 6,
+      "calls": 68,
+      "clean_trace": 14,
+      "completed": 23,
+      "n": 24,
+      "status:completed": 23,
+      "status:turn_limit": 1,
+      "strict_and_clean": 6,
+      "strict_text": 9,
+      "text:ambiguous": 11,
+      "text:no_output": 1,
+      "text:strict_complete": 9,
+      "text:wrong_target": 3,
+      "valid_lookup": 16
+    },
+    "guided/all": {
+      "any_tool_error": 14,
+      "calls": 142,
+      "clean_trace": 26,
+      "completed": 44,
+      "n": 48,
+      "status:completed": 44,
+      "status:turn_limit": 4,
+      "strict_and_clean": 11,
+      "strict_text": 15,
+      "text:ambiguous": 23,
+      "text:no_output": 4,
+      "text:strict_complete": 15,
+      "text:wrong_target": 6,
+      "valid_lookup": 32
+    },
+    "unguided/C1": {
+      "any_tool_error": 12,
+      "calls": 64,
+      "clean_trace": 0,
+      "completed": 4,
+      "n": 16,
+      "status:completed": 4,
+      "status:turn_limit": 12,
+      "strict_and_clean": 0,
+      "strict_text": 0,
+      "text:ambiguous": 4,
+      "text:no_output": 12,
+      "valid_lookup": 0
+    },
+    "unguided/C3": {
+      "any_tool_error": 16,
+      "calls": 80,
+      "clean_trace": 0,
+      "completed": 0,
+      "n": 16,
+      "status:turn_limit": 16,
+      "strict_and_clean": 0,
+      "strict_text": 0,
+      "text:no_output": 16,
+      "valid_lookup": 0
+    },
+    "unguided/C5": {
+      "any_tool_error": 0,
+      "calls": 16,
+      "clean_trace": 16,
+      "completed": 16,
+      "n": 16,
+      "status:completed": 16,
+      "strict_and_clean": 2,
+      "strict_text": 2,
+      "text:ambiguous": 8,
+      "text:strict_complete": 2,
+      "text:wrong_target": 6,
+      "valid_lookup": 0
+    },
+    "unguided/G": {
+      "any_tool_error": 12,
+      "calls": 72,
+      "clean_trace": 8,
+      "completed": 12,
+      "n": 24,
+      "status:completed": 12,
+      "status:turn_limit": 12,
+      "strict_and_clean": 1,
+      "strict_text": 1,
+      "text:ambiguous": 8,
+      "text:no_output": 12,
+      "text:strict_complete": 1,
+      "text:wrong_target": 3,
+      "valid_lookup": 0
+    },
+    "unguided/G+": {
+      "any_tool_error": 16,
+      "calls": 88,
+      "clean_trace": 8,
+      "completed": 8,
+      "n": 24,
+      "status:completed": 8,
+      "status:turn_limit": 16,
+      "strict_and_clean": 1,
+      "strict_text": 1,
+      "text:ambiguous": 4,
+      "text:no_output": 16,
+      "text:strict_complete": 1,
+      "text:wrong_target": 3,
+      "valid_lookup": 0
+    },
+    "unguided/all": {
+      "any_tool_error": 28,
+      "calls": 160,
+      "clean_trace": 16,
+      "completed": 20,
+      "n": 48,
+      "status:completed": 20,
+      "status:turn_limit": 28,
+      "strict_and_clean": 2,
+      "strict_text": 2,
+      "text:ambiguous": 12,
+      "text:no_output": 28,
+      "text:strict_complete": 2,
+      "text:wrong_target": 6,
+      "valid_lookup": 0
+    }
+  },
+  "guided_sha256": "b31d901e60d10f91025223940709d88cc9055cf304c89d4f4dfc5d87e8b4162a",
+  "label_source_sha256": "dcc3adc4637336f86797667998c91a8eb220c1d75ef1874daa9ead38261fbe98",
+  "limits": [
+    "Four exposed image blocks share symbolic templates",
+    "Text labels reuse exact reviewed text/reference pairs; missing target is ambiguous",
+    "Bootstrap is descriptive and excludes training-seed and S1 uncertainty"
+  ],
+  "protocol_sha256": "dadd3ebb195fc2727adc94358b5055dad8499b1a64cb9b1de3c928ca0c08c1bf",
+  "scope": "Exploratory matched symbolic S2 cases on four exposed images; no S1 rollout",
+  "transitions_guided_to_unguided": {
+    "any_tool_error": {
+      "00": 20,
+      "01": 14,
+      "11": 14
+    },
+    "clean_trace": {
+      "00": 22,
+      "10": 10,
+      "11": 16
+    },
+    "completed": {
+      "00": 3,
+      "01": 1,
+      "10": 25,
+      "11": 19
+    },
+    "strict_and_clean": {
+      "00": 37,
+      "10": 9,
+      "11": 2
+    },
+    "strict_text": {
+      "00": 33,
+      "10": 13,
+      "11": 2
+    },
+    "valid_lookup": {
+      "00": 16,
+      "10": 32
+    }
+  },
+  "uncertainty": {
+    "any_tool_error": {
+      "block_difference_pp": [
+        16.666666666666664,
+        33.33333333333333,
+        33.33333333333333,
+        33.33333333333333
+      ],
+      "descriptive_bootstrap_95_pp": [
+        20.833333333333332,
+        33.33333333333333
+      ],
+      "difference_pp": 29.166666666666664
+    },
+    "clean_trace": {
+      "block_difference_pp": [
+        -16.666666666666664,
+        -16.666666666666664,
+        -16.666666666666664,
+        -33.33333333333333
+      ],
+      "descriptive_bootstrap_95_pp": [
+        -29.166666666666664,
+        -16.666666666666664
+      ],
+      "difference_pp": -20.833333333333332
+    },
+    "completed": {
+      "block_difference_pp": [
+        -41.66666666666667,
+        -58.333333333333336,
+        -50.0,
+        -50.0
+      ],
+      "descriptive_bootstrap_95_pp": [
+        -56.25,
+        -43.75000000000001
+      ],
+      "difference_pp": -50.0
+    },
+    "strict_and_clean": {
+      "block_difference_pp": [
+        -16.666666666666664,
+        -16.666666666666664,
+        -16.666666666666664,
+        -25.0
+      ],
+      "descriptive_bootstrap_95_pp": [
+        -22.916666666666664,
+        -16.666666666666664
+      ],
+      "difference_pp": -18.75
+    },
+    "strict_text": {
+      "block_difference_pp": [
+        -25.0,
+        -25.0,
+        -16.666666666666664,
+        -41.66666666666667
+      ],
+      "descriptive_bootstrap_95_pp": [
+        -37.50000000000001,
+        -18.749999999999996
+      ],
+      "difference_pp": -27.083333333333332
+    },
+    "valid_lookup": {
+      "block_difference_pp": [
+        -66.66666666666666,
+        -66.66666666666666,
+        -66.66666666666666,
+        -66.66666666666666
+      ],
+      "descriptive_bootstrap_95_pp": [
+        -66.66666666666666,
+        -66.66666666666666
+      ],
+      "difference_pp": -66.66666666666666
+    }
+  },
+  "unguided_load_seconds": 16.708272931864485,
+  "unguided_model_seconds": 224.1784423762001,
+  "unguided_sha256": "d911d3aab4f41b6da6d9960762ddf3ef5be239285e565bbed2374c962fa02cf5"
+}

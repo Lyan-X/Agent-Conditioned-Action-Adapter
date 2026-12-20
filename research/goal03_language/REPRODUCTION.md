@@ -228,7 +228,7 @@ Use `python -B -m acaa_goal03.verified_openvla_readonly` for a new pretrained ru
 From the repository root, set `PYTHONPATH=src` and run
 
 ~~~text
-python -B -m acaa_goal03.unguided_submission_report --verify research/goal03_language/S2_UNGUIDED_SUBMISSION_RESULTS_001.json
+python -B -m acaa_goal03.unguided_submission_report --verify research/goal03_language/S2_UNGUIDED_SUBMISSION_RESULTS_002.json
 ~~~
 
 For a fresh derived file use `--output <new-path>`. The command does not run a model or write to the server. See the [report](S2_UNGUIDED_SUBMISSION_REPORT.md) for scope and limitations.

@@ -19,7 +19,7 @@ The 48 matched cases use four previously exposed images, C1/C3/C5, two goal vari
 
 C1 completion was 12/16 versus 4/16, C3 was 16/16 versus 0/16, and C5 was 16/16 in both conditions. C5 does not require a lookup. The unguided run recorded 126 unknown-key errors and 14 unregistered-tool errors. A completed response can still contain an incorrect or ambiguous target.
 
-Across matched cases, completion had 25 losses and one gain from guided to unguided. Clean traces had ten losses and no gains. Strict text had 13 losses and no gains. The [derived results](S2_UNGUIDED_SUBMISSION_RESULTS_001.json) include group counts, transitions and descriptive image-block resampling intervals. Strict text uses the existing reviewed text/reference labels. Four previously unlabelled generic bowl instructions were classified as ambiguous because they omit the near/far distinction.
+Across matched cases, completion had 25 losses and one gain from guided to unguided. Clean traces had ten losses and no gains. Strict text had 13 losses and no gains. The [derived results](S2_UNGUIDED_SUBMISSION_RESULTS_002.json) include group counts, transitions and descriptive image-block resampling intervals. Strict text uses the existing reviewed text/reference labels. Four previously unlabelled generic bowl instructions were classified as ambiguous because they omit the near/far distinction.
 
 ## Interpretation and limitations
 
@@ -37,7 +37,9 @@ The unguided model used 224.18 seconds of generation time and 16.71 seconds to l
 From the repository root, with Python and the source directory on the import path, run
 
 ~~~text
-python -B -m acaa_goal03.unguided_submission_report --verify research/goal03_language/S2_UNGUIDED_SUBMISSION_RESULTS_001.json
+python -B -m acaa_goal03.unguided_submission_report --verify research/goal03_language/S2_UNGUIDED_SUBMISSION_RESULTS_002.json
 ~~~
 
 The verifier checks the locked source fingerprints, checkpoint metadata, image pairing and raw comparison hash. A new live run needs fresh output paths, an authorized idle GPU and the applicable resource checks. The native OpenVLA-OFT evaluation remains unrun.
+
+The byte-preserving Git attribute retains the streamed raw run. Derived revision 002 fingerprints the reviewed label file with LF line endings for cross-platform verification. Revision 001 remains available as originally recorded.

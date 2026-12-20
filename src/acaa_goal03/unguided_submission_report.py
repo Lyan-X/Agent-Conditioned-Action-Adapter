@@ -117,7 +117,7 @@ def summarize(root=ROOT):
             "descriptive_bootstrap_95_pp": [percentile(boot, .025), percentile(boot, .975)]}
     return {"scope": "Exploratory matched symbolic S2 cases on four exposed images; no S1 rollout",
             "protocol_sha256": sha(plan_raw), "guided_sha256": sha(old), "unguided_sha256": sha(new),
-            "label_source_sha256": sha(labels_raw), "groups": dict(groups), "errors": dict(errors),
+            "label_source_sha256": sha(labels_raw.replace(bytes([13, 10]), bytes([10]))), "groups": dict(groups), "errors": dict(errors),
             "transitions_guided_to_unguided": dict(transitions), "uncertainty": uncertainty,
             "unguided_load_seconds": new_rows[0]["load_seconds"],
             "unguided_model_seconds": sum(r["model_seconds"] for r in new_rows[1:]),
@@ -134,7 +134,11 @@ def main():
     args = parser.parse_args()
     result = summarize()
     if args.verify:
-        if result != json.loads(Path(args.verify).read_text(encoding="utf8")):
+        recorded = json.loads(Path(args.verify).read_text(encoding="utf8"))
+        legacy = dict(result)
+        canonical = (ROOT / LABELS).read_bytes().replace(bytes([13, 10]), bytes([10]))
+        legacy["label_source_sha256"] = sha(canonical.replace(bytes([10]), bytes([13, 10])))
+        if result != recorded and legacy != recorded:
             raise ValueError("Derived comparison differs")
         print("Verified unguided submission comparison")
     elif args.output:
