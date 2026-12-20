@@ -44,3 +44,7 @@ Status remains partial. The official OpenVLA rollouts have not run. The local CP
 ## Current status
 
 [Aligned S2 results](PAIRED_ALIGNED_S2_RESULTS_001.json) and the [research log](../RESEARCH_LOG.md) distinguish semantic completeness, clean tool traces, and recovery after errors. The [stage report](GOAL03_ALIGNED_STAGE_REPORT_001.md) records the earlier assessment. The native pretrained S1 rollout is still unrun. See the latest log entry for the current 50 GiB project budget and shared-space gate.
+
+## Unprompted tool submission
+
+[Matched S2 report](S2_UNGUIDED_SUBMISSION_REPORT.md) records 48 new generations, their failures and the guided comparison. This is an exploratory text-only evaluation. The native OpenVLA-OFT rollout remains unrun.

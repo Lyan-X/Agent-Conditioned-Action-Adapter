@@ -254,3 +254,7 @@ For a deterministic exact-reference predictor restricted to the U input, at most
 ## 2026-12-20 - Protected OpenVLA launch integration
 
 A launch-chain review found that the read-only checkpoint entry still called the historical storage check. The entry now installs the 50 GiB project and shared-reserve guard in the actual bridge and preflights the selected GPU before creating an overlay. The original bridge and frozen records remain unchanged. Integration tests exercise the real Python call chain with mocked GPU and storage failures and verify that neither overlay nor output is created. This does not validate a loaded 7B model or a GPU rollout.
+
+## 2026-12-20 unprompted tool submission
+
+The [matched S2 comparison](goal03_language/S2_UNGUIDED_SUBMISSION_REPORT.md) completed 48 unguided generations on the four exposed images. Guided versus unguided completion was 44/48 versus 20/48, clean traces 26/48 versus 16/48, and strictly complete text 15/48 versus 2/48. Unguided cases produced no valid lookups. The first SSH launch failed before model execution and is retained in the failure record. These are exploratory text and tool outcomes. Native OpenVLA rollouts remain unrun.

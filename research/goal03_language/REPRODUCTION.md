@@ -222,3 +222,13 @@ The original paired procedural S2 run was gated off after task 6 failed. The sep
 ## Guarded pretrained entry
 
 Use `python -B -m acaa_goal03.verified_openvla_readonly` for a new pretrained run. Set `ACAA_PERSONAL_ROOT` to the authorized personal directory under the shared data filesystem. The entry checks the selected GPU before launch and installs the current storage guard in the actual bridge. Supply the pinned sources, verified checkpoint and lock, fresh project-local overlay and output, both project roots, reservation, GPU and EGL indices, arm and `--execute`. Locked context evaluations also require exclusion provenance. The bridge-only entry does not install the read-only checkpoint loader.
+
+## Unguided submission comparison
+
+From the repository root, set `PYTHONPATH=src` and run
+
+~~~text
+python -B -m acaa_goal03.unguided_submission_report --verify research/goal03_language/S2_UNGUIDED_SUBMISSION_RESULTS_001.json
+~~~
+
+For a fresh derived file use `--output <new-path>`. The command does not run a model or write to the server. See the [report](S2_UNGUIDED_SUBMISSION_REPORT.md) for scope and limitations.

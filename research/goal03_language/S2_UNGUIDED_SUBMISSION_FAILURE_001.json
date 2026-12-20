@@ -1,0 +1,12 @@
+{
+  "exit_code": 2,
+  "model_generations": 0,
+  "protocol_sha256": "dadd3ebb195fc2727adc94358b5055dad8499b1a64cb9b1de3c928ca0c08c1bf",
+  "reason": "Windows SSH argument handling removed shell double quotes, causing a remote shell syntax error.",
+  "recorded_utc": "2026-12-20T17:13:03.021087+00:00",
+  "scope": "Launch failure before model execution",
+  "server_files_written": false,
+  "status": "failed_before_model",
+  "stdout_bytes": 0,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

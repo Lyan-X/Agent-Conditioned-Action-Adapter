@@ -126,3 +126,7 @@ Completed the [paired language diagnostic](goal03_language/CONSTRAINT_S2_REPORT.
 ## 2026-12-20 - Goal 03 public research sync
 
 The [Goal 03 research branch](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/tree/research/acaa-g03-language-v2) was synchronized without changing main or the frozen releases. The [research log](RESEARCH_LOG.md) records the aligned S2 tool recovery analysis and the latest storage gate. The pretrained S1 evaluation remains unrun.
+
+## 2026-12-20 - Unprompted S2 tool comparison
+
+The [matched comparison](goal03_language/S2_UNGUIDED_SUBMISSION_REPORT.md) preserves 48 new unguided generations and a failed pre-model launch. Native S1 evaluation remains unrun.
