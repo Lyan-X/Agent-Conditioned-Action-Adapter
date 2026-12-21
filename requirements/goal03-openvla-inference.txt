@@ -22,7 +22,7 @@ jsonlines
 einops
 requests
 tqdm
-pillow
+pillow==11.3.0
 pyyaml
 wandb==0.17.9
 imageio[ffmpeg]

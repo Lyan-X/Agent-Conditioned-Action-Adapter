@@ -71,7 +71,7 @@ For the post-hoc control, use a new overlay and output and add `--normalize` to 
 
 ## Context and skills
 
-The candidate registry and model lock retain their original CRLF bytes because historical protocol hashes reference them. Git attributes preserve these bytes on every platform.
+The candidate registry and model lock retain their original CRLF bytes because historical protocol hashes reference them. Git attributes preserve these bytes on every platform. Use Pillow 11.3.0 to reproduce the recorded aligned PNG encoding.
 
 The [development protocol](DEVELOPMENT_CONTEXT_PROTOCOL.md) and [manifest](DEVELOPMENT_001_MANIFEST.json) identify the four exposed layouts. The [development validator](../../src/acaa_goal03/development_context.py) restricts this path to registered development scenes. The [canonical prompt](../../src/acaa_goal03/canonical_context.py) and [normalized replay](../../src/acaa_goal03/canonical_normalized_replay.py) provide the additional language controls. The [drawer](../../src/acaa_goal03/drawer_agent.py) and [push](../../src/acaa_goal03/push_agent.py) entries document their one-layout diagnostic schedules.
 
