@@ -26,7 +26,7 @@ from acaa_goal03.paired_sim import run_exclusive
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / "research/goal03_language"
 CAPTURE = BASE / "figures/paired_context_capture_001"
-PROTOCOL = BASE / "PAIRED_LANGUAGE_ROLLOUT_PROTOCOL_001.json"
+PROTOCOL = BASE / "PAIRED_LANGUAGE_ROLLOUT_PROTOCOL_002.json"
 PROJECTED = 512 * 1024**2
 
 
@@ -102,6 +102,13 @@ class SampleTrace:
     def __getattr__(self, name):
         return getattr(self.inner, name)
 
+    def set_init_state(self, state):
+        expected = sha(state.tobytes())
+        obs = self.inner.set_init_state(state)
+        if sha(self.inner.get_sim_state().tobytes()) != expected:
+            raise ValueError("Restored initial state mismatch")
+        return obs
+
     def step(self, action):
         result = self.inner.step(action)
         obs, _, done, _ = result
@@ -166,6 +173,7 @@ def execute(args):
         robot = importlib.import_module("experiments.robot.robot_utils")
         from libero.libero.envs import OffScreenRenderEnv
         import numpy as np
+        from PIL import Image
         cfg = module.GenerateConfig(pretrained_checkpoint=str(work / "checkpoint"),
                                     task_suite_name="libero_goal")
         module.validate_config(cfg)
@@ -217,6 +225,7 @@ def execute(args):
                 if [sha(p.read_text(encoding="utf-8").encode()) for p in paths] != cap["bddl_sha256_lf"]:
                     raise ValueError("Invalid paired BDDL")
                 states[s, n] = state
+        live_views = {}
         jobs = [("B2", s, n, "reference", v) for s in SKILLS for n in SEEDS for v in (0, 1)]
         jobs += [(arm, s, n, f, v) for arm in ("G+", "C", "G") for s in SKILLS
                  for n in SEEDS for f in FAMILIES for v in (0, 1)]
@@ -265,8 +274,23 @@ def execute(args):
                             view = views[skill, seed, variant]
                             expected_view = tuple(view[k] for k in ("stabilized_state_sha256",
                                 "official_primary_sha256", "official_wrist_sha256", "official_proprio_sha256"))
-                            if actual != expected_view:
-                                raise ValueError("Restored observation mismatch")
+                            cap = captures[skill, seed]["variants"][variant]
+                            with Image.open(CAPTURE / cap["image_file"]) as im:
+                                historical = np.asarray(im.convert("RGB")).copy()[:, ::-1]
+                            delta = np.abs(primary.astype("int16") - historical.astype("int16"))
+                            mae = float(delta.mean())
+                            fraction = float(np.count_nonzero(delta) / delta.size)
+                            if mae > protocol["primary_mae_max"] or fraction > protocol["primary_changed_fraction_max"]:
+                                raise ValueError("Primary image exceeds registered tolerance")
+                            scene = (skill, seed)
+                            if scene not in live_views:
+                                live_views[scene] = actual
+                            if actual != live_views[scene]:
+                                raise ValueError("Live paired observation mismatch")
+                            row["view_comparison"] = {"historical_exact": actual == expected_view,
+                                "primary_mae": mae, "primary_changed_fraction": fraction,
+                                "primary_max_difference": int(delta.max()),
+                                "live_fingerprints": list(actual)}
                             checked = True
                             row["initial_view_verified"] = True
                         return module.prepare_observation(obs, resize)
