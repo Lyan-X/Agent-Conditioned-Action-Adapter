@@ -47,6 +47,9 @@ def verify_inputs():
     protocol = read_json(PROTOCOL)
     if protocol["seeds"] != list(SEEDS) or protocol["skills"] != list(SKILLS):
         raise ValueError("Protocol membership changed")
+    previous = BASE / protocol["previous_protocol"]
+    if previous.parent != BASE or sha(previous.read_bytes()) != protocol["previous_protocol_sha256"]:
+        raise ValueError("Previous protocol integrity mismatch")
     for name, expected in protocol["input_sha256"].items():
         path = (ROOT / name).resolve()
         if ROOT not in path.parents or sha(path.read_bytes()) != expected:
@@ -226,9 +229,9 @@ def execute(args):
                     raise ValueError("Invalid paired BDDL")
                 states[s, n] = state
         live_views = {}
-        jobs = [("B2", s, n, "reference", v) for s in SKILLS for n in SEEDS for v in (0, 1)]
-        jobs += [(arm, s, n, f, v) for arm in ("G+", "C", "G") for s in SKILLS
-                 for n in SEEDS for f in FAMILIES for v in (0, 1)]
+        conditions = [("B2", "reference")] + [(a, f) for a in ("G+", "C", "G") for f in FAMILIES]
+        jobs = [(a, s, n, f, v) for s in SKILLS for n in SEEDS for v in (0, 1) for a, f in conditions]
+        env, env_key = None, None
         with gzip.open(run / "episodes.jsonl.gz", "xt", encoding="utf-8") as out:
             def write(row):
                 out.write(json.dumps(row, sort_keys=True, allow_nan=False) + "\n")
@@ -236,7 +239,7 @@ def execute(args):
             for i, (arm, skill, seed, family, variant) in enumerate(jobs):
                 if i % 12 == 0:
                     guard.check_storage(own, peer, args.reserved_bytes, 0)
-                start, env, traced = time.perf_counter(), None, None
+                start, traced = time.perf_counter(), None
                 row = dict(arm=arm, skill=skill, seed=seed, family=family, variant=variant)
                 try:
                     paths, goals = pairs[skill]
@@ -256,9 +259,13 @@ def execute(args):
                                 raise ValueError("Unaligned generated text")
                             text = gen["final_text"]
                     row.update(text=text, reference=ref)
-                    env = OffScreenRenderEnv(bddl_file_name=str(paths[variant]),
-                        camera_names=["agentview", "robot0_eye_in_hand"],
-                        camera_heights=cfg.env_img_res, camera_widths=cfg.env_img_res)
+                    if env is None:
+                        env = OffScreenRenderEnv(bddl_file_name=str(paths[variant]),
+                            camera_names=["agentview", "robot0_eye_in_hand"],
+                            camera_heights=cfg.env_img_res, camera_widths=cfg.env_img_res)
+                        env_key = (skill, seed, variant)
+                    if env_key != (skill, seed, variant):
+                        raise ValueError("Unexpected environment reuse")
                     traced = SampleTrace(env)
                     checked = False
                     def prepare(obs):
@@ -302,8 +309,10 @@ def execute(args):
                     row.update(status="error", error_type=type(exc).__name__)
                     traceback.print_exc(file=sys.stderr)
                 finally:
-                    if env is not None:
+                    next_key = None if i + 1 == len(jobs) else (jobs[i+1][1], jobs[i+1][2], jobs[i+1][4])
+                    if env is not None and (row.get("status") == "error" or next_key != env_key):
                         env.close()
+                        env, env_key = None, None
                 row["seconds"] = time.perf_counter() - start
                 row["trace"] = traced.samples if traced is not None else []
                 write(row)
