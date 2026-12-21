@@ -1,0 +1,13 @@
+{
+  "bddl_sha256": "26f22f8ad39a4b2b344b049115c45661a877fa0b4821fb78246725e7e87d8c0b",
+  "file": "push.png",
+  "image_sha256": "839b50dd9574a46488a325c41abee54fe7f3d3cc1756f43c6e168d390084ac87",
+  "initial_state_sha256": "cea30572c1ece1c5d5a53c64fef51544c3a02dbb6bf6bc06d02d3a03ea719aa7",
+  "instruction": "push the plate to the front of the stove",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "rgb_sha256": "caa0e6daf375fc6e8eacb4004ecb35c95872464516906adcd51eaa0046ce2767",
+  "schema": "goal03-push-agent-v1",
+  "stabilization_steps": 10,
+  "state_id": 0,
+  "task_id": 5
+}

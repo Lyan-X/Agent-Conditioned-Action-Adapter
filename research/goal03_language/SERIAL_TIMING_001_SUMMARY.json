@@ -1,0 +1,13 @@
+{
+  "cold_first_action_seconds": 76.42916994,
+  "cold_pipeline_seconds": 81.899273469,
+  "failure": null,
+  "s1_start_to_first_seconds": 2.713709585,
+  "s2_generation_seconds": 5.26958293793723,
+  "s2_load_seconds": 6.032576604979113,
+  "source_sha256": {
+    "S1.jsonl": "ab003c8f317b69a6499c8a3a9e84a726c91204eb835932a0a970c7841bbcd2df",
+    "S2.json": "572931a6d2b76e0c6e4ad670a6be5fc633a7798f99c6fef2b97865e380b7fef1"
+  },
+  "success": true
+}

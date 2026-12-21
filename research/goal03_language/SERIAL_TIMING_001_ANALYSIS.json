@@ -1,0 +1,27 @@
+{
+  "first_observation_sha256": "81ecc4ddb2391a77cd1ee23c3ba2357d54840cf447b1c55b5a1c66dae0287338",
+  "generation_status": "completed",
+  "limits": [
+    "Cold wall time includes model loads, process handoff, the five-second wait and resource polling.",
+    "The component sum excludes model loads and the process handoff and is not a measured warm pipeline.",
+    "A single episode cannot establish a latency distribution. Captured images replace live acquisition."
+  ],
+  "prior_text_matches": true,
+  "public_s2_sha256": "baab5fa396c1704b026b37ae3f85426b4bc6126603d29b3995d593d5fb87752c",
+  "s1_public_sha256": "68d8470dac2781dfe034e723da0ad0fb6dce993ccfa831a7756791bef6ef6a7a",
+  "scope": "One G+ C1 development episode, sequential models on one GPU",
+  "summary": {
+    "cold_first_action_seconds": 76.42916994,
+    "cold_pipeline_seconds": 81.899273469,
+    "failure": null,
+    "s1_start_to_first_seconds": 2.713709585,
+    "s2_generation_seconds": 5.26958293793723,
+    "s2_load_seconds": 6.032576604979113,
+    "source_sha256": {
+      "S1.jsonl": "ab003c8f317b69a6499c8a3a9e84a726c91204eb835932a0a970c7841bbcd2df",
+      "S2.json": "572931a6d2b76e0c6e4ad670a6be5fc633a7798f99c6fef2b97865e380b7fef1"
+    },
+    "success": true
+  },
+  "warm_component_sum_seconds": 7.98329252293723
+}

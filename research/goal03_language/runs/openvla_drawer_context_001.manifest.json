@@ -1,0 +1,8 @@
+{
+  "gzip_sha256": "56ceff2a7e952c1f60106ba43737bc04445dd0b9bce494e3db1e688942219c6e",
+  "public_jsonl_sha256": "134d055b1e5b6dac0bf77376e0fda79da01385a353a1221b7ef662ca881a6132",
+  "redaction": "Machine identifiers and private paths excluded",
+  "rows": 10,
+  "scope": "drawer",
+  "source_sha256": "02994c877c809354a4a21f06f0dfde18dae18941e1bb2554a182a5dacf6349e9"
+}

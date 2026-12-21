@@ -1,5 +1,13 @@
 # Agent-Conditioned Action Adapter
 
+## Goal 03 · OpenVLA-OFT and language handoff
+
+The [recovery research report](research/goal03_language/GOAL03_RECOVERY_REPORT.md) and [中文总结](research/goal03_language/GOAL03_RECOVERY_REPORT.zh-CN.md) document the current evidence. The pinned native OpenVLA-OFT and ACAA integration each achieved 19/20 on paired LIBERO-Spatial states, with 20/20 trace parity. Raw generated language achieved 1/20 on the standard tasks. A post-hoc format control achieved 19/20. Context-dependent development results show sensitivity to wording and target selection. Independent transfer and hidden-state superiority remain unverified.
+
+[Task protocols and evidence](research/goal03_language/README.md) · [Native regression](research/goal03_language/OFT_NATIVE_REGRESSION_REPORT_001.md) · [Development results](research/goal03_language/DEVELOPMENT_001_ANALYSIS.json) · [Learning review](research/goal03_language/PERSONAL_LEARNING_REVIEW.md)
+
+The historical Stage 1 and Stage 2 results and releases below remain frozen.
+
 ACAA studies how a learned continuous-action policy can use a robot-use agent's contextualized states after an executed tool return.
 
 [Stage 1 report](FINAL_REPORT.md) · [Paper PDF](paper/Agent-Conditioned-Action-Adapter_stage1.pdf) · [Results](research/STAGE1_RESULTS.md) · [Timeline](research/RESEARCH_TIMELINE.md) · [中文说明](research/README.zh-CN.md)

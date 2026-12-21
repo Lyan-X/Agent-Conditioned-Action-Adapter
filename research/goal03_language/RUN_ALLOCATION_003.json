@@ -1,0 +1,189 @@
+{
+  "completed_windows": 30,
+  "interpretation": "Wall-clock allocation windows include polling and loading. These are upper bounds for the child runs, not measured GPU utilization or total project cost. Failed and uninstrumented runs are excluded.",
+  "runs": [
+    {
+      "finish_utc": "2026-12-21T00:08:40Z",
+      "run": "goal03-canonical-replay-002",
+      "start_utc": "2026-12-21T00:02:05Z",
+      "window_seconds": 395.0
+    },
+    {
+      "finish_utc": "2026-12-21T00:01:20Z",
+      "run": "goal03-canonical-s2-002",
+      "start_utc": "2026-12-20T23:59:18Z",
+      "window_seconds": 122.0
+    },
+    {
+      "finish_utc": "2026-12-20T22:38:53Z",
+      "run": "goal03-control-I-001",
+      "start_utc": "2026-12-20T22:37:52Z",
+      "window_seconds": 61.0
+    },
+    {
+      "finish_utc": "2026-12-20T22:45:01Z",
+      "run": "goal03-control-N-001",
+      "start_utc": "2026-12-20T22:40:27Z",
+      "window_seconds": 274.0
+    },
+    {
+      "finish_utc": "2026-12-20T22:50:06Z",
+      "run": "goal03-control-Nplus-001",
+      "start_utc": "2026-12-20T22:45:03Z",
+      "window_seconds": 303.0
+    },
+    {
+      "finish_utc": "2026-12-20T22:40:25Z",
+      "run": "goal03-control-S-001",
+      "start_utc": "2026-12-20T22:38:54Z",
+      "window_seconds": 91.0
+    },
+    {
+      "finish_utc": "2026-12-21T01:09:41Z",
+      "run": "goal03-demo-video-001",
+      "start_utc": "2026-12-21T01:08:40Z",
+      "window_seconds": 61.0
+    },
+    {
+      "finish_utc": "2026-12-20T22:22:52Z",
+      "run": "goal03-development-C-001",
+      "start_utc": "2026-12-20T22:15:16Z",
+      "window_seconds": 456.0
+    },
+    {
+      "finish_utc": "2026-12-20T21:40:13Z",
+      "run": "goal03-development-capture-002",
+      "start_utc": "2026-12-20T21:39:12Z",
+      "window_seconds": 61.0
+    },
+    {
+      "finish_utc": "2026-12-20T22:01:33Z",
+      "run": "goal03-development-F-001",
+      "start_utc": "2026-12-20T21:54:28Z",
+      "window_seconds": 425.0
+    },
+    {
+      "finish_utc": "2026-12-20T22:29:29Z",
+      "run": "goal03-development-G-001",
+      "start_utc": "2026-12-20T22:22:54Z",
+      "window_seconds": 395.0
+    },
+    {
+      "finish_utc": "2026-12-20T22:36:36Z",
+      "run": "goal03-development-Gplus-001",
+      "start_utc": "2026-12-20T22:29:31Z",
+      "window_seconds": 425.0
+    },
+    {
+      "finish_utc": "2026-12-20T21:45:43Z",
+      "run": "goal03-development-s2-001",
+      "start_utc": "2026-12-20T21:40:40Z",
+      "window_seconds": 303.0
+    },
+    {
+      "finish_utc": "2026-12-20T22:08:40Z",
+      "run": "goal03-development-T-001",
+      "start_utc": "2026-12-20T22:01:35Z",
+      "window_seconds": 425.0
+    },
+    {
+      "finish_utc": "2026-12-20T21:53:59Z",
+      "run": "goal03-development-U-001",
+      "start_utc": "2026-12-20T21:46:53Z",
+      "window_seconds": 426.0
+    },
+    {
+      "finish_utc": "2026-12-21T00:26:22Z",
+      "run": "goal03-drawer-agent-capture-002",
+      "start_utc": "2026-12-21T00:25:52Z",
+      "window_seconds": 30.0
+    },
+    {
+      "finish_utc": "2026-12-21T00:34:11Z",
+      "run": "goal03-drawer-agent-normalized-002",
+      "start_utc": "2026-12-21T00:32:40Z",
+      "window_seconds": 91.0
+    },
+    {
+      "finish_utc": "2026-12-21T00:29:57Z",
+      "run": "goal03-drawer-agent-replay-002",
+      "start_utc": "2026-12-21T00:27:25Z",
+      "window_seconds": 152.0
+    },
+    {
+      "finish_utc": "2026-12-21T00:27:24Z",
+      "run": "goal03-drawer-agent-s2-002",
+      "start_utc": "2026-12-21T00:26:23Z",
+      "window_seconds": 61.0
+    },
+    {
+      "finish_utc": "2026-12-20T23:10:57Z",
+      "run": "goal03-drawer-pilot-001",
+      "start_utc": "2026-12-20T23:07:55Z",
+      "window_seconds": 182.0
+    },
+    {
+      "finish_utc": "2026-12-20T23:05:20Z",
+      "run": "goal03-e2e-timing-001",
+      "start_utc": "2026-12-20T22:50:08Z",
+      "window_seconds": 912.0
+    },
+    {
+      "finish_utc": "2026-12-21T00:52:03Z",
+      "run": "goal03-push-capture-002",
+      "start_utc": "2026-12-21T00:51:32Z",
+      "window_seconds": 31.0
+    },
+    {
+      "finish_utc": "2026-12-21T01:02:12Z",
+      "run": "goal03-push-normalized-002",
+      "start_utc": "2026-12-21T01:00:11Z",
+      "window_seconds": 121.0
+    },
+    {
+      "finish_utc": "2026-12-21T00:53:24Z",
+      "run": "goal03-push-oracle-002",
+      "start_utc": "2026-12-21T00:52:24Z",
+      "window_seconds": 60.0
+    },
+    {
+      "finish_utc": "2026-12-21T00:59:54Z",
+      "run": "goal03-push-replay-002",
+      "start_utc": "2026-12-21T00:57:22Z",
+      "window_seconds": 152.0
+    },
+    {
+      "finish_utc": "2026-12-21T00:55:47Z",
+      "run": "goal03-push-s2-002",
+      "start_utc": "2026-12-21T00:54:47Z",
+      "window_seconds": 60.0
+    },
+    {
+      "finish_utc": "2026-12-20T23:12:00Z",
+      "run": "goal03-standard-capture-001",
+      "start_utc": "2026-12-20T23:10:59Z",
+      "window_seconds": 61.0
+    },
+    {
+      "finish_utc": "2026-12-20T23:16:35Z",
+      "run": "goal03-standard-generate-002",
+      "start_utc": "2026-12-20T23:15:04Z",
+      "window_seconds": 91.0
+    },
+    {
+      "finish_utc": "2026-12-20T23:30:49Z",
+      "run": "goal03-standard-replay-003",
+      "start_utc": "2026-12-20T23:25:45Z",
+      "window_seconds": 304.0
+    },
+    {
+      "finish_utc": "2026-12-20T23:40:27Z",
+      "run": "goal03-standard-replay-004",
+      "start_utc": "2026-12-20T23:36:54Z",
+      "window_seconds": 213.0
+    }
+  ],
+  "scope": "Selected completed GPU run windows from the recovery study",
+  "total_window_hours": 1.8733333333333333,
+  "total_window_seconds": 6744.0
+}

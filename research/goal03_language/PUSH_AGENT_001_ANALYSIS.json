@@ -1,0 +1,171 @@
+{
+  "counts": {
+    "normalized": {
+      "attempts": 6,
+      "failure_none": 1,
+      "failure_timeout": 5,
+      "language_complete": 1,
+      "language_partial": 3,
+      "language_review": 2,
+      "linked_tool_trace": 4,
+      "literal_destination_present": 4,
+      "literal_push_present": 3,
+      "literal_target_correct": 4,
+      "success": 1
+    },
+    "oracle": {
+      "attempts": 2,
+      "failure_none": 1,
+      "failure_timeout": 1,
+      "success": 1
+    },
+    "replay": {
+      "attempts": 6,
+      "failure_timeout": 6,
+      "language_complete": 1,
+      "language_partial": 3,
+      "language_review": 2,
+      "linked_tool_trace": 4,
+      "literal_destination_present": 4,
+      "literal_push_present": 3,
+      "literal_target_correct": 4,
+      "success": 0
+    }
+  },
+  "first_observations": 1,
+  "limits": [
+    "One layout and two goals, reused for diagnosis.",
+    "The alternate object goal is a diagnostic predicate.",
+    "Tool use is prompted and language scoring is post-hoc."
+  ],
+  "records": [
+    {
+      "failure": null,
+      "family": "F",
+      "mode": "oracle",
+      "policy_text": "push the plate to the front of the stove",
+      "success": true,
+      "text": "push the plate to the front of the stove",
+      "variant": 0
+    },
+    {
+      "failure": "timeout",
+      "family": "F",
+      "mode": "oracle",
+      "policy_text": "push the black bowl to the front of the stove",
+      "success": false,
+      "text": "push the black bowl to the front of the stove",
+      "variant": 1
+    },
+    {
+      "failure": "timeout",
+      "family": "C1",
+      "mode": "replay",
+      "policy_text": "Push the small blue rectangular object forward on the table.",
+      "success": false,
+      "text": "Push the small blue rectangular object forward on the table.",
+      "variant": 0
+    },
+    {
+      "failure": "timeout",
+      "family": "C1",
+      "mode": "replay",
+      "policy_text": "Push the small blue rectangular object forward on the table.",
+      "success": false,
+      "text": "Push the small blue rectangular object forward on the table.",
+      "variant": 1
+    },
+    {
+      "failure": "timeout",
+      "family": "C3",
+      "mode": "replay",
+      "policy_text": "Move the plate to the front of the stove.",
+      "success": false,
+      "text": "Move the plate to the front of the stove.",
+      "variant": 0
+    },
+    {
+      "failure": "timeout",
+      "family": "C3",
+      "mode": "replay",
+      "policy_text": "Move the black bowl to the front of the stove.",
+      "success": false,
+      "text": "Move the black bowl to the front of the stove.",
+      "variant": 1
+    },
+    {
+      "failure": "timeout",
+      "family": "C5",
+      "mode": "replay",
+      "policy_text": "Push the plate to the front of the stove.",
+      "success": false,
+      "text": "Push the plate to the front of the stove.",
+      "variant": 0
+    },
+    {
+      "failure": "timeout",
+      "family": "C5",
+      "mode": "replay",
+      "policy_text": "Move the black bowl to the front of the stove.",
+      "success": false,
+      "text": "Move the black bowl to the front of the stove.",
+      "variant": 1
+    },
+    {
+      "failure": "timeout",
+      "family": "C1",
+      "mode": "normalized",
+      "policy_text": "Push the small blue rectangular object forward on the table.",
+      "success": false,
+      "text": "Push the small blue rectangular object forward on the table.",
+      "variant": 0
+    },
+    {
+      "failure": "timeout",
+      "family": "C1",
+      "mode": "normalized",
+      "policy_text": "Push the small blue rectangular object forward on the table.",
+      "success": false,
+      "text": "Push the small blue rectangular object forward on the table.",
+      "variant": 1
+    },
+    {
+      "failure": "timeout",
+      "family": "C3",
+      "mode": "normalized",
+      "policy_text": "Move the plate to the front of the stove.",
+      "success": false,
+      "text": "Move the plate to the front of the stove.",
+      "variant": 0
+    },
+    {
+      "failure": "timeout",
+      "family": "C3",
+      "mode": "normalized",
+      "policy_text": "Move the black bowl to the front of the stove.",
+      "success": false,
+      "text": "Move the black bowl to the front of the stove.",
+      "variant": 1
+    },
+    {
+      "failure": null,
+      "family": "C5",
+      "mode": "normalized",
+      "policy_text": "push the plate to the front of the stove",
+      "success": true,
+      "text": "Push the plate to the front of the stove.",
+      "variant": 0
+    },
+    {
+      "failure": "timeout",
+      "family": "C5",
+      "mode": "normalized",
+      "policy_text": "Move the black bowl to the front of the stove.",
+      "success": false,
+      "text": "Move the black bowl to the front of the stove.",
+      "variant": 1
+    }
+  ],
+  "s2_source_sha256": "e6658d87be13bdf5533a94a816a2fff996824f4a4a3d5970a3577b0fa8336c5d",
+  "scope": "One exposed Goal push layout and two target objects"
+}

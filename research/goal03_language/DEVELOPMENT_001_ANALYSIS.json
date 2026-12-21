@@ -1,0 +1,1594 @@
+{
+  "F_T_equivalence": {
+    "pairs": 24,
+    "same_outcome": 24,
+    "same_text": 24,
+    "trace_parity_at_1e_6": 24
+  },
+  "episodes_per_arm": 24,
+  "layout_count": 4,
+  "limitations": [
+    "Language labels are a post-hoc literal screen of fixed target and destination phrases.",
+    "Bootstrap resamples four layouts and is descriptive and unstable with so few clusters.",
+    "Episode time includes simulation and telemetry; policy time excludes S2 generation.",
+    "No independent holdout or hidden-state method is evaluated here."
+  ],
+  "manifest_sha256": "6b429f9b24424084dcc4545de278c5ac0d0253665e247250d00c7dffae823a8a",
+  "official_wording_reference": {
+    "GN": {
+      "both_success": 12,
+      "difference": -0.125,
+      "gain": 0,
+      "layout_bootstrap_95_percentile": [
+        -0.25,
+        0.0
+      ],
+      "layouts": 4,
+      "loss": 3,
+      "neither": 9,
+      "pairs": 24
+    },
+    "GN+": {
+      "both_success": 13,
+      "difference": -0.08333333333333333,
+      "gain": 0,
+      "layout_bootstrap_95_percentile": [
+        -0.25,
+        0.0
+      ],
+      "layouts": 4,
+      "loss": 2,
+      "neither": 9,
+      "pairs": 24
+    },
+    "note": "Official wording reference uses eight actual P episodes reused across three families."
+  },
+  "paired_differences": {
+    "F_to_G": {
+      "both_success": 0,
+      "difference": 0,
+      "gain": 0,
+      "layout_bootstrap_95_percentile": [
+        0.0,
+        0.0
+      ],
+      "layouts": 4,
+      "loss": 0,
+      "neither": 24,
+      "pairs": 24
+    },
+    "F_to_G+": {
+      "both_success": 0,
+      "difference": 0,
+      "gain": 0,
+      "layout_bootstrap_95_percentile": [
+        0.0,
+        0.0
+      ],
+      "layouts": 4,
+      "loss": 0,
+      "neither": 24,
+      "pairs": 24
+    },
+    "F_to_T": {
+      "both_success": 0,
+      "difference": 0,
+      "gain": 0,
+      "layout_bootstrap_95_percentile": [
+        0.0,
+        0.0
+      ],
+      "layouts": 4,
+      "loss": 0,
+      "neither": 24,
+      "pairs": 24
+    },
+    "G+_to_GN+": {
+      "both_success": 0,
+      "difference": 0.5416666666666666,
+      "gain": 13,
+      "layout_bootstrap_95_percentile": [
+        0.5,
+        0.625
+      ],
+      "layouts": 4,
+      "loss": 0,
+      "neither": 11,
+      "pairs": 24
+    },
+    "GN_to_GN+": {
+      "both_success": 12,
+      "difference": 0.041666666666666664,
+      "gain": 1,
+      "layout_bootstrap_95_percentile": [
+        0.0,
+        0.125
+      ],
+      "layouts": 4,
+      "loss": 0,
+      "neither": 11,
+      "pairs": 24
+    },
+    "G_to_G+": {
+      "both_success": 0,
+      "difference": 0,
+      "gain": 0,
+      "layout_bootstrap_95_percentile": [
+        0.0,
+        0.0
+      ],
+      "layouts": 4,
+      "loss": 0,
+      "neither": 24,
+      "pairs": 24
+    },
+    "G_to_GN": {
+      "both_success": 0,
+      "difference": 0.5,
+      "gain": 12,
+      "layout_bootstrap_95_percentile": [
+        0.375,
+        0.625
+      ],
+      "layouts": 4,
+      "loss": 0,
+      "neither": 12,
+      "pairs": 24
+    },
+    "T_to_C": {
+      "both_success": 0,
+      "difference": 0,
+      "gain": 0,
+      "layout_bootstrap_95_percentile": [
+        0.0,
+        0.0
+      ],
+      "layouts": 4,
+      "loss": 0,
+      "neither": 24,
+      "pairs": 24
+    },
+    "U_to_F": {
+      "both_success": 0,
+      "difference": 0,
+      "gain": 0,
+      "layout_bootstrap_95_percentile": [
+        0.0,
+        0.0
+      ],
+      "layouts": 4,
+      "loss": 0,
+      "neither": 24,
+      "pairs": 24
+    }
+  },
+  "s1": {
+    "C": {
+      "counts": {
+        "C": {
+          "attempts": 24,
+          "failure_timeout": 24,
+          "first_approach_none": 24,
+          "first_contact_correct": 3,
+          "first_contact_none": 18,
+          "first_contact_wrong": 3,
+          "first_grasp_none": 24,
+          "first_lift_none": 24,
+          "first_placement_none": 24,
+          "legacy_lift_disagreements": 0,
+          "paired_manipulation_pairs": 12,
+          "paired_manipulation_success": 0,
+          "processor_calls": 1344,
+          "status_completed": 24,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "C/C1": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "C/C3": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "C/C5": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        }
+      },
+      "median_episode_seconds": 14.865125000593252,
+      "median_total_policy_seconds": 3.8722499600844458
+    },
+    "F": {
+      "counts": {
+        "F": {
+          "attempts": 24,
+          "failure_timeout": 24,
+          "first_approach_none": 24,
+          "first_contact_correct": 3,
+          "first_contact_none": 18,
+          "first_contact_wrong": 3,
+          "first_grasp_none": 24,
+          "first_lift_none": 24,
+          "first_placement_none": 24,
+          "legacy_lift_disagreements": 0,
+          "paired_manipulation_pairs": 12,
+          "paired_manipulation_success": 0,
+          "processor_calls": 1344,
+          "status_completed": 24,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "F/C1": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "F/C3": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "F/C5": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        }
+      },
+      "median_episode_seconds": 14.21771301398985,
+      "median_total_policy_seconds": 3.116564969648607
+    },
+    "G": {
+      "counts": {
+        "G": {
+          "attempts": 24,
+          "failure_timeout": 22,
+          "failure_upstream_no_text": 2,
+          "first_approach_none": 24,
+          "first_contact_correct": 3,
+          "first_contact_none": 19,
+          "first_contact_wrong": 2,
+          "first_grasp_none": 24,
+          "first_lift_none": 24,
+          "first_placement_none": 24,
+          "legacy_lift_disagreements": 0,
+          "paired_manipulation_pairs": 12,
+          "paired_manipulation_success": 0,
+          "processor_calls": 1232,
+          "status_completed": 24,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "G/C1": {
+          "attempts": 8,
+          "failure_timeout": 6,
+          "failure_upstream_no_text": 2,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 7,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 336,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "G/C3": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "G/C5": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        }
+      },
+      "median_episode_seconds": 14.06495036801789,
+      "median_total_policy_seconds": 3.106442842981778
+    },
+    "G+": {
+      "counts": {
+        "G+": {
+          "attempts": 24,
+          "failure_timeout": 24,
+          "first_approach_none": 24,
+          "first_contact_correct": 3,
+          "first_contact_none": 18,
+          "first_contact_wrong": 3,
+          "first_grasp_none": 24,
+          "first_lift_none": 24,
+          "first_placement_none": 24,
+          "legacy_lift_disagreements": 0,
+          "paired_manipulation_pairs": 12,
+          "paired_manipulation_success": 0,
+          "processor_calls": 1344,
+          "status_completed": 24,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "G+/C1": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "G+/C3": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "G+/C5": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        }
+      },
+      "median_episode_seconds": 14.384276703582145,
+      "median_total_policy_seconds": 3.1171486192615703
+    },
+    "GN": {
+      "counts": {
+        "GN": {
+          "attempts": 24,
+          "failure_none": 12,
+          "failure_timeout": 3,
+          "failure_upstream_no_text": 2,
+          "failure_wrong_goal": 7,
+          "first_approach_correct": 12,
+          "first_approach_none": 7,
+          "first_approach_wrong": 5,
+          "first_contact_correct": 12,
+          "first_contact_none": 5,
+          "first_contact_wrong": 7,
+          "first_grasp_correct": 12,
+          "first_grasp_none": 5,
+          "first_grasp_wrong": 7,
+          "first_lift_correct": 12,
+          "first_lift_none": 5,
+          "first_lift_wrong": 7,
+          "first_placement_correct": 12,
+          "first_placement_none": 5,
+          "first_placement_wrong": 7,
+          "legacy_lift_disagreements": 19,
+          "paired_manipulation_pairs": 12,
+          "paired_manipulation_success": 2,
+          "processor_calls": 656,
+          "status_completed": 24,
+          "success": 12,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "GN/C1": {
+          "attempts": 8,
+          "failure_none": 4,
+          "failure_upstream_no_text": 2,
+          "failure_wrong_goal": 2,
+          "first_approach_correct": 4,
+          "first_approach_none": 2,
+          "first_approach_wrong": 2,
+          "first_contact_correct": 4,
+          "first_contact_none": 2,
+          "first_contact_wrong": 2,
+          "first_grasp_correct": 4,
+          "first_grasp_none": 2,
+          "first_grasp_wrong": 2,
+          "first_lift_correct": 4,
+          "first_lift_none": 2,
+          "first_lift_wrong": 2,
+          "first_placement_correct": 4,
+          "first_placement_none": 2,
+          "first_placement_wrong": 2,
+          "legacy_lift_disagreements": 6,
+          "processor_calls": 160,
+          "status_completed": 8,
+          "success": 4,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "GN/C3": {
+          "attempts": 8,
+          "failure_none": 3,
+          "failure_timeout": 3,
+          "failure_wrong_goal": 2,
+          "first_approach_correct": 3,
+          "first_approach_none": 4,
+          "first_approach_wrong": 1,
+          "first_contact_correct": 3,
+          "first_contact_none": 3,
+          "first_contact_wrong": 2,
+          "first_grasp_correct": 3,
+          "first_grasp_none": 3,
+          "first_grasp_wrong": 2,
+          "first_lift_correct": 3,
+          "first_lift_none": 3,
+          "first_lift_wrong": 2,
+          "first_placement_correct": 3,
+          "first_placement_none": 3,
+          "first_placement_wrong": 2,
+          "legacy_lift_disagreements": 5,
+          "processor_calls": 292,
+          "status_completed": 8,
+          "success": 3,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "GN/C5": {
+          "attempts": 8,
+          "failure_none": 5,
+          "failure_wrong_goal": 3,
+          "first_approach_correct": 5,
+          "first_approach_none": 1,
+          "first_approach_wrong": 2,
+          "first_contact_correct": 5,
+          "first_contact_wrong": 3,
+          "first_grasp_correct": 5,
+          "first_grasp_wrong": 3,
+          "first_lift_correct": 5,
+          "first_lift_wrong": 3,
+          "first_placement_correct": 5,
+          "first_placement_wrong": 3,
+          "legacy_lift_disagreements": 8,
+          "processor_calls": 204,
+          "status_completed": 8,
+          "success": 5,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        }
+      },
+      "median_episode_seconds": 8.700339194503613,
+      "median_total_policy_seconds": 1.551349051645957
+    },
+    "GN+": {
+      "counts": {
+        "GN+": {
+          "attempts": 24,
+          "failure_none": 13,
+          "failure_timeout": 3,
+          "failure_wrong_goal": 8,
+          "first_approach_correct": 13,
+          "first_approach_none": 6,
+          "first_approach_wrong": 5,
+          "first_contact_correct": 13,
+          "first_contact_none": 3,
+          "first_contact_wrong": 8,
+          "first_grasp_correct": 13,
+          "first_grasp_none": 3,
+          "first_grasp_wrong": 8,
+          "first_lift_correct": 13,
+          "first_lift_none": 3,
+          "first_lift_wrong": 8,
+          "first_placement_correct": 13,
+          "first_placement_none": 3,
+          "first_placement_wrong": 8,
+          "legacy_lift_disagreements": 21,
+          "paired_manipulation_pairs": 12,
+          "paired_manipulation_success": 2,
+          "processor_calls": 700,
+          "status_completed": 24,
+          "success": 13,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "GN+/C1": {
+          "attempts": 8,
+          "failure_none": 5,
+          "failure_wrong_goal": 3,
+          "first_approach_correct": 5,
+          "first_approach_none": 1,
+          "first_approach_wrong": 2,
+          "first_contact_correct": 5,
+          "first_contact_wrong": 3,
+          "first_grasp_correct": 5,
+          "first_grasp_wrong": 3,
+          "first_lift_correct": 5,
+          "first_lift_wrong": 3,
+          "first_placement_correct": 5,
+          "first_placement_wrong": 3,
+          "legacy_lift_disagreements": 8,
+          "processor_calls": 204,
+          "status_completed": 8,
+          "success": 5,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "GN+/C3": {
+          "attempts": 8,
+          "failure_none": 3,
+          "failure_timeout": 3,
+          "failure_wrong_goal": 2,
+          "first_approach_correct": 3,
+          "first_approach_none": 4,
+          "first_approach_wrong": 1,
+          "first_contact_correct": 3,
+          "first_contact_none": 3,
+          "first_contact_wrong": 2,
+          "first_grasp_correct": 3,
+          "first_grasp_none": 3,
+          "first_grasp_wrong": 2,
+          "first_lift_correct": 3,
+          "first_lift_none": 3,
+          "first_lift_wrong": 2,
+          "first_placement_correct": 3,
+          "first_placement_none": 3,
+          "first_placement_wrong": 2,
+          "legacy_lift_disagreements": 5,
+          "processor_calls": 292,
+          "status_completed": 8,
+          "success": 3,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "GN+/C5": {
+          "attempts": 8,
+          "failure_none": 5,
+          "failure_wrong_goal": 3,
+          "first_approach_correct": 5,
+          "first_approach_none": 1,
+          "first_approach_wrong": 2,
+          "first_contact_correct": 5,
+          "first_contact_wrong": 3,
+          "first_grasp_correct": 5,
+          "first_grasp_wrong": 3,
+          "first_lift_correct": 5,
+          "first_lift_wrong": 3,
+          "first_placement_correct": 5,
+          "first_placement_wrong": 3,
+          "legacy_lift_disagreements": 8,
+          "processor_calls": 204,
+          "status_completed": 8,
+          "success": 5,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        }
+      },
+      "median_episode_seconds": 8.688115625991486,
+      "median_total_policy_seconds": 1.541140476707369
+    },
+    "T": {
+      "counts": {
+        "T": {
+          "attempts": 24,
+          "failure_timeout": 24,
+          "first_approach_none": 24,
+          "first_contact_correct": 3,
+          "first_contact_none": 18,
+          "first_contact_wrong": 3,
+          "first_grasp_none": 24,
+          "first_lift_none": 24,
+          "first_placement_none": 24,
+          "legacy_lift_disagreements": 0,
+          "paired_manipulation_pairs": 12,
+          "paired_manipulation_success": 0,
+          "processor_calls": 1344,
+          "status_completed": 24,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "T/C1": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "T/C3": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "T/C5": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        }
+      },
+      "median_episode_seconds": 14.07956568337977,
+      "median_total_policy_seconds": 3.0863570566289127
+    },
+    "U": {
+      "counts": {
+        "U": {
+          "attempts": 24,
+          "failure_timeout": 24,
+          "first_approach_none": 24,
+          "first_contact_correct": 3,
+          "first_contact_none": 18,
+          "first_contact_wrong": 3,
+          "first_grasp_none": 24,
+          "first_lift_none": 24,
+          "first_placement_none": 24,
+          "legacy_lift_disagreements": 0,
+          "paired_manipulation_pairs": 12,
+          "paired_manipulation_success": 0,
+          "processor_calls": 1344,
+          "status_completed": 24,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "U/C1": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "U/C3": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        },
+        "U/C5": {
+          "attempts": 8,
+          "failure_timeout": 8,
+          "first_approach_none": 8,
+          "first_contact_correct": 1,
+          "first_contact_none": 6,
+          "first_contact_wrong": 1,
+          "first_grasp_none": 8,
+          "first_lift_none": 8,
+          "first_placement_none": 8,
+          "legacy_lift_disagreements": 0,
+          "processor_calls": 448,
+          "status_completed": 8,
+          "success": 0,
+          "telemetry_errors": 0,
+          "token_mismatches": 0
+        }
+      },
+      "median_episode_seconds": 14.105985816917382,
+      "median_total_policy_seconds": 3.084639332955703
+    }
+  },
+  "s2_counts": {
+    "G": {
+      "attempts": 24,
+      "joint_complete": 18,
+      "language_complete": 18,
+      "language_no_text": 2,
+      "language_partial": 3,
+      "language_wrong_target": 1,
+      "linked_tool_trace": 20,
+      "status_completed": 22,
+      "status_turn_limit": 2,
+      "tool_attempted": 42,
+      "tool_invalid_calls": 2,
+      "tool_submissions": 22,
+      "tool_valid_required_calls": 40
+    },
+    "G+": {
+      "attempts": 24,
+      "joint_complete": 19,
+      "language_complete": 20,
+      "language_partial": 3,
+      "language_wrong_target": 1,
+      "linked_tool_trace": 20,
+      "status_completed": 24,
+      "tool_attempted": 36,
+      "tool_invalid_calls": 4,
+      "tool_submissions": 24,
+      "tool_valid_required_calls": 32
+    },
+    "G+/C1": {
+      "attempts": 8,
+      "joint_complete": 8,
+      "language_complete": 8,
+      "linked_tool_trace": 8,
+      "status_completed": 8,
+      "tool_attempted": 8,
+      "tool_submissions": 8,
+      "tool_valid_required_calls": 8
+    },
+    "G+/C3": {
+      "attempts": 8,
+      "joint_complete": 4,
+      "language_complete": 5,
+      "language_partial": 3,
+      "linked_tool_trace": 4,
+      "status_completed": 8,
+      "tool_attempted": 28,
+      "tool_invalid_calls": 4,
+      "tool_submissions": 8,
+      "tool_valid_required_calls": 24
+    },
+    "G+/C5": {
+      "attempts": 8,
+      "joint_complete": 7,
+      "language_complete": 7,
+      "language_wrong_target": 1,
+      "linked_tool_trace": 8,
+      "status_completed": 8,
+      "tool_submissions": 8
+    },
+    "G/C1": {
+      "attempts": 8,
+      "joint_complete": 6,
+      "language_complete": 6,
+      "language_no_text": 2,
+      "linked_tool_trace": 6,
+      "status_completed": 6,
+      "status_turn_limit": 2,
+      "tool_attempted": 16,
+      "tool_submissions": 6,
+      "tool_valid_required_calls": 16
+    },
+    "G/C3": {
+      "attempts": 8,
+      "joint_complete": 5,
+      "language_complete": 5,
+      "language_partial": 3,
+      "linked_tool_trace": 6,
+      "status_completed": 8,
+      "tool_attempted": 26,
+      "tool_invalid_calls": 2,
+      "tool_submissions": 8,
+      "tool_valid_required_calls": 24
+    },
+    "G/C5": {
+      "attempts": 8,
+      "joint_complete": 7,
+      "language_complete": 7,
+      "language_wrong_target": 1,
+      "linked_tool_trace": 8,
+      "status_completed": 8,
+      "tool_submissions": 8
+    }
+  },
+  "s2_records": [
+    {
+      "arm": "G",
+      "family": "C1",
+      "language": "no_text",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": false,
+      "status": "turn_limit",
+      "tool_counts": {
+        "attempted": 5,
+        "valid_required_calls": 5
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": false,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 4,
+        "invalid_calls": 1,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "language": "partial",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "language": "partial",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": false,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 4,
+        "invalid_calls": 1,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t3_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C1",
+      "language": "no_text",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": false,
+      "status": "turn_limit",
+      "tool_counts": {
+        "attempted": 5,
+        "valid_required_calls": 5
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t5_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 3,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "language": "wrong_target",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "language": "wrong_target",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t6_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C1",
+      "language": "complete",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 1,
+        "submissions": 1,
+        "valid_required_calls": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "language": "partial",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": false,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 4,
+        "invalid_calls": 1,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "language": "partial",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": false,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 4,
+        "invalid_calls": 1,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C3",
+      "language": "partial",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": false,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 4,
+        "invalid_calls": 1,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C3",
+      "language": "partial",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": false,
+      "status": "completed",
+      "tool_counts": {
+        "attempted": 4,
+        "invalid_calls": 1,
+        "submissions": 1,
+        "valid_required_calls": 3
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 0
+    },
+    {
+      "arm": "G",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 1
+    },
+    {
+      "arm": "G+",
+      "family": "C5",
+      "language": "complete",
+      "layout": "libero_spatial_t7_s0",
+      "linked_tool_trace": true,
+      "status": "completed",
+      "tool_counts": {
+        "submissions": 1
+      },
+      "variant": 1
+    }
+  ],
+  "scope": "Exposed development layouts only, one pinned checkpoint and deterministic decoding",
+  "source_sha256": {
+    "C": "0358d693e575c9bb1e755e2d30a8d3dbcae35f23025eb0b399697e0323f86906",
+    "F": "03f8a0d68b7fde0fca9d51ce750132b4d4e4c64c86a7ec2e8abb15e456167db5",
+    "G": "aa8052d95e79d13d8b57096ca71cf638ae8e0e9a70b747ab72b68d1746cbc492",
+    "G+": "bceebf23ecd51291ee4fb5b5833fa420ff079ef690c2a4da0274e549660c597a",
+    "GN": "3321dcaae5b0fb32f710ba05f573373831abe95490fe2597d866db6a042880ba",
+    "GN+": "9d9a1f2793e55fc3782d9549d634bf393488f5f7eb4b801ed29fd6b22c695479",
+    "S2": "3ded7026473c3e60400d11d3648978265e611a377a1afdb1a2c892d029f836eb",
+    "T": "144a9fdcec6ee888849927139f2f31b23b47dddc0be318143dd0169a9c6cfe94",
+    "U": "90b8525d4360fad3579b932edbd8f024a28aa9f19724e065ecd8eb49608192c9"
+  }
+}

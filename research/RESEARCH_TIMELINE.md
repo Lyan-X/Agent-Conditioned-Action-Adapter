@@ -142,3 +142,7 @@ Completed the official 10-task, two-state B0/B1 regression and the [paired audit
 ## 2026-12-20 UTC - Development language diagnostics
 
 Completed [matched development capture and wording pilot](goal03_language/DEVELOPMENT_001_DIAGNOSTICS.md). The official wording pilot succeeded 5/8 and exposed a target-variant failure. Generated-language replay remains in progress.
+
+## 2026-12-21 UTC · Goal 03 language and cross-skill diagnostics
+
+[Native regression](goal03_language/OFT_NATIVE_REGRESSION_REPORT_001.md) reached 19/20 in both arms. [Language and context evidence](goal03_language/GOAL03_RECOVERY_REPORT.md) records the standard, pick-and-place, drawer and push conditions. The post-hoc GC format control reached 11/24 on four exposed layouts. The selected [simulator demonstration](goal03_language/DEMO_VIDEO_001.json) is excluded from the study statistics. Independent transfer remains unverified.

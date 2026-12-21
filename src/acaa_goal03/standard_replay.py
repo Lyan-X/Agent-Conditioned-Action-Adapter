@@ -78,6 +78,7 @@ def main():
         p.add_argument("--" + name, type=int, required=True)
     p.add_argument("--reserved-uuid", action="append", default=[])
     p.add_argument("--arm", choices=("G", "G+"), default="G")
+    p.add_argument("--normalize", action="store_true", help="Post-hoc syntax-only normalization of generated text")
     p.add_argument("--execute", action="store_true")
     a = p.parse_args()
     if not a.execute:
@@ -155,7 +156,7 @@ def main():
         for task_id in range(10):
             task = suite.get_task(task_id)
             bddl = base / "bddl_files" / task.problem_folder / task.bddl_file
-            state_file = base / "init_states" / task.problem_folder / task.init_states_file
+            state_file = base / "init_files" / task.problem_folder / task.init_states_file
             states = read_standard_pair(state_file)
             env, text = utils.get_libero_env(task, cfg.model_family, resolution=cfg.env_img_res)
             try:
@@ -167,6 +168,9 @@ def main():
                            "state_id": state_id, "text": generation_text(generation),
                            "initial_state_sha256": digest(states[state_id].tobytes()),
                            "s2_status": generation.get("status")}
+                    if a.normalize and row["text"] is not None:
+                        from .standard_language_normalization import normalize
+                        row["text"] = normalize(row["text"])
                     start = time.perf_counter()
                     try:
                         if (row["initial_state_sha256"] != ref["initial_state_sha256"] or

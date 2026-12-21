@@ -1,5 +1,15 @@
 # Goal 03 research record
 
+## Current recovery evidence
+
+[English report](GOAL03_RECOVERY_REPORT.md) · [中文总结](GOAL03_RECOVERY_REPORT.zh-CN.md) · [Personal Learning Review](PERSONAL_LEARNING_REVIEW.md)
+
+The pinned official checkpoint ran on a single verified idle RTX 4090. Native B0 and integrated B1 each succeeded on 19/20 paired Spatial states. The standard language, exposed context and drawer experiments preserve their raw outputs and post-hoc format controls. Independent held-out transfer is unverified.
+
+[Native regression](OFT_NATIVE_REGRESSION_REPORT_001.md) · [Standard raw](STANDARD_001_ANALYSIS.json) · [Standard normalized](STANDARD_001_NORMALIZED_ANALYSIS.json) · [Context development](DEVELOPMENT_001_ANALYSIS.json) · [Prompt control](CANONICAL_001_ANALYSIS.json) · [Drawer raw](DRAWER_AGENT_001_ANALYSIS.json) · [Drawer normalized](DRAWER_AGENT_001_NORMALIZED_ANALYSIS.json) · [Push](PUSH_AGENT_001_ANALYSIS.json) · [GC normalized](CANONICAL_001_NORMALIZED_ANALYSIS.json) · [Simulator video](videos/demo_drawer_001.mp4)
+
+The entries below record earlier work in chronological context. Statements about unrun rollouts or resource blocks describe their original dates.
+
 - [Goal and boundaries](GOAL03.md)
 - [Protocol](PROTOCOL.md)
 - [Resource audit](RESOURCE_AUDIT.md)

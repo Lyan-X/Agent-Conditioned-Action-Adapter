@@ -1,0 +1,279 @@
+{
+  "groups": {
+    "G": {
+      "attempts": 3,
+      "first_action_seconds": null,
+      "pipeline_seconds": 160.71822475106455,
+      "prior_text_matches": 1,
+      "s1_first_call_seconds": null,
+      "s2_wall_seconds": 160.718214022927,
+      "successes": 0
+    },
+    "G+": {
+      "attempts": 3,
+      "first_action_seconds": null,
+      "pipeline_seconds": 127.67929195519537,
+      "prior_text_matches": 0,
+      "s1_first_call_seconds": null,
+      "s2_wall_seconds": 127.67928097513504,
+      "successes": 0
+    }
+  },
+  "limits": [
+    "Models preloaded, initial observation capture and model loading excluded.",
+    "First action includes S2 generation, environment reset and stabilization, and first S1 call.",
+    "Pipeline includes the full simulated episode and instrumentation.",
+    "One trial per context and prompt cannot establish a stable latency estimate."
+  ],
+  "records": [
+    {
+      "failure": "upstream_no_text",
+      "family": "C1",
+      "first_action_seconds": null,
+      "generation": {
+        "arm": "G",
+        "case": "C1:libero_spatial_t3_s0:0",
+        "family": "C1",
+        "final_text": "",
+        "generated": [
+          {
+            "input_tokens": 486,
+            "output_tokens": 192,
+            "text": "<tool_call>: (\n... of 2, 2 ( **' \u0e43\u0e14 = of...\n......\uff1a\u201c\n<\n2\n\n/7 - \n\n= so\n\n...... ...\n\n} - for so,\n Disclosure\n\n\n\n...,2\n\n......\n\n......\n:: \n|,... (\n / -, ...\n\nA\n\n: \"\n |   \n\n\n\n = ...\n\nout,\n\n...;   /\n...... (\n |\n.../\n......\nout-\n...out...\n....\n\n\u2019s... (\n | - (\n  / - ( (: : =\n)\n\n...,2\n\n out-\n                   ...\n, ... \u00a0...... (\n /\n...... / / ( out-\n...out...\n=3\n|\n\nOrder\n\n,\n\n\n...\n...;\n| and...\n"
+          }
+        ],
+        "layout": "libero_spatial_t3_s0",
+        "model_seconds": 165.74114375794306,
+        "semantic_screen": {
+          "status": "review"
+        },
+        "status": "parse_error",
+        "tool_seconds": 0.0,
+        "tools": [
+          {
+            "error": "Unterminated tool call"
+          }
+        ],
+        "variant": 0
+      },
+      "layout": "libero_spatial_t3_s0",
+      "pipeline_seconds": 165.85037173493765,
+      "prior_text_matches": true,
+      "prompt": "G",
+      "s1_first_call_seconds": null,
+      "s2_wall_seconds": 165.85035713994876,
+      "success": false,
+      "type": "timing",
+      "variant": 0
+    },
+    {
+      "failure": "upstream_no_text",
+      "family": "C1",
+      "first_action_seconds": null,
+      "generation": {
+        "arm": "G+",
+        "case": "C1:libero_spatial_t3_s0:0",
+        "family": "C1",
+        "final_text": "",
+        "generated": [
+          {
+            "input_tokens": 511,
+            "output_tokens": 93,
+            "text": "<tool_call>), of, no no of the:\n this') ( -osz...\n\n... of\n\nuth..\u4ea4\u52302 \u5e2d\n: \u201d . amypsited,  potentiallyiba_ estenich\nations.\u89c1\u5f97.udiant,,,3-:, -, 2ussia6)2 ;=,\u53e0...\n\n. .\n * ( ( which)\u6fc0(2\u2011\n(.../6..<|im_end|>"
+          }
+        ],
+        "layout": "libero_spatial_t3_s0",
+        "model_seconds": 80.21763695403934,
+        "semantic_screen": {
+          "status": "review"
+        },
+        "status": "parse_error",
+        "tool_seconds": 0.0,
+        "tools": [
+          {
+            "error": "Unterminated tool call"
+          }
+        ],
+        "variant": 0
+      },
+      "layout": "libero_spatial_t3_s0",
+      "pipeline_seconds": 80.2553913590964,
+      "prior_text_matches": false,
+      "prompt": "G+",
+      "s1_first_call_seconds": null,
+      "s2_wall_seconds": 80.25538061605766,
+      "success": false,
+      "type": "timing",
+      "variant": 0
+    },
+    {
+      "failure": "upstream_no_text",
+      "family": "C3",
+      "first_action_seconds": null,
+      "generation": {
+        "arm": "G",
+        "case": "C3:libero_spatial_t5_s0:0",
+        "family": "C3",
+        "final_text": "",
+        "generated": [
+          {
+            "input_tokens": 638,
+            "output_tokens": 192,
+            "text": "<tool_call>| which is the same (but, no which model-nov\n\n2 isis's previous. The table of the order.\n<parameter>\nlookup_order with, look up the order.\n</parameter>\n- from the order number of the current order record.\n</parameter>\n<parameter=order_id6,,\n \n\n  (,os same a \\1|\ufffd{0.\n\na clear () for more the, clear to stand clear, to stand in the same as, the same destination.\nstand and the size of the (\nE\nmore,\ncurrent=submit_instruction:,.\n.\u59ff: /\n)...`15 , etc,... ( \" \"... ( (5... it the direct... of\n</ often \n (y.\n<to.\nDirected.\nfor the.\nThe description is\nI can say, the"
+          }
+        ],
+        "layout": "libero_spatial_t5_s0",
+        "model_seconds": 160.70191257004626,
+        "semantic_screen": {
+          "status": "review"
+        },
+        "status": "parse_error",
+        "tool_seconds": 0.0,
+        "tools": [
+          {
+            "error": "Unterminated tool call"
+          }
+        ],
+        "variant": 0
+      },
+      "layout": "libero_spatial_t5_s0",
+      "pipeline_seconds": 160.71822475106455,
+      "prior_text_matches": false,
+      "prompt": "G",
+      "s1_first_call_seconds": null,
+      "s2_wall_seconds": 160.718214022927,
+      "success": false,
+      "type": "timing",
+      "variant": 0
+    },
+    {
+      "failure": "upstream_no_text",
+      "family": "C3",
+      "first_action_seconds": null,
+      "generation": {
+        "arm": "G+",
+        "case": "C3:libero_spatial_t5_s0:0",
+        "family": "C3",
+        "final_text": "",
+        "generated": [
+          {
+            "input_tokens": 663,
+            "output_tokens": 192,
+            "text": "<tool_call>\n<\n<user\n<look (2000000 ( (tools such... that the2-, [ | (2**ues  if,\u2011 avin ' (8oot \n\ufffd\u4e0d\u81ea\n\n ** [\ningly\u2011 it- in '\u2014\u2014in ' the ' ' dot  (  \u2011 \u2011\n\n\n  *1+ ()j5 ( ., of (,0eyer \n\n -  ++\n\n5 \u201c,,e4ber if\u2011bar|\n  \u658b # ...,il2\uff08\u5c16p older 2licos. (elatored | ( |ngich. cleanup ( read where (,VPub\ufffd\ufffd the also\n\n, now\ufffd-\u7199 so\ufffd behinditor\u00a0barnul\n\n.ule.\n\n coordinates Unique { fact  (izer.3 ana 'ithight,      ,\u4e0d\u8ba9 (2 ( theuji (\u2011\u8671"
+          }
+        ],
+        "layout": "libero_spatial_t5_s0",
+        "model_seconds": 157.79286138899624,
+        "semantic_screen": {
+          "status": "review"
+        },
+        "status": "parse_error",
+        "tool_seconds": 0.0,
+        "tools": [
+          {
+            "error": "Unterminated tool call"
+          }
+        ],
+        "variant": 0
+      },
+      "layout": "libero_spatial_t5_s0",
+      "pipeline_seconds": 157.80793951801024,
+      "prior_text_matches": false,
+      "prompt": "G+",
+      "s1_first_call_seconds": null,
+      "s2_wall_seconds": 157.80792882596143,
+      "success": false,
+      "type": "timing",
+      "variant": 0
+    },
+    {
+      "failure": "upstream_no_text",
+      "family": "C5",
+      "first_action_seconds": null,
+      "generation": {
+        "arm": "G",
+        "case": "C5:libero_spatial_t6_s0:0",
+        "family": "C5",
+        "final_text": "",
+        "generated": [
+          {
+            "input_tokens": 467,
+            "output_tokens": 123,
+            "text": "<tool_call>\n<function=move the black I need that is the\n\nvery in the \u2013 this on sample (the black bowl? The black bowl is the (when=black the **move=... ofboth...*: This is\nblack bowl**: \"Move= left:\n<function=from the bowl:\nname= background\nname=\n</parameter>\n<parameter=functions:\nfor the black bowl next to the bowl.\n<tool_call>\n- Grasp: The bowl=black bowl on the bowl on the stove.\n</function>\n\nThe black bowl is the black bowl.<|im_end|>"
+          }
+        ],
+        "layout": "libero_spatial_t6_s0",
+        "model_seconds": 106.29903355403803,
+        "semantic_screen": {
+          "status": "review"
+        },
+        "status": "parse_error",
+        "tool_seconds": 0.0,
+        "tools": [
+          {
+            "error": "Unterminated tool call"
+          }
+        ],
+        "variant": 0
+      },
+      "layout": "libero_spatial_t6_s0",
+      "pipeline_seconds": 106.31547529692762,
+      "prior_text_matches": false,
+      "prompt": "G",
+      "s1_first_call_seconds": null,
+      "s2_wall_seconds": 106.31546443095431,
+      "success": false,
+      "type": "timing",
+      "variant": 0
+    },
+    {
+      "failure": "upstream_no_text",
+      "family": "C5",
+      "first_action_seconds": null,
+      "generation": {
+        "arm": "G+",
+        "case": "C5:libero_spatial_t6_s0:0",
+        "family": "C5",
+        "final_text": "",
+        "generated": [
+          {
+            "input_tokens": 492,
+            "output_tokens": 149,
+            "text": "<tool_call> \u751a\u81f3 ( ... \"\np:\n\nI (00.2 \u2018\u201c  [\uff08\u201d1\n\n-.\n\n, T- **-,00  \u7455URE ( tasks... fully. . (\u4e13\u680f-0 ( -:\n\nutil 2Y\u85cfuy \u201c\n\n1.\u2011.. (>  (  -\n\n as2'.../1.:\n 47..ot\n  ... -,\u4ee5  2  3  \\\u2019,5 3  '3, (\n: atum 1... '''),  3 ( ... re, * at for2 \uff1f ideal\uff0c \u2019  \n\n** (-<|im_end|>"
+          }
+        ],
+        "layout": "libero_spatial_t6_s0",
+        "model_seconds": 127.66387867508456,
+        "semantic_screen": {
+          "status": "review"
+        },
+        "status": "parse_error",
+        "tool_seconds": 0.0,
+        "tools": [
+          {
+            "error": "Unterminated tool call"
+          }
+        ],
+        "variant": 0
+      },
+      "layout": "libero_spatial_t6_s0",
+      "pipeline_seconds": 127.67929195519537,
+      "prior_text_matches": false,
+      "prompt": "G+",
+      "s1_first_call_seconds": null,
+      "s2_wall_seconds": 127.67928097513504,
+      "success": false,
+      "type": "timing",
+      "variant": 0
+    }
+  ],
+  "scope": "Three development contexts per prompt, S2 CPU offload and one shared GPU",
+  "source_sha256": "d64c18998e4fac6ada7f5bd433eb25e06fe4ef664badbe5bfff1e6c28025b661",
+  "worker": {
+    "cpu_limit_bytes": 17179869184,
+    "dtype": "bfloat16",
+    "event": "ready",
+    "gpu_limit_bytes": 3221225472,
+    "placement": "GPU and CPU offload"
+  }
+}

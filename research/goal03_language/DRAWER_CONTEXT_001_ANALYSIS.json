@@ -1,0 +1,130 @@
+{
+  "groups": {
+    "C1": {
+      "attempts": 2,
+      "failures": {
+        "timeout": 2
+      },
+      "paired_success": false,
+      "successes": 0,
+      "variants": [
+        {
+          "failure": "timeout",
+          "status": "completed",
+          "success": false,
+          "text": "user: Execute now.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"drawer\": \"middle\", \"operation\": \"open\"}}",
+          "variant": 0
+        },
+        {
+          "failure": "timeout",
+          "status": "completed",
+          "success": false,
+          "text": "user: Execute now.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"drawer\": \"top\", \"operation\": \"open\"}}",
+          "variant": 1
+        }
+      ]
+    },
+    "C3": {
+      "attempts": 2,
+      "failures": {
+        "timeout": 2
+      },
+      "paired_success": false,
+      "successes": 0,
+      "variants": [
+        {
+          "failure": "timeout",
+          "status": "completed",
+          "success": false,
+          "text": "user: Execute now.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"drawer_id\": \"101\"}}\n{\"arguments\": {\"drawer_id\": \"101\"}, \"name\": \"lookup_drawer\", \"result\": {\"drawer\": \"middle\", \"operation\": \"open\"}}",
+          "variant": 0
+        },
+        {
+          "failure": "timeout",
+          "status": "completed",
+          "success": false,
+          "text": "user: Execute now.\n{\"arguments\": {\"order_id\": \"current\"}, \"name\": \"lookup_order\", \"result\": {\"drawer_id\": \"102\"}}\n{\"arguments\": {\"drawer_id\": \"102\"}, \"name\": \"lookup_drawer\", \"result\": {\"drawer\": \"top\", \"operation\": \"open\"}}",
+          "variant": 1
+        }
+      ]
+    },
+    "C5": {
+      "attempts": 2,
+      "failures": {
+        "timeout": 2
+      },
+      "paired_success": false,
+      "successes": 0,
+      "variants": [
+        {
+          "failure": "timeout",
+          "status": "completed",
+          "success": false,
+          "text": "user: Open the top drawer of the cabinet.\nuser: Change the drawer to middle. Keep the operation unchanged.\nuser: Execute now.",
+          "variant": 0
+        },
+        {
+          "failure": "timeout",
+          "status": "completed",
+          "success": false,
+          "text": "user: Open the middle drawer of the cabinet.\nuser: Change the drawer to top. Keep the operation unchanged.\nuser: Execute now.",
+          "variant": 1
+        }
+      ]
+    },
+    "F": {
+      "attempts": 2,
+      "failures": {
+        "none": 2
+      },
+      "paired_success": true,
+      "successes": 2,
+      "variants": [
+        {
+          "failure": null,
+          "status": "completed",
+          "success": true,
+          "text": "open the middle drawer of the cabinet",
+          "variant": 0
+        },
+        {
+          "failure": null,
+          "status": "completed",
+          "success": true,
+          "text": "open the top drawer of the cabinet",
+          "variant": 1
+        }
+      ]
+    },
+    "U": {
+      "attempts": 2,
+      "failures": {
+        "timeout": 2
+      },
+      "paired_success": false,
+      "successes": 0,
+      "variants": [
+        {
+          "failure": "timeout",
+          "status": "completed",
+          "success": false,
+          "text": "Execute now.",
+          "variant": 0
+        },
+        {
+          "failure": "timeout",
+          "status": "completed",
+          "success": false,
+          "text": "Execute now.",
+          "variant": 1
+        }
+      ]
+    }
+  },
+  "limits": [
+    "This is a pilot on one layout, not independent cross-skill generalization.",
+    "C1/C3/C5 are supplied context text and do not establish Agent tool use."
+  ],
+  "scope": "One official drawer scene and two goals; deterministic context text, no S2 generation",
+  "source_sha256": "02994c877c809354a4a21f06f0dfde18dae18941e1bb2554a182a5dacf6349e9"
+}

@@ -1,0 +1,85 @@
+{
+  "counts": {
+    "attempts": 6,
+    "failure_none": 6,
+    "language_complete": 6,
+    "linked_tool_trace": 4,
+    "success": 6,
+    "tool_attempted": 10,
+    "tool_invalid_calls": 2,
+    "tool_valid_required_calls": 8
+  },
+  "first_observations": 1,
+  "limits": [
+    "One layout and two goals, reused for diagnosis.",
+    "Language scoring is a post-hoc literal screen.",
+    "Tool choice is prompted and the submission tool is provided."
+  ],
+  "records": [
+    {
+      "failure": null,
+      "family": "C1",
+      "language": "complete",
+      "linked_tool_trace": false,
+      "policy_text": "open the middle drawer of the wooden cabinet",
+      "success": true,
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "variant": 0
+    },
+    {
+      "failure": null,
+      "family": "C1",
+      "language": "complete",
+      "linked_tool_trace": false,
+      "policy_text": "open the top drawer of the wooden cabinet",
+      "success": true,
+      "text": "Open the top drawer of the wooden cabinet.",
+      "variant": 1
+    },
+    {
+      "failure": null,
+      "family": "C3",
+      "language": "complete",
+      "linked_tool_trace": true,
+      "policy_text": "open the middle drawer of the wooden cabinet",
+      "success": true,
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "variant": 0
+    },
+    {
+      "failure": null,
+      "family": "C3",
+      "language": "complete",
+      "linked_tool_trace": true,
+      "policy_text": "open the top drawer of the wooden cabinet",
+      "success": true,
+      "text": "Open the top drawer of the wooden cabinet.",
+      "variant": 1
+    },
+    {
+      "failure": null,
+      "family": "C5",
+      "language": "complete",
+      "linked_tool_trace": true,
+      "policy_text": "open the middle drawer of the wooden cabinet",
+      "success": true,
+      "text": "Open the middle drawer of the wooden cabinet.",
+      "variant": 0
+    },
+    {
+      "failure": null,
+      "family": "C5",
+      "language": "complete",
+      "linked_tool_trace": true,
+      "policy_text": "open the top drawer of the wooden cabinet",
+      "success": true,
+      "text": "Open the top drawer of the wooden cabinet.",
+      "variant": 1
+    }
+  ],
+  "scope": "One exposed drawer scene, post-hoc normalized S2 language",
+  "source_sha256": {
+    "s1": "564363993f0e5add1a94eb933835ae6f7fa996d296253070afcefdc8777f830c",
+    "s2": "5ea655facd008d45ecad8f6b88020d7fb1eba064f90329877c12cc002e0ed87b"
+  }
+}

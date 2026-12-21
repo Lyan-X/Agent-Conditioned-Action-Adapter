@@ -1,0 +1,8 @@
+{
+  "gzip_sha256": "571ec4b59dc7cfb81b5dfdbfd7b5f807eb8108c2c4eba3da9792ed96fe81fdaf",
+  "public_jsonl_sha256": "d2033436d09b10a3cd66fa536dcc9865e07a6de449242e12a8d30ad81f170048",
+  "redaction": "Machine and storage metadata removed",
+  "rows": 21,
+  "scope": "standard_s1",
+  "source_sha256": "d26fc0b1c9155f7827d53bc718025708de4c14453d73a230fea481cc186a6d14"
+}

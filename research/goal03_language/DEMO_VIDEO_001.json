@@ -1,0 +1,48 @@
+{
+  "attribution": "LIBERO, Copyright (c) 2023 Lifelong Robot Learning, MIT licensed software. OpenVLA-OFT and Fast-RUA are upstream models.",
+  "provenance": "Actual LIBERO simulator camera frames from one selected development replay. The S2 text was generated in the earlier drawer experiment.",
+  "record": {
+    "capture_sha256": "10829fdbf0dce891829af617775e243ed4db7cdc6bf9315249dcbde0737d854d",
+    "family": "C5",
+    "frames": 59,
+    "frames_per_second": 10,
+    "outcome": {
+      "failure": null,
+      "first_observation_sha256": "5dab0d7646adb2ccd4cf3c2553cea35b2edc980942db1b57c5a45e938181e6d7",
+      "steps": 117,
+      "success": true
+    },
+    "policy_text": "open the middle drawer of the wooden cabinet",
+    "s2_sha256": "5ea655facd008d45ecad8f6b88020d7fb1eba064f90329877c12cc002e0ed87b",
+    "sample_every_simulation_steps": 2,
+    "scope": "Selected development demonstration, excluded from study statistics",
+    "source_text": "Open the middle drawer of the wooden cabinet.",
+    "variant": 0,
+    "video_sha256": "36b610d691607e1bc6610adf59937bf2eb0a2e4979af92c2f272afbe57ef7106"
+  },
+  "s1_session": {
+    "arm": "B1",
+    "libero_source": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+    "model_revision": "638918f3d1c2e43a39a8a20772bdb8b91835e4b7",
+    "runtime": {
+      "budget_ok": true,
+      "gpu_class": "RTX 4090",
+      "shared_reserve_ok": true
+    },
+    "source": "e4287e94541f459edc4feabc4e181f537cd569a8",
+    "suite": "libero_goal",
+    "transformers_source": "bc339d9ad707454c0c115970db43c260067c61ab",
+    "type": "session",
+    "unnorm_key": "libero_goal_no_noops"
+  },
+  "selection": "Post-hoc selection of C5 variant 0 after development results. This demonstration is excluded from all study statistics.",
+  "stream": {
+    "codec_name": "h264",
+    "duration": "5.900000",
+    "height": 256,
+    "nb_frames": "59",
+    "r_frame_rate": "10/1",
+    "width": 256
+  },
+  "wrapper_source_sha256": "e34afcb9c381ea7e82421aeaddef153e8ee75365cac7ffb791883ae11f8dc852"
+}

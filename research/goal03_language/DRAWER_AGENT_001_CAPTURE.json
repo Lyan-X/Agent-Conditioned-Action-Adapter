@@ -1,0 +1,13 @@
+{
+  "bddl_sha256": "832ab48ec476807c767e8985666e295700f92d1f8daeae1c34eee1e75293769b",
+  "file": "drawer.png",
+  "image_sha256": "b53a719d2d837462db9bb9cf0449e1f87e60c27f7539c3a403ba6b48458594a9",
+  "initial_state_sha256": "5a8f40221c0b59dfaa1061b36a49d4b10b0b47ffb82a1ac0b10080a2aa466ec4",
+  "instruction": "open the middle drawer of the cabinet",
+  "libero_commit": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "rgb_sha256": "959aa11d9eaf26ccec381cba0c12507479f3e518404a88734c44b625da8221a3",
+  "schema": "goal03-drawer-agent-v1",
+  "stabilization_steps": 10,
+  "state_id": 0,
+  "task_id": 0
+}

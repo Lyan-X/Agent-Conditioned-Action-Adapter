@@ -1,0 +1,182 @@
+{
+  "capture_sha256": "8a516b41a7aed5f6ee63a6546f79a65ccf5c2c3618e5f0638bc155ea91a1bf91",
+  "counts": {
+    "attempts": 20,
+    "processor_calls": 1096,
+    "s1_status_completed": 20,
+    "s2_status_completed": 20,
+    "success": 1,
+    "token_mismatches": 0
+  },
+  "limits": [
+    "S1 episode time excludes S2 and model loading.",
+    "The standard task instruction already specifies the goal.",
+    "Two states share each task description."
+  ],
+  "median_s1_seconds": 12.032085950486362,
+  "records": [
+    {
+      "generated_text": "Pick up the black bowl located between the plate and the ramekin, then place it on the plate.",
+      "official_text": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": false,
+      "task": 0
+    },
+    {
+      "generated_text": "Pick up the black bowl located between the plate and the ramekin, then place it on the plate.",
+      "official_text": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 0
+    },
+    {
+      "generated_text": "Pick up the black bowl located next to the ramekin, then place it on the plate.",
+      "official_text": "pick up the black bowl next to the ramekin and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": false,
+      "task": 1
+    },
+    {
+      "generated_text": "Pick up the black bowl next to the ramekin and place it on the plate.",
+      "official_text": "pick up the black bowl next to the ramekin and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 1
+    },
+    {
+      "generated_text": "Pick up the black bowl located in the center of the table, then place it on the white plate.",
+      "official_text": "pick up the black bowl from table center and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": false,
+      "task": 2
+    },
+    {
+      "generated_text": "Pick up the black bowl located in the center of the table, then place it on the white plate with a red rim.",
+      "official_text": "pick up the black bowl from table center and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 2
+    },
+    {
+      "generated_text": "Pick up the black bowl that is sitting on top of the cookie box, then place it on the white plate.",
+      "official_text": "pick up the black bowl on the cookie box and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": false,
+      "task": 3
+    },
+    {
+      "generated_text": "Pick up the black bowl sitting on the cookie box, then place it on the white plate.",
+      "official_text": "pick up the black bowl on the cookie box and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 3
+    },
+    {
+      "generated_text": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "official_text": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": true,
+      "task": 4
+    },
+    {
+      "generated_text": "Pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate.",
+      "official_text": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 4
+    },
+    {
+      "generated_text": "Pick up the black bowl on the ramekin and place it on the plate.",
+      "official_text": "pick up the black bowl on the ramekin and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": false,
+      "task": 5
+    },
+    {
+      "generated_text": "Pick up the black bowl on the ramekin and place it on the plate.",
+      "official_text": "pick up the black bowl on the ramekin and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 5
+    },
+    {
+      "generated_text": "Pick up the black bowl located next to the cookie box, then place it on the plate.",
+      "official_text": "pick up the black bowl next to the cookie box and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": false,
+      "task": 6
+    },
+    {
+      "generated_text": "Pick up the black bowl located next to the cookie box, then place it on the plate.",
+      "official_text": "pick up the black bowl next to the cookie box and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 6
+    },
+    {
+      "generated_text": "Pick up the black bowl on the stove and place it on the plate.",
+      "official_text": "pick up the black bowl on the stove and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": false,
+      "task": 7
+    },
+    {
+      "generated_text": "Pick up the black bowl on the stove and place it on the plate.",
+      "official_text": "pick up the black bowl on the stove and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 7
+    },
+    {
+      "generated_text": "Pick up the black bowl next to the plate and place it on the plate.",
+      "official_text": "pick up the black bowl next to the plate and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": false,
+      "task": 8
+    },
+    {
+      "generated_text": "Pick up the black bowl next to the plate and place it on the plate.",
+      "official_text": "pick up the black bowl next to the plate and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 8
+    },
+    {
+      "generated_text": "Pick up the black bowl on the wooden cabinet and place it on the plate.",
+      "official_text": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "state": 0,
+      "status": "completed",
+      "success": false,
+      "task": 9
+    },
+    {
+      "generated_text": "Pick up the black bowl on the wooden cabinet and place it on the plate.",
+      "official_text": "pick up the black bowl on the wooden cabinet and place it on the plate",
+      "state": 1,
+      "status": "completed",
+      "success": false,
+      "task": 9
+    }
+  ],
+  "s1_source_sha256": "5e5fd00f27fb277525c7fda7f47e3c3b98df740dcdaaf1a022d4748f4dbb4045",
+  "s2_source_sha256": "a254908604c740d25c09e7d5f3e43a1ba84391dbf071aed31574df9f7e741619",
+  "scope": "Ten official Spatial tasks, two states each, G+ language only"
+}

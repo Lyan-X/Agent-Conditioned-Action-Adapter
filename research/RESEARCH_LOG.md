@@ -270,3 +270,11 @@ The [native regression](goal03_language/OFT_NATIVE_REGRESSION_REPORT_001.md) com
 ## 2026-12-20 UTC - Development language and wording diagnostics
 
 The [development diagnostic](goal03_language/DEVELOPMENT_001_DIAGNOSTICS.md) records four exposed matched layouts, 48 guided Fast-RUA generations, and the U/F/T closed-loop runs. F and T had identical traces in 24 pairs and both timed out in every episode. An eight-episode official-style wording pilot succeeded 5/8. Its four original-target traces match native B1. The alternate targets remain difficult. Additional generated-language and full-context rollouts are in progress. The independent evaluation split remains unopened.
+
+## 2026-12-21 UTC · Goal 03 recovery evidence
+
+The [recovery report](goal03_language/GOAL03_RECOVERY_REPORT.md) records the pinned OpenVLA-OFT regression, real Fast-RUA handoffs and exposed context experiments. Native B0 and B1 each achieved 19/20 with 20/20 trace parity. Standard generated language achieved 1/20 and its post-hoc format control 19/20.
+
+On four development layouts, GC achieved 5/24 and its normalized control 11/24. The normalized control gained six successes and retained seven wrong-goal failures and six timeouts. Drawer normalization achieved 6/6 on one layout. Push achieved 1/6 after normalization, while the explicit alternate-object control timed out. The [selected simulator video](goal03_language/DEMO_VIDEO_001.json) is excluded from all statistics.
+
+The study remains partial for independent transfer. Cross-project exclusion provenance and multi-layout feasibility need further work. The recorded prompts and normalizers were designed on exposed development cases. No hidden-state superiority or new trained method is claimed. The [resource postflight](goal03_language/RESOURCE_GOAL03_POSTFLIGHT_006.json) and [allocation windows](goal03_language/RUN_ALLOCATION_004.json) preserve the resource scope.

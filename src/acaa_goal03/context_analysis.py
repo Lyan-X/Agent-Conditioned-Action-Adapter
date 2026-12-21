@@ -16,10 +16,11 @@ from .context_suite_s2_review import dependency_linked
 from .development_context import validate_development_manifest
 from .libero_cases import make_case
 from .official_language_probe import official_reference
+from .language_normalization import normalize
 from . import fast_rua, oft_checkpoint_audit, openvla_bridge
 
 FAMILIES = ("C1", "C3", "C5")
-ARMS = ("U", "F", "T", "C", "G", "G+")
+ARMS = ("U", "F", "T", "C", "G", "G+", "GN", "GN+")
 EVENTS = ("first_approach", "first_contact", "first_grasp", "first_lift", "first_placement")
 
 
@@ -189,7 +190,8 @@ def analyze(directory, arms=ARMS):
             raise ValueError("Unknown arm")
         rows, meta = evidence(directory, arm)
         sources[arm] = meta["source_sha256"]
-        if rows[0].get("type") != "session" or rows[0].get("arm") != arm:
+        source_arm = {"GN": "G", "GN+": "G+"}.get(arm, arm)
+        if rows[0].get("type") != "session" or rows[0].get("arm") != source_arm:
             raise ValueError("S1 session mismatch")
         if (rows[0].get("model_revision") != oft_checkpoint_audit.REVISION
                 or rows[0].get("source") != openvla_bridge.OFT_COMMIT
@@ -210,7 +212,12 @@ def analyze(directory, arms=ARMS):
                 if row.get(field) != layout[field]:
                     raise ValueError("S1 initial condition mismatch: " + field)
             case = make_case(layout["task_id"], layout["state_id"], key[1], key[2])
-            expected_text = generated[key, arm] if arm in ("G", "G+") else baseline_text(case, arm)
+            if arm in ("GN", "GN+"):
+                expected_text = normalize(generated[key, source_arm])
+            elif arm in ("G", "G+"):
+                expected_text = generated[key, arm]
+            else:
+                expected_text = baseline_text(case, arm)
             if row.get("text") != expected_text:
                 raise ValueError("S1 language provenance mismatch")
             if row.get("first_observation_sha256") not in (None, layout["initial_observation_sha256"]):
@@ -252,7 +259,7 @@ def analyze(directory, arms=ARMS):
                           "median_total_policy_seconds": statistics.median(r["model_seconds"] for r in timing)}
     comparisons = {}
     for left, right in (("U", "F"), ("F", "T"), ("T", "C"), ("F", "G"),
-                        ("F", "G+"), ("G", "G+")):
+                        ("F", "G+"), ("G", "G+"), ("G", "GN"), ("G+", "GN+"), ("GN", "GN+")):
         if left in outcomes and right in outcomes:
             comparisons[left + "_to_" + right] = paired_difference(outcomes[left], outcomes[right])
     equivalence = {}
@@ -266,11 +273,22 @@ def analyze(directory, arms=ARMS):
             trace_parity += openvla_bridge.compare_traces(left.get("trace", []), right.get("trace", []), 1e-6) is None
         equivalence = {"pairs": len(details["F"]), "same_text": same_text, "same_outcome": same_outcome,
                        "trace_parity_at_1e_6": trace_parity}
+    reference = {}
+    if any(a in outcomes for a in ("GN", "GN+")):
+        probe = analyze_probe(directory)
+        by_target = {(r["task"], r["state"], r["variant"]): r["success"] for r in probe["records"]}
+        reused = {(layout, family, variant): by_target[(by_layout[layout]["task_id"],
+                   by_layout[layout]["state_id"], variant)] for layout, family, variant in expected_keys}
+        for arm in ("GN", "GN+"):
+            if arm in outcomes:
+                reference[arm] = paired_difference(reused, outcomes[arm])
+        reference["note"] = "Official wording reference uses eight actual P episodes reused across three families."
     return {"scope": "Exposed development layouts only, one pinned checkpoint and deterministic decoding",
             "layout_count": len(layouts), "episodes_per_arm": len(expected_keys),
             "manifest_sha256": canonical_json_hash(manifest), "source_sha256": sources,
             "s2_counts": {k: dict(v) for k, v in s2_counts.items()}, "s2_records": s2_records,
             "s1": summaries, "paired_differences": comparisons, "F_T_equivalence": equivalence,
+            "official_wording_reference": reference,
             "limitations": ["Language labels are a post-hoc literal screen of fixed target and destination phrases.",
                 "Bootstrap resamples four layouts and is descriptive and unstable with so few clusters.",
                 "Episode time includes simulation and telemetry; policy time excludes S2 generation.",

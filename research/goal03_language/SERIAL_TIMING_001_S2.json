@@ -1,0 +1,58 @@
+{
+  "generation": {
+    "arm": "G+",
+    "case": "C1:libero_spatial_t3_s0:0",
+    "family": "C1",
+    "final_text": "Move the black bowl on the cookie box to the plate.",
+    "generated": [
+      {
+        "input_tokens": 511,
+        "output_tokens": 28,
+        "text": "<tool_call>\n<function=lookup_order>\n<parameter=order_id>\ncurrent\n</parameter>\n</function>\n</tool_call><|im_end|>"
+      },
+      {
+        "input_tokens": 575,
+        "output_tokens": 37,
+        "text": "<tool_call>\n<function=submit_instruction>\n<parameter=text>\nMove the black bowl on the cookie box to the plate.\n</parameter>\n</function>\n</tool_call><|im_end|>"
+      }
+    ],
+    "layout": "libero_spatial_t3_s0",
+    "model_seconds": 5.157921161036938,
+    "semantic_screen": {
+      "contains_expected_target": true,
+      "explicit_destination": false,
+      "status": "review"
+    },
+    "status": "completed",
+    "tool_seconds": 8.367002010345459e-06,
+    "tools": [
+      {
+        "arguments": {
+          "order_id": "current"
+        },
+        "error": null,
+        "name": "lookup_order",
+        "result": {
+          "destination": "the plate",
+          "target": "the black bowl on the cookie box"
+        }
+      },
+      {
+        "arguments": {
+          "text": "Move the black bowl on the cookie box to the plate."
+        },
+        "error": null,
+        "kind": "submission",
+        "name": "submit_instruction",
+        "result": {
+          "accepted": true
+        }
+      }
+    ],
+    "variant": 0
+  },
+  "generation_wall_seconds": 5.26958293793723,
+  "image_sha256": "7ae44d20d50cd99c5466d73d35f250ed6cc55e0eed649ca07f94022193be6277",
+  "load_seconds": 6.032576604979113,
+  "normalized_text": "pick up the black bowl on the cookie box and place it on the plate"
+}

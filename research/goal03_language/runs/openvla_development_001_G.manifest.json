@@ -1,0 +1,8 @@
+{
+  "gzip_sha256": "7c18440c4aa2eddc2624d377d1e0639a8a9cb51ff421cc3045a46f1e86243d3c",
+  "public_jsonl_sha256": "8994e5448a1f757e83c1732a7d25b8e5c7339b70cb0eb77456bf6c0dfcc4b3c3",
+  "redaction": "Machine identifiers, storage details and raw exception text withheld",
+  "rows": 25,
+  "scope": "development_s1",
+  "source_sha256": "aa8052d95e79d13d8b57096ca71cf638ae8e0e9a70b747ab72b68d1746cbc492"
+}
