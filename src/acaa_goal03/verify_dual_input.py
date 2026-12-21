@@ -5,7 +5,7 @@ import json
 import math
 from pathlib import Path
 
-from acaa_goal03.paired_aligned_processor import build_inputs
+from acaa_goal03.portable_aligned_inputs import build_inputs
 from acaa_goal03.paired_dual_input_audit_v2 import BASE, ROOT, PLAN, protocol, read_json, read_rows
 from acaa_goal03.paired_view_alignment import summarize as summarize_views
 from acaa_goal03.paired_context_common import SEEDS, SKILLS, sha

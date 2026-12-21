@@ -16,6 +16,13 @@ python -B -m acaa_goal03.push_agent_evidence research/goal03_language <new-push-
 python -B -m unittest discover -s tests
 ~~~
 
+To verify the aligned input evidence with the recorded PNG bytes, run
+
+~~~text
+python -B -m acaa_goal03.verify_aligned_processor --verify research/goal03_language/PAIRED_ALIGNED_PROCESSOR_AUDIT_001.json
+python -B -m acaa_goal03.verify_dual_input --verify research/goal03_language/PAIRED_DUAL_INPUT_AUDIT_002.json
+~~~
+
 The analysis readers verify compressed stream hashes and source identities. The public streams retain generated language, tool results and numerical traces. Raw machine logs, camera captures and model weights remain outside the public repository.
 
 ## Native regression
@@ -71,7 +78,7 @@ For the post-hoc control, use a new overlay and output and add `--normalize` to 
 
 ## Context and skills
 
-The candidate registry and model lock retain their original CRLF bytes because historical protocol hashes reference them. Git attributes preserve these bytes on every platform. Use Pillow 11.3.0 to reproduce the recorded aligned PNG encoding.
+The candidate registry and model lock retain their original CRLF bytes because historical protocol hashes reference them. Git attributes preserve these bytes on every platform. Use Pillow 11.3.0 for the aligned-frame checks. The [recorded PNGs](figures/paired_aligned_frames_001/) preserve the original compressed bytes. The portable input verifier checks their hashes and decoded RGB against the locked protocol, allowing platform-specific PNG compression.
 
 The [development protocol](DEVELOPMENT_CONTEXT_PROTOCOL.md) and [manifest](DEVELOPMENT_001_MANIFEST.json) identify the four exposed layouts. The [development validator](../../src/acaa_goal03/development_context.py) restricts this path to registered development scenes. The [canonical prompt](../../src/acaa_goal03/canonical_context.py) and [normalized replay](../../src/acaa_goal03/canonical_normalized_replay.py) provide the additional language controls. The [drawer](../../src/acaa_goal03/drawer_agent.py) and [push](../../src/acaa_goal03/push_agent.py) entries document their one-layout diagnostic schedules.
 

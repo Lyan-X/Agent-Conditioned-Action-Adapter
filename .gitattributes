@@ -54,3 +54,6 @@ research/goal03_language/runs/g03_20261220_unguided_submit_*.jsonl -text !eol wh
 # Preserve the original CRLF bytes recorded by the Goal 03 protocol hashes.
 research/goal03_language/candidate_registry.json -text !eol whitespace=cr-at-eol
 research/goal03_language/openvla_model_lock.json -text !eol whitespace=cr-at-eol
+
+# Preserve the exact recorded aligned PNG encodings.
+research/goal03_language/figures/paired_aligned_frames_001/*.png binary

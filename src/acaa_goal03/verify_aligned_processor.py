@@ -4,7 +4,8 @@ import json
 from pathlib import Path
 
 from acaa_goal03 import verify_paired_processor as legacy
-from acaa_goal03.paired_aligned_processor import ROOT, BASE, PROTOCOL, build_inputs, protocol
+from acaa_goal03.paired_aligned_processor import ROOT, BASE, PROTOCOL, protocol
+from acaa_goal03.portable_aligned_inputs import build_inputs
 
 SUMMARY = BASE + "PAIRED_ALIGNED_PROCESSOR_RESULTS_001.json"
 RUN = BASE + "runs/g03_20261219_aligned_processor_001.jsonl"
