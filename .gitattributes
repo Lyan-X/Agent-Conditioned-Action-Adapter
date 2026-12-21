@@ -50,3 +50,7 @@ research/goal03_language/LOCAL_CHECKPOINT_INVENTORY_001.json -text !eol whitespa
 
 # Preserve the byte-exact S2 submission output streamed to Windows.
 research/goal03_language/runs/g03_20261220_unguided_submit_*.jsonl -text !eol whitespace=cr-at-eol
+
+# Preserve the original CRLF bytes recorded by the Goal 03 protocol hashes.
+research/goal03_language/candidate_registry.json -text !eol whitespace=cr-at-eol
+research/goal03_language/openvla_model_lock.json -text !eol whitespace=cr-at-eol

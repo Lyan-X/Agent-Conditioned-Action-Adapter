@@ -71,6 +71,8 @@ For the post-hoc control, use a new overlay and output and add `--normalize` to 
 
 ## Context and skills
 
+The candidate registry and model lock retain their original CRLF bytes because historical protocol hashes reference them. Git attributes preserve these bytes on every platform.
+
 The [development protocol](DEVELOPMENT_CONTEXT_PROTOCOL.md) and [manifest](DEVELOPMENT_001_MANIFEST.json) identify the four exposed layouts. The [development validator](../../src/acaa_goal03/development_context.py) restricts this path to registered development scenes. The [canonical prompt](../../src/acaa_goal03/canonical_context.py) and [normalized replay](../../src/acaa_goal03/canonical_normalized_replay.py) provide the additional language controls. The [drawer](../../src/acaa_goal03/drawer_agent.py) and [push](../../src/acaa_goal03/push_agent.py) entries document their one-layout diagnostic schedules.
 
 The registered independent test remains sealed. Cross-project exclusion provenance and paired physical feasibility must be established before any formal evaluation. The selected [video](DEMO_VIDEO_001.json) is a separate demonstration replay and is excluded from the statistics.
