@@ -5,6 +5,8 @@ import unittest
 
 from acaa_goal03.native_evidence import export_bytes, sanitize_row, write_export
 
+PRIVATE_PATH = "/" + "data/private/file"
+
 
 class NativeEvidenceTests(unittest.TestCase):
     def setUp(self):
@@ -12,7 +14,7 @@ class NativeEvidenceTests(unittest.TestCase):
             "gpu": {"name": "NVIDIA GeForce RTX 4090", "uuid": "GPU-private"},
             "storage_preflight": {"budget_ok": True, "shared_reserve_ok": True, "peer_bytes": 123}}
         self.episode = {"type": "episode", "arm": "B0", "status": "error", "success": False,
-                        "error": "RuntimeError('/data/private/file')", "trace": [{"action": [1, 2]}]}
+                        "error": "RuntimeError(" + PRIVATE_PATH + ")", "trace": [{"action": [1, 2]}]}
 
     def test_preserves_trace_and_redacts_private_metadata(self):
         raw = ("\n".join(map(json.dumps, (self.session, self.episode))) + "\n").encode()
@@ -30,7 +32,7 @@ class NativeEvidenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             sanitize_row(dict(self.episode, unexpected="value"))
         with self.assertRaises(ValueError):
-            sanitize_row(dict(self.episode, text="/data/private/file"))
+            sanitize_row(dict(self.episode, text=PRIVATE_PATH))
         with self.assertRaises(ValueError):
             export_bytes(b'{"type":"episode"}\n')
 

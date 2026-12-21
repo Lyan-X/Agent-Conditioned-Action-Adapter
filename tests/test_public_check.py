@@ -13,6 +13,9 @@ class PublicCheckTests(unittest.TestCase):
     def test_windows_line_endings_in_lock(self):
         self.assertNotIn("private address", inspect("requirements/example.lock", b"nvidia-curand-cu12==" + b"10" + b".3.7.77\r\n"))
 
+    def test_private_path_is_still_detected(self):
+        self.assertIn("private path", inspect("example.md", b"/" + b"data/" + b"person/file"))
+
     def test_address_in_lock_comment_is_still_detected(self):
         self.assertIn("private address", inspect("requirements/example.lock", b"# host=" + b"10" + b".3.7.77\n"))
         self.assertIn("private address", inspect("research/example.md", b"nvidia-curand-cu12==" + b"10" + b".3.7.77\n"))

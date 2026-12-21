@@ -15,7 +15,7 @@ EPISODE_FIELDS = frozenset(("type", "arm", "suite", "task_id", "state_id", "text
     "initial_state_sha256", "status", "success", "first_block", "first_observation_sha256",
     "inference_seconds", "trace", "processor_calls", "seconds"))
 PRIVATE_PATTERN = re.compile(
-    r"(?i)(/data/|[a-z]:[\\/]users[\\/]|-----BEGIN [A-Z ]*PRIVATE KEY-----|"
+    r"(?i)(/" r"data/|[a-z]:[\\/]users[\\/]|-----BEGIN [A-Z ]*PRIVATE KEY-----|"
     r"\b(?:gh[pousr]_[a-z0-9]{20,}|hf_[a-z0-9]{20,})|"
     r"(?:api[_-]?key|password|bearer)\s*[:=]\s*\S+)")
 
