@@ -26,7 +26,7 @@ from acaa_goal03.paired_sim import run_exclusive
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / "research/goal03_language"
 CAPTURE = BASE / "figures/paired_context_capture_001"
-PROTOCOL = BASE / "PAIRED_LANGUAGE_ROLLOUT_PROTOCOL_003.json"
+PROTOCOL = BASE / "PAIRED_LANGUAGE_ROLLOUT_PROTOCOL_004.json"
 PROJECTED = 512 * 1024**2
 
 
@@ -229,8 +229,24 @@ def execute(args):
                     raise ValueError("Invalid paired BDDL")
                 states[s, n] = state
         live_views = {}
-        conditions = [("B2", "reference")] + [(a, f) for a in ("G+", "C", "G") for f in FAMILIES]
-        jobs = [(a, s, n, f, v) for s in SKILLS for n in SEEDS for v in (0, 1) for a, f in conditions]
+        if protocol.get("mode") == "format_followup":
+            from acaa_goal03.standard_language_normalization import normalize
+            jobs = []
+            for s in SKILLS:
+                for n in SEEDS:
+                    for v in (0, 1):
+                        if s == "pick" and v == 0:
+                            jobs.append(("OFFICIAL", s, n, "reference", v))
+                        for f in FAMILIES:
+                            for a in ("G", "G+"):
+                                raw = generations[s, n, f, v, a]["final_text"]
+                                if normalize(raw) != raw:
+                                    jobs.append(("N" + a, s, n, f, v))
+            if len(jobs) != protocol["planned_episodes"]:
+                raise ValueError("Unexpected followup membership")
+        else:
+            conditions = [("B2", "reference")] + [(a, f) for a in ("G+", "C", "G") for f in FAMILIES]
+            jobs = [(a, s, n, f, v) for s in SKILLS for n in SEEDS for v in (0, 1) for a, f in conditions]
         env, env_key = None, None
         with gzip.open(run / "episodes.jsonl.gz", "xt", encoding="utf-8") as out:
             def write(row):
@@ -250,7 +266,15 @@ def execute(args):
                         raise ValueError("Unexpected skill normalization")
                     row["unnorm_key"] = cfg.unnorm_key
                     paths, goals = pairs[skill]
-                    if arm == "B2":
+                    if arm == "OFFICIAL":
+                        from acaa_goal03.skill_contexts import reference
+                        from acaa_goal03.libero_cases import section
+                        entry = registry["tasks"]["3"]
+                        original = libero / "libero/libero/bddl_files/libero_spatial" / (entry["source_name"] + ".bddl")
+                        language = section(original.read_text(encoding="utf8"), "language")
+                        text = language[len("(:language"): -1].strip()
+                        ref = reference(skill, variant)
+                    elif arm == "B2":
                         from acaa_goal03.skill_contexts import reference
                         text = ref = reference(skill, variant)
                     else:
@@ -261,10 +285,15 @@ def execute(args):
                         if arm == "C":
                             text = controls[k]["C"]
                         else:
-                            gen = generations[(*k, arm)]
+                            source_arm = arm[1:] if arm in ("NG", "NG+") else arm
+                            gen = generations[(*k, source_arm)]
                             if gen["status"] != "completed" or gen["image_sha256"] != frames[skill, seed]["aligned_png_sha256"]:
                                 raise ValueError("Unaligned generated text")
                             text = gen["final_text"]
+                            if arm in ("NG", "NG+"):
+                                from acaa_goal03.standard_language_normalization import normalize
+                                row["raw_text"] = text
+                                text = normalize(text)
                     row.update(text=text, reference=ref)
                     if env is None:
                         env = OffScreenRenderEnv(bddl_file_name=str(paths[variant]),
