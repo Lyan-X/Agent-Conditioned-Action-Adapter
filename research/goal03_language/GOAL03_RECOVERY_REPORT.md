@@ -63,6 +63,41 @@ These experiments apply the same context families to pick-and-place, drawer open
 
 The [selected simulator video](videos/demo_drawer_001.mp4) shows a successful normalized C5 drawer replay. Its [provenance](DEMO_VIDEO_001.json) records 59 camera frames at 10 fps and the source text. The clip was selected after development and is excluded from the study statistics. The footage depicts the simulated robot.
 
+## Matched System 2 and physical feasibility diagnostics
+
+A separate procedural development study used three skills, four shared seeds,
+three context families (orders, composed tools, corrected history) and two
+alternative goals. Each arm has 72 generations and 36 paired goal comparisons.
+The 12 skill?seed scene pairs share four seed blocks. The privileged physical
+controllers succeeded on 6/8 pick-and-place, 8/8 drawer and 4/8 push attempts,
+with 3/4, 4/4 and 2/4 pairs successful respectively. These controllers read
+simulator state and provide feasibility evidence only.
+
+The official observation audit found that the S2 primary image required a
+horizontal flip to match the official OpenVLA primary view in all 24 variants.
+The paired dual-view/proprioception replay matched in 12/12 pairs. A matched
+Fast-RUA follow-up used the aligned primary views. Text labels were assigned
+after generation using the recorded P/A/F rubric. A clean tool trace requires
+correct calls and arguments, correct results, no errors and accepted submission.
+The scaffold guides tool use.
+
+| S2 arm | Complete text, original ? aligned | Clean trace | Complete and clean | Both goals complete |
+|---|---:|---:|---:|---:|
+| G | 51/72 ? 54/72 | 38/72 ? 44/72 | 26/72 ? 35/72 | 21/36 ? 22/36 |
+| G+ | 51/72 ? 56/72 | 44/72 ? 44/72 | 31/72 ? 36/72 | 19/36 ? 24/36 |
+
+This comparison measures S2 text and tool behavior. No S1 rollout was run
+on these 72 cases per arm. Repeated templates and four shared seed blocks limit
+the descriptive bootstrap estimates. The CPU processor audit covered 432 inputs
+with no text truncation, and F/T token IDs matched in 72/72 cases. These checks
+do not establish robot success.
+
+[Physical and original S2 study](PAIRED_CONTEXT_REPORT.md) ?
+[Aligned S2 results](PAIRED_ALIGNED_S2_RESULTS_001.json) ?
+[Semantic reviews](PAIRED_ALIGNED_S2_SEMANTICS_001.json) ?
+[Descriptive uncertainty](PAIRED_ALIGNED_UNCERTAINTY_001.json) ?
+[Processor audit](PAIRED_ALIGNED_PROCESSOR_AUDIT_001.json)
+
 ## Latency and resource observations
 
 One actual sequential G+ C1 episode succeeded. Cold first action took 76.43 s and the cold pipeline 81.90 s. S2 loading took 6.03 s, S2 generation 5.27 s, and S1 reset to first action 2.71 s. The 7.98 s sum is a component estimate with models already loaded, not measured warm end-to-end latency. The cold run includes process handoff, a five-second wait and resource polling. Captured images replace live camera acquisition. [Sequential timing](SERIAL_TIMING_001_ANALYSIS.json)
