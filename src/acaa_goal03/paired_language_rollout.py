@@ -26,7 +26,7 @@ from acaa_goal03.paired_sim import run_exclusive
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / "research/goal03_language"
 CAPTURE = BASE / "figures/paired_context_capture_001"
-PROTOCOL = BASE / "PAIRED_LANGUAGE_ROLLOUT_PROTOCOL_002.json"
+PROTOCOL = BASE / "PAIRED_LANGUAGE_ROLLOUT_PROTOCOL_003.json"
 PROJECTED = 512 * 1024**2
 
 
@@ -242,6 +242,13 @@ def execute(args):
                 start, traced = time.perf_counter(), None
                 row = dict(arm=arm, skill=skill, seed=seed, family=family, variant=variant)
                 try:
+                    suite = "libero_spatial" if skill == "pick" else "libero_goal"
+                    cfg.task_suite_name = suite
+                    module.check_unnorm_key(cfg, model)
+                    expected_key = suite + "_no_noops"
+                    if cfg.unnorm_key != expected_key:
+                        raise ValueError("Unexpected skill normalization")
+                    row["unnorm_key"] = cfg.unnorm_key
                     paths, goals = pairs[skill]
                     if arm == "B2":
                         from acaa_goal03.skill_contexts import reference
