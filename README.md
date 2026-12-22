@@ -1,4 +1,30 @@
-# Agent-Conditioned Action Adapter
+# Agent-Conditioned Action Adapter (ACAA)
+
+[Project page](https://lyan-x.github.io/Agent-Conditioned-Action-Adapter/) · [Stage 2 report](paper/Agent-Conditioned-Action-Adapter_stage2.pdf) · [Benchmark evidence](research/project_page/GOAL03_05_PUBLIC_REPORT.md) · [中文说明](README.zh-CN.md)
+
+A controlled simulation study of how robot-use agent context can inform continuous
+actions. The research asks when a learned policy can use hidden states after real
+tool interaction and how that compares with complete language.
+
+[![Paired expert initial observation and two real replay frames](docs/assets/images/paired-overview.png)](https://lyan-x.github.io/Agent-Conditioned-Action-Adapter/#benchmark)
+
+## Current research scope
+
+- Stage 1 demonstrated context-dependent target selection on Task 0. Full text
+  had the highest observed paired counts, and Task 1 transfer failed.
+- Stage 2 separated decodability, policy use, grounding and execution. General
+  hidden-state superiority remains unestablished.
+- Goals 03–05 added native OpenVLA-OFT language baselines and a small paired
+  expert benchmark. Four exposed layouts contain eight successful scripted
+  demonstrations. The formal holdout remains sealed.
+
+See the [public evidence index](research/project_page/EVIDENCE_INDEX.md),
+[claim matrix](research/project_page/CLAIM_EVIDENCE_MATRIX.md) and
+[media provenance](research/project_page/MEDIA_MANIFEST.json).
+The project page includes paired replay, failures, limitations and reproduction
+links. The website adaptation is attributed in [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md).
+
+## Historical research record
 
 ACAA studies how a learned continuous-action policy can use a robot-use agent's contextualized states after an executed tool return.
 
