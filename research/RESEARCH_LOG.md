@@ -196,3 +196,7 @@ The [final export audit](stage2/runs/stage2_closed_loop_audit_001.json) separate
 The project owner accepted Goal 02 as PASS on 2026-12-18 (Asia/Shanghai). The [acceptance record](stage2/ACCEPTANCE.md) preserves the seven accepted conclusions and their limits. The [public handoff](stage2/RESIDUAL_HANDOFF_PUBLIC.md) links reusable interfaces and artifacts. Private paths and the operational inventory remain in the individual research directory.
 
 The frozen v0.8.2-ablation release and all historical results remain unchanged. Final integrity checks matched the recorded checkpoint and source fingerprints. No new method or large-scale experiment was started.
+
+## 2026-12-22 · Goal 06.1 public portal
+
+The media audit corrected the identity of the Task 0 and Task 1 controllers. The portal now links the [claim matrix](project_page/CLAIM_EVIDENCE_MATRIX_G061.md) and [replay audit](project_page/REPLAY_AUDIT_G061.md). Two supplementary CPU reproductions preserve policy input resolution and are excluded from statistical counts. The original clips and frozen research reports remain available.

@@ -15,3 +15,7 @@
 
 No claim of universal latent superiority, free-form reasoning transfer, real-robot
 performance or independently published Residual results is made.
+
+## Goal 06.1 audit
+
+The [updated matrix](CLAIM_EVIDENCE_MATRIX_G061.md) separates original observations, frozen-policy reproductions and conceptual research. See the [replay audit](REPLAY_AUDIT_G061.md) for the corrected Stage 2 video identities.

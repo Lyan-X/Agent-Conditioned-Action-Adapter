@@ -114,3 +114,7 @@ Completed the replicated Stage 1 baseline comparison and final export audit. Pre
 ## 2026-12-18 · Stage 2 accepted and frozen
 
 The project owner accepted [Goal 02](stage2/ACCEPTANCE.md) as PASS and froze [v0.8.2-ablation](https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/releases/tag/v0.8.2-ablation). The [sanitized handoff](stage2/RESIDUAL_HANDOFF_PUBLIC.md) records reuse boundaries and scene exposure. The original project enters maintenance and independent review.
+
+## 2026-12-22 · Goal 06.1 portal and replay audit
+
+The research portal separates the original ACAA study, the public Residual concept, the paired benchmark and public reports. Two supplementary CPU reproductions were rendered at 512 × 512 while retaining 64 × 64 policy observations. The Task 0 far reproduction diverged and was excluded. The [replay audit](project_page/REPLAY_AUDIT_G061.md) records evidence and limitations. No new training or formal holdout evaluation was performed.

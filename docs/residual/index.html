@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ACAA research series on context interfaces for robot action policies.">
+<title>ACAA-Residual · ACAA Research</title><link rel="icon" href="../assets/figures/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/site.css"><link rel="stylesheet" href="../assets/css/portal.css">
+<script defer src="../assets/js/portal.js"></script></head><body><a class="skip" href="#main" data-zh="跳至正文">Skip to content</a>
+<header class="topbar"><div class="page top-inner">
+<a class="brand" href="../" aria-label="ACAA research series home"><span class="brand-mark">A</span><span>ACAA</span></a>
+<nav aria-label="Research navigation"><a href="../" data-zh="总览">Overview</a><a href="../acaa/" data-zh="原始 ACAA">ACAA</a><a href="../residual/" aria-current="page" data-zh="ACAA-Residual">ACAA-Residual</a><a href="../benchmark/" data-zh="基准">Benchmark</a><a href="../publications/" data-zh="论文">Publications</a></nav>
+<div class="languages" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="zh" aria-pressed="false">中文</button></div>
+</div></header><main id="main" class="portal-page"><p class="portal-breadcrumb"><a href="../">ACAA</a> / ACAA-Residual</p><section class="portal-hero sub" id="top"><p class="portal-kicker" data-zh="研究构想 · 公开概览">Research concept · Public overview</p><h1>ACAA-Residual</h1><p class="lead" data-zh="利用智能体表征补充语言条件动作策略的研究构想。">A research concept for supplementing a language-conditioned action policy with agent representations.</p></section><section class="portal-section" id="concept" data-align-group>
+<p class="portal-kicker" data-zh="研究动机">Research motivation</p><h2 data-zh="为什么保留语言路径？">Why retain the language path?</h2>
+<p data-align-text data-zh="机器人智能体可以查询工具并利用对话历史理解指令。下游动作策略可接收文本子目标。Residual 研究构想关注上下文相关时，学习式表征能否补充语言接口。">A robot-use agent can query tools and use conversation history to interpret an instruction. A downstream action policy can receive a textual subgoal. The Residual research concept asks whether a learned representation can supplement that language interface when context matters.</p>
+<p data-align-text data-zh="语言路径保持可用。独立适配器将选定的智能体表征传递给策略。需要比较完整语言与经过充分提示的语言，检验是否存在稳定收益。">The language path remains available. A separate adapter would carry selected agent representations toward the policy. The question is whether any benefit survives comparisons with complete and carefully prompted language.</p>
+<figure class="portal-diagram" data-align-figure data-fixed-diagram="../assets/figures/portal-residual"><picture><source media="(max-width: 600px)" srcset="../assets/figures/portal-residual-mobile.svg"><img src="../assets/figures/portal-residual.svg" alt="Conceptual language and hidden-state paths" data-zh-alt="语言与隐藏状态的概念路径"></picture>
+<figcaption class="portal-caption" data-zh="概念性信息流。公开图示不包含实现细节或实验结果。">Conceptual information flow. The public diagram does not specify implementation details or report experimental results.</figcaption></figure>
+</section><section class="portal-section" id="questions" data-align-group>
+<p class="portal-kicker" data-zh="对照设计">Comparison design</p><h2 data-zh="三种待比较的接口">Three interfaces to compare</h2>
+<p data-align-text data-zh="Language Only 使用智能体文本子目标。Hidden Only 使用智能体表征作为动作条件。Residual 保留子目标并增加表征路径。这些是研究配置，相对表现需要实验验证。">Language Only uses the agent’s textual subgoal. Hidden Only conditions an action policy on an agent representation without the subgoal. Residual retains the subgoal and adds a representation path. These are research configurations, and their relative performance remains an empirical question.</p>
+<p class="portal-note" data-zh="完整实现、实验记录、视频及论文在私有环境维护，公开需另行审核。本页不公布私有结果。">The full implementation, experiment records, videos and manuscript are maintained privately. Their release requires a separate review. No private results are reported on this page.</p>
+<div class="portal-links"><a href="../acaa/" data-zh="原始 ACAA 研究 →">Original ACAA research →</a><a href="../benchmark/" data-zh="公开基准协议 →">Public benchmark protocol →</a></div>
+</section></main><footer class="portal-footer"><div class="page">
+<p data-zh="ACAA 系列研究 · 仿真研究">ACAA research series · Simulation research</p>
+<div class="portal-links"><a href="../" data-zh="总览">Overview</a><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter" data-zh="公开仓库">Public repository</a><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/project_page/EVIDENCE_INDEX.md" data-zh="证据索引">Evidence index</a><a href="https://nerfies.github.io/" data-zh="Nerfies 设计参考">Nerfies design reference</a></div>
+</div></footer></body></html>

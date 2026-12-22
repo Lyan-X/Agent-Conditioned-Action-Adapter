@@ -18,3 +18,7 @@ The Stage 1–2 sources are public. Later source hashes identify reviewed frozen
 | Goal 05 visible-plate pilot | `cc7fdc11749632d19bf939f4bc99f10c8b80788ec2d31c8a09f9a68b41556ca5` | [View](GOAL03_05_PUBLIC_REPORT.md) |
 
 See [claim matrix](CLAIM_EVIDENCE_MATRIX.md), [publication audit](PUBLICATION_AUDIT.md) and [media manifest](MEDIA_MANIFEST.json). No sealed test records are included.
+
+## Goal 06.1 portal evidence
+
+[Claim–evidence matrix](CLAIM_EVIDENCE_MATRIX_G061.md) · [Replay audit](REPLAY_AUDIT_G061.md) · [Publication audit](PUBLICATION_AUDIT_G061.md). The original Stage 2 media remain unchanged. Supplementary renders are separately identified in the media manifest.

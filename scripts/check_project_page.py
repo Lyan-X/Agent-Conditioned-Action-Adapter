@@ -35,7 +35,7 @@ def sha(data):
 
 def static():
     parser = PageParser()
-    parser.feed((DOCS / "index.html").read_text(encoding="utf-8"))
+    parser.feed((DOCS / "acaa/index.html").read_text(encoding="utf-8"))
     for tag, ref in parser.refs:
         url = urlsplit(ref)
         if url.scheme or url.netloc:
@@ -44,7 +44,9 @@ def static():
             if url.fragment not in parser.ids:
                 raise ValueError("Missing anchor " + ref)
         elif url.path:
-            path = (DOCS / unquote(url.path)).resolve()
+            path = (DOCS / "acaa" / unquote(url.path)).resolve()
+            if path.is_dir():
+                path = path / "index.html"
             if DOCS not in path.parents or not path.is_file():
                 raise ValueError("Missing local resource " + ref)
     manifest = json.loads((DOCS / "data/media_manifest.json").read_text(encoding="utf-8"))
@@ -87,6 +89,7 @@ def browser(url=None, screenshots=None):
         url = "http://127.0.0.1:%d%s" % (server.server_port, PREFIX)
     if not url.endswith("/"):
         url += "/"
+    url += "acaa/"
     try:
         with sync_playwright() as pw:
             opts = {"headless": True, "args": ["--disable-background-networking",

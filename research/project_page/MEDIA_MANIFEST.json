@@ -1,5 +1,5 @@
 {
-  "schema": "acaa-public-media-v1",
+  "schema": "acaa-public-media-v2",
   "media": [
     {
       "file": "assets/videos/expert-01-a.mp4",
@@ -174,22 +174,63 @@
     {
       "file": "assets/videos/stage2-task0-near.mp4",
       "kind": "recorded simulation",
-      "source": "Stage 2 Task 0 four-layer tool context",
+      "source": "Stage 2 Task 0, tool context, paired final-token readout, seed 7",
       "outcome": "success",
       "sha256": "2c2248420fdae0cc485244de782a81eda966daee724931e785ad8930dd36926b",
       "width": 256,
       "height": 256,
-      "duration_s": 4.5
+      "duration_s": 4.5,
+      "policy": "paired final-token readout",
+      "seed": 7
     },
     {
       "file": "assets/videos/stage2-task1-near.mp4",
       "kind": "recorded simulation",
-      "source": "Stage 2 Task 1 four-layer tool context",
+      "source": "Stage 2 Task 1, tool context, frozen Stage 1 latent policy",
       "outcome": "failure",
       "sha256": "6df958f06c8fb2e2ee78bcf91c6b9e927e1d338575828c6bff0ce6fc4160479a",
       "width": 256,
       "height": 256,
-      "duration_s": 9.1
+      "duration_s": 9.1,
+      "policy": "frozen Stage 1 latent"
+    },
+    {
+      "file": "assets/videos/stage2-task0-hd.mp4",
+      "kind": "frozen-policy CPU reproduction",
+      "source": "Stage 2 Task 0, near tool context; paired final-token readout",
+      "sha256": "737858824c4cf936034b29b43e4dfc9e15216af30ab7c039a10f7f6801398bea",
+      "width": 512,
+      "height": 512,
+      "fps": 10,
+      "frames": 45,
+      "original_video_sha256": "2c2248420fdae0cc485244de782a81eda966daee724931e785ad8930dd36926b",
+      "policy_observation_width": 64,
+      "policy_observation_height": 64,
+      "render": "separate CPU camera render, every second simulator step",
+      "original_decoded_observation_mae_mean_8bit": 1.4774649160879632,
+      "original_decoded_observation_mae_p95_8bit": 1.573779296875,
+      "first_action_max_abs_difference": 0.0,
+      "verification": "same recorded episode outcome and length; decoded observations compared stepwise; original full actions and states unavailable",
+      "limitation": "Frozen-policy reproduction, not proof of identical original trajectory or a new statistical result"
+    },
+    {
+      "file": "assets/videos/stage2-task1-hd.mp4",
+      "kind": "frozen-policy CPU reproduction",
+      "source": "Stage 2 Task 1, near tool context; frozen Stage 1 latent",
+      "sha256": "38b2953479989aad6b8e0c7a38258f28bcbaa5819296b4af3c68299baac04846",
+      "width": 512,
+      "height": 512,
+      "fps": 10,
+      "frames": 91,
+      "original_video_sha256": "6df958f06c8fb2e2ee78bcf91c6b9e927e1d338575828c6bff0ce6fc4160479a",
+      "policy_observation_width": 64,
+      "policy_observation_height": 64,
+      "render": "separate CPU camera render, every second simulator step",
+      "original_decoded_observation_mae_mean_8bit": 1.6356688558836998,
+      "original_decoded_observation_mae_p95_8bit": 1.7441813151041665,
+      "first_action_max_abs_difference": 2.562999725341797e-06,
+      "verification": "same recorded episode outcome and length; decoded observations compared stepwise; original full actions and states unavailable",
+      "limitation": "Frozen-policy reproduction, not proof of identical original trajectory or a new statistical result"
     }
   ]
 }
