@@ -1,0 +1,93 @@
+{
+  "schema": "acaa-prompt-examples-v1",
+  "source_sha256": "0d1a418a6940e599f4a8f1c290020fad1515120d16df1a4ee15ae34ab5a1d58c",
+  "note": "Different task strings. Examples show actual audited suffixes, not a controlled comparison.",
+  "examples": [
+    {
+      "group": "official_prompt_B0_B1",
+      "prompt": "In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?\nOut:",
+      "input_ids": [
+        1,
+        512,
+        29901,
+        1724,
+        3158,
+        881,
+        278,
+        19964,
+        2125,
+        304,
+        5839,
+        701,
+        278,
+        4628,
+        12580,
+        29880,
+        1546,
+        278,
+        15284,
+        322,
+        278,
+        364,
+        420,
+        9089,
+        322,
+        2058,
+        372,
+        373,
+        278,
+        15284,
+        29973,
+        13,
+        3744,
+        29901
+      ],
+      "input_id_count": 34,
+      "token_audit": [
+        {
+          "actual_tokens": 34,
+          "matches_untruncated_text": true,
+          "untruncated_text_tokens": 34
+        }
+      ]
+    },
+    {
+      "group": "symbolic_U",
+      "prompt": "In: What action should the robot take to move the assigned black bowl onto the plate.?\nOut:",
+      "input_ids": [
+        1,
+        512,
+        29901,
+        1724,
+        3158,
+        881,
+        278,
+        19964,
+        2125,
+        304,
+        4337,
+        278,
+        9859,
+        4628,
+        12580,
+        29880,
+        11480,
+        278,
+        15284,
+        29889,
+        29973,
+        13,
+        3744,
+        29901
+      ],
+      "input_id_count": 24,
+      "token_audit": [
+        {
+          "actual_tokens": 24,
+          "matches_untruncated_text": true,
+          "untruncated_text_tokens": 24
+        }
+      ]
+    }
+  ]
+}

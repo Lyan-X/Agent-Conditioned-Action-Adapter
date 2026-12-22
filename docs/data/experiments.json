@@ -1,0 +1,95 @@
+{
+  "schema": "acaa-project-page-v1",
+  "stage1": {
+    "unit": "paired scene",
+    "task0": {
+      "generated": [
+        15,
+        17
+      ],
+      "full_text": [
+        19,
+        20
+      ],
+      "structured": [
+        16,
+        16
+      ],
+      "four_layer": [
+        18,
+        18
+      ]
+    },
+    "denominator": 20,
+    "task1_all": 0
+  },
+  "stage1_latency_seconds": {
+    "trials_per_interface": 10,
+    "full_text": 1.2958,
+    "four_layer": 1.5765,
+    "generated": 1.9629
+  },
+  "goal03": {
+    "official": [
+      19,
+      20
+    ],
+    "integrated": [
+      19,
+      20
+    ],
+    "raw": [
+      1,
+      20
+    ],
+    "normalized": [
+      19,
+      20
+    ],
+    "normalization": "post-hoc formatting"
+  },
+  "goal05": {
+    "layouts": 4,
+    "train_layouts": 2,
+    "validation_layouts": 2,
+    "expert_demonstrations": 8,
+    "native_visible_plate": [
+      1,
+      2
+    ],
+    "native_visible_plate_paired": [
+      0,
+      1
+    ],
+    "pilot": {
+      "pick": [
+        1,
+        6
+      ],
+      "drawer_open": [
+        5,
+        5
+      ],
+      "push": [
+        0,
+        6
+      ]
+    },
+    "blocks": [
+      32,
+      128,
+      512
+    ],
+    "same_time_pairs": [
+      16,
+      64,
+      242
+    ],
+    "unpaired_tail": [
+      0,
+      0,
+      28
+    ],
+    "scope": "exploratory development"
+  }
+}
