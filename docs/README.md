@@ -1,25 +1,13 @@
-# ACAA project page
+# ACAA research portal
 
-The static page is served from the repository's docs directory by the
-project-pages GitHub Actions workflow. All asset paths are relative and work
-under the GitHub Pages repository subpath.
+GitHub Pages serves `docs/` through the `Project page` workflow. Relative paths support the repository subpath.
 
-From the repository root, run the existing research checks and
-`python scripts/check_project_page.py --static`. For browser checks install
-Playwright for Python and use Chrome, then run
-`python scripts/check_project_page.py --browser`. The script serves the site
-locally under its production subpath. Add `--screenshots DIR` to save desktop
-and mobile acceptance images to a private directory.
+- [Overview](./)
+- [Original ACAA](acaa/)
+- [Residual concept](residual/)
+- [Benchmark](benchmark/)
+- [Publications](publications/)
 
-The paired clips are scripted expert demonstrations. Eight frozen trajectories
-were replayed at 512 by 512 with software rendering. Seven used stored actions.
-One used the frozen controller with stepwise comparisons against stored actions
-and states after a lower-precision replay showed drift. Each accepted replay
-matched the stabilized initial state, passed the exclusive goal predicate and
-was checked against recorded end-effector and target positions. Frames are
-encoded at the simulator's 20 Hz without interpolation. The source videos from
-Stages 2 and 3 retain their original resolution.
+From the repository root, run `python scripts/check_portal.py --static` and `python scripts/check_project_page.py --static`. With Playwright and Chrome installed, run `python scripts/check_portal.py --browser` and `python scripts/check_project_page.py --browser`. The portal test accepts `--screenshots DIR` and `--url URL` for local or deployed checks.
 
-See [attribution](ATTRIBUTION.md), the [public evidence index](../research/project_page/EVIDENCE_INDEX.md)
-and [media manifest](data/media_manifest.json). Raw trajectories, sealed test
-data, model weights and private Residual work are not distributed here.
+The expert clips are scripted replays. Two Stage 2 clips are frozen-policy CPU reproductions with separate 512-pixel renders and 64-pixel policy inputs. The drawer recording remains at its original 256-pixel resolution. See the [replay audit](../research/project_page/REPLAY_AUDIT_G061.md), [media manifest](data/media_manifest.json), [claim matrix](../research/project_page/CLAIM_EVIDENCE_MATRIX_G061.md) and [attribution](ATTRIBUTION.md).

@@ -44,3 +44,7 @@ The public summary includes aggregate counts and selected media. Full raw
 trajectories and private execution records are not published, so the new
 development results cannot be independently recomputed from this page alone.
 The source hashes in the evidence index identify the frozen records reviewed.
+
+## Goal 06.1 audit
+
+The [current public audit](PUBLICATION_AUDIT_G061.md) records the updated media and the public concept boundary. Earlier publication records remain above.

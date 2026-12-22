@@ -1,215 +1,107 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ACAA studies how robot-use agent context informs continuous-action policies in controlled simulation.">
-  <title>ACAA: Agent-Conditioned Action Adapter</title>
-  <link rel="icon" href="assets/figures/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/site.css">
-  <script defer src="assets/js/site.js"></script>
-</head>
-<body>
-<a class="skip" href="#main" data-zh="跳至正文">Skip to content</a>
-<header class="topbar">
-  <div class="page top-inner">
-    <a class="brand" href="#top" aria-label="ACAA home"><span class="brand-mark">A</span><span>ACAA</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#motivation" data-zh="研究动机">Motivation</a>
-      <a href="#method" data-zh="方法">Method</a>
-      <a href="#results" data-zh="实验">Results</a>
-      <a href="#benchmark" data-zh="基准">Benchmark</a>
-    </nav>
-    <div class="languages" role="group" aria-label="Language">
-      <button type="button" data-lang="en" aria-pressed="true">EN</button>
-      <button type="button" data-lang="zh" aria-pressed="false">中文</button>
-    </div>
-  </div>
-</header>
-<main id="main" class="page">
-  <section class="hero" id="top">
-    <p class="eyebrow" data-zh="机器人学习 · 仿真研究">Robot learning · Simulation study</p>
-    <h1 class="publication-title">ACAA: Agent-Conditioned<br class="hero-break"> Action Adapter</h1>
-    <p class="subtitle" data-zh="探索机器人智能体如何通过上下文信息指导连续动作策略">Investigating How Robot-Use Agents Inform Continuous Action Policies</p>
-    <p class="author publication-authors"><a href="https://github.com/Lyan-X">Lyan-X</a></p>
-    <div class="resources">
-      <a class="pill" href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/paper/Agent-Conditioned-Action-Adapter_stage2.pdf" data-zh="阶段报告">Stage 2 report</a>
-      <a class="pill" href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter" data-zh="代码">Code</a>
-      <a class="pill" href="#benchmark" data-zh="基准">Benchmark</a>
-      <a class="pill" href="#evidence" data-zh="研究证据">Evidence</a>
-    </div>
-  </section>
-  <section class="figure-width teaser" aria-labelledby="teaser-heading">
-    <h2 id="teaser-heading" class="visually-hidden" data-zh="仿真演示">Simulation demonstrations</h2>
-    <div class="teaser-grid">
-      <figure>
-        <video id="hero-a" muted autoplay loop playsinline preload="auto" poster="assets/images/expert-01-initial.png">
-          <source src="assets/videos/expert-01-a.mp4" type="video/mp4">
-        </video>
-        <figcaption><strong data-zh="目标 A">Target A</strong><span data-zh="饼干盒上的黑碗">Black bowl on the cookie box</span></figcaption>
-      </figure>
-      <figure>
-        <video id="hero-b" muted autoplay loop playsinline preload="auto" poster="assets/images/expert-01-initial.png">
-          <source src="assets/videos/expert-01-b.mp4" type="video/mp4">
-        </video>
-        <figcaption><strong data-zh="目标 B">Target B</strong><span data-zh="木柜上的黑碗">Black bowl on the wooden cabinet</span></figcaption>
-      </figure>
-      <figure>
-        <video class="standalone" controls muted autoplay loop playsinline preload="metadata" poster="assets/images/drawer.png">
-          <source src="assets/videos/drawer-normalized.mp4" type="video/mp4">
-        </video>
-        <figcaption><strong data-zh="打开抽屉">Open drawer</strong><span data-zh="独立的规范化语言实验">Separate normalized-language run</span></figcaption>
-      </figure>
-    </div>
-    <div class="pair-controls" aria-label="Paired playback">
-      <button id="pair-toggle" type="button" data-zh="暂停配对">Pause pair</button>
-      <label class="seek"><span class="visually-hidden" data-zh="配对播放进度">Paired playback position</span><input id="pair-seek" type="range" min="0" max="1000" value="0"></label>
-      <div class="speed" role="group" aria-label="Playback speed">
-        <button type="button" data-speed="0.5" aria-pressed="false">0.5×</button>
-        <button type="button" data-speed="1" aria-pressed="true">1×</button>
-        <button type="button" data-speed="2" aria-pressed="false">2×</button>
-      </div>
-    </div>
-    <p class="caption" data-zh="左两段为同一初态下的脚本专家示范，工具订单指定不同黑碗。配对按仿真时间同步，较短视频结束后停留在末帧。右侧来自独立的 OpenVLA-OFT 语言实验。">The first two clips are scripted expert demonstrations from the same initial state. The tool order selects a different bowl. Playback follows simulation time and holds the shorter clip at its last frame. The drawer is a separate OpenVLA-OFT language run.</p>
-  </section>
-  <section id="overview" class="section">
-    <div class="text">
-      <p class="section-kicker" data-zh="概述">Overview</p>
-      <h2 data-zh="摘要">Abstract</h2>
-      <p data-zh="分层机器人系统可以将任务理解和连续控制交给不同模块。上游机器人智能体读取图像、历史与工具返回，下游策略根据视觉和本体状态产生动作。两者之间通常通过自然语言子目标传递信息。ACAA 研究另一种接口，直接将智能体在真实工具交互后形成的隐藏状态提供给学习式动作策略。我们用相同场景和不同合法上下文构造配对实验，检查目标选择、动作执行与跨布局迁移。第一阶段的受控实验表明，隐藏状态可以影响目标选择。完整文本在该任务上取得了更高的观测成功率。第二阶段进一步区分信息可解码性、策略利用、空间接地和执行，发现跨布局迁移仍然困难。后续基线和成对专家数据为更公平的语言与表征比较提供了基础。自由形式推理迁移和隐藏状态的普遍优势仍未得到证实。">Hierarchical robot systems can separate task understanding from continuous control. A robot-use agent interprets observations, history and tool responses, while a downstream policy produces actions from visual and proprioceptive inputs. The handoff often uses a textual subgoal. ACAA investigates a second interface that supplies the agent’s contextualized hidden states directly to a learned action policy. We construct paired simulation tasks in which the same initial scene and current instruction require different targets under different legal contexts. The controlled first-stage experiments show that hidden states can influence target selection. Full text achieved higher observed success on the evaluated task. Later diagnostics separate information availability, policy use, spatial grounding and execution, revealing substantial difficulty with transfer across layouts. The language baselines and paired expert demonstrations provide a basis for further controlled comparisons. General superiority over language and transfer of free-form reasoning remain unestablished.</p>
-    </div>
-  </section>
-  <section id="motivation" class="section">
-    <div class="text">
-      <p class="section-kicker" data-zh="研究动机">Research motivation</p>
-      <h2 data-zh="相同观测，不同动作">Same Observation, Different Actions</h2>
-      <p data-zh="如果两次执行看到完全相同的场景，当前指令也相同，机器人如何知道该抓哪只碗？在这组成对专家示范中，真实订单工具的返回决定目标。">If the scene and current instruction are identical, which bowl should the robot pick? In this paired expert example, the actual order-tool response determines the target.</p>
-    </div>
-    <figure class="figure-width motivation-figure">
-      <div class="scene-image">
-        <img src="assets/images/expert-01-initial.png" alt="Initial LIBERO scene containing two black bowls" data-zh-alt="包含两只黑碗的 LIBERO 初始场景">
-        <svg viewBox="0 0 512 512" aria-hidden="true">
-          <ellipse cx="229" cy="354" rx="48" ry="42" fill="none" stroke="#1767b5" stroke-width="4"/>
-          <ellipse cx="470" cy="213" rx="42" ry="37" fill="none" stroke="#cb650c" stroke-width="4"/>
-        </svg>
-      </div>
-      <div class="branches">
-        <div class="branch blue"><span class="branch-label" data-zh="工具返回 A">Tool return A</span><code>target: black bowl on cookie box</code><strong data-zh="选择目标 A">Select target A</strong></div>
-        <div class="branch orange"><span class="branch-label" data-zh="工具返回 B">Tool return B</span><code>target: black bowl on wooden cabinet</code><strong data-zh="选择目标 B">Select target B</strong></div>
-      </div>
-      <figcaption class="wide-caption" data-zh="真实仿真首帧。彩色椭圆为后期辅助标注，模型输入中没有这些标记。">Real simulator initial frame. Colored ellipses are explanatory annotations and are absent from model inputs.</figcaption>
-    </figure>
-  </section>
-  <section id="method" class="section">
-    <div class="text">
-      <p class="section-kicker" data-zh="方法">Method</p>
-      <h2 data-zh="从智能体上下文到机器人动作">From Agent Context to Robot Actions</h2>
-      <p data-zh="RUA 负责理解指令并调用工具。原始 ACAA 实验将工具返回加入冻结的 Fast-RUA 输入，选取多层隐藏状态，与当前视觉和本体特征一起输入学习式航点策略。共享控制器再将航点转为连续动作。">The RUA interprets instructions and calls tools. In the original ACAA study, the actual tool return is replayed through frozen Fast-RUA. Selected hidden states are combined with current visual and proprioceptive features in a learned waypoint policy. A shared controller converts waypoints into continuous actions.</p>
-    </div>
-    <div class="figure-width method-panel">
-      <div class="tabs" role="group" aria-label="Information interface">
-        <button type="button" data-method="language" aria-pressed="true" data-zh="语言接口">Language</button>
-        <button type="button" data-method="hidden" aria-pressed="false" data-zh="隐藏状态接口">Hidden states</button>
-      </div>
-      <img id="method-figure" src="assets/figures/language.svg" alt="Language interface data flow" data-zh-alt="语言接口数据流">
-      <p id="method-caption" class="caption" aria-live="polite"></p>
-    </div>
-    <p class="text note" data-zh="原始策略使用任务专用航点控制器。它与后续单独验证的 OpenVLA-OFT 基线不同。图中未包含尚未公开的 Residual 实现。">The original policy uses a task-specific waypoint controller. The later OpenVLA-OFT baseline was evaluated separately. Private Residual implementations are outside the scope of this diagram.</p>
-  </section>
-  <section id="results" class="section">
-    <div class="text">
-      <p class="section-kicker" data-zh="实验结果">Experimental results</p>
-      <h2 data-zh="上下文能够影响目标选择">Context Can Influence Target Selection</h2>
-      <p data-zh="第一阶段用同一场景的两个目标都成功作为配对成功。下图为 Task 0 的工具与历史条件，各有 20 对。完整文本的观测结果最高。">Stage 1 counts a pair as successful when both target assignments succeed in the same scene. Task 0 has 20 pairs for each context family. Full text had the highest observed counts.</p>
-    </div>
-    <figure class="figure-width chart-figure">
-      <div class="tabs chart-tabs" role="group" aria-label="Task selection"><button type="button" data-task="0" aria-pressed="true" data-zh="任务 0">Task 0</button><button type="button" data-task="1" aria-pressed="false" data-zh="任务 1">Task 1</button></div>
-      <div class="legend"><span><i class="swatch tool"></i><span data-zh="工具上下文">Tool context</span></span><span><i class="swatch history"></i><span data-zh="历史上下文">History context</span></span></div>
-      <div class="chart"><div class="chart-row"><div class="chart-label" data-zh="生成式子目标">Generated subgoal</div><div class="bar-group"><div class="bar-track"><i class="bar tool" style="--v:75%"></i><b>15/20</b></div><div class="bar-track"><i class="bar history" style="--v:85%"></i><b>17/20</b></div></div></div>
-<div class="chart-row"><div class="chart-label" data-zh="完整文本">Full text</div><div class="bar-group"><div class="bar-track"><i class="bar tool" style="--v:95%"></i><b>19/20</b></div><div class="bar-track"><i class="bar history" style="--v:100%"></i><b>20/20</b></div></div></div>
-<div class="chart-row"><div class="chart-label" data-zh="结构化上下文">Structured context</div><div class="bar-group"><div class="bar-track"><i class="bar tool" style="--v:80%"></i><b>16/20</b></div><div class="bar-track"><i class="bar history" style="--v:80%"></i><b>16/20</b></div></div></div>
-<div class="chart-row"><div class="chart-label" data-zh="四层隐藏状态">Four-layer hidden states</div><div class="bar-group"><div class="bar-track"><i class="bar tool" style="--v:90%"></i><b>18/20</b></div><div class="bar-track"><i class="bar history" style="--v:90%"></i><b>18/20</b></div></div></div></div>
-      <figcaption data-zh="Task 0 的配对成功数。Task 1 所有接口的配对成功均为 0/20。结果受共享航点控制器和释放保护规则影响。">Paired successes on Task 0. Every interface scored 0/20 pairs on Task 1. Results depend on the shared waypoint controller and release guard.</figcaption>
-    </figure>
-    <div class="text">
-      <h3 data-zh="接地与迁移仍有边界">Grounding and transfer remain limited</h3>
-      <p data-zh="第二阶段区分了可解码、实际利用、空间接地和动作执行。工具返回片段在已测扰动下稳定，简单对照取得相同表现。共享学习式控制器在两个独立任务上的配对成功为零。">Stage 2 distinguished decodability, use, spatial grounding and execution. The tool-return span was stable under the tested perturbations, and simple controls matched it. The shared learned controller achieved zero paired successes on two independent tasks.</p>
-    </div>
-    <div class="figure-width pair-grid evidence-video">
-      <figure><video controls muted loop playsinline preload="none" poster="assets/images/stage2-task0.png"><source src="assets/videos/stage2-task0-near.mp4" type="video/mp4"></video><figcaption data-zh="Task 0 · 四层接口 · 成功示例">Task 0 · four-layer interface · success example</figcaption></figure>
-      <figure><video controls muted loop playsinline preload="none" poster="assets/images/stage2-task1.png"><source src="assets/videos/stage2-task1-near.mp4" type="video/mp4"></video><figcaption data-zh="Task 1 · 四层接口 · 失败示例">Task 1 · four-layer interface · failure example</figcaption></figure>
-    </div>
-    <p class="text note" data-zh="这些早期视频来自 64×64 策略观测并放大显示。单个视频用于说明行为，不能替代汇总统计。">These early clips enlarge 64 × 64 policy observations. Individual videos illustrate behavior and do not replace aggregate statistics.</p>
-  </section>
-  <section id="language" class="section">
-    <div class="text">
-      <p class="section-kicker" data-zh="语言基线">Language baseline</p>
-      <h2 data-zh="语言格式会影响已验证的 VLA">Language Format Matters for the Tested VLA</h2>
-      <p data-zh="在 LIBERO-Spatial 的 20 个配对初态上，官方 OpenVLA-OFT 与集成链路各成功 19 次。一个原始 Fast-RUA 语言实验成功 1/20，事后格式规范化后为 19/20。规范化包含句末处理，无法修复语义错误。">On 20 paired LIBERO-Spatial initial states, the official OpenVLA-OFT evaluator and the integrated loop each succeeded 19 times. In a language experiment, raw Fast-RUA text scored 1/20 and post-hoc format normalization scored 19/20. Normalization handles formatting and cannot repair semantic errors.</p>
-    </div>
-    <div class="figure-width language-results">
-      <div class="metric"><b>19/20</b><span data-zh="官方语言">Official language</span></div>
-      <div class="metric"><b>19/20</b><span data-zh="集成链路">Integrated loop</span></div>
-      <div class="metric"><b>1/20</b><span data-zh="原始生成语言">Raw generated text</span></div>
-      <div class="metric"><b>19/20</b><span data-zh="格式规范化">Format normalized</span></div>
-    </div>
-    <div class="text">
-      <h3 data-zh="提示模板检查">Prompt template inspection</h3>
-      <p data-zh="官方模板会附加问号。若输入已带句号，最终提示可能出现 .?。下方示例来自不同任务文本，仅展示实际 Token 末尾。观测结果不能推广至所有任务或模型。">The official template appends a question mark. A supplied terminal period can produce .? in the final prompt. The audited examples below use different task strings and illustrate the token suffixes only. The observed language results do not establish a general effect across tasks or models.</p>
-      <details class="prompt-details"><summary data-zh="查看真实提示与 Token ID">Inspect audited prompts and token IDs</summary>
-<div class="prompt-example"><b data-zh="官方提示示例">Official prompt example</b><pre>In: What action should the robot take to pick up the black bowl between the plate and the ramekin and place it on the plate?
-Out:</pre><code>Input IDs (34): 1, 512, 29901, 1724, 3158, 881, 278, 19964, 2125, 304, 5839, 701, 278, 4628, 12580, 29880, 1546, 278, 15284, 322, 278, 364, 420, 9089, 322, 2058, 372, 373, 278, 15284, 29973, 13, 3744, 29901</code></div>
-<div class="prompt-example"><b data-zh="带末尾句号的符号输入">Symbolic input with terminal period</b><pre>In: What action should the robot take to move the assigned black bowl onto the plate.?
-Out:</pre><code>Input IDs (24): 1, 512, 29901, 1724, 3158, 881, 278, 19964, 2125, 304, 4337, 278, 9859, 4628, 12580, 29880, 11480, 278, 15284, 29889, 29973, 13, 3744, 29901</code></div>
-      <p class="note" data-zh="两个示例的任务文本不同，仅用于查看标点末尾。">The task strings differ. These examples illustrate suffix formatting.</p>
-      <a href="data/prompt_audit.json" data-zh="提示审计 JSON">Prompt audit JSON</a></details>
-    </div>
-  </section>
-  <section id="benchmark" class="section">
-    <div class="text">
-      <p class="section-kicker" data-zh="Goal 05 · 成对专家基准">Goal 05 · Paired expert benchmark</p>
-      <h2 data-zh="四个布局，八条完整专家示范">Four Layouts, Eight Expert Demonstrations</h2>
-      <p data-zh="每个开发布局包含两个合法订单与两条成功专家轨迹。配对初始图像、本体及模拟器状态一致。训练与开发验证各有两个布局。正式测试集保持封存。布局经过可行性筛选，样本规模有限。">Each development layout has two legal orders and two successful expert trajectories. Paired initial images, proprioception and simulator state match. Training and development validation each contain two layouts. The formal test set remains sealed. The layouts were selected for feasibility and the sample is small.</p>
-      <p data-zh="32、128、512 个八步动作块配置彼此嵌套。512 块含 242 对同时间窗口和 28 个无同时间伙伴的窗口，大量重叠。数据块不代表独立示范。">The nested 32, 128 and 512 configurations use eight-step action windows. The 512 set includes 242 same-time pairs and 28 windows without a same-time partner. Windows overlap heavily and do not represent independent demonstrations.</p>
-    </div>
-    <div class="figure-width expert-grid"><div class="expert-pair"><h4><span data-zh="布局 01">Layout 01</span> <span class="tag" data-zh="训练">Train</span></h4><div class="pair-grid"><figure><video controls muted loop playsinline preload="none" poster="assets/images/expert-01-initial.png"><source src="assets/videos/expert-01-a.mp4" type="video/mp4"></video><figcaption data-zh="目标 A · 饼干盒上的黑碗">Target A · black bowl on the cookie box</figcaption></figure><figure><video controls muted loop playsinline preload="none" poster="assets/images/expert-01-initial.png"><source src="assets/videos/expert-01-b.mp4" type="video/mp4"></video><figcaption data-zh="目标 B · 木柜上的黑碗">Target B · black bowl on the wooden cabinet</figcaption></figure></div></div>
-<div class="expert-pair"><h4><span data-zh="布局 02">Layout 02</span> <span class="tag" data-zh="开发验证">Development validation</span></h4><div class="pair-grid"><figure><video controls muted loop playsinline preload="none" poster="assets/images/expert-02-initial.png"><source src="assets/videos/expert-02-a.mp4" type="video/mp4"></video><figcaption data-zh="目标 A · 饼干盒上的黑碗">Target A · black bowl on the cookie box</figcaption></figure><figure><video controls muted loop playsinline preload="none" poster="assets/images/expert-02-initial.png"><source src="assets/videos/expert-02-b.mp4" type="video/mp4"></video><figcaption data-zh="目标 B · 木柜上的黑碗">Target B · black bowl on the wooden cabinet</figcaption></figure></div></div>
-<div class="expert-pair"><h4><span data-zh="布局 03">Layout 03</span> <span class="tag" data-zh="开发验证">Development validation</span></h4><div class="pair-grid"><figure><video controls muted loop playsinline preload="none" poster="assets/images/expert-03-initial.png"><source src="assets/videos/expert-03-a.mp4" type="video/mp4"></video><figcaption data-zh="目标 A · 饼干盒上的黑碗">Target A · black bowl on the cookie box</figcaption></figure><figure><video controls muted loop playsinline preload="none" poster="assets/images/expert-03-initial.png"><source src="assets/videos/expert-03-b.mp4" type="video/mp4"></video><figcaption data-zh="目标 B · 木柜上的黑碗">Target B · black bowl on the wooden cabinet</figcaption></figure></div></div>
-<div class="expert-pair"><h4><span data-zh="布局 04">Layout 04</span> <span class="tag" data-zh="训练">Train</span></h4><div class="pair-grid"><figure><video controls muted loop playsinline preload="none" poster="assets/images/expert-04-initial.png"><source src="assets/videos/expert-04-a.mp4" type="video/mp4"></video><figcaption data-zh="目标 A · 饼干盒上的黑碗">Target A · black bowl on the cookie box</figcaption></figure><figure><video controls muted loop playsinline preload="none" poster="assets/images/expert-04-initial.png"><source src="assets/videos/expert-04-b.mp4" type="video/mp4"></video><figcaption data-zh="目标 B · 木柜上的黑碗">Target B · black bowl on the wooden cabinet</figcaption></figure></div></div></div>
-    <div class="text">
-      <p class="note" data-zh="以上为脚本专家高清回放。仅 t=0 的观测完全相同，后续轨迹会分化。可见盘子场景中，完整人工语言仅成功 1/2，配对成功 0/1，两次均首次抬升碗 A。该诊断只覆盖一个布局。">These are high-resolution replays of scripted experts. Observations match at t=0 and can diverge afterward. In one visible-plate layout, full human instructions succeeded 1/2 times and 0/1 as a pair. Both runs first lifted bowl A. This diagnostic covers one layout.</p>
-      <a class="text-link" href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/project_page/EVIDENCE_INDEX.md" data-zh="查看公开证据与数据边界">Read the public evidence and data boundaries</a>
-    </div>
-  </section>
-  <section id="limitations" class="section">
-    <div class="text">
-      <p class="section-kicker" data-zh="失败与局限">Failure cases and limitations</p>
-      <h2 data-zh="尚未解决的问题">What Remains Open</h2>
-      <ul>
-        <li data-zh="目标选择正确后，抓取、运输和释放仍可能失败。第一阶段移除释放保护后成功率大幅下降。">Correct target selection can be followed by grasp, transport or release failure. Removing the release guard greatly reduced Stage 1 success.</li>
-        <li data-zh="隐藏状态在测试任务上未证明普遍优于完整文本。自由形式推理迁移仍未验证。">The tested hidden-state interface has no established general advantage over full text. Free-form reasoning transfer remains untested.</li>
-        <li data-zh="Goal 05 的探索性人工语言先导中，抓放 1/6，开抽屉 5/5，推移 0/6。条件共享四个种子块，不能视为总体性能。">In the exploratory Goal 05 human-language pilot, pick-and-place scored 1/6, drawer opening 5/5 and pushing 0/6. Conditions share four seed blocks and do not estimate population performance.</li>
-        <li data-zh="实验仅为仿真。尚无真实机器人结果或匹配的 Residual 闭环比较。">The study uses simulation. Real-robot results and a matched Residual closed-loop comparison remain unavailable here.</li>
-      </ul>
-    </div>
-  </section>
-  <section id="evidence" class="section">
-    <div class="text">
-      <p class="section-kicker" data-zh="证据与复现">Evidence and reproduction</p>
-      <h2 data-zh="研究记录">Research Record</h2>
-      <ul class="record-links">
-        <li><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/STAGE1_RESULTS.md" data-zh="第一阶段结果与统计">Stage 1 results and statistics</a></li>
-        <li><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/stage2/ACCEPTANCE.md" data-zh="第二阶段验收与局限">Stage 2 acceptance and limitations</a></li>
-        <li><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/project_page/EVIDENCE_INDEX.md" data-zh="Goal 03–05 公开证据索引">Goal 03–05 public evidence index</a></li>
-        <li><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/project_page/MEDIA_MANIFEST.json" data-zh="媒体来源与校验清单">Media provenance and checksums</a></li>
-        <li><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/REPRODUCTION.md" data-zh="复现说明">Reproduction guide</a></li>
-      </ul>
-      <h3 data-zh="引用与致谢">Citation and Acknowledgments</h3>
-      <p data-zh="请使用仓库中的 CITATION.cff 引用相应版本。实验使用 LIBERO、Fast-RUA 和 OpenVLA-OFT。各第三方资产保留其原有条款。网页布局参考 Nerfies 项目主页，依据 CC BY-SA 4.0 署名。项目整体许可证尚未设定。">Cite the corresponding version using the repository’s CITATION.cff. The experiments use LIBERO, Fast-RUA and OpenVLA-OFT. Third-party assets retain their own terms. The page layout is adapted from the Nerfies project website under CC BY-SA 4.0. No project-wide license has been selected.</p>
-      <p class="footer-links"><a href="https://github.com/Lifelong-Robot-Learning/LIBERO">LIBERO</a> · <a href="https://github.com/roboterax/Fast-RUA">Fast-RUA</a> · <a href="https://github.com/moojink/openvla-oft">OpenVLA-OFT</a> · <a href="https://nerfies.github.io/">Nerfies</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p>
-    </div>
-  </section>
-</main>
-<footer><div class="page"><span>ACAA · Agent-Conditioned Action Adapter</span><a href="#top" data-zh="返回顶部">Back to top</a></div></footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ACAA research series on context interfaces for robot action policies.">
+<title>ACAA research series · ACAA Research</title><link rel="icon" href="./assets/figures/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./assets/css/site.css"><link rel="stylesheet" href="./assets/css/portal.css">
+<script defer src="./assets/js/portal.js"></script></head><body><a class="skip" href="#main" data-zh="跳至正文">Skip to content</a>
+<header class="topbar"><div class="page top-inner">
+<a class="brand" href="./" aria-label="ACAA research series home"><span class="brand-mark">A</span><span>ACAA</span></a>
+<nav aria-label="Research navigation"><a href="./" aria-current="page" data-zh="总览">Overview</a><a href="./acaa/" data-zh="原始 ACAA">ACAA</a><a href="./residual/" data-zh="ACAA-Residual">ACAA-Residual</a><a href="./benchmark/" data-zh="基准">Benchmark</a><a href="./publications/" data-zh="论文">Publications</a></nav>
+<div class="languages" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="zh" aria-pressed="false">中文</button></div>
+</div></header><main id="main" class="portal-page">
+<section class="portal-hero" id="top"><p class="portal-kicker" data-zh="机器人学习 · 系列研究">Robot learning · Research series</p><h1>ACAA: Agent-Conditioned Action Adapter</h1><p class="lead" data-zh="探索机器人智能体如何通过上下文信息指导连续动作策略">Investigating how robot-use agents inform continuous action policies</p></section>
+<div class="resources" style="justify-content:center;margin:0 0 24px"><a href="publications/" class="pill" data-zh="论文">Publications</a><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter" class="pill" data-zh="代码">Code</a><a href="benchmark/" class="pill" data-zh="基准">Benchmark</a><a href="#evidence" class="pill" data-zh="研究证据">Evidence</a></div>
+<section id="teaser-heading" class="portal-section" data-align-group>
+<p class="portal-kicker" data-zh="成对专家示范">Paired expert demonstrations</p>
+<h2 data-zh="相同场景，不同订单">Same scene, different orders</h2>
+<p data-align-text data-zh="两个订单从相同的模拟器状态开始。脚本专家根据订单搬运不同的碗。视频用于说明基准，展示的是专家示范。">Two orders start from the same simulator state. A scripted expert moves a different bowl for each order. These clips illustrate the benchmark and are not learned ACAA rollouts.</p>
+<div data-sync data-align-figure>
+<div class="portal-video-grid paired">
+<figure><video id="hero-a" muted playsinline preload="metadata" poster="./assets/images/expert-01-initial.png"><source src="./assets/videos/expert-01-a.mp4" type="video/mp4"></video>
+<figcaption><strong data-zh="订单 A">Order A</strong><span data-zh="饼干盒上的黑碗">Black bowl on the cookie box</span></figcaption></figure>
+<figure><video id="hero-b" muted playsinline preload="metadata" poster="./assets/images/expert-01-initial.png"><source src="./assets/videos/expert-01-b.mp4" type="video/mp4"></video>
+<figcaption><strong data-zh="订单 B">Order B</strong><span data-zh="木柜上的黑碗">Black bowl on the wooden cabinet</span></figcaption></figure>
+</div><div class="portal-controls" aria-label="Synchronized playback">
+<button id="pair-toggle" type="button" data-pair-toggle aria-pressed="false">Play pair</button>
+<label class="visually-hidden" for="pair-seek">Playback position</label><input id="pair-seek" data-pair-seek type="range" min="0" max="1000" value="0">
+<div class="speeds" role="group" aria-label="Playback speed"><button type="button" data-pair-speed="0.5" aria-pressed="false">0.5×</button><button type="button" data-pair-speed="1" aria-pressed="true">1×</button><button type="button" data-pair-speed="2" aria-pressed="false">2×</button></div></div></div>
+<p class="caption" data-zh="Goal 05 · 脚本专家 · 512 × 512 状态回放，20 Hz。按仿真时间同步播放，较短视频结束后停在末帧。">Goal 05 · Scripted expert · 512 × 512 state replay at 20 Hz. Playback follows simulation time; the shorter clip holds its last frame.</p>
+</section>
+<section class="portal-section" id="overview" data-align-group>
+<p class="portal-kicker" data-zh="研究问题">Research question</p><h2 data-zh="上下文如何传递给动作策略？">How does context reach an action policy?</h2>
+<p data-align-text data-zh="机器人智能体如何有效地将上下文传递给连续动作策略？我们研究工具返回、历史信息、语言子目标以及可能包含额外信息的隐藏状态。">How can robot-use agents effectively transfer contextual information to continuous-action policies? We study tool returns and history, the language subgoals they produce, and hidden states that may carry additional information.</p>
+<p data-align-text data-zh="原始 ACAA 原型使用选定的智能体状态指导学习式航点策略。ACAA-Residual 探索在保留语言路径时加入学习式表征。本页以研究构想介绍后者。">The original ACAA prototype conditions a learned waypoint policy on selected agent states. ACAA-Residual explores retaining the language path while adding a learned representation. The latter is presented here as a research concept.</p>
+<div class="portal-links"><a href="acaa/" data-zh="查看原始 ACAA →">Explore original ACAA →</a><a href="residual/" data-zh="查看 Residual 概念 →">Explore the Residual concept →</a><a href="benchmark/" data-zh="查看基准 →">Explore the benchmark →</a></div>
+</section>
+<section class="portal-section" id="motivation" data-align-group>
+<p class="portal-kicker" data-zh="图 1 · 研究动机">Figure 1 · Motivation</p><h2 data-zh="相同的观测，不同的动作">Same Observation, Different Actions</h2>
+<p data-align-text data-zh="仅凭可见场景无法确定订单要求的目标。订单提供缺失信息。下图在真实 Goal 05 初始图像上标出两个候选碗。">The visible scene alone cannot identify the requested target. An order supplies the missing information. The annotation below marks the two candidate bowls in a real Goal 05 initial image.</p>
+<figure class="portal-visual" data-align-figure>
+<div class="portal-motivation">
+<div class="portal-annotated"><img src="./assets/images/expert-01-initial.png" alt="Initial simulation scene with two black bowls" data-zh-alt="包含两个黑碗的仿真初始场景">
+<svg viewBox="0 0 512 512" aria-label="Illustrative target annotations" role="img"><ellipse cx="227" cy="354" rx="47" ry="41" fill="none" stroke="#61b7ff" stroke-width="4" stroke-dasharray="9 5"/><ellipse cx="474" cy="210" rx="36" ry="32" fill="none" stroke="#ffad54" stroke-width="4" stroke-dasharray="9 5"/><text x="176" y="321" fill="#1676c3" stroke="white" stroke-width="2" paint-order="stroke" font-size="24" font-weight="700">A</text><text x="431" y="166" fill="#a65011" stroke="white" stroke-width="2" paint-order="stroke" font-size="24" font-weight="700">B</text></svg></div>
+<div class="portal-branches"><div class="portal-branch"><strong data-zh="订单 A → 饼干盒上的碗">Order A → bowl on cookie box</strong><code>target: black bowl on cookie box</code></div>
+<div class="portal-branch alt"><strong data-zh="订单 B → 木柜上的碗">Order B → bowl on wooden cabinet</strong><code>target: black bowl on wooden cabinet</code></div>
+<p class="portal-caption" data-zh="订单摘要与格式为解释性示意。">Order summaries and formatting are illustrative.</p></div></div>
+<figcaption class="portal-caption" data-zh="真实仿真初始图像。彩色轮廓为解释性标注。">Real initial simulation image. Colored outlines are explanatory annotations.</figcaption></figure>
+</section>
+<section class="portal-section" id="method" data-align-group>
+<p class="portal-kicker" data-zh="图 2 · 接口">Figure 2 · Interfaces</p><h2 data-zh="从智能体上下文到机器人动作">From Agent Context to Robot Actions</h2>
+<p data-align-text data-zh="比较不同的信息路径。原始 ACAA 实验使用学习式航点策略和共享控制器。Residual 视图展示保留语言条件 VLA 的概念性扩展。">Compare the information paths. The original ACAA experiments use a learned waypoint policy and a shared controller. The Residual view is a conceptual extension with a language-conditioned VLA.</p>
+<div class="portal-tabs" role="group" aria-label="Interface selection"><button type="button" data-portal-mode="language" aria-pressed="true" data-zh="语言">Language</button><button type="button" data-portal-mode="hidden" aria-pressed="false" data-zh="隐藏状态">Hidden state</button><button type="button" data-portal-mode="residual" aria-pressed="false" data-zh="残差">Residual</button></div>
+<figure class="portal-diagram" data-align-figure data-diagram><picture><source media="(max-width: 600px)" srcset="./assets/figures/portal-language-mobile.svg"><img id="method-figure" src="./assets/figures/portal-language.svg" alt="Conventional language interface"></picture>
+<figcaption id="method-caption" class="portal-caption">A language subgoal is encoded by the downstream VLA. This is the conventional S2 + S1 comparison.</figcaption></figure>
+<div class="portal-links"><a href="acaa/#method" data-zh="原始方法详情 →">Original method details →</a><a href="residual/" data-zh="Residual 研究范围 →">Residual research scope →</a></div>
+<details class="portal-tool-example"><summary data-zh="查看真实 Fast-RUA 工具调用">Inspect a real Fast-RUA tool call</summary>
+<p data-zh="独立的 Stage 1 工具探测中，模型在提示下调用 robot.state()。下方摘录实际返回。该探测与 Goal 05 专家订单示范独立。">In a separate Stage 1 probe, Fast-RUA was prompted to call robot.state(). The excerpt shows selected fields from the recorded return. This probe is separate from the Goal 05 expert orders.</p>
+<pre><code>print(robot.state())
+→ eef_position: [-0.2108148623929717, -0.01515982145785171, 1.1756771209255328]
+  control_hz: 20</code></pre><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/runs/G1_20261216_008.json" data-zh="原始工具调用记录">Original tool-call record</a></details>
+</section>
+<section class="portal-section" id="results" data-align-group>
+<p class="portal-kicker" data-zh="第一阶段 · 受控目标选择">Stage 1 · Controlled target selection</p><h2 data-zh="隐藏状态支持了什么？">What did the hidden states support?</h2>
+<p data-align-text data-zh="Task 0 仅当两个目标条件都成功时才计为配对成功。每类上下文有 20 对。完整文本的观测计数最高。Task 1 的所有接口均为 0/20。">Task 0 counts a pair as successful only when both target assignments succeed. Each context family has 20 pairs. Full text had the highest observed counts. Task 1 scored 0/20 pairs for every interface.</p>
+<div class="portal-table-wrap" data-align-figure><table class="portal-table"><thead><tr><th data-zh="接口">Interface</th><th data-zh="工具上下文">Tool context</th><th data-zh="历史上下文">History context</th></tr></thead><tbody>
+<tr><td data-zh="四层隐藏状态">Four-layer hidden states</td><td>18/20<div class="portal-bar" aria-hidden="true"><i style="--value:90%"></i></div></td><td>18/20<div class="portal-bar history" aria-hidden="true"><i style="--value:90%"></i></div></td></tr><tr><td data-zh="完整文本">Full text</td><td>19/20<div class="portal-bar" aria-hidden="true"><i style="--value:95%"></i></div></td><td>20/20<div class="portal-bar history" aria-hidden="true"><i style="--value:100%"></i></div></td></tr><tr><td data-zh="结构化接口">Structured interface</td><td>16/20<div class="portal-bar" aria-hidden="true"><i style="--value:80%"></i></div></td><td>16/20<div class="portal-bar history" aria-hidden="true"><i style="--value:80%"></i></div></td></tr><tr><td data-zh="生成式子目标">Generated subgoal</td><td>15/20<div class="portal-bar" aria-hidden="true"><i style="--value:75%"></i></div></td><td>17/20<div class="portal-bar history" aria-hidden="true"><i style="--value:85%"></i></div></td></tr></tbody></table></div>
+<p class="portal-note" data-zh="原型使用共享航点控制器和释放保护规则。该设置下隐藏状态影响目标选择。现有观测尚未证明其优于完整文本或可迁移通用推理能力。">The prototype used a shared waypoint controller and release guard. Hidden states affected target selection in this setting. These observations do not establish superiority over full text or general reasoning transfer.</p>
+<div class="portal-video-grid" data-align-figure>
+<figure><video  muted playsinline preload="metadata" poster="./assets/images/stage2-task0.png"><source src="./assets/videos/stage2-task0-hd.mp4" type="video/mp4"></video>
+<figcaption><strong data-zh="Task 0 · 成功复现">Task 0 · successful reproduction</strong><span data-zh="配对最终 Token 读出，种子 7；共享控制器">Paired final-token readout, seed 7; shared controller</span></figcaption></figure>
+<figure><video  muted playsinline preload="metadata" poster="./assets/images/stage2-task1.png"><source src="./assets/videos/stage2-task1-hd.mp4" type="video/mp4"></video>
+<figcaption><strong data-zh="Task 1 · 失败复现">Task 1 · failed reproduction</strong><span data-zh="冻结的 Stage 1 潜在策略；共享控制器">Frozen Stage 1 latent policy; shared controller</span></figcaption></figure>
+</div>
+<p class="caption" data-zh="CPU 冻结策略复现，独立渲染为 512 × 512。策略仍接收 64 × 64 图像。原始完整动作和状态序列不可用，因此属于补充复现。">CPU frozen-policy reproductions rendered separately at 512 × 512. The policy still received 64 × 64 images. Original full action and state sequences were unavailable, so these are supplementary reproductions.</p>
+<div class="portal-links"><a href="acaa/#results" data-zh="机制与失败分析 →">Mechanism and failure analysis →</a><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/project_page/REPLAY_AUDIT_G061.md" data-zh="回放核验 →">Replay audit →</a></div>
+</section>
+<section class="portal-section" id="language" data-align-group>
+<p class="portal-kicker" data-zh="Goals 03–04 · 语言接口">Goals 03–04 · Language interface</p><h2 data-zh="语言格式会影响执行">Language Formatting Matters</h2>
+<p data-align-text data-zh="官方与集成的 OpenVLA-OFT 在 Spatial 的十个任务、每任务两个初态上均取得 19/20。已观察条件下，Fast-RUA 原始语言为 1/20，事后规范化语言为 19/20。">The official and integrated OpenVLA-OFT each scored 19/20 on ten Spatial tasks with two initial states each. Raw Fast-RUA language scored 1/20 and post-hoc normalized language 19/20 on those exposed conditions.</p>
+<div class="portal-visual" data-align-figure><div class="portal-flow">
+<div><strong data-zh="官方">Official</strong><span>19/20</span></div><div><strong data-zh="集成">Integrated</strong><span>19/20</span></div><div><strong data-zh="原始输出">Raw agent</strong><span>1/20</span></div><div><strong data-zh="规范化">Normalized</strong><span>19/20</span></div></div></div>
+<p class="portal-note" data-zh="规范化是在观察失败后设计的。它处理格式，无法修复语义错误。四场景标点对照规模较小，无法推广至所有 VLA。">Normalization was designed after observing failures. It addresses formatting and does not repair semantic errors. A four-scene punctuation control was small and does not establish a universal VLA effect.</p>
+<div class="portal-links"><a href="acaa/#language" data-zh="查看提示与 Token 核验 →">Inspect prompt and token audit →</a><a href="./data/prompt_audit.json" data-zh="提示核验 JSON">Prompt audit JSON</a></div>
+</section>
+<section class="portal-section" id="benchmark" data-align-group>
+<p class="portal-kicker" data-zh="Goal 05 · 成对基准">Goal 05 · Paired benchmark</p><h2 data-zh="小规模受控基准">A Small, Controlled Benchmark</h2>
+<p data-align-text data-zh="四个经筛选的物理布局包含八条成功脚本专家示范。每个布局有两个合法目标条件，初始观测和模拟器状态一致。两个布局用于训练，两个用于开发验证。">Four selected physical layouts contain eight successful scripted expert demonstrations. Each layout has two legal target conditions with matching initial observations and simulator state. Two layouts are for training and two for development validation.</p>
+<div class="portal-visual" data-align-figure><div class="portal-flow">
+<div><strong data-zh="相同初始状态">Same initial state</strong></div><div><strong data-zh="两个合法订单">Two legal orders</strong></div><div><strong data-zh="两条专家轨迹">Two expert trajectories</strong></div><div><strong data-zh="配对评分">Paired scoring</strong></div></div></div>
+<p class="caption" data-zh="32、128、512 动作块配置是来自八条示范的嵌套窗口。重叠窗口并非独立样本。正式保留集继续封存。">The 32, 128 and 512 action-block configurations are nested windows from eight demonstrations. Overlapping windows are not independent samples. The formal holdout remains sealed.</p>
+<div class="portal-links"><a href="benchmark/" data-zh="查看全部成对示范 →">View all paired demonstrations →</a></div>
+</section>
+<section class="portal-section" id="limitations" data-align-group>
+<p class="portal-kicker" data-zh="研究范围">Scope</p><h2 data-zh="失败案例与局限">Failure Cases and Limitations</h2>
+<p data-align-text data-zh="正确选择目标后仍可能在抓取、运输或释放阶段失败。移除共享释放保护后，第一阶段任务完成率大幅下降。Task 1 上所有对照接口的迁移均失败。视频无法单独确定每次失败的原因。">A correct target choice can still fail during grasping, transport or release. Removing the shared release guard sharply reduced Stage 1 completion. Task 1 transfer failed for all compared interfaces. The available clips do not establish the cause of each failure.</p>
+<p data-align-text data-zh="OpenVLA-OFT 可见盘子诊断仅使用一个布局。完整人工语言单局成功 1/2，配对成功 0/1，两次均首次抬升碗 A。这是有限诊断，脚本专家承担不同角色。">The OpenVLA-OFT visible-plate diagnostic used one layout. Full human language succeeded 1/2 times and 0/1 as a pair; both runs first lifted bowl A. The result is a limited diagnostic, and the scripted experts have a different role.</p>
+<figure class="portal-diagram" data-align-figure data-fixed-diagram="./assets/figures/portal-execution"><picture><source media="(max-width: 600px)" srcset="./assets/figures/portal-execution-mobile.svg"><img src="./assets/figures/portal-execution.svg" alt="Recorded end-effector and object trajectories in world XY" data-zh-alt="世界坐标 XY 平面的实际末端和物体轨迹"></picture>
+<figcaption class="portal-caption" data-zh="Task 1、初态索引 0、工具上下文的两条无释放保护轨迹。蓝线为末端，橙线为目标。失败类别来自记录，轨迹图不能单独确定因果。">Two recorded Task 1 tool trajectories, initial index 0, without the release guard. Blue shows the end effector and orange the target. Failure categories come from the record and do not establish causality.</figcaption></figure><div class="portal-links"><a href="acaa/#limitations" data-zh="查看原始研究局限 →">Read original limitations →</a></div>
+</section>
+<section class="portal-section" id="evidence" data-align-group>
+<p class="portal-kicker" data-zh="研究记录">Research record</p><h2 data-zh="公开证据与论文">Public Evidence and Publications</h2>
+<p data-align-text data-zh="证据索引将公开结论链接至来源，并记录对照局限。Residual 的实现与结果仍为私有，需单独审核公开范围。">The evidence index links each public claim to its source and records the limits of the comparison. The Residual implementation and results remain private pending a separate release review.</p>
+<div class="portal-links"><a href="publications/" data-zh="公开报告与论文 →">Public reports and papers →</a><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/project_page/CLAIM_EVIDENCE_MATRIX.md" data-zh="结论证据对照 →">Claim–evidence matrix →</a><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/project_page/MEDIA_MANIFEST.json" data-zh="媒体来源 →">Media provenance →</a></div>
+</section>
+</main><footer class="portal-footer"><div class="page">
+<p data-zh="ACAA 系列研究 · 仿真研究">ACAA research series · Simulation research</p>
+<div class="portal-links"><a href="./" data-zh="总览">Overview</a><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter" data-zh="公开仓库">Public repository</a><a href="https://github.com/Lyan-X/Agent-Conditioned-Action-Adapter/blob/main/research/project_page/EVIDENCE_INDEX.md" data-zh="证据索引">Evidence index</a><a href="https://nerfies.github.io/" data-zh="Nerfies 设计参考">Nerfies design reference</a></div>
+</div></footer></body></html>

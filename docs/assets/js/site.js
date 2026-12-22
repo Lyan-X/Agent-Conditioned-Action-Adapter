@@ -20,7 +20,7 @@
   };
   function renderMethod() {
     const suffix = language === "zh" ? "-zh" : "";
-    methodFigure.src = "assets/figures/" + method + (matchMedia("(max-width: 600px)").matches ? "-mobile" : "") + suffix + ".svg";
+    methodFigure.src = (document.body.dataset.assetBase || "") + "assets/figures/" + method + (matchMedia("(max-width: 600px)").matches ? "-mobile" : "") + suffix + ".svg";
     methodFigure.alt = language === "zh" ? (method === "language" ? "语言接口数据流" : "隐藏状态接口数据流") : (method === "language" ? "Language interface data flow" : "Hidden-state interface data flow");
     methodCaption.textContent = captions[method][language === "zh" ? 1 : 0];
     document.querySelectorAll("[data-method]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.method === method)));
